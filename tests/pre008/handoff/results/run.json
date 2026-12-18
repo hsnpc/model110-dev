@@ -1,0 +1,25 @@
+{
+  "pairs": 160,
+  "replays": 320,
+  "matched_frames": 4800,
+  "play_sha256": "77b3d5b38f02b4d6e5901ba67c76d4e323b96f253405830da673846d629591a9",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "soundfile": "0.14.0",
+  "clip_sha256": {
+    "meta_080_1": "8fb6bd10b115f01a52fee88618fd97bb3a8a81e79f9c8ae7d5bb0d04acc12674",
+    "meta_080_2": "3264adc53606c8da2d331493cd581d37db187ba4dda1ac8433c58a3a58d08df3",
+    "meta_080_3": "46d62a71bffedfe8483aa63675ca6484b7b9c9dc4339e16ce01f48af79dd9ad0",
+    "meta_080_4": "23979f74827c4cdc6728aa3126ca81994b985e3bbe996f8cc437f3bca18f9410",
+    "meta_092_1": "1488320d6312eeb49160cdfd30fe774ed220a708b3061602ff7dda3696b292f6",
+    "meta_092_2": "a36ca4bd98c5a88017a0578486107e7d9f496e35b6a48215f95b6e4fe64cc50a",
+    "meta_092_3": "dc662d47b2eb2dc5345626201e32fcf647e500ca6c6db84bb3635084216829b6",
+    "meta_092_4": "f34861b056999c9e1ca61d571e18734d8c66ca9f7eb34fe3d0b70bb1bba246c3",
+    "meta_104_1": "fd88c99c7000a4f9913b0484e85bdb1ecca7d079cf9eae5e038323ccb3bdafd1",
+    "meta_104_2": "8c8ddfd8acb05e19b6884402b47fe5e2d0746d1ef592d487df8d9af89eb98d9a",
+    "meta_104_3": "11fb18d26ee91cc17c71b3bafc26140bdba9135eac438ebaf6b84f260755e431",
+    "meta_104_4": "258733a8b1221f6fb1d9f69f0a371fbb12cde3a5c6b572a8d7b51ab924b6e866"
+  },
+  "exact_trials": 64,
+  "exact_frames_minus200_to_500": 1920
+}

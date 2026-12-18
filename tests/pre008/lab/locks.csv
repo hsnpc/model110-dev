@@ -1,0 +1,11 @@
+before,after,mode,metric,n,old,new,added,removed
+v006,v007,standard,bad3,3191,266,249,11,28
+v006,v007,standard,held3,3191,259,245,12,26
+v006,v007,standard,late_held3,3191,171,154,10,27
+v006,v007,standard,acquired_and_held3,3191,153,152,16,17
+v006,v007,standard,oct3,3191,92,89,9,12
+v006,v007,strong,bad3,3191,194,202,39,31
+v006,v007,strong,held3,3191,191,199,40,32
+v006,v007,strong,late_held3,3191,116,120,29,25
+v006,v007,strong,acquired_and_held3,3191,112,117,24,19
+v006,v007,strong,oct3,3191,74,74,12,12

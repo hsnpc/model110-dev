@@ -1,0 +1,10 @@
+group,mode,n,base_stable,new_stable,base_clean,new_clean,base_bad3,new_bad3,base_held3,new_held3,base_late_held3,new_late_held3,base_octave,new_octave,base_no_output,new_no_output,base_late_full,new_late_full,clean_recovery,lost,silenced,new_run,new_octave_event,same_trace
+p0,standard,18,10,10,0,0,18,18,18,18,14,14,13,13,0,0,4,4,0,0,0,0,0,18
+p0,strong,46,21,21,0,0,44,44,44,44,30,30,13,13,2,2,7,7,0,0,0,0,0,46
+protected,standard,61,61,61,48,48,8,8,8,8,4,4,0,0,0,0,36,36,0,0,0,0,0,61
+protected,strong,136,136,136,115,115,16,16,15,15,6,6,3,3,0,0,93,93,0,0,0,0,0,136
+prior_gain,standard,47,47,47,34,34,8,8,8,8,4,4,0,0,0,0,22,22,0,0,0,0,0,47
+prior_gain,strong,121,121,121,100,100,16,16,15,15,6,6,3,3,0,0,78,78,0,0,0,0,0,121
+union,standard,79,71,71,48,48,26,26,26,26,18,18,13,13,0,0,40,40,0,0,0,0,0,79
+union,strong,171,146,146,115,115,49,49,48,48,33,33,15,15,2,2,97,97,0,0,0,0,0,171
+extra,strong,1,1,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0,1

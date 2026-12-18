@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MODEL 110 · MONO comparison · v0.0.7 to v0.0.8</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#152f37;--muted:#52676e;--line:#d7e2e1;--accent:#006751;--bad:#9e2a50;--mint:#e2f4ec}
+body{margin:auto;max-width:1440px;padding:22px 28px;color:var(--ink);background:#f3f6f5;font:14px/1.45 "Segoe UI",Arial,"DejaVu Sans",sans-serif;font-variant-numeric:tabular-nums}
+header,footer,.line,.listen,.legend{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:12px;color:var(--accent);font-weight:750;letter-spacing:1.8px}
+h1{font-size:29px;letter-spacing:-.8px;line-height:1.15;margin:5px 0 8px}
+p{color:var(--muted);margin:4px 0 10px}
+h2{margin:0;font-size:18px}
+button,select,input{font:inherit;border:1px solid #b9caca;color:var(--ink);background:white;padding:7px 11px;border-radius:6px;max-width:100%}
+button,select,summary{cursor:pointer}
+button:hover{background:var(--mint)}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:3px solid #378ad0;outline-offset:2px}
+#reset,.play{background:var(--ink);color:white;border-color:var(--ink)}
+#reset:hover,.play:hover{background:var(--accent)}
+.actions{display:flex;flex-wrap:wrap;row-gap:7px}
+.actions button+button{margin-left:7px}
+.panel,.tablebox{border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}
+.panel{padding:15px 18px}
+#filters{display:grid;gap:10px 12px;grid-template-columns:repeat(5,minmax(0,1fr))}
+label,small{color:var(--muted);font-size:12px}
+label{font-weight:650}
+select,input{display:block;margin-top:4px;width:100%;font-size:14px;height:38px;font-weight:450}
+.scroll,.tablebox{overflow:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:left;font-size:13px;white-space:nowrap}
+th,td{padding:10px 12px}
+#stats{margin-top:13px}
+#stats td,#stats th{padding:6px 12px 6px 0;border-top:1px solid var(--line)}
+#stats th{font-weight:600;font-size:12px;color:var(--muted)}
+#stats td{font-size:14px}
+#stats td:last-child,#stats th:last-child{padding-right:0}
+.before{color:var(--muted)}
+.after{font-weight:680}
+.gain{color:var(--accent);font-weight:650}
+.loss{color:var(--bad);font-weight:650}
+.listen{background:#eef5f2;margin-top:8px;border-radius:8px;padding:9px 12px;justify-content:flex-start}
+.listen div{flex:1 1 350px;overflow-wrap:anywhere}
+audio{height:39px;width:282px;max-width:100%}
+a{color:var(--accent)}
+.line{margin:17px 0 8px}
+.legend{font-size:12px;color:var(--muted);gap:0;justify-content:flex-start}
+.legend span+span{margin-left:12px}
+i{display:inline-block;width:8px;height:12px;vertical-align:middle;border-radius:2px}
+.good{background:#168571}.gap{background:#d3dedd}.wrong{background:#df8822}.oct{background:#ab2857}
+.tablebox{max-height:66vh}
+#results th{position:sticky;top:0;background:var(--ink);color:white;font-size:12px;z-index:1}
+#results th.current{background:#075e51}
+#results td{border-top:1px solid var(--line)}
+#results tr.paired td{border-top:1px dashed var(--line)}
+#results td.current{background:#f3faf7}
+#results tr.selected td{background:#e0f3ed}
+#results small{display:block}
+.clip{max-width:240px}
+.clip small{white-space:normal;overflow-wrap:anywhere}
+.strip{display:flex;margin:4px 0;min-height:12px}
+.strip i+i{margin-left:2px}
+.play{font-weight:550;padding:5px 9px;margin-right:8px}
+.change{white-space:normal;min-width:130px}
+.change span{display:block}
+footer{margin:10px 0}
+details{font-size:13px;color:var(--muted);margin:16px 0}
+summary{font-weight:650;color:var(--ink);margin-bottom:8px}
+@media(max-width:1080px){#filters{grid-template-columns:repeat(3,minmax(0,1fr))}body{padding:16px}}
+@media(max-width:650px){#filters{grid-template-columns:repeat(2,minmax(0,1fr))}body{padding:10px}.panel{padding:12px}h1{font-size:25px}.tablebox{max-height:75vh}th,td{padding:9px}.clip{min-width:160px}.strip i+i{margin-left:1px}}
+</style>
+</head>
+<body>
+<header>
+<div><div class="brand">MODEL 110 &nbsp; / &nbsp; MONO</div><h1>Recording comparison</h1></div>
+<div class="actions"><button id="high">G♯7 upright</button><button id="pluck">Electric guitar</button><button id="gl">C6 glockenspiel</button><button id="reset">Reset filters</button></div>
+</header>
+<p>Compare v0.0.7 and v0.0.8 on the same recordings. Each row pairs one input and one noise suppression mode across both versions.</p>
+<noscript>Enable JavaScript to explore the embedded results offline.</noscript>
+<section class="panel" aria-label="Comparison filters and totals">
+<div id="filters">
+<label>Input<select id="suite"><option value="native">Original · 48 kHz</option><option value="reference">A4 sweep</option><option value="detune">Off pitch</option><option value="locked">Locked target</option><option value="rate">44.1 kHz</option><option value="random">Randomized</option><option value="tail">Prior note</option></select></label>
+<label>Mode<select id="mode"><option value="">Both modes</option><option value="standard">Standard</option><option value="strong">Strong</option></select></label>
+<label>Change<select id="filter">
+<option value="">All comparisons</option>
+<optgroup label="Acquisition"><option value="gain">Gained acquisition</option><option value="loss">Lost acquisition</option><option value="miss">Still missed</option><option value="none">No output in v0.0.8</option><option value="both">Acquired in both</option></optgroup>
+<optgroup label="Held errors"><option value="held">Held wrong note in v0.0.8</option><option value="heldNew">New held error</option><option value="heldFixed">Held error cleared</option><option value="heldToClean">Held error to clean acquisition</option><option value="heldToMute">Held error to silence</option></optgroup>
+<optgroup label="Error flags"><option value="wrong">Wrong in v0.0.8</option><option value="wrongNew">New wrong flag</option><option value="wrongFixed">Wrong flag cleared</option><option value="oct">Octave in v0.0.8</option><option value="octNew">New octave flag</option><option value="octFixed">Octave flag cleared</option></optgroup>
+<optgroup label="Continuity and speed"><option value="late">Late gap or error in v0.0.8</option><option value="lateNew">Lost late coverage</option><option value="lateFixed">Gained late coverage</option><option value="faster">≥ 40 ms faster</option><option value="slower">≥ 40 ms slower</option></optgroup>
+</select></label>
+<label>Label check<select id="scope"><option value="screened">Screened</option><option value="all">All labels</option><option value="review">Review only</option></select></label>
+<label>Search<input type="search" id="q" placeholder="Note, layer, source or ID"></label>
+<label>Family<select id="family"><option value="">All families</option></select></label>
+<label>Instrument<select id="inst"><option value="">All instruments</option></select></label>
+<label>Register<select id="band"><option value="">All registers</option></select></label>
+<label id="refbox" hidden>A4 (Hz)<select id="ref"><option value="">All references</option></select></label>
+<label id="shiftbox" hidden>Offset (¢)<select id="shift"><option value="">All offsets</option></select></label>
+<label>Order<select id="sort"><option value="changes">Changes first</option><option value="name">Instrument</option><option value="slower">Largest delay</option><option value="faster">Largest speedup</option></select></label>
+</div>
+<div class="scroll"><table id="stats" aria-label="Filtered totals from v0.0.7 to v0.0.8">
+<thead><tr><th>Mode</th><th>Trials</th><th>Acquired · v0.0.7 → v0.0.8</th><th>Gains / losses</th><th>No output</th><th>Any wrong</th><th>Held wrong</th><th>Octave</th><th>Late complete</th></tr></thead>
+<tbody id="totals"></tbody>
+</table></div>
+<small>All totals follow the filters. Arrows show v0.0.7 → v0.0.8. Held wrong counts three consecutive wrong estimates with one unchanged positive native target. A trial can acquire a note and also hold a wrong target.</small>
+<div class="listen">
+<audio id="audio" controls preload="none"></audio>
+<div><b id="chosen">Select Play to hear the original excerpt</b><br><small id="info">Start at low volume. Playback uses the source recording even when the test shifts the pitch or mixes a prior note.</small></div>
+<a id="file" hidden>Open FLAC</a>
+</div>
+</section>
+<div class="line">
+<h2 id="count" aria-live="polite">Loading comparisons…</h2>
+<div class="legend"><span><i class="good"></i> Correct</span><span><i class="gap"></i> Missing</span><span><i class="wrong"></i> Other error</span><span><i class="oct"></i> Octave flag</span><span>One block per output frame · 0–500 ms</span></div>
+</div>
+<div class="tablebox" tabindex="0" aria-label="Scrollable trial comparisons">
+<table id="results">
+<thead><tr><th>Recording</th><th>Input</th><th>Mode</th><th>v0.0.7</th><th class="current">v0.0.8</th><th>Change</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+</div>
+<footer><span id="range"></span><div class="actions"><button id="prev">Previous</button><button id="next">Next</button></div></footer>
+<details><summary>Scoring and playback</summary>
+<p>Acquisition requires three consecutive correct frames in the first 500 ms. First hit measures the earliest correct frame, which may occur before acquisition. First Hz shows the first tracked pitch, including a wrong one. Time differences use the first hit only when both versions acquired the note. Late completion requires every output from 200 ms up to 500 ms to be correct.</p>
+<p>A cleared held error may involve a lost pitch. Check the dedicated silence and clean acquisition filters. Correct means less than 50 cents from the nominal recording label after transposition. Octave flags include discrepancies within 100 cents of one or two octaves. These are native outputs before Android display hold. Pitch labels can disagree with stretched tuning, vibrato or inharmonic sounds. Screened results exclude recordings flagged for review.</p>
+<p>The original test uses A4 = 440 Hz at 48 kHz. The A4 sweep shifts recording and reference together. Off pitch includes the zero-cent 440 Hz control from the reference sweep. Other probes use repeated transformations of a subset of recordings. Gains and losses count individual changes in acquisition, independently of changes in error flags.</p>
+<p>Extract the audio archive beside the development folder so that <code>InstrumentTuner110_RealAudio/clips/</code> contains the FLAC files. All comparison data are embedded in this page and remain available without the recordings.</p>
+</details>
+<script>
+'use strict';
+const [clips,cases]=/*DATA*/[{},[]];
+const $=id=>document.getElementById(id), value=id=>$(id).value;
+const modes=['standard','strong'], modeName={standard:'Standard',strong:'Strong'};
+const labels={'+':'Correct','-':'Missing','x':'Other error','d':'One octave down','D':'Two octaves down','u':'One octave up','U':'Two octaves up'};
+const fmt=n=>n.toLocaleString('en-US'), signed=n=>(n>0?'+':'')+n;
+const pretty=name=>name.replace(/([a-z])([A-Z])/g,'$1 $2');
+const unique=items=>Array.from(new Set(items));
+const catalog=Object.values(clips);
+let page=0, current='', view=[], lastSuite='', lastFamily='';
+const size=40;
+function add(parent,tag,content,style){
+  const node=document.createElement(tag);
+  if(content!==undefined) node.textContent=content;
+  if(style) node.className=style;
+  parent.appendChild(node);
+  return node;
+}
+function options(id,items){
+  const select=$(id);
+  select.options.length=1;
+  for(const item of items) select.add(new Option(pretty(String(item)),item));
+}
+options('family',unique(catalog.map(c=>c.family)).sort());
+options('band',unique(catalog.map(c=>c.band)).sort());
+if(!cases.some(r=>r.suite!=='native')) $('suite').options.length=1;
+for(const r of cases){
+  const c=clips[r.id];
+  r.search=[r.case,r.id,r.tail,c.source,c.note,c.dynamic,c.instrument,pretty(c.instrument),c.family].join(' ').toLowerCase();
+  for(const mode of modes) for(const t of r[mode]){
+    t.ok=t.track.includes('+++');
+    t.none=t.hz===null;
+    t.wrong=/[dDuUx]/.test(t.track);
+    t.oct=/[dDuU]/.test(t.track);
+  }
+}
+function metric(a,b){
+  const dt=a.ok&&b.ok?Math.round((b.hit-a.hit)*1000)/1000:null;
+  return {dt,gain:!a.ok&&b.ok,loss:a.ok&&!b.ok,miss:!a.ok&&!b.ok,none:b.none,both:a.ok&&b.ok,
+    held:b.held,heldNew:!a.held&&b.held,heldFixed:a.held&&!b.held,heldToClean:a.held&&b.ok&&!b.wrong,heldToMute:a.held&&b.none,
+    wrong:b.wrong,wrongNew:!a.wrong&&b.wrong,wrongFixed:a.wrong&&!b.wrong,
+    oct:b.oct,octNew:!a.oct&&b.oct,octFixed:a.oct&&!b.oct,
+    late:!b.full,lateNew:a.full&&!b.full,lateFixed:!a.full&&b.full,
+    faster:dt!==null&&dt<=-40,slower:dt!==null&&dt>=40};
+}
+function rank(m){
+  if(m.loss) return 0;
+  if(m.heldNew||m.octNew||m.wrongNew) return 1;
+  if(m.gain) return 2;
+  if(m.heldFixed||m.octFixed||m.wrongFixed) return 3;
+  if(m.lateNew||m.lateFixed) return 4;
+  if(m.slower||m.faster) return 5;
+  return m.miss?6:7;
+}
+function normalize(text){
+  const flats={db:'c#',eb:'d#',gb:'f#',ab:'g#',bb:'a#'};
+  return text.trim().toLowerCase().replace(/♯/g,'#').replace(/♭/g,'b')
+    .replace(/\b([degab]b)(?=\d)/g,m=>flats[m]);
+}
+function draw(){
+  const suite=value('suite'), family=value('family'), sort=value('sort');
+  const pool=cases.filter(r=>r.suite===suite||(suite==='detune'&&r.suite==='reference'&&r.a4===440));
+  if(suite!==lastSuite){
+    for(const [field,id,show] of [['a4','ref',['reference','rate','random','tail']],['shift','shift',['detune','locked','random','tail']]]){
+      $(id+'box').hidden=!show.includes(suite);
+      options(id,show.includes(suite)?unique(pool.map(r=>r[field])).sort((a,b)=>a-b):[]);
+      $(id).value='';
+    }
+    lastSuite=suite;
+  }
+  if(lastFamily!==family||$('inst').options.length===1){
+    const selected=value('inst');
+    const instruments=unique(catalog.filter(c=>!family||c.family===family).map(c=>c.instrument)).sort();
+    options('inst',instruments);
+    $('inst').value=instruments.includes(selected)?selected:'';
+    lastFamily=family;
+  }
+  const [inst,band,scope,filter,mode,ref,shift]=['inst','band','scope','filter','mode','ref','shift'].map(value);
+  const terms=normalize(value('q')).split(/\s+/).filter(Boolean);
+  view=[];
+  for(const r of pool){
+    const c=clips[r.id];
+    if((family&&c.family!==family)||(inst&&c.instrument!==inst)||(band&&c.band!==band)||
+       (scope==='screened'&&c.review)||(scope==='review'&&!c.review)||
+       (ref&&r.a4!==Number(ref))||(shift&&r.shift!==Number(shift))) continue;
+    if(!terms.every(t=>/^[a-g]#?\d$/.test(t)?t===c.note.toLowerCase():r.search.includes(t))) continue;
+    const rows=[];
+    for(const key of modes){
+      if(mode&&mode!==key) continue;
+      const [a,b]=r[key],m=metric(a,b);
+      if(!filter||m[filter]) rows.push({key,a,b,m});
+    }
+    if(!rows.length) continue;
+    let order=0;
+    if(sort==='changes') order=Math.min(...rows.map(x=>rank(x.m)));
+    if(sort==='slower'||sort==='faster') order=Math.min(...rows.map(x=>x.m.dt===null?1e6:x.m.dt*(sort==='slower'?-1:1)));
+    view.push({r,c,rows,order});
+  }
+  view.sort((x,y)=>x.order-y.order||x.c.instrument.localeCompare(y.c.instrument)||x.r.id.localeCompare(y.r.id)||x.r.a4-y.r.a4||x.r.shift-y.r.shift);
+  totals(mode);
+  page=0;
+  render();
+}
+function totals(mode){
+  $('totals').textContent='';
+  let total=0;
+  for(const key of modes){
+    if(mode&&key!==mode) continue;
+    const rows=[];
+    for(const group of view) for(const row of group.rows) if(row.key===key) rows.push(row);
+    const tr=add($('totals'),'tr'),n=rows.length;
+    total+=n;
+    add(add(tr,'td'),'b',modeName[key]);
+    add(tr,'td',fmt(n));
+    const count=(side,k)=>rows.reduce((a,r)=>a+Number(r[side][k]),0);
+    function pair(k,percent){
+      const cell=add(tr,'td');
+      if(!n){cell.textContent='—';return}
+      for(const side of ['a','b']){
+        const v=count(side,k);
+        if(side==='b') add(cell,'span',' → ','before');
+        add(cell,'span',fmt(v)+(percent?' ('+(100*v/n).toFixed(1)+'%)':''),side==='a'?'before':'after');
+      }
+    }
+    pair('ok',true);
+    const change=add(tr,'td');
+    add(change,'span',fmt(count('m','gain')),'gain');
+    add(change,'span',' / ');
+    add(change,'span',fmt(count('m','loss')),'loss');
+    for(const k of ['none','wrong','held','oct','full']) pair(k);
+  }
+  $('count').textContent=fmt(view.length)+' inputs · '+fmt(total)+' paired trials';
+}
+function play(r){
+  const c=clips[r.id], audio=$('audio');
+  current=r.case;
+  $('chosen').textContent=pretty(c.instrument)+' · '+c.note+' · '+c.dynamic+' · '+r.id;
+  $('info').textContent='Original excerpt. Test aim '+r.aim.toFixed(2)+' Hz.'+(r.tail?' Prior note in test only: '+r.tail:'');
+  $('file').href='../../../InstrumentTuner110_RealAudio/'+c.clip;
+  $('file').hidden=false;
+  audio.src=$('file').href;
+  audio.play().catch(err=>{
+    if(current===r.case&&err.name!=='AbortError') $('info').textContent='Check the sibling InstrumentTuner110_RealAudio/clips folder or open the FLAC in a compatible player.';
+  });
+  for(const tr of $('rows').children) tr.classList.toggle('selected',tr.dataset.id===current);
+}
+function output(tr,t,style){
+  const cell=add(tr,'td','',style);
+  add(cell,'b',t.ok?'Acquired':t.none?'No output':'Missed',t.ok?'':'loss');
+  add(cell,'span',t.full?' · Late complete':' · Late gap or error','before');
+  if(t.held) add(cell,'small','Held wrong target','loss');
+  const strip=add(cell,'div','','strip');
+  for(const mark of t.track){
+    const icon=add(strip,'i','',mark==='+'?'good':mark==='-'?'gap':mark==='x'?'wrong':'oct');
+    icon.title=labels[mark];
+  }
+  const first=t.hit===null?'—':t.hit.toFixed(1)+' ms';
+  add(cell,'small','First hit '+first+' · First Hz '+(t.hz===null?'—':t.hz.toFixed(2)));
+}
+function difference(tr,m){
+  const cell=add(tr,'td','','change');
+  for(const [flag,label,style] of [
+    ['loss','Lost acquisition','loss'],['gain','Gained acquisition','gain'],
+    ['heldNew','New held error','loss'],['heldFixed','Held error cleared','gain'],
+    ['octNew','New octave flag','loss'],['octFixed','Octave cleared','gain'],
+    ['wrongNew','New wrong flag','loss'],['wrongFixed','Wrong flag cleared','gain'],
+    ['lateNew','Lost late coverage','loss'],['lateFixed','Gained late coverage','gain']
+  ]) if(m[flag]) add(cell,'span',label,style);
+  if(m.dt!==null&&m.dt!==0) add(cell,'span',signed(Number(m.dt.toFixed(3)))+' ms to first hit',m.slower?'loss':m.faster?'gain':'before');
+  if(!cell.children.length) add(cell,'span',m.miss?'Missed in both':'Same key metrics','before');
+}
+function render(){
+  const n=view.length,start=page*size,end=Math.min(n,start+size),body=$('rows');
+  body.textContent='';
+  for(const {r,c,rows} of view.slice(start,end)){
+    rows.forEach(({key,a,b,m},index)=>{
+      const tr=add(body,'tr');
+      tr.dataset.id=r.case;
+      if(index) tr.classList.add('paired');
+      if(r.case===current) tr.classList.add('selected');
+      if(!index){
+        const recording=add(tr,'td','','clip'), input=add(tr,'td','','clip');
+        recording.rowSpan=input.rowSpan=rows.length;
+        const button=add(recording,'button','Play','play');
+        button.onclick=()=>play(r);
+        button.setAttribute('aria-label','Play '+c.instrument+' '+c.note+' '+c.dynamic);
+        add(recording,'b',pretty(c.instrument));
+        add(recording,'small',c.source+' · '+c.note+' · '+c.dynamic);
+        add(recording,'small',r.id);
+        if(c.review) add(recording,'small',c.review,'loss');
+        input.title=r.case;
+        add(input,'b',r.aim.toFixed(2)+' Hz');
+        add(input,'small','A4 '+r.a4+' · '+signed(r.shift)+'¢');
+        add(input,'small',r.rate/1000+' kHz'+(r.level?' · '+signed(r.level)+' dB':''));
+        if(r.delay) add(input,'small',r.delay+' ms delay');
+        if(r.tail) add(input,'small','Prior '+r.tail);
+      }
+      add(tr,'td',modeName[key]);
+      output(tr,a,'');
+      output(tr,b,'current');
+      difference(tr,m);
+    });
+  }
+  $('range').textContent=n?fmt(start+1)+'–'+fmt(end)+' of '+fmt(n)+' inputs':'No results. Try another filter or reset.';
+  $('prev').disabled=!page;
+  $('next').disabled=end>=n;
+  document.querySelector('.tablebox').scrollTop=0;
+}
+function reset(inst='',note=''){
+  for(const select of document.querySelectorAll('#filters select')) select.selectedIndex=0;
+  $('q').value=note;
+  lastFamily='';
+  options('inst',unique(catalog.map(c=>c.instrument)).sort());
+  $('inst').value=inst;
+  draw();
+}
+$('filters').onchange=draw;
+$('q').oninput=draw;
+$('reset').onclick=()=>reset();
+$('high').onclick=()=>reset('FeltUpright','G#7');
+$('pluck').onclick=()=>reset('ElectricGuitar');
+$('gl').onclick=()=>{
+  reset('Glockenspiel','orch_glockenspiel_084_single_635f89');
+  $('suite').value='detune';
+  $('mode').value='strong';
+  draw();
+};
+$('prev').onclick=()=>{page--;render()};
+$('next').onclick=()=>{page++;render()};
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "core": "dd302304dc20616c23baaca094b760759f5d9786777c7689e53ec17d54115ec3",
+  "plan": "515f56874e55843487dd54e214a39ddbd3d2f4410f06e3889766b0b50ed30cf9",
+  "trials_per_run": 1362,
+  "runs": {
+    "candidate": {
+      "binary": "4aff5582b9a4056d9360df7f776b0d31583b158cb1f335dbcea7a4038e8b6c85",
+      "results": "1a35f163fbfbdfa5f7f03f48d42393bbc3bae267cebc138218cdfcf60f48de45"
+    }
+  },
+  "matching_reference": 0
+}

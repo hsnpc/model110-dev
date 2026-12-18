@@ -1,0 +1,8 @@
+{
+  "validation/range/catalog.csv": "f5ae3452141d8a79848ed1092f8f09b91ca47d66bb83b7163b6e7e8e3f8ef5ec",
+  "validation/range/native/trials.csv": "10a631bab3e597facebc597b9f1791d4f88cd163f4df5937b236c9f481ab8124",
+  "validation/range/native/frames.csv.gz": "de4662950b294d15a36c0652b1fdff401cdc80dadfb45981829f7d5fd2daf965",
+  "validation/v007/range/catalog.csv": "f5ae3452141d8a79848ed1092f8f09b91ca47d66bb83b7163b6e7e8e3f8ef5ec",
+  "validation/v007/range/native/trials.csv": "9033a5e5fd457756779f272163ace4751af80fb37028d716d99a359636d05844",
+  "validation/v007/range/native/frames.csv.gz": "9a3614a484119364e1602c7e795a045272808c3e307e8cf26f7638206fb015fb"
+}

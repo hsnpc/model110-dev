@@ -1,0 +1,164 @@
+{
+  "v007": {
+    "core_sha256": "83de7277e78a7a2829ddff81cf0d58f305af02c9d1c1f4b40d492c64af5f56b7",
+    "daily_passed": 259,
+    "daily_failed": 0,
+    "observations": 56,
+    "observation_wrong_frames": 304,
+    "observation_missing_frames": 588,
+    "transition_guard_passed": true,
+    "transition_trials": 36,
+    "transition_first_ms_max": 72.5,
+    "range_and_poly_passed": 24,
+    "live_reference_passed": 8,
+    "live_out_of_grid": 0,
+    "live_wrong_after_restore": 0,
+    "portable_jni_passed": true,
+    "functional_passed": 249,
+    "functional_failed": 0,
+    "timing": "[FAIL] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=1.13%, bassMid(0% wake)=12.80%, mixed=13.12%, continuousTreble(100% wake)=12.74%",
+    "private_checks_skipped": 19,
+    "gaps_missing": 0,
+    "gaps_wrong": 0,
+    "standard": {
+      "trials": 120,
+      "acquired": 120,
+      "frames": 13800,
+      "continuous": 116,
+      "missing": 53,
+      "wrong": 0,
+      "settled": 95,
+      "median_settled_ms": 88.5,
+      "median_phase_p95_abs_rad": 0.0884,
+      "recorded_pairs_complete": 26,
+      "clear_fine_delay_ms": 118.8333,
+      "clear_still_peak_c": 0.035224,
+      "decay_fine_delay_ms": 95.0,
+      "decay_still_peak_c": 0.037331,
+      "valley_fine_delay_ms": 261.8333,
+      "valley_still_peak_c": 1.021958,
+      "strings_fine_delay_ms": 214.1667,
+      "strings_still_peak_c": 2.855293
+    },
+    "strong": {
+      "trials": 120,
+      "acquired": 120,
+      "frames": 13800,
+      "continuous": 119,
+      "missing": 12,
+      "wrong": 0,
+      "settled": 95,
+      "median_settled_ms": 88.5,
+      "median_phase_p95_abs_rad": 0.0877,
+      "recorded_pairs_complete": 24,
+      "clear_fine_delay_ms": 118.8333,
+      "clear_still_peak_c": 0.085503,
+      "decay_fine_delay_ms": 95.0,
+      "decay_still_peak_c": 0.08828,
+      "valley_fine_delay_ms": 285.6667,
+      "valley_still_peak_c": 1.386887,
+      "strings_fine_delay_ms": 214.1667,
+      "strings_still_peak_c": 2.855179
+    }
+  },
+  "v008": {
+    "core_sha256": "dd302304dc20616c23baaca094b760759f5d9786777c7689e53ec17d54115ec3",
+    "daily_passed": 259,
+    "daily_failed": 0,
+    "observations": 56,
+    "observation_wrong_frames": 304,
+    "observation_missing_frames": 588,
+    "transition_guard_passed": true,
+    "transition_trials": 36,
+    "transition_first_ms_max": 72.5,
+    "range_and_poly_passed": 24,
+    "live_reference_passed": 8,
+    "live_out_of_grid": 0,
+    "live_wrong_after_restore": 0,
+    "portable_jni_passed": true,
+    "functional_passed": 249,
+    "functional_failed": 0,
+    "timing": "[PASS] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=1.06%, bassMid(0% wake)=12.22%, mixed=12.09%, continuousTreble(100% wake)=14.07%",
+    "private_checks_skipped": 19,
+    "gaps_missing": 0,
+    "gaps_wrong": 0,
+    "standard": {
+      "trials": 120,
+      "acquired": 120,
+      "frames": 13800,
+      "continuous": 116,
+      "missing": 53,
+      "wrong": 0,
+      "settled": 95,
+      "median_settled_ms": 88.5,
+      "median_phase_p95_abs_rad": 0.0884,
+      "recorded_pairs_complete": 26,
+      "clear_fine_delay_ms": 118.8333,
+      "clear_still_peak_c": 0.035224,
+      "decay_fine_delay_ms": 95.0,
+      "decay_still_peak_c": 0.037331,
+      "valley_fine_delay_ms": 261.8333,
+      "valley_still_peak_c": 1.021958,
+      "strings_fine_delay_ms": 214.1667,
+      "strings_still_peak_c": 2.855293
+    },
+    "strong": {
+      "trials": 120,
+      "acquired": 120,
+      "frames": 13800,
+      "continuous": 119,
+      "missing": 12,
+      "wrong": 0,
+      "settled": 95,
+      "median_settled_ms": 88.5,
+      "median_phase_p95_abs_rad": 0.0877,
+      "recorded_pairs_complete": 24,
+      "clear_fine_delay_ms": 118.8333,
+      "clear_still_peak_c": 0.085503,
+      "decay_fine_delay_ms": 95.0,
+      "decay_still_peak_c": 0.08828,
+      "valley_fine_delay_ms": 285.6667,
+      "valley_still_peak_c": 1.386887,
+      "strings_fine_delay_ms": 214.1667,
+      "strings_still_peak_c": 2.855179
+    }
+  },
+  "paired": {
+    "host/trials": {
+      "trials": 315,
+      "changed": 16
+    },
+    "host/frames": {
+      "trials": 6439,
+      "changed": 617
+    },
+    "host/limits": {
+      "trials": 24,
+      "changed": 0
+    },
+    "host/transitions": {
+      "trials": 36,
+      "changed": 0
+    },
+    "live-reference": {
+      "trials": 8,
+      "changed": 0
+    },
+    "dynamics/trials": {
+      "trials": 288,
+      "changed": 0
+    },
+    "dynamics/phase": {
+      "trials": 108,
+      "changed": 0
+    },
+    "dynamics/gaps": {
+      "trials": 22,
+      "changed": 0
+    },
+    "dynamics/recorded": {
+      "trials": 56,
+      "changed": 0
+    }
+  }
+}

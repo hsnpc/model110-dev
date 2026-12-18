@@ -1,0 +1,134 @@
+[
+  {
+    "id": "plk_gla_081_036",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "77401c94744e6b985703283ec88cfab9dff90c8430c404a857f4721192b510be"
+  },
+  {
+    "id": "plk_gla_081_036",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "72d5ddbab1535740ea6a1b1b94478fc4722900423c8272972066f500affa9981"
+  },
+  {
+    "id": "orch_harp_079_mf_f2004d",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "bdc99025fdbd4a6663b3608b5d1b9e5afd75e7a83117ad96ddd83d4570114aa0"
+  },
+  {
+    "id": "orch_harp_079_mf_f2004d",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "6210e8dee7c0e145296e0c7d5e70e7ceb866fcae9694340312fb0e4c9d020ccf"
+  },
+  {
+    "id": "orch_marimba_048_loud_bfad3b",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "19d84591147b6bddf99d3019e800a588d5e54659a6c5b4b6111d18670f7a82e8"
+  },
+  {
+    "id": "orch_marimba_048_loud_bfad3b",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "b4023356cc47207b00272611e9c53b16bde004e5a524025266d45648179d8d88"
+  },
+  {
+    "id": "orch_glockenspiel_084_single_635f89",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "15b00adf3a5b4c4c109ef9a99f495424af4dbb4730e2dd94ab4ecf019e9b7059"
+  },
+  {
+    "id": "orch_glockenspiel_084_single_635f89",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "e828eb98dd8f3762ae5c3b12dc786a9adfc65abccb7d68ab85ea81068c5707d7"
+  },
+  {
+    "id": "orch_sviolinvib_055_p_c52d8e",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "af4b1a7f7c0b884a64deb413f2d0ca70a8796ac54245c310592535289b8a6bff"
+  },
+  {
+    "id": "orch_sviolinvib_055_p_c52d8e",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "34f23cc475bb316944d03f5bb2234353b24ff2a883943944b55776dc066de4fd"
+  },
+  {
+    "id": "orch_organloud_081_loud_5ac10b",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "715afdc854cacedacd9898d72cf1f88003a78cba819e2b3f1fdc2e95e61de419"
+  },
+  {
+    "id": "orch_organloud_081_loud_5ac10b",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "ca1f4f91ec3d61c46fc0ebe5ff367ce475fff52f2fbad6c78b15fce9a82e68c5"
+  },
+  {
+    "id": "orch_violaenssusvib_050_v1_49b09b",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "929bfde75ac881cf9b28d5c125fb8bd0ec7368ca6c0ae45a273d68897e27bad9"
+  },
+  {
+    "id": "orch_violaenssusvib_050_v1_49b09b",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "28e4c77b405250a119ac234a20ea8f95ba2a3e16a8ac0f09e6374f347e7cc62e"
+  },
+  {
+    "id": "meta_104_1",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "9bff901765b63ba36d3a8d3aed679b1ca477f1adfbdea149ab0caf7ebca63ea8"
+  },
+  {
+    "id": "meta_104_1",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "007cd0e04c0e2ea3b29f5e16e9d667deb8c2b29af884f60da6968870580e0d0e"
+  },
+  {
+    "id": "meta_104_2",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "d38fbf5a724ec85fb716492294fece596b530282f6425b314361f87db83ce038"
+  },
+  {
+    "id": "meta_104_2",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "1d1fba480dd1b5e0d36e24be9074668cd7f92a187455069e9bdc51147c0b7d4a"
+  },
+  {
+    "id": "meta_104_3",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "16ff8c0902dd4f3541cbaddd04b51d8ab5c14c633063b216e6e416d2aae12f12"
+  },
+  {
+    "id": "meta_104_3",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "8abc0145ed0db8b6b1a9deabf7049fb5ea0d46a018c970e83977660581909be4"
+  },
+  {
+    "id": "meta_104_4",
+    "mode": "standard",
+    "identical": true,
+    "sha256": "2bed10b2ff3e483f33ede3d031fcc2af3e0f7c91d040a2a0e8f3a7834e08bb95"
+  },
+  {
+    "id": "meta_104_4",
+    "mode": "strong",
+    "identical": true,
+    "sha256": "d2bfdba0f0a253f718889618ba1bacee869af0003340a78da87cdbacd6591cda"
+  }
+]
