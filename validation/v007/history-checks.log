@@ -1,0 +1,6 @@
+PASS Android version, About badge, seven releases and EN/KO strings
+PASS Basic en About navigation and scroll reset
+PASS Pro en About navigation and scroll reset
+PASS Basic ko About navigation and scroll reset
+PASS Pro ko About navigation and scroll reset
+PASS height, fixed header and vertical scroll declarations (static check only)

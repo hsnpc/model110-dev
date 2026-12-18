@@ -1,0 +1,7 @@
+[HYGIENE OK] ASCII, public constants and media-name checks (26 sources)
+[PREBUILT] /workspace/scratch/12a9e7b01b93/release007/work/checked/core.a (core compilation skipped)
+[JNI PORTABLE OK] pre-gain and frame JSON (697B)
+[FAIL] test_v005_mono_crossval_and_octave.cpp       27.35s  pass=4 skip=0 fail=1
+       [FAIL] 3. C8 +50..+55c Upper Chromatic Boundary & >+56c / >4800 Hz Cutoff -- C8+55c(frames=30, wrongTarget=0, cents=55.01c), C8+57c=0, A4=490_C8+55c(>4.8k)=29
+
+=== SUMMARY: 0/1 suites PASSED | checks: 4 passed (including 0 field), 0 fixture-skipped, 1 failed | 46.951s ===

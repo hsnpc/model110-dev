@@ -1,0 +1,44 @@
+{
+  "builds": {
+    "stock": {
+      "archive": "c75042ba059b8ae0aed87f6a5462b6521ff546dfe733e998e1cc0e96a98f5a7b",
+      "edited_files": {
+        "analysis.cpp": "2d3554d539dcd8bdfbc3637f5a76f3e4f548d6ce151c9a8d2db0cbe9664b1ca9",
+        "tuner.hpp": "54a4eb75dea306b92eb94387184a9c9d1551f443ad1840b040f8dc125b5f2a98",
+        "config.cpp": "1aaf8268a3757eeccc921504ec9ebcf3fa0bec4f5a259a9ea766fa12ae4fa0a3",
+        "mono/mono_engine.cpp": "bff170471fc56d2b5f444e5aefda1ab9499bb28a393879ec69a7fa114aaff0d1",
+        "mono/selection.cpp": "c0ea3d19c0060ae0132aec6ea18b82d3d97eccdda46debf1d09f6ad814d31a3f"
+      }
+    },
+    "wide": {
+      "archive": "053d732e005da394a5b5b59779e485dff296507984d8bb75ef34d9a81cf95862",
+      "edited_files": {
+        "analysis.cpp": "d117b5c027a4706e17d5364156fb60c603c3c87ffebd484d8851ceffcba97517",
+        "tuner.hpp": "b37c053bb6e8d78dd2b673c01448a058c07e01bccc58d8a642def7e78326e982",
+        "config.cpp": "e8b9aa106625e17fe8e756584453a9fc83833bac58d1b6e0a965a68d640b1f1f",
+        "mono/mono_engine.cpp": "bff170471fc56d2b5f444e5aefda1ab9499bb28a393879ec69a7fa114aaff0d1",
+        "mono/selection.cpp": "c0ea3d19c0060ae0132aec6ea18b82d3d97eccdda46debf1d09f6ad814d31a3f"
+      }
+    },
+    "guarded": {
+      "archive": "e9280b71e1b92122eee4665125454df7e4316e3121543ef391d880e41e3127f4",
+      "edited_files": {
+        "analysis.cpp": "d117b5c027a4706e17d5364156fb60c603c3c87ffebd484d8851ceffcba97517",
+        "tuner.hpp": "b37c053bb6e8d78dd2b673c01448a058c07e01bccc58d8a642def7e78326e982",
+        "config.cpp": "ab33d3cb2037b73ac282c061d451d00e6306efdf3f00758ff35106df82c8d6e4",
+        "mono/mono_engine.cpp": "3caeef055c6e55bd2cab98cf0094966b4c2d7e2982899b9e51461c3d194ab42d",
+        "mono/selection.cpp": "353db2592545fcd25fbbe70b491a76d289bfb7d9df005465adaafaeff1eba805"
+      }
+    }
+  },
+  "driver_sha256": "9817441ff43df651b8293097f6a243dad7e1c61eb7d752b3f5de559478931896",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "trials": 4296
+}

@@ -1,0 +1,121 @@
+{
+  "reference_sources_match": true,
+  "core_sha256": "abc438c2735ef734a70925116d523c2e1dff104b57ea7cb0a0b1115a73c6fdec",
+  "driver_sha256": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+  "core_files": [
+    "analysis.cpp",
+    "config.cpp",
+    "dsp/front_end.cpp",
+    "dsp/kalman.cpp",
+    "dsp/partials.cpp",
+    "dsp/spectrum.cpp",
+    "mono/bass.cpp",
+    "mono/candidates.cpp",
+    "mono/legato.cpp",
+    "mono/lock_in.cpp",
+    "mono/mono_engine.cpp",
+    "mono/octave_decision.cpp",
+    "mono/overlap.cpp",
+    "mono/periodicity.cpp",
+    "mono/persistence.cpp",
+    "mono/scoring.cpp",
+    "mono/selection.cpp",
+    "mono/stiffness.cpp",
+    "mono/strobe.cpp",
+    "mono/tracker.cpp",
+    "mono/treble.cpp",
+    "mono/treble_guard.cpp",
+    "mono/treble_sidecar.cpp",
+    "poly/string_tracker.cpp",
+    "realtime_tuner.cpp",
+    "tuner.cpp"
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "clips": 657,
+  "manifest_sha256": "a5cd6e76aefd55a250d5cc735e88efbe0c96abdb15fd9a24cca78aca9b1374a3",
+  "rates": [
+    44100,
+    48000
+  ],
+  "stages": [
+    "direct",
+    "mic"
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "soundfile": "0.14.0",
+  "python": "3.12.16",
+  "match": null,
+  "trials": 5256,
+  "parts": [
+    {
+      "driver_binary_sha256": "71198522dc70d0e6bb17d9353f2e5cee0536003bea6394c95c536138c7a4df60",
+      "clips": 305,
+      "manifest_sha256": "7d7bd578b569035a7fde979e07d53fea30ede3c783b92b4f37484d76bbe3c640",
+      "rates": [
+        44100,
+        48000
+      ],
+      "stages": [
+        "direct",
+        "mic"
+      ],
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "soundfile": "0.14.0",
+      "python": "3.12.16",
+      "match": null,
+      "trials": 2440
+    },
+    {
+      "reference_sources_match": true,
+      "core_sha256": "abc438c2735ef734a70925116d523c2e1dff104b57ea7cb0a0b1115a73c6fdec",
+      "driver_sha256": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+      "core_files": [
+        "analysis.cpp",
+        "config.cpp",
+        "dsp/front_end.cpp",
+        "dsp/kalman.cpp",
+        "dsp/partials.cpp",
+        "dsp/spectrum.cpp",
+        "mono/bass.cpp",
+        "mono/candidates.cpp",
+        "mono/legato.cpp",
+        "mono/lock_in.cpp",
+        "mono/mono_engine.cpp",
+        "mono/octave_decision.cpp",
+        "mono/overlap.cpp",
+        "mono/periodicity.cpp",
+        "mono/persistence.cpp",
+        "mono/scoring.cpp",
+        "mono/selection.cpp",
+        "mono/stiffness.cpp",
+        "mono/strobe.cpp",
+        "mono/tracker.cpp",
+        "mono/treble.cpp",
+        "mono/treble_guard.cpp",
+        "mono/treble_sidecar.cpp",
+        "poly/string_tracker.cpp",
+        "realtime_tuner.cpp",
+        "tuner.cpp"
+      ],
+      "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+      "clips": 352,
+      "manifest_sha256": "662711ca014db6fb5b0b4ac06d3407dfe7bfe81eb6e8ee6a1a7227782d05d08c",
+      "rates": [
+        44100,
+        48000
+      ],
+      "stages": [
+        "direct",
+        "mic"
+      ],
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "soundfile": "0.14.0",
+      "python": "3.12.16",
+      "match": null,
+      "trials": 2816
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "guarded_cutoff": false,
+  "cpp_dir": "/workspace/scratch/12a9e7b01b93/release007/InstrumentTuner110_Android/app/src/main/cpp",
+  "core_sources": [
+    "analysis.cpp",
+    "config.cpp",
+    "dsp/front_end.cpp",
+    "dsp/kalman.cpp",
+    "dsp/partials.cpp",
+    "dsp/spectrum.cpp",
+    "mono/bass.cpp",
+    "mono/candidates.cpp",
+    "mono/legato.cpp",
+    "mono/lock_in.cpp",
+    "mono/mono_engine.cpp",
+    "mono/octave_decision.cpp",
+    "mono/overlap.cpp",
+    "mono/periodicity.cpp",
+    "mono/persistence.cpp",
+    "mono/scoring.cpp",
+    "mono/selection.cpp",
+    "mono/stiffness.cpp",
+    "mono/strobe.cpp",
+    "mono/tracker.cpp",
+    "mono/treble.cpp",
+    "mono/treble_guard.cpp",
+    "mono/treble_sidecar.cpp",
+    "poly/string_tracker.cpp",
+    "realtime_tuner.cpp",
+    "tuner.cpp"
+  ],
+  "hygiene": {
+    "files": {
+      "tuner.hpp": {
+        "bytes": 7460,
+        "sha256": "a59b25c855bf937cb0fc5f5ffba967676e22e71e1a2cd40cb35df696e2a0cba0",
+        "non_ascii": 0
+      },
+      "analysis.cpp": {
+        "bytes": 17098,
+        "sha256": "1cfe10f7efbd450375ce9092cdf382cf902c213878bd3852e430b97452a06f8b",
+        "non_ascii": 0
+      },
+      "config.cpp": {
+        "bytes": 3240,
+        "sha256": "c896b3a7d58d4561980ad6fd2bd884ddc4e721f8cd1ee84a456c6909bf021ebb",
+        "non_ascii": 0
+      },
+      "dsp/front_end.cpp": {
+        "bytes": 4380,
+        "sha256": "dd1ba0f55f7c73eccd29813972c3f01a4cd9ddbdc7274b3b697d8bf9fba20f86",
+        "non_ascii": 0
+      },
+      "dsp/kalman.cpp": {
+        "bytes": 6503,
+        "sha256": "489635255477a1f8fd8fa54b63f38e392bc9dfde4d0ecc5d1837950417a9058a",
+        "non_ascii": 0
+      },
+      "dsp/partials.cpp": {
+        "bytes": 16586,
+        "sha256": "6aa745194c354264f4b006ef260ee6444490a1fd9146995adb94347670cdf329",
+        "non_ascii": 0
+      },
+      "dsp/spectrum.cpp": {
+        "bytes": 30653,
+        "sha256": "1e84d3dea8f495662eefd0e1df43b8fb6a03d4822e3396a53852d368f3864a0a",
+        "non_ascii": 0
+      },
+      "mono/bass.cpp": {
+        "bytes": 20700,
+        "sha256": "e048c226d331a0d634f6a162dbd2c65ec74b80a1ba2ce203d8838cd25703f9fb",
+        "non_ascii": 0
+      },
+      "mono/candidates.cpp": {
+        "bytes": 13338,
+        "sha256": "4c1d6eb1f6709ef63f6e0b513ac68e59b63db60c153fd3578c2eeb997887106e",
+        "non_ascii": 0
+      },
+      "mono/legato.cpp": {
+        "bytes": 24348,
+        "sha256": "578fbbb1085dd4f4b1758c8206465535a65826f7c57ab55561bf30f0d89198ce",
+        "non_ascii": 0
+      },
+      "mono/lock_in.cpp": {
+        "bytes": 38494,
+        "sha256": "bb52090f1f2d7f99fcc8e8034cbd8a14a4c90e8c559cc3d46d6707685a53cdee",
+        "non_ascii": 0
+      },
+      "mono/mono_engine.cpp": {
+        "bytes": 17546,
+        "sha256": "8f35de9ea3973075c4913d2720f9ac89e698734c057e41cf650f1bc1e409e548",
+        "non_ascii": 0
+      },
+      "mono/octave_decision.cpp": {
+        "bytes": 24890,
+        "sha256": "7364e592bfb83fd7e5775eb72cb56bb597f32dbe55d16d112bbb6d0b84e2742f",
+        "non_ascii": 0
+      },
+      "mono/overlap.cpp": {
+        "bytes": 12743,
+        "sha256": "90f73384ad543eb3f11b5288a4da152c874ce68346a272048bcc28a4a500c77e",
+        "non_ascii": 0
+      },
+      "mono/periodicity.cpp": {
+        "bytes": 23879,
+        "sha256": "4f278806daa1ca6a7eb4b447d218c195b2c6ab595538989ae27b5564f34632c1",
+        "non_ascii": 0
+      },
+      "mono/persistence.cpp": {
+        "bytes": 7459,
+        "sha256": "a5618159bc6768596045450ddfb0edf6bb78f9a05b99a8b09e021a03b4b19d19",
+        "non_ascii": 0
+      },
+      "mono/scoring.cpp": {
+        "bytes": 121904,
+        "sha256": "fd19d7f6663ca98abfda249f9da6e1252dc478a991eb66b61781374265053177",
+        "non_ascii": 0
+      },
+      "mono/selection.cpp": {
+        "bytes": 22589,
+        "sha256": "a79de73ddcba2174e5b0b2bda7961e8eb6e467bc5fac11e853a18e239ed39163",
+        "non_ascii": 0
+      },
+      "mono/stiffness.cpp": {
+        "bytes": 5444,
+        "sha256": "d21d8db3c5539224b1169fa8714c7bae901bcae3db48cae83aa4febdbcc9f928",
+        "non_ascii": 0
+      },
+      "mono/strobe.cpp": {
+        "bytes": 24234,
+        "sha256": "c5fcc51708f88c4591a49f5d01b57e65e8f9be675a81474c1b5c98c66e7d5088",
+        "non_ascii": 0
+      },
+      "mono/tracker.cpp": {
+        "bytes": 23939,
+        "sha256": "433fc4493d5bd7d3dc4b8aaa630235aeab87be9bf0ec9dd37eb538f8fe9b92d8",
+        "non_ascii": 0
+      },
+      "mono/treble.cpp": {
+        "bytes": 31743,
+        "sha256": "c6337772f169bbe53fa35c6d7f102c9f076f654b0eb7b732ae665ab58f256eaf",
+        "non_ascii": 0
+      },
+      "mono/treble_guard.cpp": {
+        "bytes": 30657,
+        "sha256": "5a1225380375e6e72c304d8e6b1507b189e62397b1bf24979f9cd890ca8b2527",
+        "non_ascii": 0
+      },
+      "mono/treble_sidecar.cpp": {
+        "bytes": 16897,
+        "sha256": "59540d3793214ad3652e5619cb78a823acf64c800d1303756837dc5e1fa314bc",
+        "non_ascii": 0
+      },
+      "poly/string_tracker.cpp": {
+        "bytes": 20566,
+        "sha256": "f371262a34777b1fbb1ea0477fbf36a652f51f0dbeb6072500c6ec16018d5059",
+        "non_ascii": 0
+      },
+      "realtime_tuner.cpp": {
+        "bytes": 9987,
+        "sha256": "88322db2c2f56b3a52fdea3ca6810c8f37591b60cf3f65ce94c1c486c0c002d3",
+        "non_ascii": 0
+      },
+      "tuner.cpp": {
+        "bytes": 3044,
+        "sha256": "61e854f1afd8aad45bfd95339b8394d22cecb2f8a786c337b41e9a5cf333505c",
+        "non_ascii": 0
+      },
+      "tone_synth.hpp": {
+        "bytes": 12057,
+        "sha256": "9476958d5477a3a4597d9023fe1213e358f735754ece1ed5eda381fd64c2a038",
+        "non_ascii": 0
+      },
+      "android_jni_bridge.cpp": {
+        "bytes": 33838,
+        "sha256": "6a0efc9f018bfdfd3b3d312cc16742fe8348cedb289b01a7fe4e01786f14d2e3",
+        "non_ascii": 0
+      },
+      "core_sources.cmake": {
+        "bytes": 595,
+        "sha256": "9f7c9aab3be69b9e2541fc32a8581e622e76541ce613a5223d6e3f2298f7cc0a",
+        "non_ascii": 0
+      },
+      "analysis_context.hpp": {
+        "bytes": 1111,
+        "sha256": "4d5f06594e99985196968ae1958c4b9efab3c429fe0f9d6bc1326fdae2a3a6ec",
+        "non_ascii": 0
+      },
+      "dsp/common.hpp": {
+        "bytes": 2353,
+        "sha256": "d39b4b12cc62ba4acdeabe2adac566f357cd887800f17197e145f28cbe084198",
+        "non_ascii": 0
+      },
+      "dsp/front_end.hpp": {
+        "bytes": 1274,
+        "sha256": "9e860915298b8fdf62467af0ce0ff4c6cdbec4f2c60da561a4138db960ae3a2e",
+        "non_ascii": 0
+      },
+      "dsp/kalman.hpp": {
+        "bytes": 2137,
+        "sha256": "6574f5bfc6dbdbbc81641d9529e6f115da83145acfc771ce04a627413b1ff632",
+        "non_ascii": 0
+      },
+      "dsp/partials.hpp": {
+        "bytes": 1265,
+        "sha256": "ac3a82bca08aac2acffa2b0acfefb93c23f6a0f14abba71d3e2ffd7f1fc98875",
+        "non_ascii": 0
+      },
+      "dsp/spectrum.hpp": {
+        "bytes": 8774,
+        "sha256": "dec60e1cd35756b82ccc37f437fc179389b37604fd95aa882b5566b2a2331c41",
+        "non_ascii": 0
+      },
+      "engine.hpp": {
+        "bytes": 1019,
+        "sha256": "45f94c47918c18ee2b753c92916293289adc91b2d6127a42884faadc0467e5f2",
+        "non_ascii": 0
+      },
+      "mono/evidence.hpp": {
+        "bytes": 1530,
+        "sha256": "b863fe17c2734b4a77b77fcd60379a816e1a840afd5a03b6e1814467276cf052",
+        "non_ascii": 0
+      },
+      "mono/lock_in.hpp": {
+        "bytes": 6097,
+        "sha256": "9eb8619db5b8761f61b3bb0a862c43342a4139d361dc9b9cf295f60e0e1bc92d",
+        "non_ascii": 0
+      },
+      "mono/mono_engine.hpp": {
+        "bytes": 9750,
+        "sha256": "e1aac038df16553fa83b8cd639af009318a7847e3ba9e6f14c8ad4638e8ecfe8",
+        "non_ascii": 0
+      },
+      "mono/periodicity.hpp": {
+        "bytes": 3100,
+        "sha256": "7fe46e7ee3f854a702b36d91f0d4f66d32791c774e3462426e4c783532776f48",
+        "non_ascii": 0
+      },
+      "mono/stiffness.hpp": {
+        "bytes": 1068,
+        "sha256": "65af5f4947d9564ccd5112c1faaa77cf5125a597d87300efb6086fcef5e3fd97",
+        "non_ascii": 0
+      },
+      "mono/tracker.hpp": {
+        "bytes": 3688,
+        "sha256": "ebf0252cb974c6c30593cbc1ff05d277643036e7f5c105867049e71a1a729bb0",
+        "non_ascii": 0
+      },
+      "mono/treble_sidecar.hpp": {
+        "bytes": 2757,
+        "sha256": "09ea4d28329f62ec0e39449386064ec252b29df01b5f08b2fa3367900758f112",
+        "non_ascii": 0
+      },
+      "poly/string_tracker.hpp": {
+        "bytes": 1714,
+        "sha256": "9fc661453ac24de83182beb3470af8b8a7aef3a523fb81fde9f88748c0c02647",
+        "non_ascii": 0
+      }
+    },
+    "abi_ok": true,
+    "ascii_ok": true,
+    "comments_ok": true,
+    "notes": [],
+    "expected_constants": {
+      "minAnalysisHz": "13.5",
+      "maxAnalysisHz": "4900.0",
+      "harmonicCount": "4",
+      "minPolyAnalysisHz": "16.0",
+      "maxPolyAnalysisHz": "4800.0"
+    }
+  },
+  "core_lib": "/workspace/scratch/12a9e7b01b93/release007/work/checked/core.a",
+  "core_lib_sha256": "83de7277e78a7a2829ddff81cf0d58f305af02c9d1c1f4b40d492c64af5f56b7",
+  "compiler": "g++",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "jobs": 1,
+  "jni_portable": {
+    "ran": true,
+    "passed": true,
+    "json_bytes": 697
+  },
+  "compile_tuner_seconds": 0.0,
+  "total_seconds": 46.951,
+  "suites_total": 1,
+  "suites_passed": 0,
+  "suites_failed": 1,
+  "failed_suite_names": [
+    "test_v005_mono_crossval_and_octave.cpp"
+  ],
+  "require_fixtures": false,
+  "no_fixtures": true,
+  "suites": [
+    {
+      "suite": "test_v005_mono_crossval_and_octave.cpp",
+      "passed": false,
+      "returncode": 1,
+      "duration_s": 27.354,
+      "active_checks_passed": 4,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 1,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Sustain A2 Beat-Null Immunity & -3c Peg-Turn Coexistence (Std & Strong) -- A2_beatHold(std=0.006c, strong=0.060c), A2_-3c_turnErr(std=0.171c, strong=0.112c)",
+        "[PASS] 2. Treble Carrier Modulo-Pi Trichord Phase-Reversal Stability (Std & Strong) -- C7_trichordReversal(std_fr=48 maxErr=0.036c, strong_fr=48 maxErr=0.268c)",
+        "[FAIL] 3. C8 +50..+55c Upper Chromatic Boundary & >+56c / >4800 Hz Cutoff -- C8+55c(frames=30, wrongTarget=0, cents=55.01c), C8+57c=0, A4=490_C8+55c(>4.8k)=29",
+        "[PASS] 4. 44.1/48 kHz Treble Decay 1/2 & 1/3 Subharmonic Guard + C8 Over Thud -- 44.1_48k_trebleKeys=8/8, subharmonicOrThudWrong=0",
+        "[PASS] 5. Seamless Upward-Octave-Over-Resonance (C6->C7, C7->C8, G5->G6) vs Bright-Note Immunity -- upwardOctaves_44_48k=6/6(lateWrong=0), singleBrightCollision=4/4(falseOctave=0)",
+        "v0.0.5 Cross-Validated MONO & Upward-Octave Suite failures: 1"
+      ]
+    }
+  ],
+  "active_checks_passed": 4,
+  "optional_fixture_checks_skipped": 0,
+  "checks_failed": 1,
+  "field_checks_passed": 0,
+  "field_checks_failed": 0
+}

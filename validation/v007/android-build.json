@@ -1,0 +1,122 @@
+{
+  "versionName": "0.0.7",
+  "versionCode": 7,
+  "applicationId": "com.model110.tuner",
+  "minSdk": 26,
+  "targetSdk": 34,
+  "compileSdk": 34,
+  "method": "Android Gradle Plugin debug build plus independent SDK and NDK checks in disposable work directories. The distributed sources include the restored Gradle wrapper and exclude generated binaries.",
+  "java": {
+    "result": "pass",
+    "compiler": "Temurin JDK 25.0.5.1 javac --release 17",
+    "classpath": "platforms/android-34/android.jar",
+    "d8_min_api": 26,
+    "deprecation_note": "An optional -Xlint:deprecation check reports four pre-existing WindowInsets calls guarded for Android versions below API 30."
+  },
+  "resources": {
+    "result": "pass",
+    "build_tools": "35.0.0",
+    "steps": [
+      "AAPT2 compile and link with application ID and SDK metadata supplied on the temporary copy",
+      "AAPT2 dump badging verifies application ID, version, SDK levels and launcher activity"
+    ]
+  },
+  "native": {
+    "result": "pass",
+    "ndk": "r29 (29.0.14206865)",
+    "compiler": "Android Clang 21.0.0",
+    "oboe": "1.9.3 AAR Prefab",
+    "cxx_flags": [
+      "-std=c++17",
+      "-O3",
+      "-fPIC",
+      "-fno-math-errno",
+      "-Wall",
+      "-Wextra"
+    ],
+    "link_flags": [
+      "-llog",
+      "-Wl,-z,max-page-size=16384",
+      "-Wl,--no-undefined"
+    ],
+    "warning_count": 0,
+    "scoring_cpp_sha256": "fd19d7f6663ca98abfda249f9da6e1252dc478a991eb66b61781374265053177",
+    "sources": "All 26 C++ files in core_sources.cmake plus android_jni_bridge.cpp for each ABI, compiled directly against the API 26 NDK sysroot. JNI export names checked against MainActivity.java.",
+    "abis": {
+      "arm64-v8a": {
+        "compile_and_link": "pass",
+        "matched_jni_exports": 8,
+        "min_elf_load_alignment_bytes": {
+          "libc++_shared.so": 16384,
+          "liboboe.so": 16384,
+          "libtuner110.so": 16384
+        }
+      },
+      "armeabi-v7a": {
+        "compile_and_link": "pass",
+        "matched_jni_exports": 8,
+        "min_elf_load_alignment_bytes": {
+          "libc++_shared.so": 4096,
+          "liboboe.so": 16384,
+          "libtuner110.so": 16384
+        }
+      },
+      "x86_64": {
+        "compile_and_link": "pass",
+        "matched_jni_exports": 8,
+        "min_elf_load_alignment_bytes": {
+          "libc++_shared.so": 16384,
+          "liboboe.so": 16384,
+          "libtuner110.so": 16384
+        }
+      }
+    }
+  },
+  "unsigned_apk": {
+    "result": "pass",
+    "method": "Combine AAPT2 resources and manifest, D8 classes.dex and 9 shared libraries in a disposable unsigned APK. Verify zipalign -P 16 -c 4, ZIP integrity, the four web assets and library contents."
+  },
+  "wrapper": {
+    "restored": true,
+    "version": "9.6.0",
+    "sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7",
+    "source": "https://raw.githubusercontent.com/gradle/gradle/v9.6.0/gradle/wrapper/gradle-wrapper.jar",
+    "checksum_source": "https://services.gradle.org/distributions/gradle-9.6.0-wrapper.jar.sha256",
+    "version_test": "pass",
+    "distribution_sha256": "bbaeb2fef8710818cf0e261201dab964c572f92b942812df0c3620d62a529a01",
+    "method": "The 0.0.6 source package omitted gradle-wrapper.jar. Restored the official 9.6.0 JAR, verified its SHA-256 and ran ./gradlew --version with the verified 9.6.0 distribution ZIP seeded in a temporary cache."
+  },
+  "gradle": {
+    "version": "9.6.0",
+    "agp": "9.5.3",
+    "task": ":app:assembleDebug",
+    "result": "pass",
+    "details": "Ran ./gradlew --no-daemon --max-workers=2 :app:assembleDebug on a temporary copy with all shipped project files byte-identical. Reused the verified Gradle ZIP, system CA certificates and a manually populated SDK directory. The Android project configuration is unchanged.",
+    "ndk": "r28c (28.2.13676358)",
+    "jdk": "Temurin 25.0.5.1",
+    "cmake": "3.22.1",
+    "debug_apk": {
+      "signature": "apksigner verify passed",
+      "manifest": "AAPT2 verified package, version, SDK levels and launcher",
+      "alignment": "zipalign -P 16 -c 4 passed",
+      "web_assets": "All four assets match the application source byte for byte.",
+      "native": "All nine shared libraries present. JNI export names match MainActivity.java on all three ABIs.",
+      "min_elf_load_alignment_bytes": {
+        "lib/arm64-v8a/libc++_shared.so": 16384,
+        "lib/arm64-v8a/liboboe.so": 16384,
+        "lib/arm64-v8a/libtuner110.so": 16384,
+        "lib/armeabi-v7a/libc++_shared.so": 4096,
+        "lib/armeabi-v7a/liboboe.so": 16384,
+        "lib/armeabi-v7a/libtuner110.so": 16384,
+        "lib/x86_64/libc++_shared.so": 16384,
+        "lib/x86_64/liboboe.so": 16384,
+        "lib/x86_64/libtuner110.so": 16384
+      }
+    }
+  },
+  "limitations": [
+    "Debug signature verified. No release signing, minification or store submission.",
+    "No emulator, physical device, microphone, Oboe runtime, Android WebView or touch input tests.",
+    "Gradle 9.6.0 reports deprecated build features that need review before moving to Gradle 10."
+  ]
+}

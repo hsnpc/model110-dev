@@ -1,0 +1,9 @@
+subset,unit,mode,groups,stable_pct,no_output_pct,wrong_only_pct,any_wrong_pct,octave_pct,clean_pct,late_full_pct
+screened,family,standard,8,92.235,2.479,4.024,17.039,6.875,80.079,81.137
+screened,kind,standard,52,89.441,4.085,5.362,19.242,5.496,76.138,80.064
+screened,family,strong,8,89.31,4.469,4.856,14.778,5.863,79.941,78.646
+screened,kind,strong,52,84.987,7.346,5.77,17.242,5.052,74.006,76.797
+raw,family,standard,8,91.427,2.853,4.455,17.484,6.959,79.268,80.161
+raw,kind,standard,52,88.913,4.627,5.591,19.341,5.351,75.675,78.821
+raw,family,strong,8,88.532,4.82,5.289,15.21,5.909,79.178,77.73
+raw,kind,strong,52,84.554,7.573,6.132,17.41,4.886,73.703,75.651

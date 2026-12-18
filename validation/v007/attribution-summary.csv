@@ -1,0 +1,13 @@
+mode,metric,change,n,no_pluck,no_resonator,no_seed,no_treble,no_fine
+standard,stable,removed,6,0,5,2,0,0
+standard,stable,added,47,0,16,8,20,0
+standard,any_wrong,removed,69,0,17,30,19,0
+standard,any_wrong,added,13,0,10,2,1,0
+standard,octave,removed,33,0,5,22,6,0
+standard,octave,added,7,0,3,0,3,0
+strong,stable,removed,8,0,3,2,4,0
+strong,stable,added,121,2,17,9,89,0
+strong,any_wrong,removed,83,0,28,10,40,0
+strong,any_wrong,added,41,0,12,1,28,0
+strong,octave,removed,27,0,4,6,14,0
+strong,octave,added,18,0,4,1,13,0

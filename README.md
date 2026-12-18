@@ -1,6 +1,12 @@
-# Instrument Tuner 110 · v0.0.6 development kit
+# Instrument Tuner 110 · v0.0.7 development kit
 
 This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
+
+## Start here
+
+Read the [v0.0.7 release report](validation/v007/README.md), [implementation notes](RELEASE_007.md) and [replay guide](tests/release/README.md). The [interactive comparison](validation/v007/index.html) works offline. For listening, extract the existing `InstrumentTuner110_RealAudio_v0.0.6_Expanded.zip` alongside the Android and Dev folders. This kit reuses those exact 3,247 clips.
+
+The [expanded v0.0.6 reference](validation/range/README.md), [original 657-clip reference](validation/real/README.md), [motion tests](tests/dynamics/README.md), and [range prototypes](tests/edges/README.md) retain their original release context. The frozen v0.0.6 files are separate from the [new results](validation/v007). Historical instructions which patch v0.0.6 source code require that exact version.
 
 ## Run the checks
 
@@ -11,11 +17,11 @@ cd InstrumentTuner110_Dev
 python3 tests/verify.py
 ```
 
-This builds the 26 native core sources listed by the app's CMake manifest and runs the MONO checks and 20 adapted Gemini suites. It uses synthetic inputs and does not need the Android SDK. For a quicker iteration, run `python3 tests/verify.py --daily-only`. The quick run includes all MONO diagnostics and the 36 note transitions.
+This builds the 26 native core sources listed by the app's CMake manifest and runs the MONO checks and 20 adapted Gemini suites. It uses synthetic inputs and does not need the Android SDK. For a quicker iteration, run `python3 tests/verify.py --daily-only`. The quick run includes all MONO diagnostics, the 36 note transitions and 24 range checks on v0.0.7.
 
 If the app lives in a different directory, pass the folder that contains `app/`. For example, for a sibling checkout named `model110`, run `python3 tests/verify.py --app-root ../model110`. Use `--out` to select a fresh results directory or `--jobs 1` to limit parallel compilation. The default `build/host/` is disposable. The reference data under `validation/` stays unchanged.
 
-## Read the record
+## Earlier release records and test documentation
 
 | File | Purpose |
 |---|---|
@@ -30,7 +36,7 @@ If the app lives in a different directory, pass the folder that contains `app/`.
 To check the exact files from the companion Android ZIP before editing, run the following from this directory with GNU coreutils. Line-ending conversion in a Git checkout can change file hashes.
 
 ```sh
-(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/app-files.sha256)
+(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/v007/app-files.sha256)
 ```
 
 ## Scope

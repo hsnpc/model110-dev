@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MODEL 110 • MONO recording review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f2f4f2;color:#172f38;font:15px/1.45 system-ui,sans-serif;max-width:1250px;padding:24px}h1{margin:5px 0;font-size:clamp(24px,4vw,36px);letter-spacing:-1.3px}p{margin:7px 0;color:#475c63}b.brand{font-size:12px;letter-spacing:2px;color:#136b65}section{margin:20px 0 0;padding:16px 20px;background:white;border:1px solid #ccd8d8;border-radius:12px}#filters{display:flex;gap:10px;flex-wrap:wrap}label{font-size:12px;font-weight:600;color:#405760;flex:auto}input,button,select{font:inherit;color:inherit;cursor:pointer}input,select{display:block;background:#fbfcfc;border:1px solid #bdcccd;border-radius:6px;padding:8px;width:100%;font-weight:400;font-size:14px;margin-top:3px}input{width:125px;cursor:text}button{border:none;background:#e5f4f0;color:#126557;border-radius:6px;padding:6px 10px}button:hover,button:focus{background:#c1e6dd}#counts{display:flex;flex-wrap:wrap;gap:15px 42px;margin:18px 0 0}#counts span{font-size:12px;color:#405760}#counts b{font:600 24px/1.4 system-ui;display:block;letter-spacing:-.5px;font-variant-numeric:tabular-nums;color:#153e45}.player{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 0}.player div{flex:1;min-width:190px}.player p{font-size:12px;overflow-wrap:anywhere}audio{width:min(100%,375px);height:40px}.keys{margin:14px 0 6px;font-size:12px;color:#405760}.dot{display:inline-block;height:10px;width:10px;border-radius:2px;margin:0 4px 0 9px}.scroll{overflow:auto;max-height:60vh;border-radius:9px;border:1px solid #cdd9d9}table{font-size:13px;min-width:950px;width:100%;border-collapse:collapse;background:#fff;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{padding:9px 10px;text-align:left;border-bottom:1px solid #e3e9e7}th{position:sticky;top:0;background:#173942;color:white;z-index:1;font-size:12px}td:nth-child(3){font-weight:700}tr.active{background:#e0f6f0}tr:hover{background:#eff8f7}.strip{display:flex;gap:1px;width:215px;height:19px}.strip i{flex:1;border-radius:2px}.ok{background:#128674}.off{background:#d7dfdf}.err{background:#eb9c38}.oct{background:#ca435a}.flag{color:#955006}details{font-size:13px;margin-top:15px}summary{cursor:pointer;font-weight:600}#hints{font-size:13px;margin-top:12px}@media(max-width:580px){body{padding:10px}section{padding:10px}#counts{gap:5px 16px}#counts b{font-size:20px}label{min-width:42%}#query{width:100%}}
+</style>
+<b class="brand">MODEL 110 &nbsp; / &nbsp; v0.0.6</b>
+<h1>MONO recording review</h1>
+<p>Compare isolated notes over the first 500 ms. Each row is one recording at the selected input settings.</p>
+<section>
+<div id="filters">
+<label>Instrument<select id="inst"><option value="">All instruments</option></select></label>
+<label>Register<select id="band"><option value="all">All pitches</option><option value="bass">A0–B1</option><option value="mid">C2–B5</option><option value="high">C6–C8</option><option value="top">C7–C8</option><option value="gs">G♯5 / 6 / 7</option></select></label>
+<label>Rate<select id="rate"><option value="48000">48 kHz</option><option value="44100">44.1 kHz</option></select></label>
+<label>Mode<select id="mode"><option value="standard">Standard</option><option value="strong">Strong</option></select></label>
+<label>Signal<select id="stage"><option value="direct">Direct</option><option value="mic">−42 dB + pre-gain</option></select></label>
+<label>Label check<select id="subset"><option value="clean">Screened</option><option value="all">All clips</option><option value="review">Review only</option></select></label>
+<label>Result<select id="filter"><option value="all">All results</option><option value="fail">No 3-frame run</option><option value="silent">No pitch</option><option value="oct">Any octave error</option><option value="err">Any wrong pitch</option></select></label>
+<label>Note or ID<input id="query" placeholder="e.g. G#7" autocomplete="off"></label>
+</div>
+<div id="counts"></div>
+<div class="player"><audio id="audio" controls preload="none"></audio><div><strong id="chosen">Select a recording below</strong><p id="description">Listen to the source excerpt at its recorded level. Playback includes 500 ms of lead-in. Start with a low volume.</p></div>
+<button id="focus">Inspect G♯7</button><button id="reset">Reset</button></div>
+</section>
+<div class="keys">Each block is one engine output <i class="dot ok"></i>Correct <i class="dot off"></i>No pitch <i class="dot err"></i>Other error <i class="dot oct"></i>Octave error &nbsp; · &nbsp; 0–500 ms from estimated onset</div>
+<div class="scroll"><table><thead><tr><th>Audio</th><th>Instrument</th><th>Key</th><th>Level</th><th>First pitch</th><th>First correct</th><th>Three in a row</th><th>Frame history</th><th>Label check</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="hints"></p>
+<details><summary>How to read this benchmark</summary>
+<p>Correct means within 50 cents of the nominal equal-tempered pitch at A4 = 440 Hz. A three-frame run is a brief acquisition criterion. Octave flags cover ±100 cents around a one- or two-octave offset. A correct trial can also contain errors. The screened view omits flagged labels and short excerpts. Select Review only to see the reasons.</p>
+<p>The Direct path uses native file levels. The quiet test applies −42 dB followed by the software microphone pre-gain. The audio player always plays the original mono excerpt. Neither setting models the complete phone microphone. Source recordings can be stretched or detuned. Results are per recording and setting, not estimates for the general instrument population.</p>
+<p>Iowa piano is a Steinway Model B. FeltUpright is Meta Piano. KawaiUpright is FreePats KW. The two latter sets are edited sample-library recordings. See SOURCES.md for details. BiVib recordings were unavailable.</p>
+</details>
+<script>
+const all=/*RECORDS*/[];
+const el=id=>document.getElementById(id), val=id=>el(id).value;
+const pretty=x=>x==='Piano'?'Iowa · Steinway':x==='FeltUpright'?'Meta · Felt upright':x==='KawaiUpright'?'FreePats · Kawai':'Iowa · '+x.replace(/([a-z])([A-Z])/g,'$1 $2');
+const instruments=[...new Set(all.map(r=>r[5]))].sort();
+instruments.forEach(x=>el('inst').add(new Option(pretty(x),x)));
+function choose(r,tr){
+document.querySelectorAll('tr.active').forEach(row=>row.classList.remove('active'));tr.classList.add('active');
+const a=el('audio');a.src=r[17];a.play().catch(()=>{el('description').textContent='If playback is unavailable, open '+r[17]+' with a FLAC player.'});
+el('chosen').textContent=pretty(r[5])+' · '+r[7]+' '+r[8]+' · '+r[0];
+el('description').textContent='Spectral estimate vs key '+r[16]+' cents. '+(r[9]||'Original mono clip, including lead-in.');
+}
+function draw(){
+ const q=val('query').trim().replace('♯','#').toLowerCase();
+ const rows=all.filter(r=>r[1]===val('stage')&&r[2]===val('rate')&&r[3]===val('mode')&&
+ (!val('inst')||r[5]===val('inst'))&&(!q||r[7].toLowerCase()===q||r[0].toLowerCase().includes(q))&&
+ ({clean:!r[9],all:true,review:!!r[9]})[val('subset')]&&
+ ({all:true,bass:r[6]<36,mid:r[6]>=36&&r[6]<84,high:r[6]>=84,top:r[6]>=96,gs:[80,92,104].includes(r[6])})[val('band')]&&
+ ({all:true,fail:!r[12],silent:!r[13],oct:r[15],err:r[14]})[val('filter')]);
+ rows.sort((a,b)=>a[12]-b[12]||b[15]-a[15]||a[5].localeCompare(b[5])||a[6]-b[6]||a[0].localeCompare(b[0]));
+ const n=rows.length,hit=rows.filter(r=>r[12]).length;
+ el('counts').innerHTML='';
+ for(const [x,y] of [['Recordings',n],['Three in a row',hit+(n?' · '+(hit*100/n).toFixed(1)+'%':'')],['No pitch',rows.filter(r=>!r[13]).length],['Any wrong pitch',rows.filter(r=>r[14]).length],['Any octave error',rows.filter(r=>r[15]).length]]){
+ const s=document.createElement('span'),b=document.createElement('b');s.textContent=x;b.textContent=y;s.append(b);el('counts').append(s)}
+ const body=el('rows');body.innerHTML='';
+ const colors={'+':'ok','-':'off','x':'err',d:'oct',u:'oct',D:'oct',U:'oct'};
+ const labels={'+':'Correct','-':'No pitch',x:'Other error',d:'One octave low',u:'One octave high',D:'Two octaves low',U:'Two octaves high'};
+ for(const r of rows){
+ const tr=document.createElement('tr');tr.title=r[0];const cell=x=>{const t=document.createElement('td');t.textContent=x;tr.append(t);return t};
+ const play=document.createElement('button');play.textContent='Play';play.onclick=()=>choose(r,tr);cell('').append(play);
+ cell(pretty(r[5]));cell(r[7]);cell(r[8]);cell(r[13]?r[13]+' Hz':'—');cell(r[11]?Math.round(+r[11])+' ms':'—');cell(r[12]?'Yes':'No');
+ const strip=document.createElement('div');strip.className='strip';
+ for(const code of r[10]){const i=document.createElement('i');i.title=labels[code];i.className=colors[code];strip.append(i)}
+ cell('').append(strip);cell(r[9]||'OK').className=r[9]?'flag':'';body.append(tr)}
+ el('hints').textContent=n?'Sorted by failed acquisitions first, then octave errors. Scroll inside the table to see all recordings.':'No matching clips. Reset the filters to see all recordings.';
+ document.querySelector('.scroll').scrollTop=0;
+}
+function reset(){document.querySelectorAll('select').forEach(x=>x.selectedIndex=0);el('query').value='';draw()}
+el('reset').onclick=reset;el('focus').onclick=()=>{reset();el('query').value='G#7';el('inst').value='FeltUpright';el('mode').value='strong';draw()};
+el('filters').onchange=draw;el('query').oninput=draw;draw();
+</script></html>

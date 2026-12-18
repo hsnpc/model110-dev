@@ -54,6 +54,16 @@ The reference oscillator had already advanced to the exclusive hop end, while th
 
 The newest bilingual entry appears above v0.0.5 through v0.0.1. Only the history dialog is shortened. Its height is capped at the smallest of 420 CSS pixels, 70% of the viewport and the safe available height. The header stays fixed, the body scrolls vertically and reopening starts at the newest entry. Two canvas contexts use an arc-based fallback when an older WebView lacks `roundRect`.
 
-## Android handoff
+## Android handoff for v0.0.6
 
-The source package keeps the existing Gradle configuration, SDK 34, CMake 3.22.1 and Oboe 1.9.3. The supplied v0.0.5 source omitted `gradle/wrapper/gradle-wrapper.jar`. The app-only package retains that limitation. Use the existing project wrapper and local SDK configuration in a working checkout, or restore the matching Gradle 9.6.0 wrapper before building. Bring over all of `app/`, including its native subdirectories and CMake manifest. The host checks do not exercise an Android APK, live microphone, device audio thread or touchscreen.
+The source package keeps the existing Gradle configuration, SDK 34, CMake 3.22.1 and Oboe 1.9.3. The supplied v0.0.5 source omitted `gradle/wrapper/gradle-wrapper.jar`. The v0.0.6 app-only package retained that limitation. Version 0.0.7 restores the wrapper. See [Android build results](validation/v007/android-build.json). Use the existing project wrapper and local SDK configuration in a working checkout, or restore the matching Gradle 9.6.0 wrapper before building. Bring over all of `app/`, including its native subdirectories and CMake manifest. The host checks do not exercise an Android APK, live microphone, device audio thread or touchscreen.
+
+## Recorded-instrument baseline before v0.0.7
+
+Keep acquisition, octave correctness, continuity through beating and quick response to actual pitch changes ahead of CPU and thermal targets. Track cost, queueing and dropouts to preserve real-time operation. Remove redundant work when it preserves the result. A cheaper algorithm that loses real notes or adds false notes needs stronger evidence than an improvement in runtime. The recording benchmark adds no CPU pass threshold. The existing host checks remain unchanged.
+
+The [recorded-instrument report](validation/real/README.md) documents the high-register loss and the limits of the offline experiment. Start with the Meta Piano G#7 observations before short-window merge and HMM selection. Keep the lower-note handoff tests separate because they contain actual overlapping energy. Add the requested BiVib recordings when the source becomes available and report them separately from the frozen 657-clip baseline.
+
+## Expanded pre-v0.0.7 decision record
+
+Retain the existing release as the benchmark. The [expanded report](validation/range/README.md) separates recorded notes, shifted notes, synthetic controls, ongoing tuning, and temporary builds. Investigate the loss of measured seeds at window transitions and the resulting release hold first. Evaluate targeted changes for short plucked and inharmonic signals in both suppression modes. Keep the high-piano G#7 fixture active. Evaluate a guarded analysis extension on devices with low-frequency pickups before deciding on a release. The isolated experiments are evidence for these decisions. No prototype changes are part of the Android package.

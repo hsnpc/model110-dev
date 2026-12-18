@@ -1,8 +1,19 @@
 # MONO regression and diagnostic tests
 
-From the development kit root, run `python3 tests/verify.py --daily-only`. This builds the companion Android project's portable C++17 core, runs 36 transitions and then scores 315 independent synthetic inputs. Of those 315 inputs, 259 have acceptance criteria and 56 are diagnostic.
+From the development kit root, run `python3 tests/verify.py --daily-only`. This builds the companion Android project's portable C++17 core, runs 36 transitions and scores 315 independent synthetic inputs. Of those 315 inputs, 259 have acceptance criteria and 56 are diagnostic. The verifier continues with independent groups after a failed check and returns a nonzero exit code for any failed group.
 
-To reuse a compatible archive, run the daily matrix directly. Rebuild the archive after changing the source.
+For v0.0.7 the verifier also runs `limits.cpp` and writes `limits.csv`. The 24 checks cover native lock and preset configuration, out-of-range rejection, unchanged POLY limits and guide-tone output at both 44.1 and 48 kHz. They use C0 at A4 = 390 Hz and C8 at A4 = 490 Hz. The guide test measures the rendered signal 55 cents beyond each outer note. These are configuration and synthesis checks, separate from pitch acquisition and historical suite totals.
+
+To run the same new checks against an older release, supply that version's header directory and matching static library. Failures are expected where an older version lacks extended range support.
+
+```sh
+cpp=../InstrumentTuner110_Android/app/src/main/cpp
+g++ -std=c++17 -O3 -Wall -Wextra -Werror -I"$cpp" tests/mono/limits.cpp \
+  build/host/libtuner110_core.a -pthread -o build/host/limits
+build/host/limits > build/host/limits.csv
+```
+
+To reuse a compatible archive, pass `--core-lib build/host/libtuner110_core.a` to the verifier or run the daily matrix directly. Rebuild the archive after changing the source.
 
 ```sh
 python3 tests/mono/run.py --app-root ../InstrumentTuner110_Android \

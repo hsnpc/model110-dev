@@ -1,0 +1,7 @@
+scope,category,group,mode,n,stable_6,stable_7,stable_added,stable_removed,no_output_6,no_output_7,no_output_added,no_output_removed,wrong_only_6,wrong_only_7,wrong_only_added,wrong_only_removed,any_wrong_6,any_wrong_7,any_wrong_added,any_wrong_removed,octave_6,octave_7,octave_added,octave_removed,clean_6,clean_7,clean_added,clean_removed,late_full_6,late_full_7,late_full_added,late_full_removed,both,delta_p50_ms,faster40,slower40
+raw,all,all,standard,510,509,510,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,509,510,1,0,508,510,2,0,509,0.0,0,0
+raw,all,all,strong,510,509,510,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,509,510,1,0,506,510,4,0,509,0.0,98,0
+raw,lock,0,standard,255,255,255,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,255,255,0,0,255,255,0,0,255,0.0,0,0
+raw,lock,0,strong,255,255,255,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,255,255,0,0,252,255,3,0,255,0.0,49,0
+raw,lock,1,standard,255,254,255,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,254,255,1,0,253,255,2,0,254,0.0,0,0
+raw,lock,1,strong,255,254,255,1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,254,255,1,0,254,255,1,0,254,0.0,49,0

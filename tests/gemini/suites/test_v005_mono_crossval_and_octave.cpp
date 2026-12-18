@@ -209,6 +209,31 @@ int main() {
         for (const auto& f : runC8Case(440.0, 57.0)) {
             if (f.mono.detection == Detection::tracked) ++above57Frames;
         }
+#ifdef MODEL110_GUARDED_C8
+        // The 4.8 kHz ceiling was retired in v0.0.7. Apply the same
+        // accuracy and range checks at the usual reference and its top limit.
+        int wrongTarget490 = 0, above57Frames490 = 0;
+        double settled490 = 0.0;
+        const double c8At490 = 490.0 * std::exp2(39.0 / 12.0);
+        for (const auto& f : runC8Case(490.0, 55.0)) {
+            if (f.mono.detection != Detection::tracked) continue;
+            ++above4800Frames;
+            if (std::abs(hzToCents(f.mono.targetHz, c8At490)) > 0.02) ++wrongTarget490;
+            settled490 = f.mono.cents;
+        }
+        for (const auto& f : runC8Case(490.0, 57.0)) {
+            if (f.mono.detection == Detection::tracked) ++above57Frames490;
+        }
+        char buf[256];
+        std::snprintf(buf, sizeof(buf),
+            "C8+55c(440=%d/%.2fc,490=%d/%.2fc,wrongTarget=%d), +57c(440=%d,490=%d)",
+            cold55Frames, settled55Cents, above4800Frames, settled490,
+            wrongTarget55 + wrongTarget490, above57Frames, above57Frames490);
+        check(cold55Frames >= 12 && wrongTarget55 == 0 && std::abs(settled55Cents - 55.0) <= 0.15 &&
+              above57Frames == 0 && above4800Frames >= 12 && wrongTarget490 == 0 &&
+              std::abs(settled490 - 55.0) <= 0.15 && above57Frames490 == 0,
+              "3. C8 +55c tracking and +57c rejection at A4 = 440 Hz and 490 Hz", buf);
+#else
         for (const auto& f : runC8Case(490.0, 55.0)) {
             if (f.mono.detection == Detection::tracked) ++above4800Frames;
         }
@@ -219,6 +244,7 @@ int main() {
         check(cold55Frames >= 12 && wrongTarget55 == 0 && std::abs(settled55Cents - 55.0) <= 0.15 &&
               above57Frames == 0 && above4800Frames == 0,
               "3. C8 +50..+55c Upper Chromatic Boundary & >+56c / >4800 Hz Cutoff", buf);
+#endif
     }
 
     // =========================================================================

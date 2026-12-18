@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Portable C++17 20-Suite Regression & Code-Hygiene Verifier for MODEL 110 (v0.0.6, adapted from v0.0.5).
+"""Portable C++17 20-Suite Regression & Code-Hygiene Verifier for MODEL 110 (v0.0.7, adapted from v0.0.5).
 
 Requires ONLY Python 3.8+ standard library and `g++` with C++17 support (no pip packages).
 
@@ -52,6 +52,17 @@ def core_sources(cpp_dir: pathlib.Path) -> list:
     return names
 
 
+def uses_guarded_range(cpp_dir: pathlib.Path) -> bool:
+    """Select release invariants from the project, or use declared constants for standalone C++ trees."""
+    gradle = cpp_dir.parent.parent.parent / "build.gradle"
+    if gradle.is_file():
+        match = re.search(r"^\s*versionCode\s+(\d+)\b", gradle.read_text(encoding="utf-8"), re.MULTILINE)
+        if match:
+            return int(match.group(1)) >= 7
+    header = (cpp_dir / "tuner.hpp").read_text(encoding="latin-1")
+    return "minPolyAnalysisHz" in header or "maxPolyAnalysisHz" in header
+
+
 def check_cpp_hygiene(cpp_dir: pathlib.Path, sources: list) -> dict:
     report = {"files": {}, "abi_ok": True, "ascii_ok": True, "comments_ok": True, "notes": []}
     names = ["tuner.hpp", *sources]
@@ -73,10 +84,16 @@ def check_cpp_hygiene(cpp_dir: pathlib.Path, sources: list) -> dict:
 
     # Keep the old JSON key for summary.py. These are constant checks, not a full ABI test.
     hpp_txt = (cpp_dir / "tuner.hpp").read_text(encoding="latin-1")
-    for tok in ("maxAnalysisHz = 4800.0", "minAnalysisHz = 16.0", "harmonicCount = 4"):
-        if tok not in hpp_txt:
+    limits = {"minAnalysisHz": "16.0", "maxAnalysisHz": "4800.0", "harmonicCount": "4"}
+    if uses_guarded_range(cpp_dir):
+        limits.update(minAnalysisHz="13.5", maxAnalysisHz="4900.0",
+                      minPolyAnalysisHz="16.0", maxPolyAnalysisHz="4800.0")
+    report["expected_constants"] = limits
+    for name, value in limits.items():
+        pattern = rf"\b{re.escape(name)}\s*=\s*{re.escape(value)}\s*;"
+        if not re.search(pattern, hpp_txt):
             report["abi_ok"] = False
-            report["notes"].append(f"Constant changed in tuner.hpp: expected '{tok}'")
+            report["notes"].append(f"Constant changed in tuner.hpp: expected {name} = {value}")
     return report
 
 
@@ -174,6 +191,7 @@ def main() -> int:
     mode.add_argument("--require-fixtures", action="store_true",
                       help="Require all 11 recordings listed in fixtures-sha256.txt")
     mode.add_argument("--no-fixtures", action="store_true", help="Disable recording replays")
+    ap.add_argument("--legacy-cutoff", action="store_true", help="Require the original 4800 Hz rejection at A4=490 Hz")
     ap.add_argument("--only", nargs="+", default=[], help="Select suite names by substring")
     ap.add_argument("--cxx", default=os.environ.get("CXX", "g++"), help="C++17 host compiler")
     ap.add_argument("--jobs", type=int, default=min(MAX_JOBS, os.cpu_count() or 2),
@@ -245,10 +263,13 @@ def main() -> int:
         else:
             print("[JNI PORTABLE SKIP]", jni_res["detail"])
 
+        guarded_cutoff = uses_guarded_range(cpp_dir) and not args.legacy_cutoff
+
         def compile_and_run(src):
             exe = build_dir / src.stem
             # The archive must follow the test object for GNU ld.
-            subprocess.run([args.cxx, *FLAGS, f"-I{cpp_dir}", f"-I{SUITES_DIR}", str(src),
+            extra = ["-DMODEL110_GUARDED_C8"] if guarded_cutoff and src.name == "test_v005_mono_crossval_and_octave.cpp" else []
+            subprocess.run([args.cxx, *FLAGS, *extra, f"-I{cpp_dir}", f"-I{SUITES_DIR}", str(src),
                             *inputs, "-o", str(exe), "-lm", "-pthread"], check=True)
             start = time.monotonic()
             proc = subprocess.run([str(exe)], env=env, capture_output=True, text=True)
@@ -287,7 +308,7 @@ def main() -> int:
 
     failed_names = [r["suite"] for r in records if not r["passed"]]
     stats = {
-        "cpp_dir": str(cpp_dir), "core_sources": sources, "hygiene": hygiene,
+        "guarded_cutoff": guarded_cutoff, "cpp_dir": str(cpp_dir), "core_sources": sources, "hygiene": hygiene,
         "core_lib": str(core_lib) if core_lib else None,
         "core_lib_sha256": hashlib.sha256(core_lib.read_bytes()).hexdigest() if core_lib else None,
         "compiler": args.cxx, "flags": FLAGS, "jobs": workers,

@@ -16,11 +16,11 @@ const js = read(assets + 'app.js');
 const css = read(assets + 'styles.css');
 const build = read('app/build.gradle');
 new vm.Script(js);
-assert.match(build, /\bversionCode\s+6\b/);
-assert.match(build, /\bversionName\s+"0\.0\.6"/);
-assert.match(html, /m90-version-pill[^>]*>v0\.0\.6</);
+assert.match(build, /\bversionCode\s+7\b/);
+assert.match(build, /\bversionName\s+"0\.0\.7"/);
+assert.match(html, /m90-version-pill[^>]*>v0\.0\.7</);
 const versions = [...html.matchAll(/m90-changelog-ver[^>]*>(v[\d.]+)</g)].map(m => m[1]);
-assert.deepEqual(versions, [6,5,4,3,2,1].map(v => 'v0.0.' + v));
+assert.deepEqual(versions, [7,6,5,4,3,2,1].map(v => 'v0.0.' + v));
 
 function between(start, end) {
   const a = js.indexOf(start);
@@ -50,12 +50,14 @@ const dictionary = vm.runInNewContext([
   'LOCALES'
 ].join('\n'), context);
 const entries = [...html.matchAll(/<li data-i18n="(changelog\d+_\d+)">([^<]+)<\/li>/g)];
+assert.deepEqual(entries.filter(m => m[1].startsWith('changelog007_')).map(m => m[1]),
+  [1,2,3].map(i => 'changelog007_' + i));
 assert.equal(entries.filter(m => m[1].startsWith('changelog006_')).length, 6);
 for (const [, key, fallback] of entries) {
   assert.equal(dictionary.en[key], fallback.replaceAll('&amp;', '&'), key);
   assert.match(dictionary.ko[key], /[가-힣]/, key);
 }
-console.log('PASS Android version, About badge, six releases and EN/KO strings');
+console.log('PASS Android version, About badge, seven releases and EN/KO strings');
 const dlg = find('aboutDialog');
 const body = find('aboutDialogBody');
 const click = id => find(id).events.click();

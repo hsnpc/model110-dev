@@ -1,0 +1,12 @@
+[PASS] [SYNTH] 1a. High-crest lever buzz F2/Eb3 -- std=9/9,str=9/9,hiFalse=0/0
+[SKIP] [FIELD] 1b. repro_buzz_real.f32 (disabled)
+[PASS] [SYNTH] 2a. 25-string C#6 harp plucks -- std=10/10,str=10/10
+[SKIP] [FIELD] 2b. repro_cs6_real.f32 (disabled)
+[PASS] 3. Harp C6 (1f+2f+4f) -> 0 C7 Octave Jumps & 0 F4 (1/3f) Subharmonic Locks + Crisp True C7 -- C6_1f2f4f=6/6, falseC7_2f=0, falseF4_1over3=0, trueC7_fr=41
+[PASS] 4. Harp C#6 (1113 Hz) Decay Over Sub-Bass Standing Wave -> 0 Ab0 (1/44f) Hallucinations -- C#6_plucks=5/5, sub55Hz_Ab0_false=0
+[PASS] 5. Midrange Harp Dual-Polarization Beat-Trough Guard (0 Unplucked 2f Jumps + Crisp Fresh Octave) -- A3_fr=85(2f_jump=0), D4_fr=90(2f_jump=0), freshD5_fr=54
+[PASS] [SYNTH] 6a. Friction and sigh -- std=0,str=0
+[SKIP] [FIELD] 6b. v32058_48k.f32 (disabled)
+[SKIP] [FIELD] 6c. v32060_48k.f32 (disabled)
+
+v0.0.5 Harp, Buzzing-String & Standard/Strong Noise Suite failures: 0

@@ -1,0 +1,19 @@
+{
+  "driver_binary_sha256": "77b3d5b38f02b4d6e5901ba67c76d4e323b96f253405830da673846d629591a9",
+  "clips": 657,
+  "manifest_sha256": "a5cd6e76aefd55a250d5cc735e88efbe0c96abdb15fd9a24cca78aca9b1374a3",
+  "rates": [
+    44100,
+    48000
+  ],
+  "stages": [
+    "direct",
+    "mic"
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "soundfile": "0.14.0",
+  "python": "3.12.16",
+  "match": null,
+  "trials": 5256
+}

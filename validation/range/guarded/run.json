@@ -1,0 +1,9 @@
+{
+  "variant": "guarded",
+  "binary_sha256": "9c8c3b12479272844d28c6730787b6325840647e49b9686f8ef5d59c976b17da",
+  "batch_driver_sha256": "fbe32c13e717faa7cb792b7daa57cb70feb14e40e78be4048f44033be935b1b2",
+  "core_sha256": "e9280b71e1b92122eee4665125454df7e4316e3121543ef391d880e41e3127f4",
+  "plan": "b8bfb0a1eec4a9a6d86d7b743e83e4f0214ef5c3ed1b15c856c2d0a2efc7b68f",
+  "cases": 3484,
+  "trials": 6968
+}

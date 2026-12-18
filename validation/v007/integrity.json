@@ -1,0 +1,28 @@
+{
+  "source_files": 71,
+  "core_sha256": "83de7277e78a7a2829ddff81cf0d58f305af02c9d1c1f4b40d492c64af5f56b7",
+  "translation_units": 26,
+  "archived_inputs_match": true,
+  "counts": {
+    "host/trials": 315,
+    "host/transitions": 36,
+    "host/limits": 24,
+    "live-reference": 8,
+    "dynamics/trials": 288,
+    "dynamics/gaps": 22,
+    "dynamics/recorded": 56,
+    "edges/trials": 2864,
+    "real/trials": 5256,
+    "real/comparison": 5256,
+    "real/handoff": 64,
+    "range/native/trials": 6494,
+    "range/probes/trials": 10504,
+    "range/controlled/trials": 1020,
+    "range/changes": 18018,
+    "dynamic-changes": 288,
+    "recorded-changes": 56,
+    "gaps-changes": 22
+  },
+  "edge_counts_include_both_versions": true,
+  "note": "This audit verifies integrity and coverage. See the report for performance and test outcomes."
+}

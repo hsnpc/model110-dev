@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODEL 110 · MONO reference recordings</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f3f5f2;color:#1c3339;font:15px/1.45 system-ui,sans-serif;margin:0 auto;padding:24px;max-width:1370px}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+h1{font-size:clamp(22px,3vw,34px);letter-spacing:-.9px;margin:8px 0}
+p{margin:5px 0 12px;color:#496167}
+small,label{font-size:12px;font-weight:600;color:#466169}
+#brand{font-size:12px;letter-spacing:1.8px;font-weight:800;color:#0f6b5e}
+button,select,input{font:inherit;background:#fff;border:1px solid #becfcd;padding:7px 10px;color:#193940;border-radius:7px}
+button,select{cursor:pointer}
+button:hover,button:focus-visible{background:#e2f1ed}
+button:disabled{opacity:.45;cursor:default}
+#reset,.play{background:#164b48;border-color:#164b48;color:white}
+#reset:hover,.play:hover{background:#116e63}
+#panel,.tablebox{background:white;border-radius:12px;border:1px solid #d2ddda}
+#panel{padding:17px 20px}
+#filters,.controls,.playback,#stats,footer{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#filters{align-items:flex-end}
+label{flex:1 1 136px}
+select,input{width:100%;display:block;font-size:14px;margin-top:4px;height:38px}
+#stats{margin:18px 0 14px;border-top:1px solid #dce6e4;padding-top:12px}
+#stats span{flex:1 1 140px;color:#456067;font-size:13px}
+#stats b{font-size:21px;display:block;color:#123f3b;font-variant-numeric:tabular-nums}
+.controls{font-size:13px;margin-top:12px}
+.playback{background:#ecf2ef;padding:9px 12px;border-radius:9px}
+.playback div{flex:1 1 350px;overflow-wrap:anywhere}
+audio{width:300px;max-width:100%;height:42px}
+.legend{font-size:13px;color:#405961;margin:15px 0}
+i{display:inline-block;width:9px;height:13px;vertical-align:middle;margin-right:2px;border-radius:2px}
+.ok{background:#168774}.off{background:#d5dedf}.err{background:#e59633}.oct{background:#ae325e}
+.tablebox{overflow:auto;max-height:62vh}
+table{width:100%;border-spacing:0;font-size:13px;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid #e0e9e6;white-space:nowrap}
+th{position:sticky;top:0;background:#203e43;color:white;font-size:12px}
+td small{font-weight:400;display:block;max-width:320px;white-space:normal}
+tr.active{background:#e3f6ef}
+.bad{color:#a12a53;font-weight:600}
+footer{justify-content:space-between;margin:12px 0}
+details{font-size:14px;margin:19px 0}
+summary{cursor:pointer;font-weight:650;margin-bottom:10px}
+@media(max-width:700px){body{padding:12px}#panel{padding:11px}#stats b{font-size:18px}i{width:7px}}
+</style>
+<header><div><div id="brand">MODEL 110  /  v0.0.6</div><h1>MONO recording review</h1></div>
+<div class="controls"><button id="pluck">Electric guitar</button><button id="high">G♯7 upright</button><button id="reset">Reset</button></div></header>
+<p>Listen to each excerpt and compare the first 500 ms of native pitch output. The two rows of marks show Standard and Strong on the same input.</p>
+<section id="panel">
+<div id="filters">
+<label>Test<select id="suite"><option value="native">Original · 48 kHz</option><option value="reference">A4 sweep</option><option value="detune">Off pitch</option><option value="locked">Locked target</option><option value="rate">44.1 kHz</option><option value="random">Randomized</option><option value="tail">Prior note</option></select></label>
+<label>Family<select id="family"><option value="">All families</option></select></label>
+<label>Instrument<select id="inst"><option value="">All instruments</option></select></label>
+<label>Register<select id="band"><option value="">All registers</option></select></label>
+<label>Label check<select id="scope"><option value="clean">Screened</option><option value="all">All</option><option value="review">Review only</option></select></label>
+<label>Outcome<select id="filter"><option value="">All results</option><option value="std">Standard only</option><option value="str">Strong only</option><option value="miss">Neither acquired</option><option value="none">No pitch in either</option><option value="err">Any error</option><option value="oct">Octave flag</option><option value="late">Late gap or error</option></select></label>
+<label>Note, ID or layer<input id="q" placeholder="e.g. G#7 or pp"></label>
+<label id="refbox" hidden>A4 (Hz)<select id="ref"><option value="">All</option></select></label>
+<label id="shiftbox" hidden>Offset (¢)<select id="shift"><option value="">All</option></select></label>
+</div>
+<div id="stats"></div><div class="playback"><audio id="audio" controls preload="none"></audio><div><b id="chosen">Select Play in the table</b><br><small id="info">Audio always plays the original file at its recorded level, including 500 ms of lead-in. Start with the volume low.</small></div></div>
+</section>
+<div class="legend"><i class="ok"></i> Correct &nbsp; <i class="off"></i> No pitch &nbsp; <i class="err"></i> Other error &nbsp; <i class="oct"></i> Octave flag &nbsp; · &nbsp; One block per native output. Acquisition requires three consecutive correct frames.</div>
+<div class="tablebox"><table><thead><tr><th>Audio</th><th>Instrument / Source</th><th>Key</th><th>Test input</th><th>Mode</th><th>First Hz</th><th>First hit</th><th>0–500 ms</th><th>Acquired</th><th>Label check</th></tr></thead><tbody id="rows"></tbody></table></div>
+<footer><span id="range"></span><div><button id="prev">Previous</button> <button id="next">Next</button></div></footer>
+<details><summary>How to read the results</summary>
+<p>The original run uses direct recorded levels and A4 = 440 Hz. The screening rules flag uncertain labels, some short clips and four ambiguous bell notes. Percentages use the current filter. Complete means all native frames from 200 ms up to 500 ms match the expected pitch.</p>
+<p>For the A4 sweep we move the audio and reference together. An offset moves only the recording relative to the selected reference. The off-pitch view includes the zero-offset 440 Hz reference control. A hit is within 50 cents of the shifted nominal label. An octave flag covers a discrepancy within 100 cents of one or two octaves. The key column shows the original key even if the pitch has moved to a neighboring note.</p>
+<p>All player buttons play unmodified excerpts. Matched probes use a subset. The prior-note test mixes a real second note and is exploratory. These trials use native engine output, before Android display hold. The development ZIP contains precise frequencies, first targets and time stamps for individual frames.</p></details>
+<script>
+const [catalog,all]=/*DATA*/[{},[]];
+const $=s=>document.getElementById(s),v=s=>$(s).value;
+function opts(s,items){for(let x of items)$(s).add(new Option(x,x))}
+const items=Object.values(catalog),unique=a=>[...new Set(a)].sort();
+opts('family',unique(items.map(x=>x[0])));opts('inst',unique(items.map(x=>x[1])));opts('band',unique(items.map(x=>x[4])));
+let page=0,last='',current='',size=65,view=[];
+function play(r){
+ const c=catalog[r[0]],a=$('audio');current=r[0];
+ a.src=c[7];a.play().catch(()=>{$('info').textContent='Open '+c[7]+' in a FLAC player.'});
+ $('chosen').textContent=r[0]+'  ·  '+c[2]+'  ·  '+c[3];
+ $('info').textContent='Playing original. Estimated offset '+c[8]+'¢. Test aim '+Number(r[8][4]).toFixed(2)+' Hz.'+(r[7]?' Prior note '+r[7]:'');
+ for(let tr of $('rows').children)tr.className=tr.dataset.id===current?'active':'';
+}
+const ok=t=>t[0].includes('+++'),oct=t=>/[dDuU]/.test(t[0]),err=t=>/[dDuUx]/.test(t[0]);
+function draw(){
+ const s=v('suite'),q=v('q').trim().toLowerCase().replace('♯','#');
+ const pool=all.filter(r=>r[1]===s||(s==='detune'&&r[1]==='reference'&&r[3]===440));
+ if(last!==s){for(const [id,n,show] of [['ref',3,['rate','reference']],['shift',4,['detune','locked']]]){
+  $(id+'box').hidden=!show.includes(s); $(id).options.length=1; $(id).selectedIndex=0;
+  if(show.includes(s))opts(id,[...new Set(pool.map(r=>r[n]))].sort((a,b)=>a-b));
+ }last=s}
+ view=pool.filter(r=>{const c=catalog[r[0]],a=r[8],b=r[9];
+ return (!v('family')||c[0]===v('family'))&&(!v('inst')||c[1]===v('inst'))&&(!v('band')||c[4]===v('band'))&&
+ (!q||r[0].toLowerCase().includes(q)||c[2].toLowerCase()===q||c[3].toLowerCase()===q)&&
+ (!v('shift')||r[4]==v('shift'))&&(!v('ref')||r[3]==v('ref'))&&
+ ({clean:!c[6],review:!!c[6],all:true})[v('scope')]&&
+ (!v('filter')||({std:ok(a)&&!ok(b),str:ok(b)&&!ok(a),miss:!ok(a)&&!ok(b),none:!a[2]&&!b[2],err:err(a)||err(b),oct:oct(a)||oct(b),late:!a[3]||!b[3]})[v('filter')]);});
+ view.sort((a,b)=>(ok(a[8])+ok(a[9]))-(ok(b[8])+ok(b[9]))||a[0].localeCompare(b[0])||a[3]-b[3]||a[4]-b[4]);
+ const n=view.length;
+ const stat=(k,f)=>{let x=view.filter(r=>f(r[k])).length;return n?x+' · '+(100*x/n).toFixed(1)+'%':'—'};
+ $('stats').innerHTML='';
+ for(const [key,x] of [['Test cases',n],['Standard acquired',stat(8,ok)],['Strong acquired',stat(9,ok)],['Standard complete',stat(8,t=>t[3])],['Strong complete',stat(9,t=>t[3])]]){
+ const tag=document.createElement('span'),b=document.createElement('b');tag.textContent=key;b.textContent=x;tag.appendChild(b);$('stats').appendChild(tag)}
+ page=0;render();
+}
+function render(){
+ let n=view.length,start=page*size,stop=Math.min(n,start+size);$('rows').innerHTML='';
+ for(const r of view.slice(start,stop)){
+ const c=catalog[r[0]],tr=document.createElement('tr'); tr.dataset.id=r[0];tr.title=r[0];if(r[0]===current)tr.className='active';
+ const td=x=>{const t=document.createElement('td');t.textContent=x;tr.appendChild(t);return t};
+ const sub=(t,x)=>{const el=document.createElement('small');el.textContent=x;t.appendChild(el)};
+ const b=document.createElement('button');b.textContent='Play';b.className='play';b.onclick=()=>play(r);td('').appendChild(b);
+ sub(td(c[1]),c[5]);sub(td(c[2]),c[3]);sub(td(r[3]+' Hz · '+(r[4]>0?'+':'')+r[4]+'¢'),r[2]/1000+' kHz'+(r[5]?' · '+r[5]+' dB':''));
+ const cells=[td(''),td(''),td(''),td(''),td('')];
+ for(const k of [8,9]){let t=r[k];cells.forEach((cell,j)=>{
+ const item=document.createElement('div');item.style.height='22px';
+ if(j===3)for(let m of t[0]){let i=document.createElement('i');i.className=m==='+'?'ok':m==='-'?'off':m==='x'?'err':'oct';i.title=({'+':'Correct','-':'Missing',x:'Other',d:'One octave down',D:'Two octaves down',u:'One octave up',U:'Two octaves up'})[m];item.appendChild(i)}
+ else item.textContent=[k===8?'Standard':'Strong',t[2]?Number(t[2]).toFixed(1):'—',t[1]?Math.round(t[1])+' ms':'—','',ok(t)?'Yes':'No'][j];
+ if(j===4&&!ok(t))item.className='bad';cell.appendChild(item)})}
+ sub(td(''),c[6]||'OK');$('rows').appendChild(tr)}
+ $('range').textContent=n?(start+1)+'–'+stop+' of '+n+' cases':'No results. Check the filters.';
+ $('prev').disabled=!page;$('next').disabled=stop>=n;document.querySelector('.tablebox').scrollTop=0;
+}
+function reset(){for(const x of document.querySelectorAll('select'))x.selectedIndex=0;$('q').value='';draw()}
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('filters').onchange=draw;$('q').oninput=draw;
+$('reset').onclick=reset;$('high').onclick=()=>{reset();$('inst').value='FeltUpright';$('q').value='G#7';draw()};
+$('pluck').onclick=()=>{reset();$('inst').value='ElectricGuitar';draw()};draw();
+</script></html>

@@ -38,7 +38,9 @@ setTimeout(function() {
       && start === 0 && end > 0 && last.bottom <= bodyBox.bottom+.5 && last.top > bodyBox.top
       && headTop === header.getBoundingClientRect().top
       && result.title === (lang === 'ko' ? '버전별 변경사항' : 'Version History')
-      && result.newest === 'v0.0.6';
+      && result.newest === 'v0.0.7'
+      && e('aboutHistoryView').querySelector('[data-i18n="changelog007_1"]').textContent
+          .includes(lang === 'ko' ? '조율' : 'tuning');
     e('btnAboutBack').click();
     e('btnOpenVersionHistory').click();
     document.title = (ok && body.scrollTop===0 ? 'PASS ' : 'FAIL ') + JSON.stringify(result);
