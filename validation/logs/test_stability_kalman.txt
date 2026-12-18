@@ -1,0 +1,4 @@
+1. Hold stability : frames=132 | mean=1.38c | std=0.092c | p2p=0.36c [1.24 .. 1.60]
+2. 12c Peg-turn   : 90% settle lag = 7 ms
+3. 3.2c Fine-turn : pre=-2.74c -> post=0.45c (measured shift = +3.20c)
+[PASS] Unified Adaptive Stability & Peg-Turn Suite (hold=1, peg=1, fine=1)

@@ -1,0 +1,8 @@
+[PASS] [SYNTH] 1. Video 8 (0:03-0:19) Bridgeward 6E2 with +24dB 21f (A6 1742Hz) spike (6/6 locked, 0 A6) -- E2_plucks=6/6 (minFrames=63 ~ 1.50s), A6_21f_flashes=0, other_overtones=0
+[PASS] [SYNTH] 2. Video 8 (1:30) 2.5s+ Sustain Coasting on lone surviving 3f partial + clean silence release -- sustain=3.88s (164 frames, segs=1), wrong=0, postSilenceHang=0
+[PASS] [SYNTH] 3. Video 8 Live Peg Wind on Single Pluck (E2 -> Eb2 -> D2 -> C#2 -> E2 on 2f+3f tail) -- visited(Eb2=1,D2=1,C#2=1), midWindDropouts=0, settledReturnE2=-0.83c
+[PASS] [SYNTH] 4. Video 8 Gentle vs Hard Pluck Stiffness & Tension-Stretch Invariance -- true=-0.90c | gentle(early=-0.10c, settled=-0.73c) vs hard(early=+1.05c, settled=-0.89c) | diff=0.16c
+[PASS] 5. Clean switch from 3f-coasting 6E2 -> newly plucked 2B3 (3*6E2) -- E2_coast_before_2s=35, B3_switched_after_2s=73
+[PASS] 6. Vocal Portamento & Vibrato (A2 -> E3 continuous glide + +-26c vibrato, 0 dropouts) -- glide(A2=1 -> C/C#3=1 -> E3=1), dropouts=0, E3_vibratoMean=-1.21c (59 frames)
+
+Video 8 (1000031841.mp4) E2 Sustain, Stiffness, Peg-Wind & Vocal Suite failures: 0

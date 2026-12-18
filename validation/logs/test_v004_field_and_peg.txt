@@ -1,0 +1,22 @@
+[PASS] 1. Slow Peg Turn (+6c @ 6c/s in -26dB Decay + 6f Spur) Tracking -- pre=-2.91c -> post=2.67c (shift=+5.58c vs +6.00c @ 6c/s with 6f spur)
+[PASS] 2. Lone Surviving 1f (<102 Hz MIC G2) Late-Decay +8c Peg Turn -- pre=-4.00c -> post=3.99c (shift=+7.99c vs +8.00c; was clamped <=2.2c!)
+[PASS] 3. High-Register Piano F6..C8 (1397..4186 Hz) Detection Over Hammer Keybed Thud -- hit=6/6, falseBassThuds=0 | F6(34) A6(34) C7(32) E7(32) A7(6) C8(6) 
+[PASS] 4. LINE 60Hz/E0 Hum Block + MIC Ab1 Octave Guard + Harp 8f/3 (60Hz) Guard -- LINE_60Hz_locks=0, Ab1_ok=70(Ab2_jump=0), Harp_false_60Hz=0
+[SKIP] [FIELD] 5. cb_2031_48k.f32 (disabled)
+[SKIP] [FIELD] 6. fp30x_48k.f32 (disabled)
+[PASS] 7. Sequential E6..C8 (inc. B7) + A0 + 15.5x Ducking + 66.7ms Slow-Poll SeqLock Latch -- keys=13/13 (B7=1, C8=4), A0=23, falseBass(E0/F0/Ab2)=0, falseSubOct(C7/G6)=0
+[PASS] [SYNTH] 8a. Strong-mode high piano F6..C8 -- synth_strong=8/8(falseLow=0)
+[SKIP] [FIELD] 8b. v32047_48k.f32 (disabled)
+[PASS] [SYNTH] 9a. Piano C3..C6 and Ab6->E4 recovery -- C3..C6=11/11(2f..6f=0, 3/2_fifth=0, sub=0), Ab6->E4_recov=49(stuck=0)
+[SKIP] [FIELD] 9b. fp30x_48k.f32 (disabled)
+[PASS] 10. Noisy HVAC Hiss Brief-Flash Guard (0 A7..C#8 Spikes, 0 Oct2..3 Tail Blips, 5/5 C7..C8 Crisp) -- mid=6/6, ultraHi(C7..C8)=5/5, rogueHiFlashes=0, tailLowBlips(F#2..D3)=0, aboveC8(C#8)=0
+[PASS] [SYNTH] 11. 1000032051.mp4 Guard (Strong F5->0 G2 Dark-Strobe, 12/12 C6->0 C7/Eb6, 0 Click C8/A6, Crisp C7/C8) -- F5(std=281,str=271,G2=0,darkSub=0/0), C6=12/12(falseC7=0,Eb6=0,realC7=31), clicks(falseC8=0,A6=0,realC8=19)
+[SKIP] [FIELD] 12a. v32058_48k.f32 (disabled)
+[SKIP] [FIELD] 12b. v32060_48k.f32 (disabled)
+[SKIP] [FIELD] 13. v32066_48k.f32 (disabled)
+[PASS] [SYNTH] 14a. Tricord E6/Eb1 -- triE6=6/6, Eb1_lowFalse=0
+[SKIP] [FIELD] 14b. v32068_48k.f32 (disabled)
+[PASS] 15. Electric Piano (EP) Extreme Low-Register A0..F3 Guard (21/21 1f Locks, 0 2f/3f/4f Jumps, 0 60Hz Hum) -- EP_keys_1f=21/21, special(softF1+hollowA0)=2/2, overtoneJumps=0, mains60_120_false=0
+[SKIP] [FIELD] 16. v32077_48k.f32 (disabled)
+[PASS] [SYNTH] 17. 1000032102.mp4 Multi-Voice Guard (10/10 G1 No-Deadlock/3f, Organ C2 No-C3, Soft F1 No-F2, Legato G2->F2 0 B0) -- G1_strikes=10/10(dropouts=0), softF1=2/2(F2_jumps=0), organC2_fr=37(C3_false=0), legatoF2_fr=38(sub64_B0=0)
+v0.0.4 Field-Test & Sustain Peg Suite failures: 0

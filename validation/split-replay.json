@@ -1,0 +1,33 @@
+{
+  "version": "0.0.6",
+  "source_package_sha256": "ff48532a3253b9721b8ff0fff60d01eb328c85651f2e6510c849be30c1a8a25e",
+  "android_source_files": 70,
+  "android_readme_byte_identical_to_v005": true,
+  "other_android_files_byte_identical_to_v006": true,
+  "host_core_sha256": "abc438c2735ef734a70925116d523c2e1dff104b57ea7cb0a0b1115a73c6fdec",
+  "host_sources": 26,
+  "identical_csv_sha256": {
+    "trials.csv": "d0b2717d433a63c53649df2fd45bfdae78c566765864ac9f23e4e97a8dab730f",
+    "transitions.csv": "4b798353af7f410185772e10c78ce2e810c302506b09d965e8fb5e25f16ddf40",
+    "frames.csv": "0f3637fd7de8835cd72767507ce94736e7a60b04ce7fd90a89488826b641e430"
+  },
+  "mono_guarded_passed": 259,
+  "mono_diagnostic_only": 56,
+  "transitions_passed": 36,
+  "refactor_checkpoint": {
+    "rows": 3496,
+    "fields": 82,
+    "different_rows": 0,
+    "trace_sha256": "43e46b0bfdbaffc78fd53c7794ba521779f8ef32e5cfdbbbadbd5296dda14793"
+  },
+  "gemini": {
+    "suites_total": 20,
+    "suites_passed": 20,
+    "active_checks_passed": 250,
+    "checks_failed": 0,
+    "field_checks_passed": 0,
+    "optional_fixture_checks_skipped": 19
+  },
+  "qt_layouts_identical": 4,
+  "apk_build_verified": false
+}

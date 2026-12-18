@@ -1,0 +1,40 @@
+# Instrument Tuner 110 · v0.0.6 development kit
+
+This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
+
+## Run the checks
+
+Extract both archives into the same parent directory. The default Android folder is `InstrumentTuner110_Android`. Run these commands in a Linux shell with Python 3.8+, g++ with C++17 support, and GNU ar.
+
+```sh
+cd InstrumentTuner110_Dev
+python3 tests/verify.py
+```
+
+This builds the 26 native core sources listed by the app's CMake manifest and runs the MONO checks and 20 adapted Gemini suites. It uses synthetic inputs and does not need the Android SDK. For a quicker iteration, run `python3 tests/verify.py --daily-only`. The quick run includes all MONO diagnostics and the 36 note transitions.
+
+If the app lives in a different directory, pass the folder that contains `app/`. For example, for a sibling checkout named `model110`, run `python3 tests/verify.py --app-root ../model110`. Use `--out` to select a fresh results directory or `--jobs 1` to limit parallel compilation. The default `build/host/` is disposable. The reference data under `validation/` stays unchanged.
+
+## Read the record
+
+| File | Purpose |
+|---|---|
+| [ENGINE_NOTES.md](ENGINE_NOTES.md) | Release decisions, module boundaries and experiments that changed the implementation |
+| [KNOWN_ISSUES.md](KNOWN_ISSUES.md) | Reproducible gaps, rejected approaches and next measurements |
+| [validation/README.md](validation/README.md) | v0.0.5 versus v0.0.6 results, evidence and limitations |
+| [tests/mono/README.md](tests/mono/README.md) | Inputs, pass criteria, scoring windows and diagnostic groups |
+| [tests/gemini/README.md](tests/gemini/README.md) | Suite selection, field recordings and reporting |
+| [tests/parity/README.md](tests/parity/README.md) | Reproduce the comparison made before changing MONO behavior |
+| [tests/history/README.md](tests/history/README.md) | Check the bilingual history view and scrolling |
+
+To check the exact files from the companion Android ZIP before editing, run the following from this directory with GNU coreutils. Line-ending conversion in a Git checkout can change file hashes.
+
+```sh
+(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/app-files.sha256)
+```
+
+## Scope
+
+The public app keeps its original short English README. This kit contains no Android project, compiled libraries, APK, signing data, or audio recordings. English is used for the development record. The UI tests and captured layout data retain the literal Korean strings required to verify localization.
+
+Keep future test changes paired with the app version or commit they evaluate. Save each release's reference results before replacing local runs. Keep private recordings under `recordings/` or in an external directory. The supplied Git ignore rules exclude local builds, replays, and raw recording fixtures.

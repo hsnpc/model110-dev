@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "identical": true,
+  "frame_fields": 82,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "baseline": {
+    "archive_sha256": "a0b243876319f5523451556e0fdb4c1ae84933f0c7243b87175b762458bfa25e",
+    "trace_sha256": "43e46b0bfdbaffc78fd53c7794ba521779f8ef32e5cfdbbbadbd5296dda14793",
+    "rows": 3496,
+    "coverage": {
+      "44100": {
+        "direct_frames": 1700,
+        "bridge_snapshots": 47,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 970,
+        "below_45_hz": 129,
+        "above_2500_hz": 61,
+        "fourth_partial": 625,
+        "poly6_tracked": 51,
+        "poly8_tracked": 48,
+        "muted": 23,
+        "clipped": 1
+      },
+      "48000": {
+        "direct_frames": 1696,
+        "bridge_snapshots": 53,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 954,
+        "below_45_hz": 126,
+        "above_2500_hz": 56,
+        "fourth_partial": 621,
+        "poly6_tracked": 51,
+        "poly8_tracked": 49,
+        "muted": 23,
+        "clipped": 1
+      }
+    },
+    "errors": []
+  },
+  "candidate": {
+    "archive_sha256": "a4ed00d63d32a03cf9ad416cdc582b480cb0e5c892fed7db8d7cd444089ec8b2",
+    "trace_sha256": "43e46b0bfdbaffc78fd53c7794ba521779f8ef32e5cfdbbbadbd5296dda14793",
+    "rows": 3496,
+    "coverage": {
+      "44100": {
+        "direct_frames": 1700,
+        "bridge_snapshots": 47,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 970,
+        "below_45_hz": 129,
+        "above_2500_hz": 61,
+        "fourth_partial": 625,
+        "poly6_tracked": 51,
+        "poly8_tracked": 48,
+        "muted": 23,
+        "clipped": 1
+      },
+      "48000": {
+        "direct_frames": 1696,
+        "bridge_snapshots": 53,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 954,
+        "below_45_hz": 126,
+        "above_2500_hz": 56,
+        "fourth_partial": 621,
+        "poly6_tracked": 51,
+        "poly8_tracked": 49,
+        "muted": 23,
+        "clipped": 1
+      }
+    },
+    "errors": []
+  },
+  "different_rows": 0,
+  "by_field": {},
+  "examples": []
+}

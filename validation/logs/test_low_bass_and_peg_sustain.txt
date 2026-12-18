@@ -1,0 +1,11 @@
+[PASS] 1. Strong-Sustain 6E2 +12c/150ms Peg-Turn Responsiveness (MIC) -- reach_+10c_from_start=221ms (was ~350ms), settled=12.06c
+[PASS] 2a. Dimmed Late-Sustain (-28dB) +12c/150ms Peg Turn & Strobe Ring (MIC) -- MIC: reach_+10c=239ms, post_turn=11.94c (was frozen -0.09c!), 2f_strobe=12.32c
+[PASS] 2b. Dimmed Late-Sustain (-28dB) +12c/150ms Peg Turn & Strobe Ring (LINE/Piezo) -- LINE: reach_+10c=239ms, post_turn=11.98c (was frozen -0.09c!), 2f_strobe=12.33c
+[PASS] 3. Dimmed Late-Sustain +2.4c Micro-Peg Fine Adjustment (No 4.6c Deadband Lock) -- pre=-2.45c -> post=-0.00c (shift=+2.45c vs +2.40c target)
+[PASS] 4. Weak 1/4-Amplitude E1 (41.20 Hz) Chromatic MIC Multi-Frame Persistence Sensitivity -- tracked=61/61 frames (was 0/25!), medErr=0.00c, maxSteadyErr=0.02c
+[PASS] 5. Weak-1f B0 (30.87 Hz) + 60 Hz Mains Hum Sub-Cent Consensus Accuracy -- frames=71, median_abs_err=0.04c (was 2.74c with 60Hz hum!)
+[PASS] 6. Slack Guitar 6th-String Stepwise Detune Sweep (E2 82Hz -> F#1 46Hz, +32c Sag, 5f=0) -- passed=5/5 (target -4.20c) | E2(94fr,-4.09c) D2(94fr,-4.10c) C2(94fr,-4.10c) A1(94fr,-4.09c) F#1(94fr,-4.00c) 
+[PASS] 7. Semitone-Boundary Strobe Ring Reference Sync (E2 -> F2, 0 Jump) -- E2=1 -> F2=1, max_1f_gap=5.21c, max_2f_gap=5.99c (was >80c before shiftReference!)
+[PASS] 8. Stationary 60 Hz AC Mains Waveform & Overtone Comb Rejection (MIC) -- false_mains_hum_locks=0/83
+[PASS] 9. Deep-Bass B0 (30.9 Hz) & E1 (41.2 Hz) Late-Sustain +12c Peg Turn (MIC) -- passed=2/2 | 30.9Hz(+12.16c) 41.2Hz(+11.93c) 
+Low-Bass Sensitivity/Accuracy & Sustain Peg-Turn Suite failures: 0

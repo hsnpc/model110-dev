@@ -1,0 +1,8 @@
+/build/
+/replay/
+/recordings/
+/tests/gemini/fixtures/
+__pycache__/
+*.py[cod]
+*.f32
+.DS_Store

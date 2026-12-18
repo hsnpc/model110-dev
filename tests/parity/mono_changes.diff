@@ -1,0 +1,160 @@
+--- a/mono/lock_in.cpp
++++ b/mono/lock_in.cpp
+@@ -3,6 +3,8 @@
+ namespace model110::detail {
+ 
+ void LockInStrobeBank::reset() noexcept {
++    oscPhase_.fill(0.0);
++    targetOscPhase_.fill(0.0);
+     ncoF0_ = 0.0;
+     displayTargetF0_ = 0.0;
+     lastProcessedEnd_ = 0;
+@@ -355,9 +357,13 @@
+                 regHead_[m] = (slot + 1) % kRegCap;
+                 if (regCount_[m] < kRegCap) ++regCount_[m];
+ 
+-                // Zero-drift optical strobe phase relative to displayTargetF0_
++                // The reference has advanced to the exclusive hop end. The IQ
++                // measurement belongs to sample s, after one oscillator step.
++                // Evaluate both at s+1 even if the hop is not a multiple of kSubStep.
++                const double remaining = static_cast<double>(end - (s + 1));
++                const double reference = targetOscPhase_[m] - remaining * targetPhaseInc[m];
+                 const double totalMod = std::remainder(oscPhase_[m] + psi, tau);
+-                strobePhase_[m] = std::remainder(totalMod - targetOscPhase_[m], tau);
++                strobePhase_[m] = std::remainder(totalMod - reference, tau);
+             }
+         }
+     }
+--- a/mono/mono_engine.cpp
++++ b/mono/mono_engine.cpp
+@@ -199,13 +199,16 @@
+     const bool settlingMic = ctx_.config_.inputProfile == InputProfile::mic && !hmm_.isVoiced() &&
+         ctx_.onsetActiveHops_ == 0 && anyMainSettling &&
+         (peaks.bgNoiseRatio >= 0.10 || peaks.rawSpectralRms < baseGate * 11.0);
+-    if (settlingMic && !strongMode && ctx_.config_.stringCount == 0 && ctx_.config_.lockedTargetHz <= 0.0 &&
+-        size != shortSize && upperHz > 1150.0 && ctx_.liveSignalHops_ <= 18u) {
++    // Allow a gated microphone to wake in strong mode too, only for the
++    // existing weak-start interval. Noise, SNR and onset checks still apply.
++    const bool probeAllowed = !strongMode || ctx_.weakWakeHops_ > 0;
++    if (settlingMic && probeAllowed && ctx_.config_.stringCount == 0 && ctx_.config_.lockedTargetHz <= 0.0 &&
++        size != shortSize && upperHz > weakStartLineHz && ctx_.liveSignalHops_ <= 18u) {
+         bootShort.emplace(ctx_.short_.analyse(input_.ring_, input_.end_, input_.rate_, input_.hop_, lowerHz, freeze, true,
+                                          ctx_.config_.noiseSuppression, ctx_.config_.inputProfile, baseGate, true));
+-        const double minLine = std::max(baseGate * 0.50, bootShort->bandCleanRms(1150.0, upperHz) * 0.56);
++        const double minLine = std::max(baseGate * 0.50, bootShort->bandCleanRms(weakStartLineHz, upperHz) * 0.56);
+         for (const auto& p : bootShort->peaks) {
+-            if (p.hz > 1150.0 && p.hz <= upperHz && p.snr >= 7.0 && p.amplitude >= minLine) {
++            if (p.hz > weakStartLineHz && p.hz <= upperHz && p.snr >= 7.0 && p.amplitude >= minLine) {
+                 ctx_.onsetActiveHops_ = 2;
+                 break;
+             }
+--- a/mono/mono_engine.hpp
++++ b/mono/mono_engine.hpp
+@@ -57,6 +57,9 @@
+         double cents = 0.0;
+         unsigned inliers = 0, crests = 0;
+     };
++
++    // Short-window evidence and the weak-start veto must cover the same notes.
++    static constexpr double weakStartLineHz = 880.0;
+ 
+     using SeedPool = std::array<double, 96>;
+     std::size_t collectSeeds(const NsdfResult& nsdf, const PeakFrame& peaks,
+--- a/mono/octave_decision.cpp
++++ b/mono/octave_decision.cpp
+@@ -264,14 +264,16 @@
+             }
+         }
+     }
++    // Disjoint sets: no candidate may contribute to its own rejection.
++    constexpr double lowCeilingHz = 1150.0;
+     double bestMergedLowScore = 0.0;
+     double domUpperMidPairPow = 0.0;
+     int domUpperMidIdx = -1;
+     for (int s = 1; s <= hop.nActiveVoices; ++s) {
+         const auto& c = hop.stateObs[static_cast<std::size_t>(s)];
+-        if (c.valid && c.hz >= 65.0 && c.hz < 1160.0) {
++        if (c.valid && c.hz >= 65.0 && c.hz <= lowCeilingHz) {
+             bool skipIsolatedMidHiKnock = false;
+-            if (c.hz >= 880.0 && c.hz <= 1150.0 &&
++            if (c.hz >= 880.0 &&
+                 (!hmm_.isVoiced() || hmm_.activeHz_ >= 1145.0)) {
+                 const PeakFrame& mhPf = (hop.fromShortTreble[static_cast<std::size_t>(s)] && hop.shortTreblePeaks.has_value())
+                     ? *hop.shortTreblePeaks
+@@ -315,7 +317,7 @@
+         const double prevRef = hmm_.isVoiced() ? hmm_.activeHz_ : 0.0;
+         for (int s = 1; s <= hop.nActiveVoices; ++s) {
+             auto& c = hop.stateObs[static_cast<std::size_t>(s)];
+-            if (!c.valid || c.hz <= 1150.0) continue;
++            if (!c.valid || c.hz <= lowCeilingHz) continue;
+             const PeakFrame& hiFrame = (hop.fromShortTreble[static_cast<std::size_t>(s)] && hop.shortTreblePeaks.has_value())
+                 ? *hop.shortTreblePeaks
+                 : *hop.activeMonoPeaks;
+@@ -329,7 +331,7 @@
+             int bestLowIdx = -1;
+             for (int ls = 1; ls <= hop.nActiveVoices; ++ls) {
+                 const auto& lc = hop.stateObs[static_cast<std::size_t>(ls)];
+-                if (!lc.valid || lc.hz < 30.0 || lc.hz >= 1160.0 || lc.score < 1.26) continue;
++                if (ls == s || !lc.valid || lc.hz < 30.0 || lc.hz > lowCeilingHz || lc.score < 1.26) continue;
+                 if (CausalPitchHmm::isUpperIntegerOvertone(c.hz, lc.hz)) {
+                     const Fit lFit = fitAt(lc.hz, *hop.activeMonoPeaks, 4);
+                     if (((lc.hz < 210.0 && c.hz > lc.hz * 7.5) ||
+@@ -383,7 +385,7 @@
+                  lowFund1fAmp < sameWinHi1fAmp * 0.42 &&
+                  (!bestLowFit3.peaks[2] || bestLowFit3.peaks[2]->snr < 2.65) &&
+                  (!bestLowFit3.peaks[0] || bestLowFit3.peaks[0]->coherence < 0.56));
+-            // If a real <1160 Hz fundamental 1f (480..1160 Hz, B4..D6) is simultaneously ringing
++            // If a real lower fundamental is simultaneously ringing
+             // (even when 4f of a >=960 Hz string like C6 gives 2f C7 a non-zero second partial), suppress the 2f octave!
+             if (integerOvertoneOfLow &&
+                 ((hi1fAmp < lowBaseMaxAmp * 2.20) ||
+--- a/mono/scoring.cpp
++++ b/mono/scoring.cpp
+@@ -948,7 +948,8 @@
+         // Physical Resonator & Open-Air Radiation Checks on MIC:
+         if (isMic) {
+             if (ctx_.weakWakeHops_ > 0 && !hmm_.isVoiced()) {
+-                if (refinedHz <= 1150.0) {
++                // A narrow upper line may decay before two overtones are measurable.
++                if (refinedHz <= weakStartLineHz) {
+                     if (tonalHarmCnt < 3 || upperHarmCnt < 2 || lagClarity < 0.54 ||
+                         meanSharpness < 0.52 || cleanPurity < 0.68 || peaks.bgNoiseRatio > 0.30) continue;
+                 } else if (p0Sharp < 0.66 || peaks.bgNoiseRatio > 0.30) {
+--- a/mono/selection.cpp
++++ b/mono/selection.cpp
+@@ -17,10 +17,14 @@
+                 c = SwipeCandidate{};
+         }
+     }
++    const auto decisiveTreble = [&](const SwipeCandidate& candidate) noexcept {
++        return candidate.valid && candidate.hz > (hop.strongMode ? 1150.0 : 1950.0) &&
++               candidate.clarity >= 0.72 && candidate.score >= 2.15;
++    };
+     bool hasDecisiveTreblePing = false;
+     for (int s = 1; s <= hop.nActiveVoices; ++s) {
+         const auto& c = hop.stateObs[static_cast<std::size_t>(s)];
+-        if (c.valid && c.hz > (hop.strongMode ? 1150.0 : 1950.0) && c.clarity >= 0.72 && c.score >= 2.15) {
++        if (decisiveTreble(c)) {
+             hasDecisiveTreblePing = true;
+             break;
+         }
+@@ -230,8 +234,17 @@
+         }
+     }
+ 
+-    // If holding across brief 3-4 hop attack blanking, publish calm locked reading
+-    if (hop.inAttackBlank && lastMonoHz_ > 0.0 && lastTargetHz_ > 0.0) {
++    // Only the winning observation can release the displayed note. A losing
++    // treble candidate or an HMM bridge through a dip cannot release the hold.
++    // A hard re-pluck can promote the incumbent's own 2f or 3f for a
++    // single hop. Only fast-track such a jump if the separate octave
++    // detector has observed an independent upward transition.
++    const bool verifiedUp = hop.liveOctaveUpHz > 0.0 &&
++                            std::abs(cents(win.hz, hop.liveOctaveUpHz)) <= 45.0;
++    const bool releaseTreble = !effAttackBlank && decisiveTreble(win) &&
++                               win.stateIdx != trackedStateIdx_ &&
++                               (verifiedUp || !CausalPitchHmm::isUpperIntegerOvertone(win.hz, lastMonoHz_));
++    if (hop.inAttackBlank && !releaseTreble && lastMonoHz_ > 0.0 && lastTargetHz_ > 0.0) {
+         result.clarity = lastClarity_;
+         result.matchedString = lastMatchedString_;
+         result.mono = tracked(lastMonoHz_, lastTargetHz_);

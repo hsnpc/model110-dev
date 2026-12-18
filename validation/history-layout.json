@@ -1,0 +1,50 @@
+[
+  {
+    "lang": "ko",
+    "appMode": "pro",
+    "width": 320,
+    "height": 480,
+    "dialogTop": 72,
+    "dialogBottom": 408,
+    "bodyHeight": 291,
+    "maxScroll": 636,
+    "title": "버전별 변경사항",
+    "newest": "v0.0.6"
+  },
+  {
+    "lang": "en",
+    "appMode": "basic",
+    "width": 360,
+    "height": 760,
+    "dialogTop": 170,
+    "dialogBottom": 590,
+    "bodyHeight": 373,
+    "maxScroll": 698,
+    "title": "Version History",
+    "newest": "v0.0.6"
+  },
+  {
+    "lang": "en",
+    "appMode": "pro",
+    "width": 640,
+    "height": 320,
+    "dialogTop": 48,
+    "dialogBottom": 272,
+    "bodyHeight": 177,
+    "maxScroll": 768,
+    "title": "Version History",
+    "newest": "v0.0.6"
+  },
+  {
+    "lang": "ko",
+    "appMode": "basic",
+    "width": 412,
+    "height": 915,
+    "dialogTop": 247.5,
+    "dialogBottom": 667.5,
+    "bodyHeight": 373,
+    "maxScroll": 428,
+    "title": "버전별 변경사항",
+    "newest": "v0.0.6"
+  }
+]
