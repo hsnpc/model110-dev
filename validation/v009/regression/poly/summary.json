@@ -1,0 +1,76 @@
+{
+  "v008": {
+    "archive_sha256": "dd302304dc20616c23baaca094b760759f5d9786777c7689e53ec17d54115ec3",
+    "trace_sha256": "22f8f52093ea5d69fdf77b70e813fbf744c5a415cbaf5ba94f56954abc19e982",
+    "rows": 3496,
+    "coverage": {
+      "44100": {
+        "direct_frames": 1700,
+        "bridge_snapshots": 47,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 977,
+        "below_45_hz": 129,
+        "above_2500_hz": 63,
+        "fourth_partial": 633,
+        "poly6_tracked": 51,
+        "poly8_tracked": 48,
+        "muted": 23,
+        "clipped": 1
+      },
+      "48000": {
+        "direct_frames": 1696,
+        "bridge_snapshots": 53,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 955,
+        "below_45_hz": 126,
+        "above_2500_hz": 60,
+        "fourth_partial": 629,
+        "poly6_tracked": 51,
+        "poly8_tracked": 49,
+        "muted": 23,
+        "clipped": 1
+      }
+    },
+    "errors": []
+  },
+  "v009": {
+    "archive_sha256": "be22b083bbc3a8fd66cf22ad3b295e24cb6afc7e76f033176351d5df83ef6484",
+    "trace_sha256": "22f8f52093ea5d69fdf77b70e813fbf744c5a415cbaf5ba94f56954abc19e982",
+    "rows": 3496,
+    "coverage": {
+      "44100": {
+        "direct_frames": 1700,
+        "bridge_snapshots": 47,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 977,
+        "below_45_hz": 129,
+        "above_2500_hz": 63,
+        "fourth_partial": 633,
+        "poly6_tracked": 51,
+        "poly8_tracked": 48,
+        "muted": 23,
+        "clipped": 1
+      },
+      "48000": {
+        "direct_frames": 1696,
+        "bridge_snapshots": 53,
+        "paired_chunk_frames": 98,
+        "mono_tracked": 955,
+        "below_45_hz": 126,
+        "above_2500_hz": 60,
+        "fourth_partial": 629,
+        "poly6_tracked": 51,
+        "poly8_tracked": 49,
+        "muted": 23,
+        "clipped": 1
+      }
+    },
+    "errors": []
+  },
+  "poly_rows_before": 232,
+  "poly_rows_after": 232,
+  "different_rows": 0,
+  "by_field": {},
+  "examples": [],
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "frames": 23616,
+  "missing_changed": 0,
+  "wrong_changed": 0,
+  "octave_changed": 0,
+  "double_octave_changed": 0,
+  "pair_validity_changed": 0,
+  "control_pitch_changed": 0,
+  "warped_pitch_changed": 43,
+  "warped_pitch_changes_by_clip": {
+    "meta_053_1": 29,
+    "iowa_piano_ff_g5": 14
+  }
+}

@@ -1,0 +1,31 @@
+group,label,trials,scaled_settled_old,scaled_settled_new,scaled_settled_gains,scaled_settled_losses,midpoint_3_old,midpoint_3_new,common_midpoint_3,midpoint_delta_p50_ms,midpoint_delta_p90_ms
+all,all,738,384,384,0,0,499,500,499,0.0,0.0
+band,A0-B1,138,103,103,0,0,113,113,113,0.0,0.0
+band,C2-B5,214,111,111,0,0,155,156,155,0.0,0.0
+band,C6-B6,218,105,105,0,0,144,144,144,0.0,0.0
+band,C7-C8,168,65,65,0,0,87,87,87,0.0,0.0
+family,Bowed,108,73,73,0,0,84,84,84,0.0,0.0
+family,Brass,82,43,43,0,0,64,64,64,0.0,0.0
+family,Free reed,80,58,58,0,0,67,67,67,0.0,0.0
+family,Organ,72,59,59,0,0,62,62,62,0.0,0.0
+family,Piano,108,25,25,0,0,49,49,49,0.0,0.0
+family,Pitched percussion,82,31,31,0,0,40,40,40,0.0,0.0
+family,Plucked,98,22,22,0,0,39,40,39,0.0,0.0
+family,Woodwind,108,73,73,0,0,94,94,94,0.0,0.0
+mode,standard,369,194,194,0,0,246,247,246,0.0,0.0
+mode,strong,369,190,190,0,0,253,253,253,0.0,0.0
+mode/path,standard/fine,82,49,49,0,0,63,63,63,0.0,0.0
+mode/path,standard/late,82,39,39,0,0,51,51,51,0.0,0.0
+mode/path,standard/medium,82,48,48,0,0,59,60,59,0.0,0.0
+mode/path,standard/reverse,41,15,15,0,0,11,11,11,0.0,0.0
+mode/path,standard/wide,82,43,43,0,0,62,62,62,0.0,0.0
+mode/path,strong/fine,82,47,47,0,0,66,66,66,0.0,0.0
+mode/path,strong/late,82,38,38,0,0,50,50,50,0.0,0.0
+mode/path,strong/medium,82,50,50,0,0,61,61,61,0.0,0.0
+mode/path,strong/reverse,41,15,15,0,0,11,11,11,0.0,0.0
+mode/path,strong/wide,82,40,40,0,0,65,65,65,0.0,0.0
+path,fine,164,96,96,0,0,129,129,129,0.0,0.0
+path,late,164,77,77,0,0,101,101,101,0.0,0.0
+path,medium,164,98,98,0,0,120,121,120,0.0,0.0
+path,reverse,82,30,30,0,0,22,22,22,0.0,0.0
+path,wide,164,83,83,0,0,127,127,127,0.0,0.0

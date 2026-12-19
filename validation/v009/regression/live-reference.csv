@@ -1,0 +1,9 @@
+rate,mode,key,from_hz,to_hz,before_ok,during_tracked,during_outside_grid,after_ok,after_wrong,status
+44100,standard,C0,390,490,28,0,0,42,0,PASS
+44100,standard,C8,490,390,41,0,0,41,0,PASS
+44100,strong,C0,390,490,28,0,0,42,0,PASS
+44100,strong,C8,490,390,41,0,0,41,0,PASS
+48000,standard,C0,390,490,31,0,0,39,0,PASS
+48000,standard,C8,490,390,40,0,0,41,0,PASS
+48000,strong,C0,390,490,31,0,0,39,0,PASS
+48000,strong,C8,490,390,40,0,0,41,0,PASS

@@ -1,0 +1,101 @@
+{
+  "versionName": "0.0.9",
+  "versionCode": 9,
+  "applicationId": "com.model110.tuner",
+  "xml_files_parsed": 8,
+  "matching_jni_names": 8,
+  "wrapper_sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7",
+  "node_syntax": [
+    "app.js",
+    "presets.js"
+  ],
+  "release_entries": [
+    "v0.0.9",
+    "v0.0.8",
+    "v0.0.7",
+    "v0.0.6",
+    "v0.0.5",
+    "v0.0.4",
+    "v0.0.3",
+    "v0.0.2",
+    "v0.0.1"
+  ],
+  "history": {
+    "node": [
+      "PASS Android version, About badge, nine releases and EN/KO strings",
+      "PASS Basic en About navigation and scroll reset",
+      "PASS Pro en About navigation and scroll reset",
+      "PASS Basic ko About navigation and scroll reset",
+      "PASS Pro ko About navigation and scroll reset",
+      "PASS height, fixed header and vertical scroll declarations (static check only)",
+      "PASS 3 new entries in both languages"
+    ],
+    "qt_webengine": [
+      {
+        "lang": "ko",
+        "appMode": "pro",
+        "width": 320,
+        "height": 480,
+        "dialogTop": 72,
+        "dialogBottom": 408,
+        "bodyHeight": 291,
+        "maxScroll": 1134,
+        "title": "버전별 변경사항",
+        "newest": "v0.0.9"
+      },
+      {
+        "lang": "en",
+        "appMode": "basic",
+        "width": 360,
+        "height": 760,
+        "dialogTop": 170,
+        "dialogBottom": 590,
+        "bodyHeight": 373,
+        "maxScroll": 1214,
+        "title": "Version History",
+        "newest": "v0.0.9"
+      },
+      {
+        "lang": "en",
+        "appMode": "pro",
+        "width": 640,
+        "height": 320,
+        "dialogTop": 48,
+        "dialogBottom": 272,
+        "bodyHeight": 177,
+        "maxScroll": 1230,
+        "title": "Version History",
+        "newest": "v0.0.9"
+      },
+      {
+        "lang": "ko",
+        "appMode": "basic",
+        "width": 412,
+        "height": 915,
+        "dialogTop": 247.5,
+        "dialogBottom": 667.5,
+        "bodyHeight": 373,
+        "maxScroll": 836,
+        "title": "버전별 변경사항",
+        "newest": "v0.0.9"
+      }
+    ]
+  },
+  "portable": {
+    "platform": "Linux host",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-fPIC",
+      "-fno-math-errno",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "sources": 26,
+    "link": "pass",
+    "scope": "Portable DSP core only, JNI and Oboe excluded"
+  },
+  "scope": "Source and host checks only. Android packaging, Android WebView and device execution are not covered."
+}

@@ -1,0 +1,4 @@
+native raw standard 3247 stable 3029 -> 3029 clean 2697 -> 2697 no_output 96 -> 96 any_wrong 433 -> 433 octave 148 -> 148 bad3 224 -> 224 held3 219 -> 219 late_held3 144 -> 144
+native raw strong 3247 stable 2935 -> 2935 clean 2671 -> 2671 no_output 167 -> 167 any_wrong 376 -> 376 octave 118 -> 118 bad3 180 -> 180 held3 177 -> 177 late_held3 113 -> 113
+native screened standard 3191 stable 3010 -> 3010 clean 2685 -> 2685 no_output 81 -> 81 any_wrong 404 -> 404 octave 144 -> 144 bad3 199 -> 199 held3 194 -> 194 late_held3 120 -> 120
+native screened strong 3191 stable 2917 -> 2917 clean 2658 -> 2658 no_output 151 -> 151 any_wrong 349 -> 349 octave 115 -> 115 bad3 157 -> 157 held3 154 -> 154 late_held3 91 -> 91

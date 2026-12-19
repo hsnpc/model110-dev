@@ -1,0 +1,3 @@
+scope,category,group,mode,n,missing_frames_008,correct_frames_008,first_correct_p50_008,first_correct_p95_008,missing_frames_009,correct_frames_009,first_correct_p50_009,first_correct_p95_009,exact_status_same,new_missing_frame,reduced_missing_frames
+raw,all,all,standard,510,2019,8691,119.667,143.5,2019,8691,119.667,143.5,510,0,0
+raw,all,all,strong,510,1841,8869,72.0,143.5,1841,8869,72.0,143.5,510,0,0

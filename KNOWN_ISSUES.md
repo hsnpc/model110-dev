@@ -35,3 +35,13 @@ At A4 = 440 Hz, G♯5 is 830.61 Hz, G♯6 is 1,661.22 Hz and G♯7 is 3,322.44 H
 The recorded-audio checks were skipped. Capture the affected piano keys and adjacent semitones at multiple attack strengths, with pedal up and down, after silence and over ringing tails. Keep the original sample rate and gain. Label the key, approximate onset, device, input route, reference pitch and suppression setting. Keep recordings outside the public app repository.
 
 The POLY algorithm was moved without intentional changes. The 232 matching POLY observations check compatibility. A future accuracy test should start with one sounding string and measure the number and duration of spurious neighboring string indications before testing chords.
+
+## v0.0.9 follow-up
+
+See [the v0.0.9 engineering record](RELEASE_009.md) and [validation](validation/v009/README.md). The independently corroborated sustained-note correction addresses several real field stalls. It is intentionally narrow; it does not solve the existing sparse-beat errors or demonstrate broad improvement for sub-cent peg turns. The 638 controlled motion/beat/overlap frame traces and the earlier dynamic and phase panels retain the same output at recorded precision. On stationary unequal-source tests, existing mixed-frequency ambiguity and excursions remain. The newer field replays also retain the Strong chromaharp octave error, guitar common-divisor error during overlapping notes, and intermittent high-piano detection failures.
+
+For the next independent engine change, prioritize:
+- Distinguish physically stationary beating from very small actual pitch movement when only one or two independent partials survive.
+- Test sustained measured pitch reversals and quicker recovery from a verified correction as acoustic evidence becomes weak.
+- Revisit candidate selection for the overlap/common-divisor failures with separate two-note truth, and the remaining high attack/octave errors; preserve the present release's full replay identity where applicable.
+- Obtain calibrated raw PCM from physical instrument tuning sessions alongside app output and timestamps. Add bowed/held and reed/wind real pitch change recordings, carefully labeled acoustic reference and capture route, and tests on an Android MEMS device and pickup/line input.

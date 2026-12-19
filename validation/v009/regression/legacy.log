@@ -1,0 +1,40 @@
+384 alignment trials
+64 G# comparison trials
+{'driver_binary_sha256': '73c60942b874f77a374f062090d5be25a370985d68e8f1e1f08b4a72aa88b289', 'clips': 657, 'manifest_sha256': 'a5cd6e76aefd55a250d5cc735e88efbe0c96abdb15fd9a24cca78aca9b1374a3', 'rates': [44100, 48000], 'stages': ['direct', 'mic'], 'numpy': '2.3.5', 'scipy': '1.17.0', 'soundfile': '0.14.0', 'python': '3.12.16', 'match': None}
+64 of 657 clips 512 trials
+128 of 657 clips 1024 trials
+192 of 657 clips 1536 trials
+256 of 657 clips 2048 trials
+320 of 657 clips 2560 trials
+384 of 657 clips 3072 trials
+448 of 657 clips 3584 trials
+512 of 657 clips 4096 trials
+576 of 657 clips 4608 trials
+640 of 657 clips 5120 trials
+657 of 657 clips 5256 trials
+direct 44100 standard both_hit 609
+direct 44100 standard both_miss 27
+direct 44100 standard recovered 2
+direct 44100 strong both_hit 609
+direct 44100 strong both_miss 28
+direct 44100 strong recovered 1
+direct 48000 standard both_hit 607
+direct 48000 standard both_miss 30
+direct 48000 standard recovered 1
+direct 48000 strong both_hit 604
+direct 48000 strong both_miss 32
+direct 48000 strong recovered 2
+mic 44100 standard both_hit 568
+mic 44100 standard both_miss 68
+mic 44100 standard recovered 2
+mic 44100 strong both_hit 562
+mic 44100 strong both_miss 75
+mic 44100 strong recovered 1
+mic 48000 standard both_hit 568
+mic 48000 standard both_miss 70
+mic 48000 strong both_hit 560
+mic 48000 strong both_miss 77
+mic 48000 strong recovered 1
+Compared 5256 of 5256 baseline trials, including review cases
+627 screened clips with one second of recorded input
+tests/release9/replay.sh: line 37: unexpected EOF while looking for matching `"'

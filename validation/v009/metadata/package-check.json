@@ -1,0 +1,11 @@
+{
+  "archive": "InstrumentTuner110_Android_v0.0.9_AppOnly.zip",
+  "size_bytes": 407940,
+  "sha256": "66a465791ad26f474d4adf2385087d7cbd73105783ff25f83286a4696a6de288",
+  "zip_integrity": "pass",
+  "public_files": 71,
+  "extracted_manifest": "71/71 match",
+  "sdk_config": "unchanged original file, Git-ignore check passed",
+  "app_test_or_validation_files": 0,
+  "readme": "unchanged"
+}

@@ -1,0 +1,7 @@
+clip,n_frames,baseline_active,baseline_ui_overlap_active,ui_active_at_native_frame,anchor_frames,baseline_correct_anchor_frames,candidate_active,lost_active,gained_active,lost_active_ui_overlap,gained_active_ui_overlap,candidate_changed_ge50c,candidate_changed_ge600c,old_correct_anchor_untracked,old_correct_anchor_replaced,candidate_correct_anchor_frames,gained_correct_anchor_frames,lost_active_runs_ge3,longest_lost_run_ms,gained_active_runs_ge3,longest_gained_run_ms
+41,7928,4979,4619,6147,1588,1125,4979,0,0,0,0,0,0,0,0,1125,0,0,0.0,0,0.0
+84,8754,6777,6734,7555,1882,1265,6777,0,0,0,0,0,0,0,0,1265,0,0,0.0,0,0.0
+85,5804,4306,4282,5065,4104,2588,4306,0,0,0,0,0,0,0,0,2588,0,0,0.0,0,0.0
+86,5283,3200,2671,3302,0,0,3200,0,0,0,0,13,0,0,0,0,0,0,0.0,0,0.0
+87,7611,5921,5775,6373,0,0,5921,0,0,0,0,0,0,0,0,0,0,0,0.0,0,0.0
+88,10013,7572,7203,8448,0,0,7572,0,0,0,0,22,0,0,0,0,0,0,0.0,0,0.0

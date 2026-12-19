@@ -1,0 +1,18 @@
+All trial records and frame streams match exactly
+direct 44100 standard both_hit 611
+direct 44100 standard both_miss 27
+direct 44100 strong both_hit 610
+direct 44100 strong both_miss 28
+direct 48000 standard both_hit 608
+direct 48000 standard both_miss 30
+direct 48000 strong both_hit 606
+direct 48000 strong both_miss 32
+mic 44100 standard both_hit 570
+mic 44100 standard both_miss 68
+mic 44100 strong both_hit 563
+mic 44100 strong both_miss 75
+mic 48000 standard both_hit 568
+mic 48000 standard both_miss 70
+mic 48000 strong both_hit 561
+mic 48000 strong both_miss 77
+Compared 5256 of 5256 baseline trials, including review cases
