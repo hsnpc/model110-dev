@@ -1,0 +1,6 @@
+mode,pad,note,onset_s,strict_v013,sustained_divisor_v013,sustained_octave_v013,strict_earlier,sustained_divisor_earlier,sustained_octave_earlier,strict_v014,sustained_divisor_v014,sustained_octave_v014
+standard,0,B4,87.677,1,0,0,0,1,0,1,0,0
+standard,1536,F4,66.776,0,0,0,1,0,0,0,0,0
+standard,1792,E4,67.022,0,0,0,1,0,0,0,0,0
+standard,1792,F4,67.507,0,0,0,1,0,0,0,0,0
+strong,1792,E4,67.022,1,0,0,0,0,0,1,0,0

@@ -1,0 +1,11 @@
+mode,variant,hits,gained,lost,reverted,wrong,previous,blank,octave,divisor
+standard,reference,573,0,0,7,2290,1486,651,3,1
+standard,distance735,593,27,7,5,2193,1387,562,2,4
+standard,skip988,573,0,0,7,2287,1486,652,3,1
+standard,skip1008,577,5,1,8,2327,1496,587,3,1
+standard,skip1076,580,8,1,16,2338,1570,469,2,0
+basic,reference,586,0,0,6,2190,1490,490,0,0
+basic,distance735,601,16,1,7,2130,1416,416,0,0
+basic,skip988,590,4,0,6,2155,1499,461,0,0
+basic,skip1008,591,5,0,7,2180,1510,417,0,0
+basic,skip1076,585,1,2,10,2167,1483,516,0,0

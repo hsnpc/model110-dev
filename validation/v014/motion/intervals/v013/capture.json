@@ -1,0 +1,9 @@
+{
+  "core_sha256": "e9809a02febba03624dd0e953c66a45d12818683eab7c2f1bb25a945e649ed6e",
+  "driver_sha256": "81eac7dac969a82b91dd78e8901b2f407751b631684cf6505bce6d43632c3160",
+  "trials": 783,
+  "match_native_play": 12,
+  "inputs_sha256": "ecee46ff93994e32815c556d742844156c032561b959c95b677ce9b3c32411b0",
+  "frames_sha256": "0e92a09d91d248d6256aa263b2e47622ea68dc8f2abc79b8699c4e2b5bb42467",
+  "numpy": "2.3.5"
+}

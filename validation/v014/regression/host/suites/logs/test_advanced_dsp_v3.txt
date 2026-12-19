@@ -1,0 +1,6 @@
+[PASS] 1. Late-decay anti-phase polarization beat immunity (Zero +-4c whip) — sustain=1.69c (55 frames), tailFrames=92, maxLateTailWhip=0.005c
+[PASS] 2. Micro-peg nudge (-1.6c -> 0.0c @ 1.1c/s) viscous damping & zero runaway jitter — rmsHopStep=0.051c, maxHopStep=0.200c, maxOvershoot=-0.01c, final=0.09c
+[PASS] 3. Body/shirt friction (66Hz wood & 105.5Hz Helmholtz) rejection + D4 natural harmonic pass — falseBodyFrictionLocks=0 (sample=0.00Hz), genuineD4HarmonicLocks=66
+[PASS] 4. POLY -66dB post-chord 5A soundhole Helmholtz ghost rejection — chordAll6Frames=46, postChord5AHelmholtzGhosts=0
+
+Advanced v3 DSP failures: 0

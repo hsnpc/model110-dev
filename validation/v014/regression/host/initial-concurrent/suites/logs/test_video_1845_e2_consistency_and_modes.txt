@@ -1,0 +1,6 @@
+[PASS] [SYNTH] 1. Video 12 Untouched-Peg 6E2 Inter-Pluck Cent Repeatability (Soft Thumb vs Hard Bridge Slap) -- ok=8/8, spread=0.42c [-7.38..-6.96c vs -7.50c] | P1(-7.38c) P2(-7.14c) P3(-7.28c) P4(-7.00c) P5(-7.27c) P6(-7.05c) P7(-7.29c) P8(-6.96c)
+[PASS] [SYNTH] 2. Video 12 Standard Mode (15.5x Pre-Gain): Zero E0/Ab1/A1/C2/D2 Breath/Air Ghosts + Long E2 Sustain -- E2_p1=140_fr, E2_p2=121_fr, sub75Hz_ghosts(E0/Ab1/C2/D2)=0
+[PASS] 3. Standard vs Strong Role Separation (Quiet-Room Sustain vs Noisy-Room Rejection) -- Quiet[Std=215_fr(5.12s) > Str=203_fr(4.83s)], NoisyStr[false=0, E2=163_fr]
+[PASS] [SYNTH] 4. Video 12 Release/Mute Overtone Flash Guard (Zero C5/B3/E4 Tail Flash, Real B3 Pluck Instant) -- E2=179, false_C5_B3_E4_on_release=0, real_B3_pluck=90
+
+Video 12 (1000031845.mp4) E2 Repeatability, Mode Separation & Flash Guard Suite failures: 0

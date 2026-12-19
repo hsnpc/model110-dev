@@ -1,0 +1,5 @@
+[PASS] [SYNTH] 1. Video 9 Post-Loud-A5 Sub-Gate Silence Recovery (4/4 quiet 6E2 plucks locked) -- quiet6E2PlucksAfterLoudA5=4/4
+[PASS] [SYNTH] 2. Video 9 Stationary 60.6Hz Appliance Comb (243.15Hz spur next to E2-3f & B3-1f) -- B1_B0_false=0, E2=141 [-5.05..-4.47c vs -5.0c], B3=125 [-0.57..-0.32c vs 0.0c]
+[SKIP] [FIELD] 3. video_1842_48k.f32 (disabled)
+
+Video 9 (1000031842.mp4) Stationary-Spur & Release-Guard Suite failures: 0

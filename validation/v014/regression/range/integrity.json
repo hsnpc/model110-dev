@@ -1,0 +1,16 @@
+{
+  "clips": 3247,
+  "screened": 3191,
+  "native": {
+    "trials": 6494,
+    "frames": 136274
+  },
+  "probes": {
+    "trials": 10504,
+    "frames": 220574
+  },
+  "controlled": {
+    "trials": 1020,
+    "frames": 21420
+  }
+}

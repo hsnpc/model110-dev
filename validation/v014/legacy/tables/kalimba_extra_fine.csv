@@ -1,0 +1,3 @@
+mode,frames,matched,v013_within_5c,v013_within_15c,v013_within_50c,v013_matched_p50_c,v013_matched_p90_c,v014_within_5c,v014_within_15c,v014_within_50c,v014_matched_p50_c,v014_matched_p90_c
+standard,3724,3444,3368,3435,3444,0.479,1.667,3368,3435,3444,0.479,1.667
+strong,3724,3455,3399,3452,3455,0.487,1.516,3399,3452,3455,0.487,1.516

@@ -1,0 +1,11 @@
+Verified historical six-field outputs 72
+v013 be2b028182de32f8c1a3c029b877638f46c6e8fc4a75c1e15d87f20c51b9f778
+v014 7c38d48f82c791b6337ef4e75db80b97023e705b99297dfd76af4d821cad9003
+Field targets met 33 / 39
+standard 573 -> 607 of 630 gained 37 lost 3
+prostrong 587 -> 607 of 630 gained 21 lost 1
+basic 586 -> 607 of 630 gained 22 lost 1
+control 572 -> 608 of 630 gained 39 lost 3
+Verified primary 15 tables
+Verified stress 14 tables
+Verified historical counts and paired accounting

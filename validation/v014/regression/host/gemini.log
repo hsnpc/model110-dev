@@ -1,0 +1,44 @@
+[HYGIENE OK] ASCII, public constants and media-name checks (28 sources)
+[PREBUILT] core.a (core compilation skipped)
+[JNI PORTABLE OK] pre-gain and frame JSON (697B)
+[PASS] test_advanced_dsp_v3.cpp                      2.08s  pass=4 skip=0 fail=0
+[PASS] test_four_layer_architecture.cpp              6.89s  pass=4 skip=0 fail=0
+[PASS] test_low_bass_and_peg_sustain.cpp             4.97s  pass=10 skip=0 fail=0
+[PASS] test_stability_kalman.cpp                     3.13s  pass=1 skip=0 fail=0
+[PASS] test_tone_synth.cpp                           0.23s  pass=2 skip=0 fail=0
+[PASS] test_torture_cases.cpp                        2.34s  pass=4 skip=0 fail=0
+[PASS] test_subbass_and_hard_pluck.cpp              10.65s  pass=8 skip=0 fail=0
+[PASS] test_tuner_dsp.cpp                            7.95s  pass=7 skip=0 fail=0
+[PASS] test_v005_harp_buzz_and_noise.cpp            17.19s  pass=6 skip=4 fail=0
+       [SKIP] [FIELD] 1b. repro_buzz_real.f32 (disabled)
+       [SKIP] [FIELD] 2b. repro_cs6_real.f32 (disabled)
+       [SKIP] [FIELD] 6b. v32058_48k.f32 (disabled)
+       [SKIP] [FIELD] 6c. v32060_48k.f32 (disabled)
+[PASS] test_v004_field_and_peg.cpp                  28.98s  pass=12 skip=9 fail=0
+       [SKIP] [FIELD] 5. cb_2031_48k.f32 (disabled)
+       [SKIP] [FIELD] 6. fp30x_48k.f32 (disabled)
+       [SKIP] [FIELD] 8b. v32047_48k.f32 (disabled)
+       [SKIP] [FIELD] 9b. fp30x_48k.f32 (disabled)
+       [SKIP] [FIELD] 12a. v32058_48k.f32 (disabled)
+       [SKIP] [FIELD] 12b. v32060_48k.f32 (disabled)
+       [SKIP] [FIELD] 13. v32066_48k.f32 (disabled)
+       [SKIP] [FIELD] 14b. v32068_48k.f32 (disabled)
+       [SKIP] [FIELD] 16. v32077_48k.f32 (disabled)
+[PASS] test_v005_mono_crossval_and_octave.cpp        3.64s  pass=5 skip=0 fail=0
+[PASS] test_v005_legato_all_registers.cpp           31.70s  pass=153 skip=0 fail=0
+[PASS] test_v005_piano_repeat_and_semitone.cpp      27.20s  pass=7 skip=0 fail=0
+[PASS] test_video_1840_bright_e2.cpp                 2.56s  pass=2 skip=1 fail=0
+       [SKIP] [FIELD] 3. video_1840_48k.f32 (disabled)
+[PASS] test_video_1838_regressions.cpp              14.96s  pass=6 skip=0 fail=0
+[PASS] test_video_1842_real_audio.cpp                2.70s  pass=2 skip=1 fail=0
+       [SKIP] [FIELD] 3. video_1842_48k.f32 (disabled)
+[PASS] test_video_1844_mic_strong_sustain.cpp        4.05s  pass=2 skip=1 fail=0
+       [SKIP] [FIELD] 3. video_1844_48k.f32 (disabled)
+[PASS] test_video_1841_e2_sustain_stiffness_peg.cpp   9.34s  pass=6 skip=0 fail=0
+[PASS] test_video_1845_e2_consistency_and_modes.cpp  10.92s  pass=4 skip=0 fail=0
+[PASS] test_v005_treble_sidecar_48k.cpp             16.39s  pass=5 skip=3 fail=0
+       [SKIP] [FIELD] 3a. v32047_48k.f32 (disabled)
+       [SKIP] [FIELD] 3b. fp30x_48k.f32 (disabled)
+       [SKIP] [FIELD] 4a. v32058_48k.f32 (disabled)
+
+=== SUMMARY: 20/20 suites PASSED | checks: 250 passed (including 0 field), 19 fixture-skipped, 0 failed | 148.489s ===

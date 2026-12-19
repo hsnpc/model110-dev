@@ -1,0 +1,23 @@
+{
+  "name": "InstrumentTuner110_Android_v0.0.14_AppOnly.zip",
+  "bytes": 434650,
+  "sha256": "5ea557900d06e15e2e352aac8df8f305a49b520009042e2fd38ff95b1956a028",
+  "members": 76,
+  "public_files": 75,
+  "changed_from_v013": [
+    "app/build.gradle",
+    "app/src/main/AndroidManifest.xml",
+    "app/src/main/assets/app.js",
+    "app/src/main/assets/index.html",
+    "app/src/main/cpp/CMakeLists.txt",
+    "app/src/main/cpp/mono/attack.cpp",
+    "app/src/main/cpp/mono/octave_decision.cpp",
+    "app/src/main/java/com/model110/tuner/MainActivity.java"
+  ],
+  "added": [],
+  "settings_same": true,
+  "short_readme_same": true,
+  "gradlew_executable": true,
+  "ignored_local_sdk_retained": true,
+  "crc_check": "pass"
+}

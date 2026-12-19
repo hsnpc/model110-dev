@@ -1,0 +1,10 @@
+clip,mode,pad,onset_s,note,group,hops,guide_13,guide_14,prior_13,prior_14,octave_up_13,octave_up_14,octave_down_13,octave_down_14,third_up_13,third_up_14,third_down_13,third_down_14,fourth_up_13,fourth_up_14,fourth_down_13,fourth_down_14,other_13,other_14,blank_13,blank_14,strict_13,strict_14,sustained_octave_13,sustained_octave_14,sustained_divisor_13,sustained_divisor_14
+2602,standard,768,101.587,E4,Free,21,18,19,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2602,standard,2048,101.587,E4,Free,21,18,19,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2602,strong,768,101.587,E4,Free,21,18,19,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2599,standard,2048,14.386,C6,Carol,14,11,12,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2599,strong,0,71.317,B4,Do-Re-Mi,14,11,12,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2599,strong,0,71.656,G4,Do-Re-Mi,21,10,9,3,3,0,0,0,0,0,0,0,0,0,0,0,0,8,9,0,0,1,1,0,0,0,0
+2599,strong,768,71.317,B4,Do-Re-Mi,14,11,12,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2599,strong,1024,71.317,B4,Do-Re-Mi,14,11,12,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+2599,strong,2048,71.317,B4,Do-Re-Mi,14,11,12,3,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0

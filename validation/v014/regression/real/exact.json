@@ -1,0 +1,37 @@
+{
+  "trials.csv": {
+    "v013": "dcd81bee8fae3f9d5eca5a0e912a1954fdc1e2d482ce512f9918e16d9b806332",
+    "v014": "dcd81bee8fae3f9d5eca5a0e912a1954fdc1e2d482ce512f9918e16d9b806332",
+    "same": true
+  },
+  "frames.csv.gz": {
+    "v013": "f6f6870aa9f0c17a8f882cc1d8e674cf5a3a60677f1e24f6511b9ff318d69388",
+    "v014": "f6f6870aa9f0c17a8f882cc1d8e674cf5a3a60677f1e24f6511b9ff318d69388",
+    "same": true
+  },
+  "alignment.csv": {
+    "v013": "22fce32ff5bffa9ae9f9ba40dd0832a92579355be64a7cd5d1d95f34d6d817a2",
+    "v014": "22fce32ff5bffa9ae9f9ba40dd0832a92579355be64a7cd5d1d95f34d6d817a2",
+    "same": true
+  },
+  "handoff.csv": {
+    "v013": "f5daa9e3ef68f32e017d2f69b529f5dd2f68b238d9866b3eda8b685a1226040e",
+    "v014": "f5daa9e3ef68f32e017d2f69b529f5dd2f68b238d9866b3eda8b685a1226040e",
+    "same": true
+  },
+  "handoff-frames.csv": {
+    "v013": "2ae062d9c5386777449683716bcee1a04e70de2bacdddcb53b385a67e30d42a1",
+    "v014": "2ae062d9c5386777449683716bcee1a04e70de2bacdddcb53b385a67e30d42a1",
+    "same": true
+  },
+  "review.csv": {
+    "v013": "0c851db20826e89fce9bef0cf9172edc05982c8ae02a38831fd2415daadcee5f",
+    "v014": "0c851db20826e89fce9bef0cf9172edc05982c8ae02a38831fd2415daadcee5f",
+    "same": true
+  },
+  "continuity-trials.csv": {
+    "v013": "1466e602c3cc46ed005564da761ba9667440c7a712bec4488027a922bd02164c",
+    "v014": "1466e602c3cc46ed005564da761ba9667440c7a712bec4488027a922bd02164c",
+    "same": true
+  }
+}

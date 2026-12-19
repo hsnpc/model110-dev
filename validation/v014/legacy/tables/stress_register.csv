@@ -1,0 +1,7 @@
+mode,protocol,region,db,subset,starts,frames_13,frames_14,guide_13,guide_14,prior_three_13,prior_three_14,other_13,other_14,below_13,below_14,above_13,above_14,blank_13,blank_14,below_runs_13,below_runs_14,below_max_13,below_max_14,above_runs_13,above_runs_14,above_max_13,above_max_14
+standard,extra,all,0,performance,2,9642,9642,6178,6178,1383,1383,43,43,144,144,140,140,1754,1754,13,13,48,48,15,15,16,16
+standard,extra,all,0,strict,2,6258,6258,4408,4408,1325,1325,28,28,98,98,123,123,276,276,12,12,16,16,13,13,16,16
+standard,extra,all,0,post100,2,4681,4681,3880,3880,492,492,15,15,75,75,77,77,142,142,9,9,10,10,10,10,13,13
+strong,extra,all,0,performance,2,9642,9642,6250,6250,1442,1442,98,98,77,77,131,131,1644,1644,8,8,16,16,9,9,27,27
+strong,extra,all,0,strict,2,6258,6258,4366,4366,1378,1378,30,30,77,77,119,119,288,288,8,8,16,16,8,8,27,27
+strong,extra,all,0,post100,2,4681,4681,3863,3863,523,523,21,21,52,52,81,81,141,141,6,6,10,10,10,10,14,14

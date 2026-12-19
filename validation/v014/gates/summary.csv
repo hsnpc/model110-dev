@@ -1,0 +1,5 @@
+version,mode,hit,absent,brief,lost_selection,lost_output,sparse_additions,previous_returns
+v013,standard,573,19,9,29,0,472,7
+v013,basic,586,12,9,23,0,488,6
+v014,standard,607,7,5,11,0,500,4
+v014,basic,607,5,6,12,0,504,7

@@ -1,0 +1,9 @@
+version,mode,ambient_hops,ambient_voiced,ambient_sustained,tones,tone_hits,descent,changed_hops
+v013,standard,581,0,0,21,18,0,0
+v013,prostrong,581,0,0,21,18,0,0
+v013,basic,581,0,0,21,18,0,0
+v013,pickup,581,0,0,21,19,1,0
+v014,standard,581,0,0,21,18,0,0
+v014,prostrong,581,0,0,21,18,0,0
+v014,basic,581,0,0,21,18,0,0
+v014,pickup,581,0,0,21,19,1,0

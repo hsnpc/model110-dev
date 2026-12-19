@@ -1,0 +1,5 @@
+6 input frames, identical WebView state with trace on/off, 6 decisions and 6 draw observations
+PASS first-band speed, tracked and fallback signs, inactive draw and accepted sequence
+PASS host-side adb text parser, numeric summary and CSV export on simulated dumpsys output
+PASS Java trace dispatch with Activity stub, Debug-only commands absent from Release bytecode
+PASS transport objects, serializer parity, opt-in, route, gain, publish, hold, poll, JS receipts, stale session, clear, ring wrap

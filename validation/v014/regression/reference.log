@@ -1,0 +1,2 @@
+native {'cases': 24, 'trials': 48, 'exact_frames_and_trials': True, 'elapsed_s': 2.61}
+probes {'cases': 64, 'trials': 128, 'exact_frames_and_trials': True, 'elapsed_s': 6.44}

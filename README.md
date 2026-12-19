@@ -1,8 +1,12 @@
-# Instrument Tuner 110 · v0.0.13 development kit
+# Instrument Tuner 110 · v0.0.14 development kit
 
 This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
 
 ## Start here
+
+Open the [v0.0.14 field viewer](validation/v014/field/index.html) in a browser. Compare the same strike or tuning turn across builds, starting offsets and MIC settings. The [validation report](validation/v014/README.md) covers gains, losses, false readings and unresolved cases. See the [engineering record](RELEASE_014.md), [original plan](PLAN_014.md), [replay guide](tests/release14/README.md) and [Android build and device checks](validation/v014/android.md). The two source videos and the external instrument bank stay private.
+
+## v0.0.13 reference
 
 Open the [v0.0.13 kalimba and chromaharp viewer](validation/v013/field/index.html) locally to compare v0.0.12 and v0.0.13 over nine starting offsets. See the [validation report](validation/v013/README.md), [engineering record](RELEASE_013.md), [reproduction guide](tests/release13/README.md) and [phone trace procedure](tests/release13/device/README.md). The [original plan](PLAN_013.md) records the baseline diagnosis and proposed goals. The recordings stay outside this archive.
 

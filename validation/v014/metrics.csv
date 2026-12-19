@@ -1,0 +1,433 @@
+panel,measure,profile,v013,v014,delta,denominator,unit,preferred
+2607 all,strict,standard,626,661,35.0,702,trials,higher
+2607 all,blank_only,standard,11,4,-7.0,702,trials,lower
+2607 all,reverted,standard,7,4,-3.0,702,trials,lower
+2607 all,good,standard,9183,9678,495.0,12565,hops,higher
+2607 all,previous,standard,1696,1567,-129.0,12565,hops,lower
+2607 all,wrong,standard,2605,2398,-207.0,12565,hops,lower
+2607 all,blank,standard,777,489,-288.0,12565,hops,lower
+2607 all,flash1,standard,31,31,0.0,12565,runs,lower
+2607 all,flash2,standard,55,62,7.0,12565,runs,lower
+2607 all,sustained,standard,95,68,-27.0,12565,runs,lower
+2607 all,paired_median_ms,standard,118.167,118.333,0.166,623,ms,lower
+2607 all,paired_p90_ms,standard,158.867,158.967,0.1,623,ms,lower
+2607 clear,strict,standard,573,607,34.0,630,trials,higher
+2607 clear,blank_only,standard,11,4,-7.0,630,trials,lower
+2607 clear,reverted,standard,7,4,-3.0,630,trials,lower
+2607 clear,good,standard,8420,8889,469.0,11361,hops,higher
+2607 clear,previous,standard,1486,1428,-58.0,11361,hops,lower
+2607 clear,wrong,standard,2290,2080,-210.0,11361,hops,lower
+2607 clear,blank,standard,651,392,-259.0,11361,hops,lower
+2607 clear,flash1,standard,23,25,2.0,11361,runs,lower
+2607 clear,flash2,standard,51,57,6.0,11361,runs,lower
+2607 clear,sustained,standard,84,67,-17.0,11361,runs,lower
+2607 clear,paired_median_ms,standard,118.0,118.333,0.333,570,ms,lower
+2607 clear,paired_p90_ms,standard,156.133,158.383,2.25,570,ms,lower
+2607 fast,strict,standard,170,196,26.0,216,trials,higher
+2607 fast,blank_only,standard,6,4,-2.0,216,trials,lower
+2607 fast,reverted,standard,0,0,0.0,216,trials,lower
+2607 fast,good,standard,1629,1899,270.0,2865,hops,higher
+2607 fast,previous,standard,532,451,-81.0,2865,hops,lower
+2607 fast,wrong,standard,980,799,-181.0,2865,hops,lower
+2607 fast,blank,standard,256,167,-89.0,2865,hops,lower
+2607 fast,flash1,standard,11,13,2.0,2865,runs,lower
+2607 fast,flash2,standard,22,26,4.0,2865,runs,lower
+2607 fast,sustained,standard,50,36,-14.0,2865,runs,lower
+2607 fast,paired_median_ms,standard,118.667,119.0,0.333,169,ms,lower
+2607 fast,paired_p90_ms,standard,166.967,169.5,2.533,169,ms,lower
+2607 all,strict,prostrong,640,661,21.0,702,trials,higher
+2607 all,blank_only,prostrong,9,4,-5.0,702,trials,lower
+2607 all,reverted,prostrong,5,6,1.0,702,trials,lower
+2607 all,good,prostrong,9470,9723,253.0,12565,hops,higher
+2607 all,previous,prostrong,1692,1556,-136.0,12565,hops,lower
+2607 all,wrong,prostrong,2435,2388,-47.0,12565,hops,lower
+2607 all,blank,prostrong,660,454,-206.0,12565,hops,lower
+2607 all,flash1,prostrong,33,36,3.0,12565,runs,lower
+2607 all,flash2,prostrong,65,63,-2.0,12565,runs,lower
+2607 all,sustained,prostrong,69,65,-4.0,12565,runs,lower
+2607 all,paired_median_ms,prostrong,119.833,119.333,-0.5,639,ms,lower
+2607 all,paired_p90_ms,prostrong,164.0,164.2,0.2,639,ms,lower
+2607 clear,strict,prostrong,587,607,20.0,630,trials,higher
+2607 clear,blank_only,prostrong,8,3,-5.0,630,trials,lower
+2607 clear,reverted,prostrong,5,6,1.0,630,trials,lower
+2607 clear,good,prostrong,8721,8956,235.0,11361,hops,higher
+2607 clear,previous,prostrong,1482,1428,-54.0,11361,hops,lower
+2607 clear,wrong,prostrong,2165,2086,-79.0,11361,hops,lower
+2607 clear,blank,prostrong,475,319,-156.0,11361,hops,lower
+2607 clear,flash1,prostrong,21,28,7.0,11361,runs,lower
+2607 clear,flash2,prostrong,61,60,-1.0,11361,runs,lower
+2607 clear,sustained,prostrong,63,64,1.0,11361,runs,lower
+2607 clear,paired_median_ms,prostrong,119.5,119.167,-0.333,586,ms,lower
+2607 clear,paired_p90_ms,prostrong,162.417,164.0,1.583,586,ms,lower
+2607 fast,strict,prostrong,183,196,13.0,216,trials,higher
+2607 fast,blank_only,prostrong,1,1,0.0,216,trials,lower
+2607 fast,reverted,prostrong,0,0,0.0,216,trials,lower
+2607 fast,good,prostrong,1788,1917,129.0,2865,hops,higher
+2607 fast,previous,prostrong,513,439,-74.0,2865,hops,lower
+2607 fast,wrong,prostrong,906,821,-85.0,2865,hops,lower
+2607 fast,blank,prostrong,171,127,-44.0,2865,hops,lower
+2607 fast,flash1,prostrong,8,15,7.0,2865,runs,lower
+2607 fast,flash2,prostrong,27,24,-3.0,2865,runs,lower
+2607 fast,sustained,prostrong,41,40,-1.0,2865,runs,lower
+2607 fast,paired_median_ms,prostrong,122.833,121.0,-1.833,183,ms,lower
+2607 fast,paired_p90_ms,prostrong,169.267,171.067,1.8,183,ms,lower
+2607 all,strict,basic,639,661,22.0,702,trials,higher
+2607 all,blank_only,basic,9,4,-5.0,702,trials,lower
+2607 all,reverted,basic,6,7,1.0,702,trials,lower
+2607 all,good,basic,9432,9698,266.0,12565,hops,higher
+2607 all,previous,basic,1700,1564,-136.0,12565,hops,lower
+2607 all,wrong,basic,2447,2407,-40.0,12565,hops,lower
+2607 all,blank,basic,686,460,-226.0,12565,hops,lower
+2607 all,flash1,basic,32,36,4.0,12565,runs,lower
+2607 all,flash2,basic,67,63,-4.0,12565,runs,lower
+2607 all,sustained,basic,68,66,-2.0,12565,runs,lower
+2607 all,paired_median_ms,basic,119.5,119.167,-0.333,638,ms,lower
+2607 all,paired_p90_ms,basic,163.65,164.433,0.783,638,ms,lower
+2607 clear,strict,basic,586,607,21.0,630,trials,higher
+2607 clear,blank_only,basic,8,3,-5.0,630,trials,lower
+2607 clear,reverted,basic,6,7,1.0,630,trials,lower
+2607 clear,good,basic,8681,8931,250.0,11361,hops,higher
+2607 clear,previous,basic,1490,1436,-54.0,11361,hops,lower
+2607 clear,wrong,basic,2190,2105,-85.0,11361,hops,lower
+2607 clear,blank,basic,490,325,-165.0,11361,hops,lower
+2607 clear,flash1,basic,21,28,7.0,11361,runs,lower
+2607 clear,flash2,basic,61,60,-1.0,11361,runs,lower
+2607 clear,sustained,basic,65,65,0.0,11361,runs,lower
+2607 clear,paired_median_ms,basic,119.333,119.167,-0.166,585,ms,lower
+2607 clear,paired_p90_ms,basic,162.533,164.1,1.567,585,ms,lower
+2607 fast,strict,basic,182,196,14.0,216,trials,higher
+2607 fast,blank_only,basic,1,1,0.0,216,trials,lower
+2607 fast,reverted,basic,0,0,0.0,216,trials,lower
+2607 fast,good,basic,1776,1913,137.0,2865,hops,higher
+2607 fast,previous,basic,514,440,-74.0,2865,hops,lower
+2607 fast,wrong,basic,915,824,-91.0,2865,hops,lower
+2607 fast,blank,basic,174,128,-46.0,2865,hops,lower
+2607 fast,flash1,basic,9,16,7.0,2865,runs,lower
+2607 fast,flash2,basic,26,23,-3.0,2865,runs,lower
+2607 fast,sustained,basic,43,41,-2.0,2865,runs,lower
+2607 fast,paired_median_ms,basic,122.667,120.583,-2.084,182,ms,lower
+2607 fast,paired_p90_ms,basic,169.3,171.283,1.983,182,ms,lower
+2607 all,strict,control,625,662,37.0,702,trials,higher
+2607 all,blank_only,control,11,4,-7.0,702,trials,lower
+2607 all,reverted,control,7,4,-3.0,702,trials,lower
+2607 all,good,control,9156,9684,528.0,12565,hops,higher
+2607 all,previous,control,1679,1550,-129.0,12565,hops,lower
+2607 all,wrong,control,2618,2382,-236.0,12565,hops,lower
+2607 all,blank,control,791,499,-292.0,12565,hops,lower
+2607 all,flash1,control,31,31,0.0,12565,runs,lower
+2607 all,flash2,control,55,63,8.0,12565,runs,lower
+2607 all,sustained,control,99,69,-30.0,12565,runs,lower
+2607 all,paired_median_ms,control,118.167,118.417,0.25,622,ms,lower
+2607 all,paired_p90_ms,control,158.283,158.783,0.5,622,ms,lower
+2607 clear,strict,control,572,608,36.0,630,trials,higher
+2607 clear,blank_only,control,11,4,-7.0,630,trials,lower
+2607 clear,reverted,control,7,4,-3.0,630,trials,lower
+2607 clear,good,control,8391,8895,504.0,11361,hops,higher
+2607 clear,previous,control,1469,1411,-58.0,11361,hops,lower
+2607 clear,wrong,control,2307,2064,-243.0,11361,hops,lower
+2607 clear,blank,control,663,402,-261.0,11361,hops,lower
+2607 clear,flash1,control,23,25,2.0,11361,runs,lower
+2607 clear,flash2,control,51,58,7.0,11361,runs,lower
+2607 clear,sustained,control,88,68,-20.0,11361,runs,lower
+2607 clear,paired_median_ms,control,118.167,118.5,0.333,569,ms,lower
+2607 clear,paired_p90_ms,control,156.933,158.333,1.4,569,ms,lower
+2607 fast,strict,control,171,197,26.0,216,trials,higher
+2607 fast,blank_only,control,5,4,-1.0,216,trials,lower
+2607 fast,reverted,control,0,0,0.0,216,trials,lower
+2607 fast,good,control,1632,1902,270.0,2865,hops,higher
+2607 fast,previous,control,524,443,-81.0,2865,hops,lower
+2607 fast,wrong,control,998,796,-202.0,2865,hops,lower
+2607 fast,blank,control,235,167,-68.0,2865,hops,lower
+2607 fast,flash1,control,11,13,2.0,2865,runs,lower
+2607 fast,flash2,control,21,26,5.0,2865,runs,lower
+2607 fast,sustained,control,53,37,-16.0,2865,runs,lower
+2607 fast,paired_median_ms,control,118.667,119.083,0.416,170,ms,lower
+2607 fast,paired_p90_ms,control,166.733,169.25,2.517,170,ms,lower
+2607 C4 22.233,strict,standard,0,9,9.0,9,trials,higher
+2607 D4 26.518,strict,standard,0,9,9.0,9,trials,higher
+2607 C6 46.713,strict,standard,6,9,3.0,9,trials,higher
+2607 E6 47.213,strict,standard,9,9,0.0,9,trials,higher
+2607 C4 22.233,strict,prostrong,6,9,3.0,9,trials,higher
+2607 D4 26.518,strict,prostrong,0,9,9.0,9,trials,higher
+2607 C6 46.713,strict,prostrong,5,8,3.0,9,trials,higher
+2607 E6 47.213,strict,prostrong,8,9,1.0,9,trials,higher
+2607 C4 22.233,strict,basic,5,9,4.0,9,trials,higher
+2607 D4 26.518,strict,basic,0,9,9.0,9,trials,higher
+2607 C6 46.713,strict,basic,5,8,3.0,9,trials,higher
+2607 E6 47.213,strict,basic,8,9,1.0,9,trials,higher
+2607 C4 22.233,strict,control,0,9,9.0,9,trials,higher
+2607 D4 26.518,strict,control,0,9,9.0,9,trials,higher
+2607 C6 46.713,strict,control,5,9,4.0,9,trials,higher
+2607 E6 47.213,strict,control,8,9,1.0,9,trials,higher
+2608,crossed,standard,207,207,0.0,225,trials,higher
+2608,timely,standard,167,167,0.0,225,trials,higher
+2608,late,standard,37,37,0.0,225,trials,lower
+2608,early,standard,3,3,0.0,225,trials,lower
+2608,reversal,standard,6,6,0.0,225,trials,lower
+2608,terminal_missing,standard,21,21,0.0,225,trials,lower
+2608,paired_median_ms,standard,229.0,229.0,0.0,207,ms,lower
+2608,paired_p90_ms,standard,699.233,699.233,0.0,207,ms,lower
+2608,crossed,prostrong,207,207,0.0,225,trials,higher
+2608,timely,prostrong,157,157,0.0,225,trials,higher
+2608,late,prostrong,44,44,0.0,225,trials,lower
+2608,early,prostrong,6,6,0.0,225,trials,lower
+2608,reversal,prostrong,7,7,0.0,225,trials,lower
+2608,terminal_missing,prostrong,21,21,0.0,225,trials,lower
+2608,paired_median_ms,prostrong,222.0,222.0,0.0,207,ms,lower
+2608,paired_p90_ms,prostrong,737.6,737.6,0.0,207,ms,lower
+2608,crossed,basic,209,209,0.0,225,trials,higher
+2608,timely,basic,161,161,0.0,225,trials,higher
+2608,late,basic,42,42,0.0,225,trials,lower
+2608,early,basic,6,6,0.0,225,trials,lower
+2608,reversal,basic,6,6,0.0,225,trials,lower
+2608,terminal_missing,basic,20,20,0.0,225,trials,lower
+2608,paired_median_ms,basic,225.833,225.833,0.0,209,ms,lower
+2608,paired_p90_ms,basic,733.633,733.633,0.0,209,ms,lower
+2608,crossed,control,206,206,0.0,225,trials,higher
+2608,timely,control,165,165,0.0,225,trials,higher
+2608,late,control,38,38,0.0,225,trials,lower
+2608,early,control,3,3,0.0,225,trials,lower
+2608,reversal,control,6,6,0.0,225,trials,lower
+2608,terminal_missing,control,22,22,0.0,225,trials,lower
+2608,paired_median_ms,control,229.25,229.25,0.0,206,ms,lower
+2608,paired_p90_ms,control,753.833,753.833,0.0,206,ms,lower
+K22,suspect,standard,107,11,-96.0,133,hops,lower
+K22,blank,standard,0,0,0.0,133,hops,lower
+K22,affected,standard,9,0,-9.0,9,trials,lower
+K26,suspect,standard,104,27,-77.0,117,hops,lower
+K26,blank,standard,13,0,-13.0,117,hops,lower
+K26,affected,standard,9,9,0.0,9,trials,lower
+K39,suspect,standard,29,10,-19.0,570,hops,lower
+K39,blank,standard,14,35,21.0,570,hops,lower
+K39,affected,standard,1,1,0.0,9,trials,lower
+K47,suspect,standard,0,0,0.0,377,hops,lower
+K47,blank,standard,99,26,-73.0,377,hops,lower
+K47,affected,standard,0,0,0.0,9,trials,lower
+K50,suspect,standard,141,19,-122.0,363,hops,lower
+K50,blank,standard,115,139,24.0,363,hops,lower
+K50,affected,standard,8,1,-7.0,9,trials,lower
+H14,suspect,standard,128,128,0.0,1413,hops,lower
+H14,blank,standard,174,174,0.0,1413,hops,lower
+H14,affected,standard,7,7,0.0,9,trials,lower
+H44,suspect,standard,78,51,-27.0,487,hops,lower
+H44,blank,standard,93,93,0.0,487,hops,lower
+H44,affected,standard,9,6,-3.0,9,trials,lower
+H114,suspect,standard,1,1,0.0,465,hops,lower
+H114,blank,standard,0,0,0.0,465,hops,lower
+H114,affected,standard,0,0,0.0,9,trials,lower
+H132,suspect,standard,0,0,0.0,1375,hops,lower
+H132,blank,standard,74,74,0.0,1375,hops,lower
+H132,affected,standard,0,0,0.0,9,trials,lower
+H134,suspect,standard,183,93,-90.0,1706,hops,lower
+H134,blank,standard,149,149,0.0,1706,hops,lower
+H134,affected,standard,8,2,-6.0,9,trials,lower
+K22,suspect,prostrong,48,15,-33.0,133,hops,lower
+K22,blank,prostrong,5,0,-5.0,133,hops,lower
+K22,affected,prostrong,7,2,-5.0,9,trials,lower
+K26,suspect,prostrong,105,27,-78.0,117,hops,lower
+K26,blank,prostrong,12,0,-12.0,117,hops,lower
+K26,affected,prostrong,9,9,0.0,9,trials,lower
+K39,suspect,prostrong,2,2,0.0,570,hops,lower
+K39,blank,prostrong,0,0,0.0,570,hops,lower
+K39,affected,prostrong,0,0,0.0,9,trials,lower
+K47,suspect,prostrong,0,0,0.0,377,hops,lower
+K47,blank,prostrong,125,42,-83.0,377,hops,lower
+K47,affected,prostrong,0,0,0.0,9,trials,lower
+K50,suspect,prostrong,133,2,-131.0,363,hops,lower
+K50,blank,prostrong,107,78,-29.0,363,hops,lower
+K50,affected,prostrong,6,0,-6.0,9,trials,lower
+H14,suspect,prostrong,0,0,0.0,1413,hops,lower
+H14,blank,prostrong,168,168,0.0,1413,hops,lower
+H14,affected,prostrong,0,0,0.0,9,trials,lower
+H44,suspect,prostrong,64,49,-15.0,487,hops,lower
+H44,blank,prostrong,76,76,0.0,487,hops,lower
+H44,affected,prostrong,9,6,-3.0,9,trials,lower
+H114,suspect,prostrong,0,0,0.0,465,hops,lower
+H114,blank,prostrong,0,0,0.0,465,hops,lower
+H114,affected,prostrong,0,0,0.0,9,trials,lower
+H132,suspect,prostrong,0,0,0.0,1375,hops,lower
+H132,blank,prostrong,0,0,0.0,1375,hops,lower
+H132,affected,prostrong,0,0,0.0,9,trials,lower
+H134,suspect,prostrong,63,19,-44.0,1706,hops,lower
+H134,blank,prostrong,3,3,0.0,1706,hops,lower
+H134,affected,prostrong,6,3,-3.0,9,trials,lower
+K22,suspect,basic,54,14,-40.0,133,hops,lower
+K22,blank,basic,7,0,-7.0,133,hops,lower
+K22,affected,basic,8,2,-6.0,9,trials,lower
+K26,suspect,basic,105,27,-78.0,117,hops,lower
+K26,blank,basic,12,0,-12.0,117,hops,lower
+K26,affected,basic,9,9,0.0,9,trials,lower
+K39,suspect,basic,2,2,0.0,570,hops,lower
+K39,blank,basic,0,0,0.0,570,hops,lower
+K39,affected,basic,0,0,0.0,9,trials,lower
+K47,suspect,basic,0,0,0.0,377,hops,lower
+K47,blank,basic,132,44,-88.0,377,hops,lower
+K47,affected,basic,0,0,0.0,9,trials,lower
+K50,suspect,basic,89,2,-87.0,363,hops,lower
+K50,blank,basic,151,78,-73.0,363,hops,lower
+K50,affected,basic,4,0,-4.0,9,trials,lower
+H14,suspect,basic,44,44,0.0,1413,hops,lower
+H14,blank,basic,144,144,0.0,1413,hops,lower
+H14,affected,basic,4,4,0.0,9,trials,lower
+H44,suspect,basic,65,50,-15.0,487,hops,lower
+H44,blank,basic,76,76,0.0,487,hops,lower
+H44,affected,basic,9,6,-3.0,9,trials,lower
+H114,suspect,basic,0,0,0.0,465,hops,lower
+H114,blank,basic,0,0,0.0,465,hops,lower
+H114,affected,basic,0,0,0.0,9,trials,lower
+H132,suspect,basic,0,0,0.0,1375,hops,lower
+H132,blank,basic,0,0,0.0,1375,hops,lower
+H132,affected,basic,0,0,0.0,9,trials,lower
+H134,suspect,basic,63,19,-44.0,1706,hops,lower
+H134,blank,basic,3,3,0.0,1706,hops,lower
+H134,affected,basic,6,3,-3.0,9,trials,lower
+K22,suspect,control,107,11,-96.0,133,hops,lower
+K22,blank,control,0,0,0.0,133,hops,lower
+K22,affected,control,9,0,-9.0,9,trials,lower
+K26,suspect,control,104,27,-77.0,117,hops,lower
+K26,blank,control,13,0,-13.0,117,hops,lower
+K26,affected,control,9,9,0.0,9,trials,lower
+K39,suspect,control,29,10,-19.0,570,hops,lower
+K39,blank,control,14,35,21.0,570,hops,lower
+K39,affected,control,1,1,0.0,9,trials,lower
+K47,suspect,control,0,0,0.0,377,hops,lower
+K47,blank,control,136,26,-110.0,377,hops,lower
+K47,affected,control,0,0,0.0,9,trials,lower
+K50,suspect,control,141,19,-122.0,363,hops,lower
+K50,blank,control,120,139,19.0,363,hops,lower
+K50,affected,control,8,1,-7.0,9,trials,lower
+H14,suspect,control,88,88,0.0,1413,hops,lower
+H14,blank,control,138,138,0.0,1413,hops,lower
+H14,affected,control,8,8,0.0,9,trials,lower
+H44,suspect,control,79,52,-27.0,487,hops,lower
+H44,blank,control,94,94,0.0,487,hops,lower
+H44,affected,control,9,6,-3.0,9,trials,lower
+H114,suspect,control,1,1,0.0,465,hops,lower
+H114,blank,control,0,0,0.0,465,hops,lower
+H114,affected,control,0,0,0.0,9,trials,lower
+H132,suspect,control,0,0,0.0,1375,hops,lower
+H132,blank,control,110,110,0.0,1375,hops,lower
+H132,affected,control,0,0,0.0,9,trials,lower
+H134,suspect,control,206,139,-67.0,1706,hops,lower
+H134,blank,control,108,108,0.0,1706,hops,lower
+H134,affected,control,8,3,-5.0,9,trials,lower
+2607 strike,none starts,standard,3,0,-3.0,70,events,lower
+2607 strike,some starts,standard,11,8,-3.0,70,events,context
+2607 strike,all starts,standard,56,62,6.0,70,events,higher
+2607 strike,none starts,prostrong,1,0,-1.0,70,events,lower
+2607 strike,some starts,prostrong,11,8,-3.0,70,events,context
+2607 strike,all starts,prostrong,58,62,4.0,70,events,higher
+2607 strike,none starts,basic,1,0,-1.0,70,events,lower
+2607 strike,some starts,basic,11,8,-3.0,70,events,context
+2607 strike,all starts,basic,58,62,4.0,70,events,higher
+2607 strike,none starts,control,3,0,-3.0,70,events,lower
+2607 strike,some starts,control,11,7,-4.0,70,events,context
+2607 strike,all starts,control,56,63,7.0,70,events,higher
+2608 turn,none starts,standard,0,0,0.0,25,events,lower
+2608 turn,some starts,standard,16,16,0.0,25,events,context
+2608 turn,all starts,standard,9,9,0.0,25,events,higher
+2608 turn,none starts,prostrong,1,1,0.0,25,events,lower
+2608 turn,some starts,prostrong,15,15,0.0,25,events,context
+2608 turn,all starts,prostrong,9,9,0.0,25,events,higher
+2608 turn,none starts,basic,1,1,0.0,25,events,lower
+2608 turn,some starts,basic,14,14,0.0,25,events,context
+2608 turn,all starts,basic,10,10,0.0,25,events,higher
+2608 turn,none starts,control,1,1,0.0,25,events,lower
+2608 turn,some starts,control,15,15,0.0,25,events,context
+2608 turn,all starts,control,9,9,0.0,25,events,higher
+interval switch,hit,pro_standard,99,223,124.0,234,trials,higher
+interval switch,quick,pro_standard,97,221,124.0,234,trials,higher
+interval switch,endpoint,pro_standard,99,223,124.0,234,trials,higher
+interval switch,reverted,pro_standard,0,0,0.0,234,trials,lower
+interval switch,octave_run,pro_standard,0,0,0.0,234,trials,lower
+interval switch,hit,pro_strong,99,223,124.0,234,trials,higher
+interval switch,quick,pro_strong,97,221,124.0,234,trials,higher
+interval switch,endpoint,pro_strong,99,223,124.0,234,trials,higher
+interval switch,reverted,pro_strong,0,0,0.0,234,trials,lower
+interval switch,octave_run,pro_strong,0,0,0.0,234,trials,lower
+interval switch,hit,basic_strong,99,223,124.0,234,trials,higher
+interval switch,quick,basic_strong,97,221,124.0,234,trials,higher
+interval switch,endpoint,basic_strong,99,223,124.0,234,trials,higher
+interval switch,reverted,basic_strong,0,0,0.0,234,trials,lower
+interval switch,octave_run,basic_strong,0,0,0.0,234,trials,lower
+interval repeat,hit,pro_standard,9,9,0.0,9,trials,higher
+interval repeat,quick,pro_standard,9,9,0.0,9,trials,higher
+interval repeat,endpoint,pro_standard,9,9,0.0,9,trials,higher
+interval repeat,reverted,pro_standard,0,0,0.0,9,trials,lower
+interval repeat,octave_run,pro_standard,0,0,0.0,9,trials,lower
+interval repeat,hit,pro_strong,9,9,0.0,9,trials,higher
+interval repeat,quick,pro_strong,9,9,0.0,9,trials,higher
+interval repeat,endpoint,pro_strong,9,9,0.0,9,trials,higher
+interval repeat,reverted,pro_strong,0,0,0.0,9,trials,lower
+interval repeat,octave_run,pro_strong,0,0,0.0,9,trials,lower
+interval repeat,hit,basic_strong,9,9,0.0,9,trials,higher
+interval repeat,quick,basic_strong,9,9,0.0,9,trials,higher
+interval repeat,endpoint,basic_strong,9,9,0.0,9,trials,higher
+interval repeat,reverted,basic_strong,0,0,0.0,9,trials,lower
+interval repeat,octave_run,basic_strong,0,0,0.0,9,trials,lower
+interval swell,hit,pro_standard,9,9,0.0,9,trials,higher
+interval swell,quick,pro_standard,9,9,0.0,9,trials,higher
+interval swell,endpoint,pro_standard,9,9,0.0,9,trials,higher
+interval swell,reverted,pro_standard,0,0,0.0,9,trials,lower
+interval swell,octave_run,pro_standard,0,0,0.0,9,trials,lower
+interval swell,hit,pro_strong,9,9,0.0,9,trials,higher
+interval swell,quick,pro_strong,9,9,0.0,9,trials,higher
+interval swell,endpoint,pro_strong,9,9,0.0,9,trials,higher
+interval swell,reverted,pro_strong,0,0,0.0,9,trials,lower
+interval swell,octave_run,pro_strong,0,0,0.0,9,trials,lower
+interval swell,hit,basic_strong,9,9,0.0,9,trials,higher
+interval swell,quick,basic_strong,9,9,0.0,9,trials,higher
+interval swell,endpoint,basic_strong,9,9,0.0,9,trials,higher
+interval swell,reverted,basic_strong,0,0,0.0,9,trials,lower
+interval swell,octave_run,basic_strong,0,0,0.0,9,trials,lower
+interval swell3,hit,pro_standard,9,9,0.0,9,trials,higher
+interval swell3,quick,pro_standard,9,9,0.0,9,trials,higher
+interval swell3,endpoint,pro_standard,9,9,0.0,9,trials,higher
+interval swell3,reverted,pro_standard,0,0,0.0,9,trials,lower
+interval swell3,octave_run,pro_standard,0,0,0.0,9,trials,lower
+interval swell3,hit,pro_strong,9,9,0.0,9,trials,higher
+interval swell3,quick,pro_strong,9,9,0.0,9,trials,higher
+interval swell3,endpoint,pro_strong,9,9,0.0,9,trials,higher
+interval swell3,reverted,pro_strong,0,0,0.0,9,trials,lower
+interval swell3,octave_run,pro_strong,0,0,0.0,9,trials,lower
+interval swell3,hit,basic_strong,9,9,0.0,9,trials,higher
+interval swell3,quick,basic_strong,9,9,0.0,9,trials,higher
+interval swell3,endpoint,basic_strong,9,9,0.0,9,trials,higher
+interval swell3,reverted,basic_strong,0,0,0.0,9,trials,lower
+interval swell3,octave_run,basic_strong,0,0,0.0,9,trials,lower
+2602,strict,standard,1559,1559,0.0,1692,trials,higher
+2602,sustained_octave,standard,6,6,0.0,1692,trials,lower
+2602,sustained_divisor,standard,8,8,0.0,1692,trials,lower
+2602,guide,standard,20432,20434,2.0,28172,hops,higher
+2602,prior,standard,5542,5540,-2.0,28172,hops,lower
+2602,blank,standard,1258,1258,0.0,28172,hops,lower
+2602,strict,strong,1537,1537,0.0,1692,trials,higher
+2602,sustained_octave,strong,9,9,0.0,1692,trials,lower
+2602,sustained_divisor,strong,5,5,0.0,1692,trials,lower
+2602,guide,strong,20005,20006,1.0,28172,hops,higher
+2602,prior,strong,6205,6204,-1.0,28172,hops,lower
+2602,blank,strong,1087,1087,0.0,28172,hops,lower
+2599,strict,standard,1245,1245,0.0,1314,trials,higher
+2599,sustained_octave,standard,0,0,0.0,1314,trials,lower
+2599,sustained_divisor,standard,4,4,0.0,1314,trials,lower
+2599,guide,standard,17081,17082,1.0,22269,hops,higher
+2599,prior,standard,4123,4122,-1.0,22269,hops,lower
+2599,blank,standard,463,463,0.0,22269,hops,lower
+2599,strict,strong,1240,1240,0.0,1314,trials,higher
+2599,sustained_octave,strong,0,0,0.0,1314,trials,lower
+2599,sustained_divisor,strong,0,0,0.0,1314,trials,lower
+2599,guide,strong,16902,16905,3.0,22269,hops,higher
+2599,prior,strong,4241,4237,-4.0,22269,hops,lower
+2599,blank,strong,666,666,0.0,22269,hops,lower
+2594,strict,standard,984,984,0.0,1908,trials,higher
+2594,sustained_octave,standard,20,20,0.0,1908,trials,lower
+2594,sustained_divisor,standard,12,12,0.0,1908,trials,lower
+2594,guide,standard,6169,6169,0.0,19250,hops,higher
+2594,prior,standard,11467,11467,0.0,19250,hops,lower
+2594,blank,standard,1246,1246,0.0,19250,hops,lower
+2594,strict,strong,1096,1096,0.0,1908,trials,higher
+2594,sustained_octave,strong,13,13,0.0,1908,trials,lower
+2594,sustained_divisor,strong,12,12,0.0,1908,trials,lower
+2594,guide,strong,6543,6543,0.0,19250,hops,higher
+2594,prior,strong,11324,11324,0.0,19250,hops,lower
+2594,blank,strong,1017,1017,0.0,19250,hops,lower

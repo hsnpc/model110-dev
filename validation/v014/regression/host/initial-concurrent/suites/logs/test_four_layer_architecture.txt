@@ -1,0 +1,6 @@
+[PASS] [SYNTH] 1. Video 4 Midnight Soft Stiff-6E2 (1 single HMM segment, 0 C1 2/5 drops, Fletcher de-stretched) — E2=193, segments=1 (no mid-reset/reseed!), C1_2of5=0, wrong=0, cents=[-3.61..-2.12] span=1.50c
+[PASS] [SYNTH] 2. Video 4 (0:47) 1E4 pluck over sympathetic 6E2 (Zero 6E2 1/4 flash) — 1E4_frames=110, false_6E2_flash_frames=0
+[PASS] 3. Chromatic cross-semitone peg bend (Ab2 -> A2 seamless Viterbi handoff) — Ab2=37 -> A2=79, midBendDropouts=0, finalA2Cents=-0.01c
+[PASS] [SYNTH] 4. Video 4 All-6-String Midnight Soft Untouched Plucks (1 segment each, 0 wrong strings, <2.2c span) — S6(153,seg=1,w=0,0.85c) S5(153,seg=1,w=0,0.43c) S4(153,seg=1,w=0,1.04c) S3(153,seg=1,w=0,1.22c) S2(153,seg=1,w=0,0.59c) S1(153,seg=1,w=0,1.34c) 
+
+Four-Layer Architecture failures: 0

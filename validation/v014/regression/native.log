@@ -1,0 +1,35 @@
+treble started, 500 cases
+Completed 500 of 6494
+Completed 1000 of 6494
+treble standard matched 456 456 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+treble strong matched 447 447 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+bass started, 572 cases
+Completed 1500 of 6494
+Completed 2000 of 6494
+bass standard matched 544 544 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+bass strong matched 535 535 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+other started, 2175 cases
+Completed 2504 of 6494
+Completed 3004 of 6494
+Completed 3504 of 6494
+Completed 4004 of 6494
+Completed 4504 of 6494
+Completed 5004 of 6494
+Completed 5504 of 6494
+Completed 6004 of 6494
+other standard matched 2031 2031 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+other strong matched 1955 1955 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+6494 trials, elapsed seconds 710.03
+C6-C#6 standard 81 acquired 79 79 losses 0 new octaves 0 new blanks 0 changed tracks 0
+C6-C#6 strong 81 acquired 77 77 losses 0 new octaves 0 new blanks 0 changed tracks 0
+C6-C8 standard 500 acquired 456 456 losses 0 new octaves 0 new blanks 0 changed tracks 0
+C6-C8 strong 500 acquired 447 447 losses 0 new octaves 0 new blanks 0 changed tracks 0
+F7-C8 standard 81 acquired 59 59 losses 0 new octaves 0 new blanks 0 changed tracks 0
+F7-C8 strong 81 acquired 58 58 losses 0 new octaves 0 new blanks 0 changed tracks 0
+piano C6-C8 standard 185 acquired 161 161 losses 0 new octaves 0 new blanks 0 changed tracks 0
+piano C6-C8 strong 185 acquired 161 161 losses 0 new octaves 0 new blanks 0 changed tracks 0
+raw standard 3247 acquired 3031 3031 losses 0 new octaves 0 new blanks 0 changed tracks 0
+raw strong 3247 acquired 2937 2937 losses 0 new octaves 0 new blanks 0 changed tracks 0
+screened standard 3191 acquired 3012 3012 losses 0 new octaves 0 new blanks 0 changed tracks 0
+screened strong 3191 acquired 2919 2919 losses 0 new octaves 0 new blanks 0 changed tracks 0
+changed rows 0

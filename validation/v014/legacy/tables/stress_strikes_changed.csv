@@ -1,0 +1,5 @@
+clip,mode,protocol,region,db,pad,idx,note,onset_s,repeat,fast,exclude,strict_13,strict_14,hit_13,hit_14,stable_ms_13,stable_ms_14,preexisting_13,preexisting_14,held_13,held_14,reverted_13,reverted_14,frames_13,frames_14,good_13,good_14,previous_13,previous_14,wrong_13,wrong_14,blank_13,blank_14,wrong_run_13,wrong_run_14,no_match_run_13,no_match_run_14,brief_13,brief_14,blank_only_13,blank_only_14
+2602,strong,trim,K28,-24,1536,78,G5,28.272,0,0,0,0,1,0,1,,117.0,0,0,0,0,0,0,19,19,0,17,0,0,0,0,19,2,0,0,19,2,0,0,1,0
+2602,strong,trim,K28,-24,1536,80,B5,28.732,0,0,0,0,1,0,1,,109.8333,0,0,0,0,0,0,20,20,0,18,0,2,0,2,20,0,0,2,20,2,0,0,1,0
+2602,strong,trim,K28,-18,1536,78,G5,28.272,0,0,0,0,1,0,1,,117.0,0,0,0,0,0,0,19,19,0,17,0,0,0,0,19,2,0,0,19,2,0,0,1,0
+2602,strong,trim,K28,-18,1536,80,B5,28.732,0,0,0,0,1,0,1,,109.8333,0,0,0,0,0,0,20,20,0,18,0,2,0,2,20,0,0,2,20,2,0,0,1,0

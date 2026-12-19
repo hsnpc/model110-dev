@@ -1,0 +1,9 @@
+{
+  "core_sha256": "65d8ce12d74df0de8f246ccd1f3d078172249eb5e08abdbcfeca04130db2caad",
+  "driver_sha256": "ae59301115cb4738981e586c07f383af1d1af923d0394f1c8a8f0b89fd088e2d",
+  "binary_sha256": "22c07ef46bfdf0f48f67aab0245f0247f9428bca557b8cfb7e4507bf53097ee2",
+  "profile": "Pro Strong",
+  "gate_dbfs": -66,
+  "mic_gain_samples": 256,
+  "inputs": 948
+}
