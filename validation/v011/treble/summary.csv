@@ -1,0 +1,5 @@
+control,n,v010_stable,v010_any,v011_stable,v011_any,gained,lost
+source,45,27,27,30,30,3,0
+lowpass,45,0,0,0,0,0,0
+brief,45,0,0,0,0,0,0
+lower_root,45,0,0,2,16,2,0

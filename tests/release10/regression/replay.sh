@@ -5,8 +5,8 @@ cd "$(dirname "$0")/../../.."
 DEV=$(pwd)
 export APP=${APP:-"$DEV/../InstrumentTuner110_Android"}
 export AUDIO=${AUDIO:-"$DEV/../InstrumentTuner110_RealAudio"}
-: "${BIN:?Candidate v0.0.10 native build directory}"
-: "${OLD_BIN:?Baseline v0.0.9 native build directory}"
+: "${BIN:?Candidate native build directory}"
+: "${OLD_BIN:?Baseline native build directory}"
 : "${OUT:?Use a fresh output directory}"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 export JOBS=${JOBS:-2}
@@ -16,7 +16,13 @@ done
 [[ "$(realpath -m "$OUT")" != "$DEV/validation/"* ]]
 mkdir -p "$OUT"
 if [[ -e "$OUT/STOP" ]]; then echo "Stopped before $1" >&2; exit 125; fi
-BASE="$DEV/validation/v009/regression"
+export REGRESSION_REFERENCE=${REGRESSION_REFERENCE:-9}
+printf -v reference 'v%03d' "$REGRESSION_REFERENCE"
+printf -v candidate '%03d' "$((REGRESSION_REFERENCE + 1))"
+export REGRESSION_BASE=${REGRESSION_BASE:-"$DEV/validation/$reference/regression"}
+BASE="$REGRESSION_BASE"
+[[ "$BASE" == /* && -s "$BASE/range/catalog.csv" ]]
+[[ "$(realpath -m "$OUT")/" != "$(realpath -m "$BASE")/"* ]]
 HERE=tests/release10/regression
 case "$1" in
     daily|live|gemini|dynamics)
@@ -29,7 +35,7 @@ case "$1" in
         cp "$BASE/range/catalog.csv" "$OUT/range/"
         python3 tests/range/verify_run.py --root "$OUT/range" --audio "$AUDIO" > "$OUT/range/integrity.json" ;;
     overtones)
-        python3 tests/trace8/overtones.py --play "$BIN/play" --out "$OUT/overtones010.csv" ;;
+        python3 tests/trace8/overtones.py --play "$BIN/play" --out "$OUT/overtones${candidate}.csv" ;;
     strikes)
         python3 tests/trace8/strikes.py "$OLD_BIN/jobs" "$BIN/jobs" "$OUT/strikes.csv" ;;
     legacy)

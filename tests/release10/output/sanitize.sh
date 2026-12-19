@@ -10,7 +10,15 @@ work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 flags=(-std=c++17 -O1 -fno-omit-frame-pointer -fsanitize=address,undefined -fno-sanitize-recover=all -no-pie "-I$core")
 mapfile -t names < <(python3 -c 'import json,sys;print(*json.load(open(sys.argv[1]))["core_files"],sep="\n")' "$BIN/build.json")
-[[ ${#names[@]} == 26 ]]
+# The MONO transition unit was added in v0.0.11. Verify the build
+# manifest against the supplied source tree for either version.
+PYTHONPATH="$dev/tests" python3 - "$core" "$BIN/build.json" <<'CHECK'
+import json, sys
+from pathlib import Path
+from gemini.run_suites import core_sources
+if core_sources(Path(sys.argv[1])) != json.loads(Path(sys.argv[2]).read_text())['core_files']:
+    raise SystemExit("Mismatched build and application source lists")
+CHECK
 for name in "${names[@]}"; do
     "${CXX:-g++}" "${flags[@]}" -c "$core/$name" -o "$work/${name//\//_}.o"
 done

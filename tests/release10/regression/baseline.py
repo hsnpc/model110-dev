@@ -1,4 +1,4 @@
-"""Check the retained v0.0.9 replays on a fixed cross-section of inputs."""
+"""Check the retained reference replays on a fixed cross-section of inputs."""
 from pathlib import Path
 import argparse
 import collections
@@ -14,7 +14,7 @@ sys.path.insert(0,str(DEV/'tests/range'))
 from run import batch, sha, read
 
 def verify(a):
-    base=DEV/'validation/v009/regression/range'
+    base=a.base/'range'
     clips={r['id']:r for r in read(a.audio/'clips.csv')}
     result={}
     for part in ('native','probes'):
@@ -55,5 +55,7 @@ def verify(a):
     a.out.write_text(json.dumps(result,indent=2)+'\n')
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--base',type=Path,default=DEV/'validation/v009/regression',
+                   help='Expanded reference regression directory (default v0.0.9)')
     for f in ('audio','build','out'):p.add_argument('--'+f,type=Path,required=True)
     verify(p.parse_args())

@@ -1,0 +1,10 @@
+id,category,clip,start_s,end_s,guide_hz,suspect_hz,screen_n,screen_blank,screen_median_hz,screen_first_hz,screen_last_hz,screen_near,screen_off,screen_suspect,screen_other,screen_near_run,screen_suspect_run,screen_flagged,screen_first_stable_ms,screen_recovery_ms,screen_median_cents,screen_median_abs_cents
+fifth,primary,92,124.10,126.40,192,973,92,0,972.32,972.51,980.8,0,92,92,0,0,92,1,,censored,2808.38986,2808.38986
+low,ambiguous,92,84.35,85.28,129.4,43.15,37,0,129.39,86.64,129.42,24,13,11,2,24,11,1,387.5,325.0,-0.13379,0.66882
+third,screen_diff,92,148.75,149.65,419.6,139.8,36,0,139.8,139.85,139.8,0,36,36,0,0,36,1,,censored,-1902.78038,1902.78038
+octave,screen_diff,92,170.57,172.50,462,924,77,0,923.48,924.28,923.91,0,77,77,0,0,77,1,,censored,1199.02544,1199.02544
+turn,primary,93,101.40,103.03,236,948,65,65,,,,0,0,0,0,0,0,0,,,,
+fourth,primary,93,128.03,129.15,261.5,1050.7,45,0,261.7,261.8,261.35,45,0,0,0,45,0,0,57.5,,1.32357,1.38973
+rise1,plateau,93,115.80,116.60,264.15,,32,0,260.24,260.24,260.24,32,0,0,0,32,0,0,62.5,,-25.81762,25.81762
+rise2,plateau,93,117.10,117.75,266.91,,26,0,260.24,260.24,260.24,26,0,0,0,26,0,0,62.5,,-43.81276,43.81276
+rise3,plateau,93,123.87,124.90,261.1,,41,0,258.53,258.53,258.53,41,0,0,0,41,0,0,67.5,,-17.12491,17.12491

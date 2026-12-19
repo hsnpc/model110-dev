@@ -1,0 +1,9 @@
+[PASS] 1. Same-Key High-Treble Re-Strikes (C7/G7/B7/C8 x6 Over Keybed Thud + D7 Click Guard) -- sameKeyRestrikes=24/24 (C7/G7/B7/C8 x6), falseD7ClickJumps=0, falseLowThuds=0
+[PASS] 2. F7 & A7 Strikes With ~993 Hz (B5) Keybed Impact Knock -> 0 B5 Hop-1 Flashes -- F7_A7_locked=12/12, false_B5_993Hz_Hop1_flashes=0
+[PASS] 3. D7 & G7 1/2 Sub-Octave Click-Ripple Veto (0 D6/G6 Inversions + 2/2 Real D6/G6) -- D7_G7_locked=10/10, false_D6_G6_subOctave=0, genuine_offAxis_D6_G6=2/2
+[PASS] 4. Sustain-Pedaled Semitone Pairs B3->C4 (6/6 Switches, 0 F2, 0 Midpoint Stalls, 0 Dropouts) -- B3=6/6, pedaled_C4=6/6, F2_1over3=0, midpointStalls=0, dropouts=0, maxMeanC4Err=0.64c
+[PASS] 5. Overlapping C4->B3 17f Even-Only 1/2 Sub-Octave Guard (0 B2 Flashes) -- C4=5/5, B3=5/5, false_B2_123Hz_subOctave_flashes=0
+[PASS] 6. Cold B2->C3 & Fast 0.32s Staccato B3->C4 (4/4 B3 Captured, <=3.5c First-Frame Snap) -- coldB2Delay=127ms, firstC3Err=2.14c, fast0.32s_B3=4/4, C4=4/4, worstFirstC4Err=1.93c
+[PASS] 7. Ducked Top-Octave C7..B7..C8 Over 918..988 Hz Bb5/B5 Wooden Action Knock (192/192 Detected, 0 Bb5 Ghosts) -- Std=96/96(Bb5_B5_ghosts=0), Strong=96/96(Bb5_B5_ghosts=0), otherFalse=0
+
+v0.0.5 Piano Repeat, Impact-Knock & Semitone-Overlap Suite failures: 0

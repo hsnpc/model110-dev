@@ -1,0 +1,8 @@
+scene,trials,acquired,correct,wrong,missing
+low,16,16,592,0,0
+low_sparse,16,0,0,481,111
+change,16,10,48,182,362
+change_weak,16,2,6,275,311
+upper,16,16,592,0,0
+upper_resonances,16,16,550,0,42
+field89,2,2,60,4,4

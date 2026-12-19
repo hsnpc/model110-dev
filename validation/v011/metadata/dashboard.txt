@@ -1,0 +1,4 @@
+PASS {"width":320,"height":480,"views":26}
+PASS {"width":360,"height":760,"views":26}
+PASS {"width":640,"height":320,"views":26}
+PASS {"width":1220,"height":770,"views":26}

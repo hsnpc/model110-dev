@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MODEL 110 · MONO field replay</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f3;color:#163032;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100%,1000px);margin:auto;padding:34px 24px 52px}
+header,nav,.line,.legend,.metrics{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #bdceca;padding:0 0 16px}
+strong,.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:760}
+header span{font-size:13px} h1{font-size:clamp(1.65rem,4vw,2.7rem);letter-spacing:-.045em;line-height:1.1;margin:24px 0 12px}
+p{margin:8px 0 18px} .muted,small{color:#4f676a}
+nav{margin:22px 0}
+label{display:block;min-width:0;font-size:13px;font-weight:650}
+label:first-child{flex:2 1 300px}label:nth-child(2){flex:1 1 150px}
+select{display:block;background:white;border:1px solid #a1b5b0;border-radius:7px;width:100%;padding:10px 12px;font:inherit;color:inherit;margin-top:5px;font-size:15px}
+h2{font-size:20px;line-height:1.25;letter-spacing:-.02em;margin:6px 0}
+.metrics{margin-top:14px;gap:10px;align-items:stretch}
+.metrics div{min-width:118px;flex:1;padding:12px 14px;background:white;border-radius:8px;border-left:5px solid #b4c2c3}
+.metrics div:first-child{border-color:#15766e}.metrics div:nth-child(2){border-color:#bd5129}
+b{font-size:clamp(16px,3vw,23px);display:block;font-weight:670;letter-spacing:-.03em}
+.card{margin:18px 0;background:white;border:1px solid #dbe4e2;border-radius:10px;padding:20px}
+.legend{justify-content:flex-start;gap:15px;font-size:12px;margin:14px 0}
+.legend span:before{display:inline-block;content:"";background:#14796e;border-radius:2px;width:11px;height:11px;margin-right:6px;vertical-align:-1px}
+.legend span:nth-child(2):before{background:#c8582d}.legend span:last-child:before{background:#d6dedf}
+.row{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid #f0f1ee;cursor:crosshair}
+.row.focus{background:#edf3ef}.row .key{width:48px;text-align:right;color:#274a49;font-size:13px}
+.pair{flex:1;min-width:0}
+.tape{display:flex;height:12px;gap:1px}
+.tape+.tape{margin-top:3px}
+i{flex:1;min-width:0;position:relative;background:#d6dedf}
+.s0{background:#14796e}.s1{background:#c8582d}
+i.mark{outline:2px solid #101c2b;z-index:2}
+.inspector{padding:12px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:16px;row-gap:10px;align-items:end}
+input[type=range]{width:100%;margin:12px 0 2px;accent-color:#14796e}
+output{font-weight:640}
+footer{font-size:13px;color:#485d5c;max-width:84ch}
+@media(max-width:520px){main{padding:20px 12px}.card{padding:12px}.row{gap:6px}.row .key{width:36px}.legend{gap:8px}.metrics div{padding:9px;min-width:98px}.metrics{gap:5px}.tape{gap:0}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>MODEL 110</strong><span>MONO &nbsp; / &nbsp; 0.0.10 → 0.0.11</span></header>
+<h1>One recording, nine start positions</h1>
+<p class="muted">Each pair shows the same passage before and after the update. Each cell is one native reading, about 23.8 ms. Move over a row or use the sliders to check its frequency.</p>
+<nav>
+<label>Passage<select id="section"></select></label>
+<label>Suppression<select id="mode"><option value="standard">Standard</option><option value="strong">Strong</option></select></label>
+</nav>
+<div class="line"><span id="id" class="eyebrow"></span><span id="range" class="muted"></span></div>
+<h2 id="heading"></h2>
+<div id="context"></div>
+<div class="metrics" id="metrics"></div>
+<section class="card">
+<div class="line"><h2>Leading samples</h2><small>Upper strip 0.0.10 &nbsp; · &nbsp; Lower strip 0.0.11</small></div>
+<div class="legend"><span>Within ±50 cents</span><span>Other pitch</span><span>Blank</span></div>
+<div id="matrix"></div>
+<div class="inspector">
+<label>Padding &nbsp;<output id="padOut"></output><input id="pad" type="range" min="0" max="8" value="7"></label>
+<label>Video time &nbsp;<output id="time"></output><input id="hop" type="range" min="0" max="100" value="0"></label>
+<div>0.0.10<b id="old"></b></div><div>0.0.11<b id="new"></b></div>
+</div>
+</section>
+<footer><p id="note"></p><p>All counts reuse the same audio. The nine starts shift analysis timing with leading silence and are correlated. Recording 2592 shows Standard. The settings of the other recordings are unconfirmed. These are host replays of the video soundtracks. The phone display and its original microphone signal can differ.</p></footer>
+</main>
+<script>
+const panels=/*DATA*/[],by=id=>document.getElementById(id),part=by('section'),mode=by('mode'),pad=by('pad'),hop=by('hop');
+let rows=[];
+function inspect(){
+ const a=+pad.value,row=rows[a];hop.max=row.t.length-1;const i=+hop.value;
+ by('padOut').textContent='+'+row.pad;by('time').textContent=row.t[i].toFixed(3)+' s';
+ const hz=x=>x>0?x.toFixed(2)+' Hz':'Blank';
+ ['old','new'].forEach((key,j)=>by(key).textContent=hz(row.pair[j].raw[i]));
+ document.querySelectorAll('.focus,.mark').forEach(x=>x.classList.remove('focus','mark'));
+ const element=by('matrix').children[a];element.classList.add('focus');
+ element.querySelectorAll('.tape').forEach(x=>x.children[i].classList.add('mark'));
+}
+function show(){
+ const c=panels[+part.value];rows=c[mode.value];
+ by('id').textContent=(c.clip==='94'?'Piano':'Chromaharp')+' · 25'+c.clip;
+ by('range').textContent=c.start.toFixed(2)+' – '+c.end.toFixed(2)+' s';
+ by('heading').textContent=c.guide+' Hz guide'+(c.suspect?'  /  '+c.suspect+' Hz suspect':'');
+ const both=fun=>[0,1].map(j=>rows.reduce((n,r)=>n+fun(r.pair[j]),0)).join(' → ');
+ by('context').textContent=c.type==='piano'?'Starts with three consecutive near-guide readings out of nine  ·  '+both(v=>Number(v.hit)):'Frames across all nine starts  ·  '+rows.reduce((n,r)=>n+r.t.length,0);
+ by('metrics').innerHTML=['Near guide','Other pitch','Blank'].map((key,i)=>'<div>'+key+'<b>'+both(v=>v.counts[i])+'</b></div>').join('');
+ by('matrix').textContent='';
+ rows.forEach((r,i)=>{
+  const row=document.createElement('div');row.className='row';
+  const tape=v=>'<div class="tape">'+Array.from(v.colors,s=>'<i class="s'+s+'"></i>').join('')+'</div>';
+  row.innerHTML='<div class="key">'+r.pad+'</div><div class="pair">'+r.pair.map(tape).join('')+'</div>';
+  const point=e=>{const rect=row.querySelector('.pair').getBoundingClientRect();pad.value=i;hop.max=r.t.length-1;hop.value=Math.floor((e.clientX-rect.left)/rect.width*r.t.length);inspect()};
+  row.onmousemove=row.onclick=point;by('matrix').appendChild(row);
+ });
+ by('note').textContent=({primary:'This is one of the three prespecified chromaharp windows. Other pitch includes every voiced frame outside the guide band. It can include a real concurrent string.',
+ ambiguous:'There is actual low-frequency energy here. A reading near 43 Hz cannot be declared wrong solely from this recording.',
+ screen_diff:'The phone and offline stream differed in the earlier review. The replay alone cannot establish what caused the displayed reading.',
+ piano:'The guide follows the measured stretched C8. The score stops by the next attack or 500 ms. A carried pitch alone does not prove a new strike was detected.'})[c.type];
+ hop.value=0;inspect();
+}
+panels.forEach((c,i)=>part.add(new Option(c.name,i)));
+mode.onchange=part.onchange=show;pad.oninput=hop.oninput=inspect;show();
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+version,group,profile,mode,n,still_n,moving_n,acquired,late_n,late_missing,late_outside50,late_ghost,settled05,settled1,midpoint_delay_median_ms,midpoint_delay_count,static_peak_error_median_c,static_p95_error_median_c,static_bias_med_c,settled1_delay_median_ms
+old,overall,mic,standard,30,30,0,30,3210,0,4,0,0,0,,0,7.133227,6.795003,2.871612,
+old,overall,mic,strong,30,30,0,30,3210,0,3,0,0,0,,0,7.194063,7.09119,2.896356,
+old,scene/pair_unequal,mic,standard,30,30,0,30,3210,0,4,0,0,0,,0,7.133227,6.795003,2.871612,
+old,scene/pair_unequal,mic,strong,30,30,0,30,3210,0,3,0,0,0,,0,7.194063,7.09119,2.896356,
+new,overall,mic,standard,30,30,0,30,3210,0,4,0,0,0,,0,7.133227,6.795003,2.871612,
+new,overall,mic,strong,30,30,0,30,3210,0,3,0,0,0,,0,7.194063,7.09119,2.896356,
+new,scene/pair_unequal,mic,standard,30,30,0,30,3210,0,4,0,0,0,,0,7.133227,6.795003,2.871612,
+new,scene/pair_unequal,mic,strong,30,30,0,30,3210,0,3,0,0,0,,0,7.194063,7.09119,2.896356,

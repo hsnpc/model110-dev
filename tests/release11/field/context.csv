@@ -1,0 +1,10 @@
+id,clip,start_s,end_s,reason
+decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0
+decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz
+early_third,92,146.71,148.04,First of two 139.8 Hz stretches
+decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz
+ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz
+flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment
+flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise
+overlap,94,63.56,65.35,New C8 energy with residual C7
+repeats,94,79.49,84.79,DETECTED blank while label may persist

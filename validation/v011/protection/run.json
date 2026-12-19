@@ -1,0 +1,14 @@
+{
+  "v010_core": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034",
+  "v011_core": "0c61fb2e699567547d79053aafb88892b0ed20ac8c50893606b3cc0b3db891e8",
+  "driver": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+  "v011_play": "33e5102ab7fb094387f2c89b448d9722b4e3d833f5aaa745beea617e24d62f3b",
+  "panels": [
+    "motion",
+    "field89",
+    "thirds",
+    "beat3",
+    "bass",
+    "output"
+  ]
+}

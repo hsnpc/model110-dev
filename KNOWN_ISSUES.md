@@ -55,3 +55,13 @@ The [current evidence](validation/v010/README.md) supersedes earlier performance
 - Test the exact 3× handoff and weak bass arrivals with a direct reference and a room recording from the same instrument. Current evidence does not justify broadly preferring the previous note.
 - Capture synchronized native input, phase, publication and screen hold data when available. At 182 s the previous display was near 193.5 Hz while both native replays followed a series near 201 Hz. Different capture and display histories make the cause uncertain.
 - The earlier A2 to D3 overlap control still shows false common-divisor readings.
+
+## v0.0.11 follow-up
+
+Read the [comparison](validation/v011/README.md) with the individual passages. The preselected field windows represent a small fraction of each recording.
+
+- In Strong the fourth partial around 948 Hz can still win over the 236 Hz string. Keep true upper attacks over sustained strings in any experiment designed to recover the lower line.
+- In the generated collision tests the independent upper pluck is still missed in 31 of 36 trials. The sine control is especially ambiguous. The opposite problem occurs in the 43 Hz interval with real low-frequency energy.
+- For the highest Standard attacks, retest a strong half-frequency component across A4 settings. With two actual tones, the transposed octave mixture adds two stable upper readings with no loss in lower-root hit count.
+- Keep continuous replays alongside isolated trials. Earlier attack decisions can affect later tracking. Review the Standard micro-adjustments, especially the real beat-like interval on clip 88, before making any broad changes to the response.
+- Use the debug capture to compare publication, JNI polls, accepted frames and displayed values during the same turn. Prior phone plateaus near 260.24 and 258.53 Hz and the weak C8 screen gap cannot be attributed to a particular layer from the soundtrack.

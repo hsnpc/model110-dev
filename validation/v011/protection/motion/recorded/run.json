@@ -1,0 +1,14 @@
+{
+  "play_sha256": "33e5102ab7fb094387f2c89b448d9722b4e3d833f5aaa745beea617e24d62f3b",
+  "manifest_sha256": "2c8fdcf292bb12a1d0f232023b363628760b246eca4fc6960b011b8456551982",
+  "generator_sha256": "6c8445732b0afa8561d10c628ed45fff5bf8bee917f2dd3de514fb3d7bc3778a",
+  "clips": 82,
+  "modes": [
+    "standard",
+    "strong"
+  ],
+  "lead_s": 0.5,
+  "duration_s": 1.1,
+  "numpy": "2.3.5",
+  "stage": "direct MIC, automatic at A4 440"
+}

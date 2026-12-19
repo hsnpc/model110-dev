@@ -1,0 +1,8 @@
+id,category,clip,start_s,end_s,guide_hz,suspect_hz
+sweep_high,posthoc,93,78.45,79.35,306,
+sweep_mid,posthoc,93,108.10,109.10,252,
+sweep_tail,posthoc,93,109.35,111.15,255,
+rise_tail,posthoc,93,125.10,125.90,261.3,787
+bass_decay,posthoc,92,53.00,54.20,87.2,29.1
+middle_decay,posthoc,92,111.20,112.50,200.6,
+third_decay,posthoc,92,136.20,138.90,379,1140

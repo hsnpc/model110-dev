@@ -1,0 +1,12 @@
+{
+  "trials.csv": {
+    "v010": "cdf33dff5714cd838d0b5f886ffe12829369eb9ac7fc83d21ac50a89fe0e40b7",
+    "v011": "ec7c17e98253991a0211eaf73fdc42f697655f9a46ede028f1ece8b4bd8f5e5e",
+    "same": false
+  },
+  "frames.csv.gz": {
+    "v010": "f8d48b847333bd006cf2d1b49b228632dea919f7982d2de618ec65875fd10015",
+    "v011": "c790fab06fe8844e4d47d878334ac0a2938c78fbd9eaaa8afc268d56bc6adbe2",
+    "same": false
+  }
+}

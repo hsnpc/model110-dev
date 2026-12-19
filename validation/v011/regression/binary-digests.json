@@ -1,0 +1,12 @@
+{
+  "v010": {
+    "core.a": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034",
+    "play": "9d395e46b84cfe4ac6f3939fa90bc858e61493eacd2ad571ccbb95b7407e1b40",
+    "jobs": "349688f966b4cc2be5ccb5a0b0e1bf5f054d589ff312acaca74d5dbe612152de"
+  },
+  "v011": {
+    "core.a": "0c61fb2e699567547d79053aafb88892b0ed20ac8c50893606b3cc0b3db891e8",
+    "play": "33e5102ab7fb094387f2c89b448d9722b4e3d833f5aaa745beea617e24d62f3b",
+    "jobs": "d9710df53b0c1454d591e794e89c51488caa9c0146edf23bfb49db9681a1464f"
+  }
+}

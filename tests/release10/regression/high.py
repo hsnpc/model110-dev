@@ -1,4 +1,4 @@
-"""Screen direct C6-C8 clips or v009 third-partial errors on a native build."""
+"""Screen direct C6-C8 clips or previous third-partial errors on a native build."""
 import argparse
 import csv
 import hashlib
@@ -13,17 +13,17 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
 DEV=Path(__file__).resolve().parents[3]
-BASE=DEV/'validation/v009/regression/range'
 sys.path.insert(0,str(DEV/'tests/range'))
 import run
 
 def quick(a):
-    clips={c['id']:c for c in run.read(BASE/'catalog.csv')}
+    base=a.base/'range'
+    clips={c['id']:c for c in run.read(base/'catalog.csv')}
     selected=None
     if a.subset=='thirds':
         selected=set()
-        old={(r['case'],r['mode']):r for r in run.read(BASE/'native/trials.csv')}
-        with gzip.open(BASE/'native/frames.csv.gz','rt') as inp:
+        old={(r['case'],r['mode']):r for r in run.read(base/'native/trials.csv')}
+        with gzip.open(base/'native/frames.csv.gz','rt') as inp:
             for frame in csv.DictReader(inp):
                 if frame['status']!='x':continue
                 b=old[frame['case'],frame['mode']]
@@ -31,7 +31,7 @@ def quick(a):
                 if abs(abs(1200*math.log2(ratio))-1200*math.log2(3))<50:
                     selected.add(frame['case'])
     candidates=[]
-    for p in run.read(BASE/'native.csv'):
+    for p in run.read(base/'native.csv'):
         c=clips[p['id']]
         if c['review']:continue
         if selected is not None:
@@ -59,7 +59,7 @@ def quick(a):
         assert info['binary_sha256']==run.sha(exe)
     if a.cache:
         manifest=json.loads((a.cache/'manifest.json').read_text())
-        assert manifest['plan']==run.sha(BASE/'native.csv')
+        assert manifest['plan']==run.sha(base/'native.csv')
         assert manifest['catalog']==run.sha(a.audio/'clips.csv')
         assert manifest['renderer']==run.sha(Path(run.__file__))
         def play(group):
@@ -78,7 +78,7 @@ def quick(a):
             return [run.score(*rec,csv.DictReader(io.StringIO(out))) for rec,out in zip(records,blocks)]
     else:
         play=lambda g:run.batch(g,clips,a.audio,exe)
-    old={(r['case'],r['mode']):r for r in run.read(BASE/'native/trials.csv')}
+    old={(r['case'],r['mode']):r for r in run.read(base/'native/trials.csv')}
     groups=[candidates[i:i+10] for i in range(0,len(candidates),10)]
     output=[]
     with ThreadPoolExecutor(a.jobs) as pool:
@@ -91,13 +91,15 @@ def quick(a):
     print('jobs',run.sha(exe),'recordings',len(candidates))
     for mode in ('standard','strong'):
         p=[(b,r) for b,r in output if r['mode']==mode]
-        print(mode,len(p),'stable, clean, octave, fully missing, wrong-only (009 then candidate)')
+        print(mode,len(p),'stable, clean, octave, fully missing, wrong-only (reference then candidate)')
         for j in (0,1):
             print(*[sum(int(k[j][name]) for k in p) for name in ('stable','clean','octave','no_output','wrong_only')])
         print('changes',sum(r['track']!=b['track'] for b,r in p),'gains',sum(int(b['stable'])<r['stable'] for b,r in p),'losses',sum(int(b['stable'])>r['stable'] for b,r in p))
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--base',type=Path,default=DEV/'validation/v009/regression',
+                   help='Expanded reference regression directory (default v0.0.9)')
     p.add_argument('build',type=Path)
     p.add_argument('--subset',choices=['fast','piano','all','thirds'],default='fast')
     p.add_argument('--audio',type=Path,default=DEV.parent/'InstrumentTuner110_RealAudio')

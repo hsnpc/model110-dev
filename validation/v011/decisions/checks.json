@@ -1,0 +1,32 @@
+{
+  "0.0.10": {
+    "92": {
+      "padding": 1792,
+      "input_samples": 6097792,
+      "audio_origin_s": 0.075104,
+      "pcm_prefix_sha256": "071d2306fa1c24a5131acf78f0e49279f1b89030e18580a88a9f126376c31f5d",
+      "hops": 5330,
+      "play_sha256": "9d395e46b84cfe4ac6f3939fa90bc858e61493eacd2ad571ccbb95b7407e1b40",
+      "core_sha256": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034",
+      "stdout_sha256": "1adf2465cbf6cc74f978fd9b8ddfd88f2bc4a7ae1172eabde5416983c8c0b056",
+      "partials_sha256": "0c349350f7f12136961ce6fe4a0906c8006cea8514295e241172a510660a513c",
+      "main_bytes_equal": true,
+      "partial_bytes_equal": true
+    }
+  },
+  "0.0.11": {
+    "92": {
+      "padding": 1792,
+      "input_samples": 6097792,
+      "audio_origin_s": 0.075104,
+      "pcm_prefix_sha256": "071d2306fa1c24a5131acf78f0e49279f1b89030e18580a88a9f126376c31f5d",
+      "hops": 5330,
+      "play_sha256": "33e5102ab7fb094387f2c89b448d9722b4e3d833f5aaa745beea617e24d62f3b",
+      "core_sha256": "0c61fb2e699567547d79053aafb88892b0ed20ac8c50893606b3cc0b3db891e8",
+      "stdout_sha256": "7b3cc4e28a5f95fc6bc482880ee07a7b33d6419134c220dfd8ff5780f0412c3f",
+      "partials_sha256": "cf08c1a1fddd49ee5b1d4fd04640a5f8c3cce530808e059267514cf43d13b997",
+      "main_bytes_equal": true,
+      "partial_bytes_equal": true
+    }
+  }
+}

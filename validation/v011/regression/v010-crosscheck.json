@@ -1,0 +1,15 @@
+{
+  "native": {
+    "cases": 24,
+    "trials": 48,
+    "exact_frames_and_trials": true,
+    "elapsed_s": 2.89
+  },
+  "probes": {
+    "cases": 64,
+    "trials": 128,
+    "exact_frames_and_trials": true,
+    "elapsed_s": 12.1
+  },
+  "archive_sha256": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034"
+}

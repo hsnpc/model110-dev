@@ -1,0 +1,7 @@
+case,mode,note,instrument,track010,track011,acquired010,acquired011
+reference_orch_trumpetsusvib_060_v2_a8bf99_392_0_0_48000,standard,C4,Trumpet,-----xxxxx+++++++++++,-----xxxx++++++++++++,1,1
+reference_orch_trumpetsusvib_060_v2_a8bf99_392_0_0_48000,strong,C4,Trumpet,------xxxx+++++++++++,------xxx++++++++++++,1,1
+detune_orch_trumpetsusvib_060_v2_a8bf99_440_-100_0_48000,standard,C4,Trumpet,------+++x+++++++++++,------+++++++++++++++,1,1
+detune_orch_trumpetsusvib_060_v2_a8bf99_440_-100_0_48000,strong,C4,Trumpet,------+++x+++++++++++,------+++++++++++++++,1,1
+rate_orch_trumpetsusvib_060_v2_a8bf99_390_0_0_44100,standard,C4,Trumpet,----xxxxx++++++++++++,----xxxx+++++++++++++,1,1
+rate_orch_trumpetsusvib_060_v2_a8bf99_440_0_0_44100,standard,C4,Trumpet,----xxxxx++++++++++++,----xxxx+++++++++++++,1,1

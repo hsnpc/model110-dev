@@ -1,4 +1,4 @@
-"""Pair release-10 outputs to the frozen release-9 records by trial and sample."""
+"""Pair release outputs to frozen reference records by trial and sample."""
 import argparse
 from collections import defaultdict
 import csv
@@ -17,7 +17,13 @@ import tempfile
 
 DEV=Path(__file__).resolve().parents[3]
 TEST=DEV/'tests'
-BASE=DEV/'validation/v009/regression'
+# Default to the original release-10 comparison. Later releases can replay the
+# same scoring rules against an expanded reference in a scratch directory.
+PREVIOUS=int(os.environ.get('REGRESSION_REFERENCE', '9'))
+BEFORE,AFTER=(f'{v:03}' for v in (PREVIOUS,PREVIOUS+1))
+REF,CAND='v'+BEFORE,'v'+AFTER
+BASE=Path(os.environ.get('REGRESSION_BASE', DEV/'validation'/REF/'regression'))
+SUPPLEMENT=BASE.parent/'supplementary' if PREVIOUS==9 else BASE
 APP=Path(os.environ['APP'])
 BIN=Path(os.environ['BIN'])
 OLD=Path(os.environ['OLD_BIN'])
@@ -53,7 +59,7 @@ def fingerprints(before,after,names):
     out={}
     for name in names:
         a,b=payload(before/name),payload(after/name)
-        out[name]=dict(v009=a,v010=b,same=(a==b))
+        out[name]={REF:a,CAND:b,'same':a==b}
     return out
 
 def high_groups(info):
@@ -88,7 +94,7 @@ def third_flags(folder,data):
 def metrics(before,after):
     before,after=list(before),list(after)
     values={}
-    for version,records in [('009',before),('010',after)]:
+    for version,records in [(BEFORE,before),(AFTER,after)]:
         for flag in ['stable','clean','no_output','wrong_only','any_wrong','octave','held3','oct3','late_full']:
             values[flag+'_'+version]=sum(int(r[flag]) for r in records)
         for flag in ('third_up','third_down'):
@@ -113,6 +119,17 @@ def metrics(before,after):
     values['wrong_to_blank']=sum(i not in '+-' and j=='-' for b,c in pairs for i,j in zip(b['track'],c['track'],strict=True))
     values['correct_to_blank']=sum(i=='+' and j=='-' for b,c in pairs for i,j in zip(b['track'],c['track'],strict=True))
     values['correct_to_wrong']=sum(i=='+' and j not in '+-' for b,c in pairs for i,j in zip(b['track'],c['track'],strict=True))
+    if PREVIOUS>=10:
+        def transitions(old,new):
+            return sum(old(p) and new(q) for b,c in pairs for p,q in zip(b['track'],c['track'],strict=True))
+        wrong=lambda x:x not in '+-'
+        blank=lambda x:x=='-'
+        correct=lambda x:x=='+'
+        values.update(blank_to_wrong=transitions(blank,wrong),blank_to_correct=transitions(blank,correct),
+                      wrong_to_correct=transitions(wrong,correct))
+        for field in ('any_wrong','oct3','late_full'):
+            values[field+'_added']=sum(int(b[field])<int(c[field]) for b,c in pairs)
+            values[field+'_removed']=sum(int(b[field])>int(c[field]) for b,c in pairs)
     return values
 
 def frame_changes(before,after,part):
@@ -122,15 +139,15 @@ def frame_changes(before,after,part):
         assert previous.fieldnames==candidate.fieldnames
         keys=['case','mode','ms']
         values=['status','hz','target_hz']
-        fields=keys+[key+'_'+tag for key in values for tag in ('009','010')]
+        fields=keys+[key+'_'+tag for key in values for tag in (BEFORE,AFTER)]
         changed=[]
         for b,a in zip(previous,candidate,strict=True):
             if b==a:continue
             assert all(b[k]==a[k] for k in keys)
             item={k:b[k] for k in keys}
             for k in values:
-                item[k+'_009']=b[k]
-                item[k+'_010']=a[k]
+                item[k+'_'+BEFORE]=b[k]
+                item[k+'_'+AFTER]=a[k]
             changed.append(item)
     write(OUT/(part+'-changed-frames.csv'),changed,fields)
 
@@ -161,17 +178,18 @@ def compare_range(part):
         if part=='controlled':group.append('locked' if int(b['lock']) else 'auto')
         for item in group:groups[item,b['mode']].append((b,a))
         if a!=b:
-            changed.append(dict(case=b['case'],mode=b['mode'],note=b['note'],instrument=b['instrument'],
-                                track009=b['track'],track010=a['track'],acquired009=b['stable'],acquired010=a['stable']))
+            changed.append({'case':b['case'],'mode':b['mode'],'note':b['note'],'instrument':b['instrument'],
+                            'track'+BEFORE:b['track'],'track'+AFTER:a['track'],
+                            'acquired'+BEFORE:b['stable'],'acquired'+AFTER:a['stable']})
     summary=[]
     for (group,mode),pairs in sorted(groups.items()):
         result=dict(group=group,mode=mode,n=len(pairs),**metrics(*zip(*pairs)))
         summary.append(result)
         if group in ('raw','screened','C6-C8','piano C6-C8','C6-C#6','F7-C8','C6-C8 nominal'):
-            print(group,mode,len(pairs),'acquired',result['stable_009'],result['stable_010'],'losses',result['stable_removed'],
+            print(group,mode,len(pairs),'acquired',result['stable_'+BEFORE],result['stable_'+AFTER],'losses',result['stable_removed'],
                   'new octaves',result['octave_added'],'new blanks',result['no_output_added'],'changed tracks',result['changed_trace'])
     write(OUT/(part+'-summary.csv'),summary)
-    write(OUT/(part+'-changes.csv'),changed,['case','mode','note','instrument','track009','track010','acquired009','acquired010'])
+    write(OUT/(part+'-changes.csv'),changed,['case','mode','note','instrument','track'+BEFORE,'track'+AFTER,'acquired'+BEFORE,'acquired'+AFTER])
     print('changed rows',len(changed))
     frame_changes(baseline,current,part)
     save(current/'comparison.json',fingerprints(baseline,current,['trials.csv','frames.csv.gz']))
@@ -179,10 +197,10 @@ def compare_range(part):
 def edges():
     edge=load(TEST/'edges/edge.py')
     records=[{k:v for k,v in r.items() if k!='variant'} for r in
-             rows(BASE/'edges/trials.csv') if r['variant']=='v009']
+             rows(BASE/'edges/trials.csv') if r['variant']==REF]
     with tempfile.TemporaryDirectory() as t:
         work=Path(t)
-        baseline,current=work/'stock',work/'v010'
+        baseline,current=work/'stock',work/CAND
         baseline.mkdir();current.mkdir()
         offset=0
         for group,count in edge.GROUPS.items():
@@ -197,15 +215,15 @@ def edges():
                 subprocess.run([exe,group],stdout=f,check=True)
             print('Finished',group,flush=True)
         with ThreadPoolExecutor(JOBS) as pool:list(pool.map(test,edge.GROUPS))
-        edge.BUILDS=['stock','v010']
+        edge.BUILDS=['stock',CAND]
         out=OUT/'edges'
-        edge.compare(work,out,dict(v009=dict(trials=digest(BASE/'edges/trials.csv')),
-                                   v010=dict(archive=digest(BIN/'core.a'))))
+        edge.compare(work,out,{REF:dict(trials=digest(BASE/'edges/trials.csv')),
+                               CAND:dict(archive=digest(BIN/'core.a'))})
         for name in ('trials.csv','summary.csv'):
             p=out/name
             data=rows(p)
             for r in data:
-                if r['variant']=='stock':r['variant']='v009'
+                if r['variant']=='stock':r['variant']=REF
             write(p,data)
 
 def poly():
@@ -218,15 +236,15 @@ def poly():
         subprocess.run([cxx,'-std=c++17','-O3','-Wall','-Wextra','-Werror',
                         '-I'+str(APP/'app/src/main/cpp'),
                         TEST/'parity/frames.cpp','-c','-o',obj],check=True)
-        fields,old,b=parity.run(cxx,obj,OLD/'core.a','v009',work,work)
-        f,new,n=parity.run(cxx,obj,BIN/'core.a','v010',work,work)
+        fields,old,b=parity.run(cxx,obj,OLD/'core.a',REF,work,work)
+        f,new,n=parity.run(cxx,obj,BIN/'core.a',CAND,work,work)
         assert fields==f
         old=[r for r in old if r['mode']=='1']
         new=[r for r in new if r['mode']=='1']
         delta=parity.changes(fields,old,new)
-        result=dict(v009=b,v010=n,poly_rows_before=len(old),poly_rows_after=len(new),**delta)
+        result={REF:b,CAND:n,'poly_rows_before':len(old),'poly_rows_after':len(new),**delta}
         result['passed']=bool(len(old)==len(new)==232 and not delta['different_rows'] and not b['errors'] and not n['errors'])
-        for name,data in [('v009',old),('v010',new)]:
+        for name,data in [(REF,old),(CAND,new)]:
             with (out/(name+'.tsv')).open('w',newline='') as fp:
                 w=csv.DictWriter(fp,fieldnames=fields,delimiter='\t')
                 w.writeheader();w.writerows(data)
@@ -241,7 +259,7 @@ def legacy():
     new=OUT/'real'
     cmp.BASE=old
     def rename(k):
-        return k[:-2]+'_009' if k.endswith('_7') else k[:-2]+'_010' if k.endswith('_8') else k
+        return k[:-2]+'_'+BEFORE if k.endswith('_7') else k[:-2]+'_'+AFTER if k.endswith('_8') else k
     write(new/'changes.csv',[{rename(k):v for k,v in row.items()} for part in ('trials','alignment','handoff') for row in cmp.grouped(new,part)])
     keep={r['id'] for r in rows(DEV/'validation/real/clips.csv') if float(r['available_ms'])>=1000}
     keep-={r['id'] for r in rows(old/'review.csv')}
@@ -252,7 +270,7 @@ def legacy():
     for k in sorted(before):
         assert [r[0] for r in before[k]]==[r[0] for r in after[k]]
         row=dict(zip(('stage','rate','mode','id'),k),frames=len(before[k]))
-        for tag,data in [('v009',before),('v010',after)]:
+        for tag,data in [(REF,before),(CAND,after)]:
             seq=[r[1] for r in data[k]]
             assert set(seq)<=set(decay.CODES)
             row.update({tag+'_correct':seq.count('correct'),tag+'_missing':seq.count('missing'),
@@ -271,7 +289,7 @@ def legacy():
     save(new/'exact.json',fingerprints(old,new,['trials.csv','frames.csv.gz','alignment.csv','handoff.csv','handoff-frames.csv','review.csv','continuity-trials.csv']))
 
 def summary():
-    report=dict(v009=summarize(BASE),v010=summarize(OUT),paired={})
+    report={REF:summarize(BASE),CAND:summarize(OUT),'paired':{}}
     details=[]
     for panel,(count,n) in PANELS.items():
         def indexed(root):
@@ -286,29 +304,29 @@ def summary():
             assert b.keys()==after[k].keys()
             for field,v in b.items():
                 if v!=after[k][field]:
-                    details.append(dict(panel=panel,trial='|'.join(k),field=field,v009=v,v010=after[k][field]))
-    write(OUT/'guard-changes.csv',details,['panel','trial','field','v009','v010'])
+                    details.append({'panel':panel,'trial':'|'.join(k),'field':field,REF:v,CAND:after[k][field]})
+    write(OUT/'guard-changes.csv',details,['panel','trial','field',REF,CAND])
     sha=digest(BIN/'core.a')
-    assert report['v010']['core_sha256']==sha
-    assert json.loads((OUT/'edges/run.json').read_text())['builds']['v010']['archive']==sha
+    assert report[CAND]['core_sha256']==sha
+    assert json.loads((OUT/'edges/run.json').read_text())['builds'][CAND]['archive']==sha
     assert json.loads((OUT/'dynamics/run.json').read_text())['core_archive_sha256']==sha
     ref,new=[{tuple(r[k] for k in ('group','rate','ref','midi','detune','shape','route','seed','mode','input_hz')):
                 {k:v for k,v in r.items() if k not in ('variant','cpu_ms')}
-                for r in rows(OUT/'edges/trials.csv') if r['variant']==ver} for ver in ('v009','v010')]
+                for r in rows(OUT/'edges/trials.csv') if r['variant']==ver} for ver in (REF,CAND)]
     assert ref.keys()==new.keys() and len(ref)==1432
     report['paired']['edges']=dict(rows=len(ref),changed=sum(ref[k]!=new[k] for k in ref))
-    old=rows(BASE.parent/'supplementary/overtones009.csv')
-    current=rows(OUT/'overtones010.csv')
+    old=rows(SUPPLEMENT/f'overtones{BEFORE}.csv')
+    current=rows(OUT/f'overtones{AFTER}.csv')
     assert len(old)==len(current)==128
     report['paired']['overtones']=dict(rows=len(old),changed=sum(b!=a for b,a in zip(old,current)))
     trials=rows(OUT/'strikes.csv')
-    prior=rows(BASE.parent/'supplementary/strikes.csv')
+    prior=rows(SUPPLEMENT/'strikes.csv')
     assert len(trials)==len(prior)==108
     for b,a in zip(prior,trials):
         assert all(b[f]==a[f] for f in ('rate','index','scene','mode','hz')) and b['candidate_track']==a['base_track']
     report['paired']['strikes']=dict(rows=len(trials),changed=sum(r['base_track']!=r['candidate_track'] for r in trials))
     report['supplementary']={}
-    for tag,table,tr in [('v009',old,'base_track'),('v010',current,'candidate_track')]:
+    for tag,table,tr in [(REF,old,'base_track'),(CAND,current,'candidate_track')]:
         report['supplementary'][tag]=dict(
             upper_attacks=sum(int(r['acquired']) for r in table if r['scenario']=='upper_attack'),
             false_upper=sum(int(r['any_high']) for r in table if r['scenario']!='upper_attack'),
@@ -316,7 +334,7 @@ def summary():
             false_clicks=sum('x' in r[tr] for r in trials if r['scene']=='click'),
             lower_acquired=sum('+++' in r[tr] for r in trials if r['scene']=='partial'))
     parity=json.loads((OUT/'poly/summary.json').read_text())
-    assert parity['v010']['archive_sha256']==sha
+    assert parity[CAND]['archive_sha256']==sha
     report['poly_passed']=parity['passed']
     save(OUT/'guard-summary.json',report)
     print(json.dumps(report,indent=2))

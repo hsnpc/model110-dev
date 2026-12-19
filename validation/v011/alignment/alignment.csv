@@ -1,0 +1,5 @@
+mode,version,padding,near,off,blank,all212,c8_weaker,c8_louder
+standard,v010,127,112,98,3,176,0,4
+strong,v010,127,159,53,1,173,3,4
+standard,v011,127,207,0,6,176,0,4
+strong,v011,127,168,44,1,173,3,4

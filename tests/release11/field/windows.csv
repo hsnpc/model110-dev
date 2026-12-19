@@ -1,0 +1,10 @@
+id,category,clip,start_s,end_s,guide_hz,suspect_hz
+fifth,primary,92,124.10,126.40,192,973
+turn,primary,93,101.40,103.03,236,948
+fourth,primary,93,128.03,129.15,261.5,1050.7
+low,ambiguous,92,84.35,85.28,129.4,43.15
+third,screen_diff,92,148.75,149.65,419.6,139.8
+octave,screen_diff,92,170.57,172.50,462,924
+rise1,plateau,93,115.80,116.60,264.15,
+rise2,plateau,93,117.10,117.75,266.91,
+rise3,plateau,93,123.87,124.90,261.1,

@@ -1,0 +1,334 @@
+stream,mode,pad,id,clip,start_s,end_s,reason,n,blank,median_hz,first_hz,last_hz
+screen,,,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,142,0,16.41,16.52,16.41
+screen,,,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,62,0,47.22,47.2,47.22
+screen,,,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,54,0,139.83,139.95,139.83
+screen,,,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,66,0,17.84,17.23,17.84
+screen,,,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,100,0,267.73,261.18,275.76
+screen,,,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,124,0,260.24,260.24,260.24
+screen,,,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,72,0,258.53,258.53,258.53
+screen,,,overlap,94,63.56,65.35,New C8 energy with residual C7,72,0,2106.04,2106.46,2106.04
+screen,,,repeats,94,79.49,84.79,DETECTED blank while label may persist,212,212,,,
+v010,standard,0,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,135,130.40444,131.18804,130.40444
+v011,standard,0,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,135,130.40444,131.18804,130.40444
+v010,standard,0,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,1,188.94156,189.18542,189.03788
+v011,standard,0,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,1,188.94156,189.18542,189.03788
+v010,standard,0,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.99022,420.00702,2105.39956
+v011,standard,0,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.99022,420.00702,2105.39956
+v010,standard,0,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,63,245.60052,245.61361,245.3316
+v011,standard,0,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,63,245.60052,245.61361,245.3316
+v010,standard,0,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.27444,261.1912,275.73779
+v011,standard,0,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.27444,261.1912,275.73779
+v010,standard,0,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.38099,260.12683,267.63781
+v011,standard,0,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.36942,260.13537,267.61756
+v010,standard,0,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,1,260.36381,258.53187,260.77388
+v011,standard,0,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,2,260.29585,258.53133,261.07991
+v010,standard,0,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2106.40855,2108.52865,2106.4071
+v011,standard,0,overlap,94,63.56,65.35,New C8 energy with residual C7,75,32,2106.61843,2108.52865,4248.30663
+v010,standard,0,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,157,4267.39206,4264.46019,4268.42782
+v011,standard,0,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,139,4259.83857,4264.46019,4256.76944
+v010,standard,256,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,149,146,3721.46798,3721.46798,3721.46798
+v011,standard,256,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,149,146,3721.46798,3721.46798,3721.46798
+v010,standard,256,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.94829,189.0548,201.16516
+v011,standard,256,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.94829,189.0548,201.16516
+v010,standard,256,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.08393,420.0936,2105.53339
+v011,standard,256,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.08393,420.0936,2105.53339
+v010,standard,256,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,41,248.92638,248.90408,2405.6317
+v011,standard,256,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,41,248.92638,248.90408,2405.6317
+v010,standard,256,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.58255,261.19038,275.75351
+v011,standard,256,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.58255,261.19038,275.75351
+v010,standard,256,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.3765,260.23402,267.63241
+v011,standard,256,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.36453,260.09955,267.63123
+v010,standard,256,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,10,261.27346,258.52359,261.44858
+v011,standard,256,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,11,261.27293,258.50737,262.07524
+v010,standard,256,overlap,94,63.56,65.35,New C8 energy with residual C7,75,45,2105.76336,2107.70035,2106.16954
+v011,standard,256,overlap,94,63.56,65.35,New C8 energy with residual C7,75,45,2105.76336,2107.70035,2106.16954
+v010,standard,256,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,167,4266.41274,4239.00428,4266.41265
+v011,standard,256,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,146,4248.10311,4239.00428,4248.10639
+v010,standard,512,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,143,3718.06074,3718.06074,3718.06074
+v011,standard,512,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,143,3718.06074,3718.06074,3718.06074
+v010,standard,512,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,2,188.92804,189.01993,188.98425
+v011,standard,512,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,2,188.92804,189.01993,188.98425
+v010,standard,512,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.79988,418.36716,419.26518
+v011,standard,512,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.79988,418.36716,419.26518
+v010,standard,512,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,43,247.08315,245.53682,249.02044
+v011,standard,512,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,43,247.08315,245.53682,249.02044
+v010,standard,512,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.71953,261.1947,275.55377
+v011,standard,512,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.71953,261.1947,275.55377
+v010,standard,512,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.3407,262.31399,266.90187
+v011,standard,512,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.34179,262.31349,266.90165
+v010,standard,512,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,11,258.59138,258.5526,261.77496
+v011,standard,512,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,9,258.59054,258.55198,261.8242
+v010,standard,512,overlap,94,63.56,65.35,New C8 energy with residual C7,75,40,2106.04096,2107.7434,2106.21162
+v011,standard,512,overlap,94,63.56,65.35,New C8 energy with residual C7,75,40,2106.04096,2107.7434,2106.21162
+v010,standard,512,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,163,4251.7026,4251.675,4267.68831
+v011,standard,512,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,151,4251.72899,4251.675,4258.48529
+v010,standard,768,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,133,130.79005,131.18689,130.21535
+v011,standard,768,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,133,130.79005,131.18689,130.21535
+v010,standard,768,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,1,188.94539,189.11861,201.14388
+v011,standard,768,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,1,188.94539,189.11861,201.14388
+v010,standard,768,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,419.7883,420.08667,419.36174
+v011,standard,768,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,419.79108,420.08749,419.3612
+v010,standard,768,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,43,248.57663,245.49329,248.93033
+v011,standard,768,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,43,248.57663,245.49329,248.93033
+v010,standard,768,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,104,0,267.54225,261.1935,275.65121
+v011,standard,768,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,104,0,267.54225,261.1935,275.65121
+v010,standard,768,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.42833,259.9198,264.85005
+v011,standard,768,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.42794,259.9217,264.84935
+v010,standard,768,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,1,261.48571,258.5697,261.60513
+v011,standard,768,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,1,261.48491,258.56934,261.60569
+v010,standard,768,overlap,94,63.56,65.35,New C8 energy with residual C7,75,42,2105.15897,2107.83752,2105.4337
+v011,standard,768,overlap,94,63.56,65.35,New C8 energy with residual C7,75,42,2105.15897,2107.83752,2105.4337
+v010,standard,768,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,166,4265.43645,4249.26768,4268.95521
+v011,standard,768,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,144,4248.90417,4249.26768,4246.95345
+v010,standard,1024,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,142,1179.74139,131.10146,2227.80336
+v011,standard,1024,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,142,1179.74139,131.10146,2227.80336
+v010,standard,1024,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.96504,189.14802,189.02929
+v011,standard,1024,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.96504,189.14802,189.02929
+v010,standard,1024,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.0101,420.03507,2105.45388
+v011,standard,1024,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.0101,420.03507,2105.45388
+v010,standard,1024,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,63,245.7455,245.68105,246.59697
+v011,standard,1024,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,63,245.7455,245.68105,246.59697
+v010,standard,1024,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.77004,261.19395,275.73924
+v011,standard,1024,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.77004,261.19395,275.73924
+v010,standard,1024,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.38442,260.14126,267.6372
+v011,standard,1024,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.36072,260.33502,267.61729
+v010,standard,1024,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,14,258.6359,258.60087,262.07796
+v011,standard,1024,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,13,258.63629,258.60303,262.12323
+v010,standard,1024,overlap,94,63.56,65.35,New C8 energy with residual C7,75,45,2105.21802,2108.5751,2105.52203
+v011,standard,1024,overlap,94,63.56,65.35,New C8 energy with residual C7,75,43,2105.21803,2108.5751,4259.09388
+v010,standard,1024,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,152,4249.46465,4248.74095,4267.70051
+v011,standard,1024,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,141,4253.8346,4248.74095,4258.2716
+v010,standard,1280,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,136,130.98639,131.14576,130.95186
+v011,standard,1280,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,136,130.98639,131.14576,130.95186
+v010,standard,1280,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.98896,189.11756,201.17862
+v011,standard,1280,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.98896,189.11756,201.17862
+v010,standard,1280,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.06988,420.07856,2105.39597
+v011,standard,1280,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.06988,420.07856,2105.39597
+v010,standard,1280,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,65,247.15486,247.15486,247.15486
+v011,standard,1280,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,65,247.15486,247.15486,247.15486
+v010,standard,1280,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.36894,261.19046,275.6983
+v011,standard,1280,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.36894,261.19046,275.6983
+v010,standard,1280,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.36267,261.9895,266.84634
+v011,standard,1280,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.35821,261.83811,266.87972
+v010,standard,1280,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,5,259.42343,258.5264,261.82613
+v011,standard,1280,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,13,258.55943,258.52568,261.96447
+v010,standard,1280,overlap,94,63.56,65.35,New C8 energy with residual C7,75,45,2105.3184,2107.69864,2105.60661
+v011,standard,1280,overlap,94,63.56,65.35,New C8 energy with residual C7,75,45,2105.3184,2107.69864,2105.60661
+v010,standard,1280,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,122,4247.54502,4249.62184,4265.98944
+v011,standard,1280,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,112,4247.54497,4249.62184,4256.13042
+v010,standard,1536,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,129,131.02978,132.29842,132.16386
+v011,standard,1536,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,129,131.02978,132.29842,132.16386
+v010,standard,1536,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,1,188.93913,189.05359,201.49342
+v011,standard,1536,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,1,188.93913,189.05359,201.49342
+v010,standard,1536,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.04801,420.06445,419.15357
+v011,standard,1536,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.04801,420.06445,419.15357
+v010,standard,1536,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,64,247.23742,246.84918,247.55414
+v011,standard,1536,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,64,247.23742,246.84918,247.55414
+v010,standard,1536,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.68794,261.19243,275.67424
+v011,standard,1536,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.68794,261.19243,275.67424
+v010,standard,1536,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.37163,260.10101,266.89628
+v011,standard,1536,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.36312,260.09814,266.89285
+v010,standard,1536,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,11,258.57509,258.52752,261.80343
+v011,standard,1536,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,14,258.54465,258.50133,262.12387
+v010,standard,1536,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2107.80163,2107.77154,2107.54943
+v011,standard,1536,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2107.80163,2107.77154,2107.54943
+v010,standard,1536,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,136,4235.25571,4239.00036,4251.66473
+v011,standard,1536,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,121,4235.25589,4239.00036,4247.39484
+v010,standard,1792,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,132,131.16288,131.20078,131.16016
+v011,standard,1792,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,132,131.16288,131.20078,131.16016
+v010,standard,1792,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,9,188.92078,189.05687,67.05804
+v011,standard,1792,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,9,188.92078,189.05687,67.05804
+v010,standard,1792,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,419.82871,419.83065,2105.51707
+v011,standard,1792,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,419.83244,419.83435,2105.34603
+v010,standard,1792,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,41,248.87732,245.50295,248.89485
+v011,standard,1792,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,41,248.87732,245.50295,248.89485
+v010,standard,1792,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.71248,261.19879,275.64886
+v011,standard,1792,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.71248,261.19879,275.64886
+v010,standard,1792,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.34215,261.97597,266.80625
+v011,standard,1792,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.29525,259.29424,264.87342
+v010,standard,1792,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,76,15,258.501,258.46349,258.50127
+v011,standard,1792,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,76,18,258.51232,258.4777,258.51264
+v010,standard,1792,overlap,94,63.56,65.35,New C8 energy with residual C7,75,39,2106.26003,2108.57776,2106.30994
+v011,standard,1792,overlap,94,63.56,65.35,New C8 energy with residual C7,75,39,2106.26003,2108.57776,2106.30994
+v010,standard,1792,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,166,4261.09972,4249.29976,4267.69547
+v011,standard,1792,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,187,4266.2059,4239.38743,4254.71111
+v010,standard,2048,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,138,65.52816,65.71918,65.53523
+v011,standard,2048,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,138,65.52816,65.71918,65.53523
+v010,standard,2048,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.95236,189.15798,189.08511
+v011,standard,2048,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.95236,189.15798,189.08511
+v010,standard,2048,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.09506,420.10867,2105.43061
+v011,standard,2048,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.09506,420.10867,2105.43061
+v010,standard,2048,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,66,246.72862,246.72862,246.72862
+v011,standard,2048,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,66,246.72862,246.72862,246.72862
+v010,standard,2048,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,266.30474,261.19237,275.74193
+v011,standard,2048,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,266.30474,261.19237,275.74193
+v010,standard,2048,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.41896,259.56735,264.81775
+v011,standard,2048,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.42913,259.57113,264.8949
+v010,standard,2048,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,13,258.59362,258.55877,262.34841
+v011,standard,2048,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,14,258.62898,258.59545,262.30379
+v010,standard,2048,overlap,94,63.56,65.35,New C8 energy with residual C7,76,37,2107.23505,2107.32421,2107.07276
+v011,standard,2048,overlap,94,63.56,65.35,New C8 energy with residual C7,76,36,2107.23506,2107.32421,2107.07276
+v010,standard,2048,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,175,4267.28369,4248.1052,4268.7842
+v011,standard,2048,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,169,4263.17849,4248.09916,4268.78231
+v010,strong,0,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,138,130.44315,131.11905,130.41789
+v011,strong,0,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,138,130.44315,131.11905,130.41789
+v010,strong,0,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,189.01675,189.10282,189.09855
+v011,strong,0,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,189.01675,189.10282,189.09855
+v010,strong,0,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.00549,420.01508,2105.4583
+v011,strong,0,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.00549,420.01508,2105.4583
+v010,strong,0,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,68,,,
+v011,strong,0,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,68,,,
+v010,strong,0,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.69999,261.14089,275.75637
+v011,strong,0,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.69999,261.14089,275.75637
+v010,strong,0,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.48977,260.35765,267.62965
+v011,strong,0,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.48977,260.35765,267.62965
+v010,strong,0,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,0,261.28659,258.48842,261.26805
+v011,strong,0,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,0,261.28659,258.48842,261.26805
+v010,strong,0,overlap,94,63.56,65.35,New C8 energy with residual C7,75,15,2106.90026,2108.47844,4247.15109
+v011,strong,0,overlap,94,63.56,65.35,New C8 energy with residual C7,75,15,2106.90026,2108.47844,4247.15109
+v010,strong,0,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,160,4259.49624,4264.47912,4248.34824
+v011,strong,0,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,160,4259.49624,4264.47912,4248.34824
+v010,strong,256,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,149,136,130.5185,132.39471,130.3777
+v011,strong,256,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,149,136,130.5185,132.39471,130.3777
+v010,strong,256,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.98097,189.13029,189.09434
+v011,strong,256,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.98097,189.13029,189.09434
+v010,strong,256,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.83851,419.95783,419.79638
+v011,strong,256,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.83851,419.95783,419.79638
+v010,strong,256,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,30,246.71444,244.14269,2392.36746
+v011,strong,256,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,30,246.71444,244.14269,2392.36746
+v010,strong,256,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.57119,261.14685,272.99698
+v011,strong,256,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.57119,261.14685,272.99698
+v010,strong,256,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.39583,260.23709,267.63129
+v011,strong,256,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.39584,260.23739,267.63125
+v010,strong,256,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,19,258.55812,258.52357,262.12686
+v011,strong,256,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,19,258.55936,258.52456,262.12686
+v010,strong,256,overlap,94,63.56,65.35,New C8 energy with residual C7,75,44,2106.43012,2108.18795,2106.44167
+v011,strong,256,overlap,94,63.56,65.35,New C8 energy with residual C7,75,44,2106.43012,2108.18795,2106.44167
+v010,strong,256,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,173,4262.36202,4266.13328,4248.29935
+v011,strong,256,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,173,4262.36202,4266.13328,4248.29935
+v010,strong,512,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,132,130.10553,129.91895,3718.41059
+v011,strong,512,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,132,130.10553,129.91895,3718.41059
+v010,strong,512,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.98826,189.02216,189.18645
+v011,strong,512,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.98826,189.02216,189.18645
+v010,strong,512,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.8941,419.92098,419.84013
+v011,strong,512,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.96993,419.98576,419.89761
+v010,strong,512,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,40,248.32653,247.3321,248.93169
+v011,strong,512,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,40,248.32653,247.3321,248.93169
+v010,strong,512,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.72117,261.19197,275.55374
+v011,strong,512,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.72117,261.19197,275.55374
+v010,strong,512,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.55659,260.23826,267.53213
+v011,strong,512,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.47688,260.28833,267.53022
+v010,strong,512,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,9,258.54778,258.50239,261.16742
+v011,strong,512,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,12,258.55015,258.50505,258.5504
+v010,strong,512,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2106.21313,2106.44102,2106.30727
+v011,strong,512,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2106.21313,2106.44102,2106.30727
+v010,strong,512,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,151,4251.67835,4251.675,4248.10477
+v011,strong,512,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,151,4251.67835,4251.675,4248.10477
+v010,strong,768,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,136,129.97316,129.98581,130.72342
+v011,strong,768,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,136,129.97316,129.98581,130.72342
+v010,strong,768,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,189.08281,189.14238,189.73316
+v011,strong,768,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,189.08281,189.14238,189.73316
+v010,strong,768,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,420.06921,420.08092,2105.703
+v011,strong,768,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,420.06771,420.07958,2105.70294
+v010,strong,768,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,42,248.73568,245.80168,248.79375
+v011,strong,768,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,42,248.73568,245.80168,248.79375
+v010,strong,768,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,104,0,267.65709,261.19638,275.60346
+v011,strong,768,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,104,0,267.65709,261.19638,275.60346
+v010,strong,768,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.35462,260.06917,267.28225
+v011,strong,768,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.35519,260.06839,267.28073
+v010,strong,768,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,6,258.54443,258.50587,261.02558
+v011,strong,768,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,6,258.54478,258.50612,261.0256
+v010,strong,768,overlap,94,63.56,65.35,New C8 energy with residual C7,75,36,2106.24694,2107.57091,2106.32449
+v011,strong,768,overlap,94,63.56,65.35,New C8 energy with residual C7,75,36,2106.24694,2107.57091,2106.32449
+v010,strong,768,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,109,4247.64885,4252.08731,4247.41445
+v011,strong,768,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,109,4247.64885,4252.08731,4247.41445
+v010,strong,1024,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,96,65.6865,65.86176,132.63015
+v011,strong,1024,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,96,65.6865,65.86176,132.63015
+v010,strong,1024,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,189.01799,189.09746,189.17542
+v011,strong,1024,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,189.01799,189.09746,189.17542
+v010,strong,1024,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.00896,420.03885,419.95882
+v011,strong,1024,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.00901,420.03894,419.95884
+v010,strong,1024,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,65,4077.47145,4077.47145,4077.47145
+v011,strong,1024,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,65,4077.47145,4077.47145,4077.47145
+v010,strong,1024,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.75484,261.141,275.75966
+v011,strong,1024,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.75484,261.141,275.75966
+v010,strong,1024,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.4639,260.27939,267.64026
+v011,strong,1024,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.46375,260.27987,267.64025
+v010,strong,1024,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,7,259.43436,258.52638,262.43809
+v011,strong,1024,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,7,259.43443,258.52668,262.43807
+v010,strong,1024,overlap,94,63.56,65.35,New C8 energy with residual C7,75,43,2106.46836,2108.56135,2106.45146
+v011,strong,1024,overlap,94,63.56,65.35,New C8 energy with residual C7,75,43,2106.46836,2108.56135,2106.45146
+v010,strong,1024,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,135,4248.66565,4248.66565,4248.15725
+v011,strong,1024,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,135,4248.66565,4248.66565,4248.15725
+v010,strong,1280,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,138,130.43642,131.13571,130.41263
+v011,strong,1280,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,138,130.43642,131.13571,130.41263
+v010,strong,1280,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.98628,189.1654,201.1424
+v011,strong,1280,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,65,0,188.98628,189.1654,201.1424
+v010,strong,1280,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.80725,419.92035,419.74708
+v011,strong,1280,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.80725,419.92035,419.74708
+v010,strong,1280,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,68,,,
+v011,strong,1280,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,68,,,
+v010,strong,1280,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.66652,261.14595,275.69504
+v011,strong,1280,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.66652,261.14595,275.69504
+v010,strong,1280,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.28809,259.46244,264.8945
+v011,strong,1280,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.28798,259.46197,264.89414
+v010,strong,1280,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,0,261.22464,258.50404,261.21789
+v011,strong,1280,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,0,260.79286,258.50493,260.84346
+v010,strong,1280,overlap,94,63.56,65.35,New C8 energy with residual C7,75,44,2106.12913,2108.50145,2106.26184
+v011,strong,1280,overlap,94,63.56,65.35,New C8 energy with residual C7,75,44,2106.12913,2108.50145,2106.26184
+v010,strong,1280,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,114,4247.55029,4249.62184,4268.5244
+v011,strong,1280,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,114,4247.55029,4249.62184,4268.5244
+v010,strong,1536,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,126,131.21847,132.3364,3719.91214
+v011,strong,1536,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,126,131.21847,132.3364,3719.91214
+v010,strong,1536,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.99603,189.15826,189.12946
+v011,strong,1536,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.99603,189.15826,189.12946
+v010,strong,1536,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.96846,419.99467,419.87533
+v011,strong,1536,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,419.76417,420.11674,419.77108
+v010,strong,1536,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,43,248.75054,246.48954,248.79789
+v011,strong,1536,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,43,248.75054,246.48954,248.79789
+v010,strong,1536,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.69978,261.18439,275.71098
+v011,strong,1536,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.69978,261.18439,275.71098
+v010,strong,1536,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.41457,261.94257,266.54903
+v011,strong,1536,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.34049,260.1345,266.74251
+v010,strong,1536,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,9,258.57619,258.52785,261.8381
+v011,strong,1536,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,2,258.57455,258.5265,260.48003
+v010,strong,1536,overlap,94,63.56,65.35,New C8 energy with residual C7,75,36,2108.15502,2108.15656,2107.58952
+v011,strong,1536,overlap,94,63.56,65.35,New C8 energy with residual C7,75,36,2108.15502,2108.15656,2107.58952
+v010,strong,1536,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,155,4247.61524,4239.09705,4247.87166
+v011,strong,1536,repeats,94,79.49,84.79,DETECTED blank while label may persist,223,155,4247.61524,4239.09705,4247.87166
+v010,strong,1792,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,131,131.13608,132.56638,130.54979
+v011,strong,1792,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,131,131.13608,132.56638,130.54979
+v010,strong,1792,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,3,188.93572,189.11023,1928.20845
+v011,strong,1792,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,3,188.93572,189.11023,1928.20845
+v010,strong,1792,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,419.92681,419.94037,2105.52011
+v011,strong,1792,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,55,0,419.9265,419.93969,2105.51857
+v010,strong,1792,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,27,248.91419,245.54692,4080.46462
+v011,strong,1792,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,69,27,248.91419,245.54692,4080.46462
+v010,strong,1792,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.71333,261.19527,275.64943
+v011,strong,1792,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,267.71333,261.19527,275.64943
+v010,strong,1792,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.5074,260.19168,267.439
+v011,strong,1792,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.5074,260.19168,267.439
+v010,strong,1792,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,76,5,258.49371,258.45543,260.9709
+v011,strong,1792,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,76,5,258.49371,258.45543,260.9709
+v010,strong,1792,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2106.15043,2108.54931,2106.30928
+v011,strong,1792,overlap,94,63.56,65.35,New C8 energy with residual C7,75,37,2106.15043,2108.54931,2106.30928
+v010,strong,1792,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,201,4249.09622,4250.88495,4247.97007
+v011,strong,1792,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,201,4249.09622,4250.88495,4247.97007
+v010,strong,2048,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,137,130.48087,130.89961,130.48087
+v011,strong,2048,decay1,92,79.41,82.94,Multiple decays with little evidence for the displayed C0,148,137,130.48087,130.89961,130.48087
+v010,strong,2048,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.95629,189.13058,189.10964
+v011,strong,2048,decay2,92,109.56,111.09,Line near 189 Hz while phone displays about 47.2 Hz,64,0,188.95629,189.13058,189.10964
+v010,strong,2048,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.0895,420.11154,420.01062
+v011,strong,2048,early_third,92,146.71,148.04,First of two 139.8 Hz stretches,56,0,420.0895,420.11154,420.01062
+v010,strong,2048,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,65,4080.49899,4080.49899,4080.49899
+v011,strong,2048,decay3,93,18.16,19.79,Phone reads 17–18 Hz with energy near 248–251 Hz,68,65,4080.49899,4080.49899,4080.49899
+v010,strong,2048,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,266.30439,261.20054,275.55459
+v011,strong,2048,ramp,93,70,72.5,Moving control with pitch rise near 261–275 Hz,105,0,266.30439,261.20054,275.55459
+v010,strong,2048,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.39392,260.22312,267.61615
+v011,strong,2048,flat1,93,114.89,118.01,Phone stays near 260.24 Hz through a moving tuning segment,131,0,264.41672,260.22032,267.61629
+v010,strong,2048,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,23,258.5772,258.5388,262.07851
+v011,strong,2048,flat2,93,123.60,125.39,Phone stays near 258.53 Hz through a smaller rise,75,5,259.43931,258.53957,260.54762
+v010,strong,2048,overlap,94,63.56,65.35,New C8 energy with residual C7,76,0,4244.14458,2106.62234,4247.8276
+v011,strong,2048,overlap,94,63.56,65.35,New C8 energy with residual C7,76,0,4244.14458,2106.62234,4247.8276
+v010,strong,2048,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,110,4248.7851,4253.39679,4247.96973
+v011,strong,2048,repeats,94,79.49,84.79,DETECTED blank while label may persist,222,110,4248.7851,4253.39679,4247.96973

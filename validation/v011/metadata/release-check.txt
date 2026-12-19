@@ -1,0 +1,19 @@
+0.0.10 clip 92: 5330 checked hops
+  Published frequencies match the whole-file replay.
+  2.60 seconds from the transition, near 192 / 973 / 1808 Hz, other, missing 0 103 3 0 4
+  Active Hz, proposed Hz, retained Hz, winner Hz, published Hz: 191.790063066 1808.33936471 1808.33936471 1807.99675961 1807.1892442874541
+  preSeries [(192, 4.1156), (1808, 3.373)]
+  preOverride [(192, 4.1156), (1808, 3.373)]
+  hmmInput [(192, 0.45), (1808, 4.6656)]
+0.0.11 clip 92: 5330 checked hops
+  Published frequencies match the whole-file replay.
+  2.60 seconds from the transition, near 192 / 973 / 1808 Hz, other, missing 108 0 0 0 2
+  Active Hz, proposed Hz, retained Hz, winner Hz, published Hz: 191.790063066 0.0 0.0 191.79507553 192.00700975403447
+  preSeries [(192, 4.1156)]
+  preOverride [(192, 4.1156)]
+  hmmInput [(192, 4.1156)]
+PASS 32 decision and harmonic frame pairs
+Verified 54 prior CSV hashes, fixed baseline metrics and paired partitions.
+Application source archive matches.
+Native builds and result inventories match.
+PASS. Paired tables and offline viewer regenerated exactly.
