@@ -1,8 +1,12 @@
-# Instrument Tuner 110 · v0.0.9 development kit
+# Instrument Tuner 110 · v0.0.10 development kit
 
 This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
 
 ## Start here
+
+Open the [offline chromaharp comparison](validation/v010/index.html) or see the [v0.0.10 validation report](validation/v010/README.md), [engineering record](RELEASE_010.md) and [reproduction guide](tests/release10/README.md). The added tests cover the latest chromaharp recording, third-partial interference, genuine upper and sub-bass attacks, and the reset behavior of the strobe. The previous tuning and acquisition metrics are retained.
+
+## v0.0.9 reference
 
 Read the [v0.0.9 validation report](validation/v009/README.md) and [engineering record](RELEASE_009.md). The expanded [controlled motion and beat tests](tests/motion9/synthetic/README.md), [recorded motion tests](tests/motion9/recorded/README.md), [field replay](tests/motion9/field/README.md), and [release regression checks](tests/release9/README.md) include the frozen v0.0.8 comparison.
 
@@ -27,7 +31,7 @@ cd InstrumentTuner110_Dev
 python3 tests/verify.py
 ```
 
-This builds the 26 native core sources listed by the app's CMake manifest and runs the MONO checks and 20 adapted Gemini suites. It uses synthetic inputs and does not need the Android SDK. For a quicker iteration, run `python3 tests/verify.py --daily-only`. The quick run includes all MONO diagnostics, the 36 note transitions and 24 range checks. For the v0.0.9 expanded motion and recorded-audio comparison use the version-specific runners linked above.
+This builds the 26 native core sources listed by the app's CMake manifest and runs the MONO checks and 20 adapted Gemini suites. It uses synthetic inputs and does not need the Android SDK. For a quicker iteration, run `python3 tests/verify.py --daily-only`. The quick run includes all MONO diagnostics, the 36 note transitions and 24 range checks. For the v0.0.10 comparison, follow [these instructions](tests/release10/README.md). For the v0.0.9 expanded motion and recorded-audio comparison use the version-specific runners linked above.
 
 If the app lives in a different directory, pass the folder that contains `app/`. For example, for a sibling checkout named `model110`, run `python3 tests/verify.py --app-root ../model110`. Use `--out` to select a fresh results directory or `--jobs 1` to limit parallel compilation. The default `build/host/` is disposable. The reference data under `validation/` stays unchanged.
 

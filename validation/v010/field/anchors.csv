@@ -1,0 +1,14 @@
+window,role,start_s,end_s,offset_s_hz_pairs,acoustic_evidence
+partial_dip,modulation,26.00,27.70,0:87.2 1.7:87.1,The 2f line near 174 Hz dips and recovers as 1f stays near 87 Hz. Cause unidentified.
+bass_turn,challenge,43.80,47.10,0:89.1 0.48:89.6 1.2:91 1.68:91.6 2.16:92.8 2.65:94.3 3.3:96,Moving 1f plus 179 to 192 Hz and 364 to 386 Hz lines under transients
+bass_screen,screen,47.10,48.85,0:96 1.75:96,Strong 192 and 388 Hz lines plus weaker 96 and 289 Hz components
+clean_G2,control,74.00,77.10,0:98 3.1:97.8,Stable 98 and 196 Hz with stretched 394 and 494 Hz partials
+high_competitor,challenge,80.30,81.68,0:120.4 0.99:120.5 1.18:122.9 1.38:124.8,120 and 241 and 363 Hz rise together despite a second strong line near 1634 Hz
+clean_C3,control,85.00,87.00,0:131 2:131,131 and 263 Hz plus 395 and 529 Hz
+one_third,challenge,98.48,99.28,0:124.4 0.8:124.4,124 and 249 and 375 and 502 Hz series. The late restrike adds other lines
+fast_up,turn,119.00,119.80,0:320.3 0.2:326.6 0.4:332 0.6:338 0.8:343.5,1f through 4f rise together
+turn_reentry,turn,127.50,128.20,0:311.5 0.17:313.5 0.35:317.5 0.52:321.2 0.70:323.4,2f through 5f rise together beside an almost fixed 1180 Hz line
+third_A,challenge,143.20,144.50,0:359.2 0.22:363.2 0.65:362.5 1.3:362,Approximately 362 and 725 and 1090 Hz. 1f and 2f compete with 3f
+third_B,challenge,152.65,154.25,0:350.8 0.23:356.5 0.69:356 1.60:355.5,3f and 4f give way to 2f and 3f. Weak 1f. The last 0.35 seconds have sparse support
+stale_screen,screen,182.00,183.20,0:201 1.2:201,402 and 603 and 805 Hz. Late 1008 Hz and 1212 Hz also support this spacing
+clean_E3,control,203.00,204.80,0:165.1 1.8:164.7,330 and 496 Hz plus 663 and 831 Hz with some 165 Hz

@@ -1,0 +1,12 @@
+{
+  "v009": {
+    "jobs": "b13c69c6577c3ffe54aff92b69f8683c01f8a4f8db5de59a214ff0c2687dd6b9",
+    "play": "73c60942b874f77a374f062090d5be25a370985d68e8f1e1f08b4a72aa88b289",
+    "core.a": "be22b083bbc3a8fd66cf22ad3b295e24cb6afc7e76f033176351d5df83ef6484"
+  },
+  "v010": {
+    "jobs": "349688f966b4cc2be5ccb5a0b0e1bf5f054d589ff312acaca74d5dbe612152de",
+    "play": "9d395e46b84cfe4ac6f3939fa90bc858e61493eacd2ad571ccbb95b7407e1b40",
+    "core.a": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034"
+  }
+}

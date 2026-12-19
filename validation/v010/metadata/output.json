@@ -1,0 +1,37 @@
+{
+  "v009": {
+    "mono_bytes": 163248,
+    "lockin_bytes": 90728,
+    "reset_equal": 616
+  },
+  "v010": {
+    "mono_bytes": 254000,
+    "lockin_bytes": 90728,
+    "reset_equal": 616
+  },
+  "checks": {
+    "live": {
+      "frames": 344,
+      "changed": 24,
+      "references_changed": [
+        390,
+        440
+      ]
+    },
+    "locked": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    },
+    "preset": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    },
+    "pickup": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    }
+  }
+}

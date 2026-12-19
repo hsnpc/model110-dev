@@ -1,0 +1,14 @@
+window,role,start_s,end_s,samples,within50,above200,below200,blank,shown_median_hz
+partial_dip,modulation,26.0,27.7,68,68,0,0,0,87.16
+bass_turn,challenge,43.8,47.1,132,51,2,0,0,88.38
+bass_screen,screen,47.1,48.85,70,0,70,0,0,2880.1
+clean_G2,control,74.0,77.1,124,124,0,0,0,97.97
+high_competitor,challenge,80.3,81.68,55,51,3,0,1,120.75
+clean_C3,control,85.0,87.0,80,80,0,0,0,131.05
+one_third,challenge,98.48,99.28,32,32,0,0,0,124.2
+fast_up,turn,119.0,119.8,32,3,0,0,0,312.02
+turn_reentry,turn,127.5,128.2,28,5,0,0,0,295.55
+third_A,challenge,143.2,144.5,52,3,49,0,0,1089.12
+third_B,challenge,152.65,154.25,64,0,64,0,0,1064.01
+stale_screen,screen,182.0,183.2,48,0,0,0,0,193.52
+clean_E3,control,203.0,204.8,72,72,0,0,0,164.83

@@ -1,0 +1,26 @@
+{
+  "runtime": "Qt WebEngine",
+  "checks": "All intervals and profiles, counts, scrub, numeric readout and horizontal fit",
+  "layouts": [
+    {
+      "width": 320,
+      "height": 447,
+      "views": 26
+    },
+    {
+      "width": 360,
+      "height": 760,
+      "views": 26
+    },
+    {
+      "width": 640,
+      "height": 320,
+      "views": 26
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "views": 26
+    }
+  ]
+}

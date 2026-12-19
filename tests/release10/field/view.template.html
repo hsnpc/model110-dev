@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MODEL 110 · Chromaharp replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#142638;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(100% - 32px,960px);margin:36px auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b6c3ce;padding:0 0 12px;letter-spacing:2px;font-size:.78rem;font-weight:750}header span{letter-spacing:.5px;font-weight:500}
+h1{font-size:clamp(26px,4vw,41px);letter-spacing:-1.2px;margin:19px 0 5px;line-height:1.2}p{margin:8px 0 17px;color:#405366;max-width:83ch}label,small{font-size:.86rem;color:#43586a}
+.controls{display:flex;flex-wrap:wrap;gap:15px;margin:22px 0}.controls label:first-child{flex:1 0 60%}select{appearance:auto;margin-top:4px;width:100%;color:#14334d;background:white;border:1px solid #afbfce;padding:10px 6px;border-radius:5px;font:inherit;font-size:1rem}
+article{border:1px solid #d5dde3;background:white;padding:clamp(14px,3vw,30px);border-radius:12px}h2{margin:0;font-size:1.35rem}strong{color:#0a6656}
+.key,.axis,.serieshead,.details{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.92rem}.key{justify-content:flex-start;gap:12px 18px;margin:18px 0 24px}
+.key i{width:11px;height:11px;display:inline-block;border-radius:2px;margin-right:5px}.n{background:#107c69}.m{background:#dde4e8}.h{background:#bb4b25}.l{background:#5356b5}
+#timeline{position:relative;cursor:crosshair}.series{margin:0 0 16px}.serieshead{margin-bottom:4px;font-weight:650}.serieshead small{font-weight:400}
+.cells{display:flex;height:33px;position:relative}.cells i{display:block;flex:1;border-right:1px solid #ffffff55}.tick{position:absolute;top:-2px;bottom:-2px;width:2px;background:#142638;border:1px solid #142638;box-shadow:0 0 0 1px #fff;pointer-events:none}
+.axis{font-size:.78rem;color:#53677b}input{width:100%;margin:7px 0 14px;accent-color:#173756}.details{background:#edf3f5;padding:13px;border-radius:5px;display:grid;grid-template-columns:repeat(4,1fr)}.details b{display:block}
+#desc{min-height:2.5em}footer{font-size:.87rem;padding:16px 0}a{color:#07598b}.sub{font-size:.82rem;color:#53677b;margin-top:13px}div[hidden]{display:none}
+@media(max-width:640px){main{margin:17px auto}.details{grid-template-columns:1fr 1fr}.controls label{width:100%}header{font-size:.67rem;letter-spacing:1px}select{font-size:.9rem}.serieshead{display:block}.serieshead small{display:block;font-size:.78rem}.key{font-size:.79rem}.cells{height:28px}.cells i{border:0}}
+</style></head><body><main>
+<header>MODEL 110 <span>MONO &nbsp; / &nbsp; FIELD 89 &nbsp; / &nbsp; 0.0.10</span></header>
+<h1>Chromaharp tuning, frame by frame</h1>
+<p>Compare the same recording through two engine versions. The phone row shows what was visible in the original v0.0.9 video. The replay rows use the decoded audio.</p>
+<div class="controls"><label>Video interval<select id="part"></select></label><label>Suppression<select id="mode"><option value="standard">Standard</option><option value="strong">Strong</option></select></label></div>
+<article>
+<h2 id="heading"></h2><p id="desc"></p>
+<div class="key"><span><i class="n"></i>Within ±50¢</span><span><i class="h"></i>High</span><span><i class="l"></i>Low</span><span><i class="m"></i>No reading</span></div>
+<div id="timeline"></div><div id="axis" class="axis"></div>
+<label for="scrub">Move through the replay &nbsp; <b id="pos"></b></label><input type="range" id="scrub" min="0" value="0">
+<div class="details" id="values" aria-live="polite"></div>
+<div class="sub" id="note"></div>
+</article>
+<footer><strong>Reading the results</strong><p>Each block is one observation. The screen was read at 40 Hz and includes display holds. A host frame spans about 24 ms. Screen and replay sampling are approximate, so a selected time shows the nearest sample in each row. Blank screen cells can also mean an illegible reading. The acoustic reference follows the spacing of measured partials. It is a coarse pitch guide, not a precision tuning standard.</p>
+<p>The 13 intervals emphasize difficult passages. Their counts do not estimate accuracy across all instruments. <a href="field/final/paired.csv">Paired counts</a> · <a href="field/anchors.csv">Acoustic reference</a> · <a href="field/final/bands.csv">Harmonics</a></p></footer>
+</main><script>
+'use strict';
+const data=/*DATA*/[];
+const by=id=>document.getElementById(id), part=by('part'), mode=by('mode'), scrub=by('scrub');
+const stamp=t=>Math.floor(t/60)+':'+(t%60).toFixed(2).padStart(5,'0');
+const names=['Phone · 0.0.9','Engine · 0.0.9','Engine · 0.0.10'];
+const freq=f=>f>0?f.toFixed(1)+' Hz':'—';
+let set=[],block;
+data.forEach((w,i)=>part.add(new Option(stamp(w.a)+' – '+stamp(w.b)+'  ·  '+w.title,i)));
+function cursor(){
+ const index=+scrub.value, t=set[1][index][0], fields=[['Acoustic guide',freq(set[1][index][1])]];
+ by('pos').textContent=t.toFixed(3)+' s';
+ set.forEach((seq,j)=>{
+   if(j===0&&mode.value==='strong')return;
+   const i=seq.reduce((best,s,k)=>Math.abs(s[0]-t)<Math.abs(seq[best][0]-t)?k:best,0);
+   by('tick'+j).style.left=((i+.5)/seq.length*100)+'%';
+   fields.push([names[j],freq(seq[i][2])]);
+ });
+ by('values').innerHTML=fields.map(x=>'<div><small>'+x[0]+'</small><b>'+x[1]+'</b></div>').join('');
+}
+function show(){
+ block=data[+part.value];set=[block.screen,...block[mode.value]];
+ by('heading').textContent=block.title;by('desc').textContent=block.description;
+ by('timeline').innerHTML=set.map((seq,j)=>{
+   if(j===0&&mode.value==='strong')return '';
+   const n=seq.filter(x=>x[3]==='n').length,m=seq.filter(x=>x[3]==='m').length;
+   return '<div class="series"><div class="serieshead">'+names[j]+'<small>'+n+' / '+seq.length+' near &nbsp; · &nbsp; '+(seq.length-n-m)+' off &nbsp; · &nbsp; '+m+' blank</small></div><div class="cells">'+seq.map(x=>'<i class="'+x[3]+'"></i>').join('')+'<b class="tick" id="tick'+j+'"></b></div></div>';
+ }).join('');
+ by('axis').innerHTML=[0,.5,1].map(t=>'<span>'+stamp(block.a+t*(block.b-block.a))+'</span>').join('');
+ by('note').textContent=mode.value==='strong'?'Strong is a replay only. The phone used Standard.':'Phone counts and engine counts use separate clocks. Only the two engine rows form a paired comparison.';
+ scrub.max=set[1].length-1;
+ const first=set[1].findIndex((r,i)=>r[3]!==set[2][i][3]);
+ scrub.value=first<0?Math.floor(set[1].length/2):first;cursor();
+}
+by('timeline').addEventListener('pointerdown',e=>{
+ const box=by('timeline').getBoundingClientRect();
+ scrub.value=Math.floor((e.clientX-box.left)/box.width*set[1].length);cursor();
+});
+part.onchange=mode.onchange=show;scrub.oninput=cursor;
+part.value='9';show();
+</script></body></html>

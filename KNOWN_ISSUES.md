@@ -45,3 +45,13 @@ For the next independent engine change, prioritize:
 - Test sustained measured pitch reversals and quicker recovery from a verified correction as acoustic evidence becomes weak.
 - Revisit candidate selection for the overlap/common-divisor failures with separate two-note truth, and the remaining high attack/octave errors; preserve the present release's full replay identity where applicable.
 - Obtain calibrated raw PCM from physical instrument tuning sessions alongside app output and timestamps. Add bowed/held and reed/wind real pitch change recordings, carefully labeled acoustic reference and capture route, and tests on an Android MEMS device and pickup/line input.
+
+## v0.0.10 follow-up
+
+The [current evidence](validation/v010/README.md) supersedes earlier performance claims for this build. Earlier sections remain as historical reproductions.
+
+- Reproduce the 80.30–81.68 s competition between a rising low ladder and a strong 1.63 kHz line without assuming the upper component is noise. The 43.80–47.10 s Standard bass turn also remains difficult.
+- Check which sparse tails near 153 s support a new estimate. Preserve the independent high attack tests and late beat controls before lowering any threshold.
+- Test the exact 3× handoff and weak bass arrivals with a direct reference and a room recording from the same instrument. Current evidence does not justify broadly preferring the previous note.
+- Capture synchronized native input, phase, publication and screen hold data when available. At 182 s the previous display was near 193.5 Hz while both native replays followed a series near 201 Hz. Different capture and display histories make the cause uncertain.
+- The earlier A2 to D3 overlap control still shows false common-divisor readings.

@@ -1,0 +1,13 @@
+group,n,changed,primed_lost,primed_added,hit_lost,hit_added,late_hit_lost,late_hit_added,held_high_lost,held_high_added,held_wrong_lost,held_wrong_added,silent_lost,silent_added,correct_frames_delta,wrong_frames_delta,missing_frames_delta,late_correct_delta,late_wrong_delta,late_missing_delta,slower,faster,wrong_to_missing,wrong_to_correct,correct_to_missing,correct_to_wrong
+same_string,96,80,0,0,0,30,0,74,79,0,69,0,0,0,916,-916,0,791,-791,0,0,0,0,916,0,0
+same_string/standard,48,39,0,0,0,17,0,36,38,0,33,0,0,0,448,-448,0,386,-386,0,0,0,0,448,0,0
+same_string/strong,48,41,0,0,0,13,0,38,41,0,36,0,0,0,468,-468,0,405,-405,0,0,0,0,468,0,0
+new_upper,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+new_upper/standard,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+new_upper/strong,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+swell,24,20,0,0,0,0,0,20,20,0,20,0,0,0,249,-249,0,240,-240,0,0,0,0,249,0,0
+bend,24,24,0,0,0,0,0,18,23,0,23,0,0,0,285,-285,0,259,-259,0,0,0,0,285,0,0
+gap,24,19,0,0,0,16,0,19,19,0,13,0,0,0,270,-270,0,224,-224,0,0,0,0,270,0,0
+pluck,24,17,0,0,0,14,0,17,17,0,13,0,0,0,112,-112,0,68,-68,0,0,0,0,112,0,0
+upper,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+upper_gap,24,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

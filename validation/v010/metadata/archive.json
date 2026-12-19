@@ -1,0 +1,37 @@
+{
+  "name": "InstrumentTuner110_Android_v0.0.10_AppOnly.zip",
+  "bytes": 408557,
+  "sha256": "778441c5db9daef307b9e9037cb448a428eadeff0558c3fc460482ad17dd2c4b",
+  "members": 72,
+  "public_files": 71,
+  "changed_from_v009": [
+    "app/build.gradle",
+    "app/src/main/assets/app.js",
+    "app/src/main/assets/index.html",
+    "app/src/main/cpp/mono/mono_engine.cpp",
+    "app/src/main/cpp/mono/mono_engine.hpp",
+    "app/src/main/cpp/mono/octave_decision.cpp"
+  ],
+  "app_paths_same": true,
+  "settings_same": true,
+  "gradlew_executable": true,
+  "crc_check": "pass",
+  "host_rebuild": {
+    "core.a": {
+      "sha256": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034",
+      "byte_identical": true
+    },
+    "jobs": {
+      "sha256": "349688f966b4cc2be5ccb5a0b0e1bf5f054d589ff312acaca74d5dbe612152de",
+      "byte_identical": true
+    },
+    "play": {
+      "sha256": "9d395e46b84cfe4ac6f3939fa90bc858e61493eacd2ad571ccbb95b7407e1b40",
+      "byte_identical": true
+    },
+    "build.json": {
+      "sha256": "ad093ffde5d74a5c657162b06a83c38c27eb6af59d715d154d93dde1bff2d859",
+      "byte_identical": true
+    }
+  }
+}

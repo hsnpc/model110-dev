@@ -1,0 +1,258 @@
+[
+  {
+    "key": "b0-third-0",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "third",
+    "turn": 0,
+    "sha256": "5b9790cba43149fdbcd815df6564e959aa0a7d249dd56ed8569c55bbc3c5930d"
+  },
+  {
+    "key": "b0-third-1",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "third",
+    "turn": 1,
+    "sha256": "88691eec8a9e0e9395490c1b0ce273422c896740d63794b816c3edaa7a8311aa"
+  },
+  {
+    "key": "b0-support-0",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "support",
+    "turn": 0,
+    "sha256": "7144b30d29eba34a11dcd0490c530fe8c68b623d906ee537365ebac830ef4b92"
+  },
+  {
+    "key": "b0-support-1",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "support",
+    "turn": 1,
+    "sha256": "e5ae4e8c63e50ee0298ff4215b05ef5e556ab7039758eb557124dc0f56939a2c"
+  },
+  {
+    "key": "b0-whole-0",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "whole",
+    "turn": 0,
+    "sha256": "ffbe9f455cb8d4cc0ff87130c8ddfd44fad4dc72748c5b0e80597db59ee9d316"
+  },
+  {
+    "key": "b0-whole-1",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "whole",
+    "turn": 1,
+    "sha256": "da7138f7580d8c46688087a5755531a48e9a5b8bc04ca417590040991724056d"
+  },
+  {
+    "key": "b0-split-0",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "split",
+    "turn": 0,
+    "sha256": "49be865cf89f4ca5d80844ecee75a6ee0c18de81bbb93d78d212a899f0f7dcd5"
+  },
+  {
+    "key": "b0-split-1",
+    "root": 287.2,
+    "rate": 44100,
+    "scene": "split",
+    "turn": 1,
+    "sha256": "2f1877ba775926ba6d59f505b2074e79f537cae6a053bcb580e8dbecf29de16f"
+  },
+  {
+    "key": "b1-third-0",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "third",
+    "turn": 0,
+    "sha256": "155e4ca8e353bec8e336861a16d1eedab9f6cce708908ce3671742fef692d177"
+  },
+  {
+    "key": "b1-third-1",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "third",
+    "turn": 1,
+    "sha256": "466e23d905e5cbdf37cbb784cb7c800af53f29fb9b3670a4e95a716dff73e7e1"
+  },
+  {
+    "key": "b1-support-0",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "support",
+    "turn": 0,
+    "sha256": "759ef9e86c7abe598f7ce6aeed2548453890931ac3165233a0f556c446cc1083"
+  },
+  {
+    "key": "b1-support-1",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "support",
+    "turn": 1,
+    "sha256": "6120c43eae7acfa5614a2c465a141e17ed3fff262a54c307e36dcc1f7ea10c88"
+  },
+  {
+    "key": "b1-whole-0",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "whole",
+    "turn": 0,
+    "sha256": "d9dffb5d33d032e1fae81fbdc0b5b6303fd1d14f16b720d499f544551503fc86"
+  },
+  {
+    "key": "b1-whole-1",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "whole",
+    "turn": 1,
+    "sha256": "3dcc956e5b7929f8dfe2cb3f47289b10ea0d1a822cd102af3d7470e814aad23f"
+  },
+  {
+    "key": "b1-split-0",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "split",
+    "turn": 0,
+    "sha256": "aa39012c431df2e9ea63128246cbfd7a10e50df92a3ca896e33ee55035e5e56a"
+  },
+  {
+    "key": "b1-split-1",
+    "root": 354.8,
+    "rate": 48000,
+    "scene": "split",
+    "turn": 1,
+    "sha256": "f1a1ecc42087d6d7a56d96de996b76af51d9713b500ed03b59a5a1a38e08a22b"
+  },
+  {
+    "key": "b2-third-0",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "third",
+    "turn": 0,
+    "sha256": "4d6bea14b71b7de61b42fef6baecaf8ceb1b86c68167e082661b9305f30bb477"
+  },
+  {
+    "key": "b2-third-1",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "third",
+    "turn": 1,
+    "sha256": "4677603486f04ee76b85921aea93494a9c80635ec74a8e29755132b24c6aee48"
+  },
+  {
+    "key": "b2-support-0",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "support",
+    "turn": 0,
+    "sha256": "73003c3818147aee4fbebe195704387ad4c4908ec83c49b9d60d26184a9bc442"
+  },
+  {
+    "key": "b2-support-1",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "support",
+    "turn": 1,
+    "sha256": "bd55de04ec51e20e3a5ade63b3dc838a0f0ea5704cbcbbdc17a40237ee61d61e"
+  },
+  {
+    "key": "b2-whole-0",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "whole",
+    "turn": 0,
+    "sha256": "fb9fe5faa7686ed54b7b3b7db008a21bb48127d1a5199c044563aa235d058211"
+  },
+  {
+    "key": "b2-whole-1",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "whole",
+    "turn": 1,
+    "sha256": "fc928104df32e292e5e06020bcd80cd9ffc80534c563596810227679cc266cee"
+  },
+  {
+    "key": "b2-split-0",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "split",
+    "turn": 0,
+    "sha256": "dbebbf77689fcab490020868d52c816f787e576b0d067f1fd0a4c04ada337333"
+  },
+  {
+    "key": "b2-split-1",
+    "root": 371.9,
+    "rate": 44100,
+    "scene": "split",
+    "turn": 1,
+    "sha256": "a2581b1bb7e9321c3e1eefffec79a7ba89c0aaf7bc3b66ed479a4d689cc60f9f"
+  },
+  {
+    "key": "b3-third-0",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "third",
+    "turn": 0,
+    "sha256": "4f9cc0e22087a3b2524a23d09166ef4ab84279ba032aea837c457c5723c6f08a"
+  },
+  {
+    "key": "b3-third-1",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "third",
+    "turn": 1,
+    "sha256": "1db2d95026d8c3923648f913f53846a6c311ca6c5dbb5986e198f4d67a896351"
+  },
+  {
+    "key": "b3-support-0",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "support",
+    "turn": 0,
+    "sha256": "64ceed5bcd3c07978c6de4d52ea0915fae79b04d45250aa8e1f8118edb6d9d5a"
+  },
+  {
+    "key": "b3-support-1",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "support",
+    "turn": 1,
+    "sha256": "3713f679f45125f3644fa5fd271081c70ee26f87074c805482c911c93a6134ed"
+  },
+  {
+    "key": "b3-whole-0",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "whole",
+    "turn": 0,
+    "sha256": "1b90dc1f3285a35f91d0d80c11f891d8c1cdaed577701307c3f6d44ab971e889"
+  },
+  {
+    "key": "b3-whole-1",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "whole",
+    "turn": 1,
+    "sha256": "79e13e44bea79fe00341bf1ad52445fc694ef75da50b9a4057415b72c8501b66"
+  },
+  {
+    "key": "b3-split-0",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "split",
+    "turn": 0,
+    "sha256": "8ebd0187bfeeed503e407578b060af87332252c6f2d9cf5681c6018effc2e6e8"
+  },
+  {
+    "key": "b3-split-1",
+    "root": 411.3,
+    "rate": 48000,
+    "scene": "split",
+    "turn": 1,
+    "sha256": "8fc755b691fea477a568c9d1de7c637e4c0476f8975e86b9bb16b66daa605fc2"
+  }
+]

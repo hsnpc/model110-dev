@@ -1,0 +1,8 @@
+[PASS] [SYNTH] 1. Video 5 (0:08/0:12/1:21/1:40) 6E2 with 16x resonant 3f (B3) — Zero B0 chimera & Zero B3 flip — E2=152, B0_chimera=0, B3_3f_flip=0, otherWrong=0
+[PASS] [SYNTH] 2. Video 5 (0:22-0:24) 5A2 soft pluck — Zero F1 (43.5Hz) / Eb1 (38.9Hz) / B0 chimeras — A2=152, F1_Eb1_B0_chimeras=0, wrong=0
+[PASS] [SYNTH] 3. Video 5 (0:43/1:15/1:19) Bridge-plucked 1E4 (2f E5 6.2x stronger than 1f) — Zero E5 flip & Zero B0 ghost — E4=152, E5_2f_flip=0, B0_tail_ghost=0, wrong=0
+[PASS] [SYNTH] 4. Video 5 (0:29-0:32) 3G3 decay with lingering 3f (D5 589.1Hz) — Zero D5 jump & Zero B0 ghost — G3=155, D5_3f_jump=0, B0_ghost=0, otherWrong=0
+[PASS] [SYNTH] 5. Video 5 (0:09/0:50/1:02/1:15/1:22) 30.33 Hz room fan + 5 guitar plucks/decays — Zero B0 latch — guitarFrames=628, B0_30.3Hz_fan_latch_frames=0
+[PASS] [SYNTH] 6. Video 6 (1000031839.mp4) 14x-gain 30.35Hz room wave (8.5x gate!) + 8 whisper-soft plucks — B0_Bb0=0, flips=0, plucks=8/8 [P1(81/0) P2(81/0) P3(81/0) P4(81/0) P5(81/0) P6(81/0) P7(80/0) P8(81/0) ]
+
+Video 5 (1000031838.mp4) Regression failures: 0

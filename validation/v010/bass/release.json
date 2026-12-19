@@ -1,0 +1,25 @@
+{
+  "core_sha256": "fb6dc97d6afe921d8d8b228ca0ff9dcad3375ab5362063545793e31eafb45034",
+  "play_sha256": "9d395e46b84cfe4ac6f3939fa90bc858e61493eacd2ad571ccbb95b7407e1b40",
+  "original_traces_identical": 96,
+  "additional_traces_identical": 48,
+  "field_inputs": "../field/replay/010/",
+  "tables": [
+    {
+      "name": "v009.csv",
+      "sha256": "2a5c7c1a155254d92af8d1a5244030b9911f506bbb91430c9c57081380e8e2a4"
+    },
+    {
+      "name": "v010.csv",
+      "sha256": "ee3f7ed9e81ed79848522f0404579378e1b59def342f50bb11746ea58c0ddff2"
+    },
+    {
+      "name": "entry-v009.csv",
+      "sha256": "40bbf53a396b15edf171fcd512c58d9299d0df4d1fec6afcea557ef47954df00"
+    },
+    {
+      "name": "entry-v010.csv",
+      "sha256": "40bbf53a396b15edf171fcd512c58d9299d0df4d1fec6afcea557ef47954df00"
+    }
+  ]
+}

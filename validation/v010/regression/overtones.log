@@ -1,0 +1,13 @@
+order,scenario,n,established,acquired,any_high,other_frames,silent_frames
+2,harmonic_surge,16,16,0,0,0,0
+2,restrike,16,16,0,0,0,0
+2,modulated_partial,16,16,0,0,0,0
+2,upper_attack,16,16,16,16,0,0
+4,harmonic_surge,16,16,0,0,0,0
+4,restrike,16,16,0,0,0,0
+4,modulated_partial,16,16,0,0,0,0
+4,upper_attack,16,16,16,16,0,0
+
+real	0m15.942s
+user	0m9.087s
+sys	0m0.668s

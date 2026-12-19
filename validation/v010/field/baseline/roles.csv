@@ -1,0 +1,13 @@
+mode,role,n,old_near,new_near,gain,loss,old_off,new_off,old_missing,new_missing,off_to_missing,missing_to_off,changed_bands
+standard,challenge,351,52,52,0,0,159,159,140,140,0,0,0
+standard,control,289,289,289,0,0,0,0,0,0,0,0,0
+standard,modulation,71,71,71,0,0,0,0,0,0,0,0,0
+standard,screen,124,124,124,0,0,0,0,0,0,0,0,0
+standard,turn,63,57,57,0,0,4,4,2,2,0,0,0
+standard,all,898,593,593,0,0,163,163,142,142,0,0,0
+strong,challenge,351,241,241,0,0,22,22,88,88,0,0,0
+strong,control,289,289,289,0,0,0,0,0,0,0,0,0
+strong,modulation,71,56,56,0,0,0,0,15,15,0,0,0
+strong,screen,124,124,124,0,0,0,0,0,0,0,0,0
+strong,turn,63,29,29,0,0,34,34,0,0,0,0,0
+strong,all,898,739,739,0,0,56,56,103,103,0,0,0

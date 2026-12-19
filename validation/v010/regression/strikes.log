@@ -1,0 +1,10 @@
+strike 36 30 0 0
+strike 36 30 0 0
+click 36 0 0 0
+click 36 0 0 0
+partial 36 0 36 0
+partial 36 0 36 0
+
+real	0m8.801s
+user	0m6.938s
+sys	0m0.076s
