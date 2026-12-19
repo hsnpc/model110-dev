@@ -1,0 +1,9 @@
+build,scenario,n,established,acquired,any_high,false_octave,missed_upper,low,high,other,silent,changed
+v012,harmonic_surge,24,24,24,24,24,0,86,418,0,0,0
+v012,restrike,24,24,0,0,0,0,504,0,0,0,0
+v012,modulated_partial,24,24,24,24,24,0,378,126,0,0,0
+v012,upper_attack,24,24,24,24,0,0,96,408,0,0,0
+v013,harmonic_surge,24,24,24,24,24,0,86,418,0,0,0
+v013,restrike,24,24,0,0,0,0,504,0,0,0,0
+v013,modulated_partial,24,24,24,24,24,0,378,126,0,0,0
+v013,upper_attack,24,24,24,24,0,0,96,408,0,0,0

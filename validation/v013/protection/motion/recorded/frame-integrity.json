@@ -1,0 +1,17 @@
+{
+  "frames": 23616,
+  "missing_changed": 0,
+  "wrong_changed": 0,
+  "octave_changed": 0,
+  "double_octave_changed": 0,
+  "pair_validity_changed": 0,
+  "control_pitch_changed": 0,
+  "warped_pitch_changed": 69,
+  "warped_pitch_changes_by_clip": {
+    "iop_viola_arco_sulc_mf_c3b3_054": 14,
+    "ext_diatonicharmonica_072_35e8b7a0": 16,
+    "ext_diatonicharmonica_060_057bc98d": 8,
+    "orch_organquiet_072_quiet_14f3a9": 20,
+    "meta_053_1": 11
+  }
+}

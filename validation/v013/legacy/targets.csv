@@ -1,0 +1,7 @@
+mode,group,metric,baseline,candidate,rule,threshold,met
+standard,all,strict,1244,1245,min,1244,1
+standard,fast,strict,384,385,min,384,1
+standard,windows,suspect,33,33,max,33,1
+strong,all,strict,1237,1240,min,1237,1
+strong,fast,strict,376,376,min,376,1
+strong,windows,suspect,39,36,max,39,1

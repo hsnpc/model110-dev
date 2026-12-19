@@ -1,0 +1,30 @@
+{
+  "v012": {
+    "meta_063_1": {
+      "play_sha256": "911f11b8c16279e7e41487504088335e5c33f5c5462ff6f188682d39b029eb83",
+      "manifest_sha256": "a5cd6e76aefd55a250d5cc735e88efbe0c96abdb15fd9a24cca78aca9b1374a3",
+      "trials.csv": {
+        "rows": 8,
+        "all_fields_match": true
+      },
+      "frames.csv.gz": {
+        "rows": 568,
+        "all_fields_match": true
+      }
+    }
+  },
+  "v013": {
+    "meta_063_1": {
+      "play_sha256": "17f2b3d8afd7dbdc6d2bcc89f48e004893ff2bfddd6677632e337ff6fbdcea04",
+      "manifest_sha256": "a5cd6e76aefd55a250d5cc735e88efbe0c96abdb15fd9a24cca78aca9b1374a3",
+      "trials.csv": {
+        "rows": 8,
+        "all_fields_match": true
+      },
+      "frames.csv.gz": {
+        "rows": 568,
+        "all_fields_match": true
+      }
+    }
+  }
+}

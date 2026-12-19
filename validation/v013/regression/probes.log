@@ -1,0 +1,39 @@
+tail started, 128 cases
+tail standard matched 111 111 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+tail strong matched 115 115 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+treble started, 965 cases
+Completed 506 of 10504
+Completed 1006 of 10504
+Completed 1506 of 10504
+Completed 2006 of 10504
+treble standard matched 887 887 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+treble strong matched 872 872 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+bass started, 542 cases
+Completed 2506 of 10504
+Completed 3006 of 10504
+bass standard matched 401 401 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+bass strong matched 351 351 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+other started, 3617 cases
+Completed 3500 of 10504
+Completed 4000 of 10504
+Completed 4500 of 10504
+Completed 5000 of 10504
+Completed 5500 of 10504
+Completed 6000 of 10504
+Completed 6500 of 10504
+Completed 7000 of 10504
+Completed 7500 of 10504
+Completed 8000 of 10504
+Completed 8500 of 10504
+Completed 9000 of 10504
+Completed 9500 of 10504
+Completed 10000 of 10504
+Completed 10500 of 10504
+other standard matched 3288 3288 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+other strong matched 3083 3083 gained 0 lost 0 new octave 0 new blanks 0 new wrong only 0
+10504 trials, elapsed seconds 707.79
+C6-C8 nominal standard 986 acquired 902 902 losses 0 new octaves 0 new blanks 0 changed tracks 0
+C6-C8 nominal strong 986 acquired 889 889 losses 0 new octaves 0 new blanks 0 changed tracks 0
+raw standard 5252 acquired 4687 4687 losses 0 new octaves 0 new blanks 0 changed tracks 0
+raw strong 5252 acquired 4421 4421 losses 0 new octaves 0 new blanks 0 changed tracks 0
+changed rows 0

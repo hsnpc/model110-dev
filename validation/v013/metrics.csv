@@ -1,0 +1,92 @@
+measure,profile,v012,v013,delta,denominator,unit,preferred
+2602 strict all,standard,1457,1559,102.0,1692,events,higher
+2602 outside guide,standard,7556,6482,-1074.0,28172,hops,lower
+2602 blank,standard,1611,1258,-353.0,28172,hops,lower
+2602 outside register,standard,1251,821,-430.0,28172,hops,lower
+2602 strict clear,standard,1439,1536,97.0,1638,events,higher
+2602 strict changes,standard,1206,1292,86.0,1404,events,higher
+2602 strict fast,standard,474,525,51.0,603,events,higher
+K28 fresh suspect,standard,347,0,-347.0,378,hops,lower
+K83 full suspect,standard,110,48,-62.0,151,hops,lower
+H34 full suspect,standard,292,125,-167.0,1084,hops,lower
+H155 fresh suspect,standard,268,31,-237.0,1284,hops,lower
+2603 crossed,standard,285,300,15.0,306,turns,higher
+2603 within 500 ms,standard,266,289,23.0,306,turns,higher
+2603 at least 500 ms late,standard,19,11,-8.0,306,turns,lower
+2603 reversed after crossing,standard,2,2,0.0,306,turns,lower
+2603 median_ms,standard,198.5,199.917,1.417,,ms,lower
+2603 p90_ms,standard,395.133,385.783,-9.35,,ms,lower
+2603 paired_median_ms,standard,198.5,194.0,-4.5,,ms,lower
+2603 paired_p90_ms,standard,395.133,384.267,-10.866,,ms,lower
+2602 sustained_octave,standard,7,6,-1.0,1692,events,lower
+2602 sustained_divisor,standard,14,8,-6.0,1692,events,lower
+2599 strict all,standard,1244,1245,1.0,1314,events,higher
+2599 sustained_octave,standard,0,0,0.0,1314,events,lower
+2599 sustained_divisor,standard,3,4,1.0,1314,events,lower
+2594 strict all,standard,982,984,2.0,1908,events,higher
+2594 sustained_octave,standard,15,20,5.0,1908,events,lower
+2594 sustained_divisor,standard,12,12,0.0,1908,events,lower
+2594 all212,standard,1522,1520,-2.0,1908,events,higher
+2594 C6-C8,standard,331,331,0.0,450,events,higher
+2594 c8_louder,standard,34,34,0.0,36,events,higher
+2594 c8_weaker,standard,16,16,0.0,27,events,higher
+Independent change,standard,183,184,1.0,232,events,higher
+Independent retain,standard,85,85,0.0,88,events,higher
+native screened,standard,3011,3012,1.0,3191,trials,higher
+native C6-C8,standard,456,456,0.0,500,trials,higher
+probes raw,standard,4687,4687,0.0,5252,trials,higher
+probes C6-C8 nominal,standard,902,902,0.0,986,trials,higher
+synthetic over1c,standard,96,96,0.0,1474,hops,lower
+synthetic over5c,standard,0,0,0.0,1474,hops,lower
+synthetic missing,standard,0,0,0.0,1474,hops,lower
+beat-holdout above,standard,51,51,0.0,513,hops,lower
+beat-holdout below,standard,0,0,0.0,513,hops,lower
+beat-holdout missing,standard,0,0,0.0,513,hops,lower
+2602 strict all,strong,1465,1537,72.0,1692,events,higher
+2602 outside guide,strong,7836,7080,-756.0,28172,hops,lower
+2602 blank,strong,1529,1087,-442.0,28172,hops,lower
+2602 outside register,strong,1017,698,-319.0,28172,hops,lower
+2602 strict clear,strong,1446,1515,69.0,1638,events,higher
+2602 strict changes,strong,1206,1267,61.0,1404,events,higher
+2602 strict fast,strong,469,506,37.0,603,events,higher
+K28 fresh suspect,strong,295,0,-295.0,378,hops,lower
+K83 full suspect,strong,108,0,-108.0,151,hops,lower
+H34 full suspect,strong,417,207,-210.0,1084,hops,lower
+H155 fresh suspect,strong,4,4,0.0,1284,hops,lower
+2603 crossed,strong,292,304,12.0,306,turns,higher
+2603 within 500 ms,strong,265,286,21.0,306,turns,higher
+2603 at least 500 ms late,strong,27,18,-9.0,306,turns,lower
+2603 reversed after crossing,strong,1,2,1.0,306,turns,lower
+2603 median_ms,strong,201.75,201.833,0.083,,ms,lower
+2603 p90_ms,strong,495.283,417.917,-77.366,,ms,lower
+2603 paired_median_ms,strong,201.75,199.75,-2.0,,ms,lower
+2603 paired_p90_ms,strong,495.283,414.717,-80.566,,ms,lower
+2602 sustained_octave,strong,4,9,5.0,1692,events,lower
+2602 sustained_divisor,strong,5,5,0.0,1692,events,lower
+2599 strict all,strong,1237,1240,3.0,1314,events,higher
+2599 sustained_octave,strong,0,0,0.0,1314,events,lower
+2599 sustained_divisor,strong,0,0,0.0,1314,events,lower
+2594 strict all,strong,1080,1096,16.0,1908,events,higher
+2594 sustained_octave,strong,9,13,4.0,1908,events,lower
+2594 sustained_divisor,strong,12,12,0.0,1908,events,lower
+2594 all212,strong,1563,1567,4.0,1908,events,higher
+2594 C6-C8,strong,358,358,0.0,450,events,higher
+2594 c8_louder,strong,34,34,0.0,36,events,higher
+2594 c8_weaker,strong,0,0,0.0,27,events,higher
+Independent change,strong,180,181,1.0,232,events,higher
+Independent retain,strong,85,85,0.0,88,events,higher
+native screened,strong,2918,2919,1.0,3191,trials,higher
+native C6-C8,strong,447,447,0.0,500,trials,higher
+probes raw,strong,4421,4421,0.0,5252,trials,higher
+probes C6-C8 nominal,strong,889,889,0.0,986,trials,higher
+synthetic over1c,strong,97,97,0.0,1474,hops,lower
+synthetic over5c,strong,0,0,0.0,1474,hops,lower
+synthetic missing,strong,0,0,0.0,1474,hops,lower
+beat-holdout above,strong,35,35,0.0,513,hops,lower
+beat-holdout below,strong,0,0,0.0,513,hops,lower
+beat-holdout missing,strong,0,0,0.0,513,hops,lower
+Recorded scaled_settled,combined,384,384,0.0,738,trials,higher
+Recorded midpoint_3_frames,combined,499,499,0.0,738,trials,higher
+Recorded midpoint_3_p50_ms,combined,162.62,162.62,0.0,,ms,lower
+Recorded midpoint_3_p90_ms,combined,338.17,337.14,-1.03,,ms,lower
+Recorded scaled_settle_p50_ms,combined,223.81,223.81,0.0,,ms,lower

@@ -1,0 +1,19 @@
+{
+  "driver": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+  "panels": [
+    "motion",
+    "field89",
+    "transitions",
+    "treble",
+    "thirds",
+    "beat3",
+    "bass",
+    "output"
+  ],
+  "v012_core": "3005dc30ea185eb66ec5805462324b238c580a82c6a8abfd6bf0b663d3637393",
+  "v012_play": "911f11b8c16279e7e41487504088335e5c33f5c5462ff6f188682d39b029eb83",
+  "v012_jobs": "77690241b6e48e0f3bda051b565391a8bc104c156bd0aa9934a0988d0e649bc9",
+  "v013_core": "e9809a02febba03624dd0e953c66a45d12818683eab7c2f1bb25a945e649ed6e",
+  "v013_play": "17f2b3d8afd7dbdc6d2bcc89f48e004893ff2bfddd6677632e337ff6fbdcea04",
+  "v013_jobs": "30d6a84fac787b6d9c7dc49f51152710179b8bc40a6084dfc3bb26efb847ace0"
+}

@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODEL 110 · Field comparison</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#162934;--paper:#f6f8f9;--grey:#51626d;--line:#d5dfe3;--new:#00725f;--old:#7e5493;--warm:#965220}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:0 auto;padding:26px 32px 46px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px}
+.eyebrow{font-size:12px;font-weight:720;line-height:1.5;letter-spacing:.12em;color:var(--grey)}
+h1{margin:5px 0;font-size:clamp(25px,3.8vw,34px);letter-spacing:-.035em;line-height:1.15}
+h2{margin:4px 0 0;font-size:clamp(18px,2.5vw,23px);line-height:1.22;letter-spacing:-.02em}
+p{margin:6px 0;color:var(--grey)}
+select,button{min-width:0;max-width:100%;color:var(--ink);background:white;border:1px solid #afc1cb;padding:9px 10px;border-radius:7px;font:inherit;line-height:1.2;height:40px}
+button{cursor:pointer;font-size:17px;font-weight:600}
+label{display:grid;gap:4px;min-width:0;font-weight:600;color:#475e6b;font-size:13px}
+label select{font-size:14px;font-weight:450}
+select:focus,button:focus,svg:focus{outline:3px solid #5791b9;outline-offset:2px}
+button:hover:not(:disabled){background:#e5eef2}
+:disabled{opacity:.58;cursor:default}
+#controls{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:10px;margin:20px 0 12px}
+#nav{display:grid;grid-template-columns:1fr auto auto;gap:7px;align-items:end;}
+#nav button{width:44px}
+#quick{margin:10px 0 18px;display:flex;flex-wrap:wrap;gap:5px}
+#quick button{border:none;font-size:12px;color:#205168;background:#e2edf1;height:auto;padding:7px 10px;font-weight:590}
+#quick button:hover{background:#d2e5ed}
+#quick button[aria-pressed=true]{background:#224959;color:white}
+.panel{border:1px solid var(--line);background:white;border-radius:10px;padding:18px}
+#intro{font-size:14px;margin:7px 0 12px}
+#chart{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
+#chart text{font-family:inherit;fill:var(--grey);font-size:11px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0;font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.old{color:var(--old)}.new{color:var(--new)}.guide{color:#304958}.band{color:var(--warm)}
+.legend i{display:inline-block;width:12px;height:12px;background:currentColor;border-radius:50%}
+.legend .old i{border-radius:1px;background:transparent;border:2px solid currentColor}.legend .guide i{width:20px;height:0;border-top:2px dashed currentColor}
+.legend .band i{background:#fce2c9;border:1px solid #dda367;border-radius:1px}
+#detail{display:flex;flex-wrap:wrap;gap:7px 20px;padding:10px 12px;background:#f3f6f7;border-radius:6px;font-size:13px}
+#detail b{white-space:nowrap}
+#pads{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+#pads button{height:auto;padding:8px 3px;background:#fff;line-height:1.3;font-size:12px;border-color:var(--line);font-weight:450}
+#pads button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #1c536d;border-color:#1c536d;background:#edf4f7}
+#pads b{display:block;font-size:14px;line-height:1.5}
+#legend2,.foot{font-size:13px;color:var(--grey);margin:11px 0}
+.table{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:0 8px}
+.table>div:nth-child(3n+2),.table>div:nth-child(3n){text-align:right}
+.table>div{padding:7px 0;border-bottom:1px solid #e4ebee;overflow-wrap:anywhere}
+.table>div:nth-child(-n+3){font-weight:680;border-bottom:1px solid var(--line)}
+#overall{max-width:720px;margin:11px 0 16px}
+footer{margin-top:18px;padding:0 2px;font-size:13px;color:var(--grey)}
+@media(max-width:620px){main{padding:17px 12px 24px}#controls{grid-template-columns:1fr 1fr;margin-top:13px;gap:8px}.panel{padding:13px}#pads{grid-template-columns:repeat(3,minmax(0,1fr))}#pads button{display:flex;align-items:center;justify-content:space-evenly;gap:3px;padding:6px 2px}#pads b{font-size:12px}#nav{grid-template-columns:minmax(0,1fr) auto auto}#nav button{width:36px;padding:6px}#quick{margin-bottom:12px}#detail{font-size:12px;gap:3px 12px}.legend{gap:4px 12px;font-size:12px}.table{font-size:13px;gap:0 5px}#intro{font-size:13px}label select{font-size:13px;padding:8px 4px}}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">MODEL 110 &nbsp; / &nbsp; MONO</div><h1>Field comparison</h1><p>Kalimba 2602 and chromaharp 2603</p></div><div class="eyebrow">V0.0.12 → V0.0.13</div></header>
+<div id="controls">
+<label>Measure<select id="kind"><option value="window">Error windows</option><option value="strike">Kalimba attacks</option><option value="turn">Tuning turns</option></select></label>
+<label>Suppression<select id="mode"><option value="standard">Standard</option><option value="strong">Strong</option></select></label>
+<label>Playback<select id="protocol"><option value="full">Full recording</option><option value="fresh">Fresh cut</option><option value="aligned">Aligned cut</option></select></label>
+<label>Offset in samples<select id="pad"></select></label>
+</div>
+<div id="nav"><label>Selection<select id="pick"></select></label><button id="prev" aria-label="Previous selection">←</button><button id="next" aria-label="Next selection">→</button></div>
+<div id="quick" aria-label="Selected examples"></div>
+<section class="panel">
+<div class="eyebrow" id="title"></div><h2 id="headline"></h2><p id="intro"></p>
+<div class="legend"><span class="old"><i></i>v0.0.12</span><span class="new"><i></i>v0.0.13</span><span class="guide"><i></i><span id="guidelabel">Acoustic guide</span></span><span id="shade" class="band"><i></i>Suspect band</span></div>
+<svg id="chart" role="img" tabindex="0" aria-label="Published frequency against video time in seconds. Use the arrow keys to inspect consecutive hops."></svg>
+<div id="detail" aria-live="polite"></div>
+<div class="foot">Move across the plot, tap a point or use the arrow keys. Positions are aligned to the video clock. Marks on the bottom row are unvoiced updates.</div>
+<h2>All nine offsets</h2>
+<div class="table" id="overall"></div>
+<p id="legend2"></p>
+<div id="pads"></div>
+</section>
+<footer>Each alignment replays the same soundtrack. The host emulates 256-sample MIC gain blocks at 48 kHz. The original phone recordings used Standard. Strong is a separate offline check. Frequency marks are rounded to 0.01 Hz. Summary scores use the original unrounded readings. No audio or network connection is required.</footer>
+<noscript>Enable JavaScript to view the embedded traces. The companion CSV files contain all scores.</noscript>
+</main>
+<script id="payload" type="application/json"><!--MODEL_DATA--></script>
+<script>
+'use strict';
+const D = JSON.parse(document.getElementById('payload').textContent);
+const q = id => document.getElementById(id);
+const pref = {K16:'Low estimates on G4',K28:'Low estimates through E5 and G5',K83:'Bright mode over G4 and E4',K112:'Low estimate before the phone gap','K112-tail':'After the brief low estimate',H34:'Fading note and fourth partial','H34-guide':'Early fourth partial','H34-tail':'Late fade without a reliable guide',H115:'Half-frequency estimates',H120:'One-third frequency seen on the phone',H147:'Possible half-frequency reading',H155:'One-third frequency near G4'};
+const padNames = D.pads.map(p=>[p,p+' samples']);
+const presets = [['window','K28','fresh','K28 low'],['window','K83','full','K83 bright'],['window','H34','full','H34 decay'],['window','H155','fresh','H155 low'],['strike','210','full','A5 attack'],['turn','7','full','61 s turn'],['turn','14','full','105 s turn'],['turn','19','full','168 s turn']];
+const chart=q('chart');
+const option = (value, label)=>new Option(label,value);
+const fill = (sel,opts)=>{sel.innerHTML=''; for(const [v,label] of opts)sel.add(option(v,label))};
+fill(q('pad'),padNames);
+for(const [k,v,p,text] of presets){
+  const b=document.createElement('button');
+  b.textContent=text;
+  b.onclick=()=>{q('kind').value=k;list(v);q('protocol').value=p;draw()};
+  q('quick').appendChild(b);
+}
+let cursor=0, series=[], xs, scale;
+const kind=()=>q('kind').value;
+const pick=()=>q('pick').value;
+const profile=()=>q('mode').value;
+const protocol=()=>q('protocol').value;
+const current=()=>[kind(),pick(),profile(),protocol()].join('/');
+function list(value){
+  const items=kind()==='strike'? D.strikes.map(r=>[r.idx,r.onset_s+' s · '+r.note+' · '+r.part+(+r.exclude?' *':'')]):
+    kind()==='turn'?D.turns.map(r=>[r.turn,r.begin_s+' s · '+r.from_hz+' → '+r.to_hz+' Hz']):
+    D.windows.map(r=>[r[0],r[0]+' · '+r[1]+' s · '+pref[r[0]]]);
+  fill(q('pick'),items);
+  if(value!==undefined)q('pick').value=value;
+}
+function setup(){
+  for(const item of q('protocol').options){
+    item.disabled=!(D.scores[[kind(),pick(),profile(),item.value].join('/')]);
+  }
+  if(q('protocol').selectedOptions[0].disabled)q('protocol').value='full';
+  q('protocol').disabled=q('protocol').options[1].disabled;
+  q('prev').disabled=q('pick').selectedIndex===0;
+  q('next').disabled=q('pick').selectedIndex===q('pick').length-1;
+  [...q('quick').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(presets[i].slice(0,3).join('/')===[kind(),pick(),protocol()].join('/'))));
+}
+function settings(){
+  const isWindow=kind()==='window', isStrike=kind()==='strike';
+  let clip=isStrike||(isWindow&&pick().startsWith('K'))?'2602':'2603';
+  let guide=[], region='all', t0, t1, band, title, note, marker, guideName='Acoustic guide', highlight;
+  if(isWindow){
+    const r=D.windows.find(v=>v[0]===pick());
+    t0=r[1]; t1=r[2]; band=[r[3],r[4]];
+    region=pick().split('-')[0]; title=pref[pick()];
+    note='Readings in the shaded '+band[0].toLocaleString('en-US')+'–'+band[1].toLocaleString('en-US')+' Hz range are counted for this interval. Three in a row qualify as a suspect run.';
+    if(clip==='2602'){
+      for(const label of D.strikes)if(+label.next_s>t0&&+label.onset_s<t1){
+        guide.push([[Math.max(t0,+label.onset_s),+label.guide_hz],[Math.min(t1,+label.next_s),+label.guide_hz]]);
+      }
+    }else if(region==='H34'){
+      if(t0<35.30) guide.push(D.guide.filter(a=>a[0]>=t0-.025&&a[0]<35.30));
+      note+=' Guide support ends at 35.30 s.';
+      if(t0>=35.30)guideName='No late guide';
+    }else{
+      const f={H115:174,H120:174,H147:180,H155:391}[region];guide=[[[t0,f],[t1,f]]];
+      guideName='Register guide';
+    }
+  }else if(isStrike){
+    const r=D.strikes.find(a=>a.idx===pick());
+    t0=+r.onset_s;t1=Math.min(t0+.5,+r.next_s);
+    region=(+r.idx<=80?'K28':'K112');title=r.note+' · '+(+r.guide_hz).toFixed(2)+' Hz';
+    note='A strict hit needs three readings within 50 cents of the guide before the next attack or 500 ms.';
+    if(+r.repeat)note+=' Repeated pitch. A previous reading can carry over.';
+    if(+r.exclude)note+=' * This strike is excluded from the higher-confidence subset.';
+    guide=[[[t0,+r.guide_hz],[t1,+r.guide_hz]]];
+  }else{
+    const r=D.turns.find(a=>a.turn===pick());
+    t0=+r.begin_s;t1=+r.end_s; marker=+r.cross_tick/D.rate;
+    const mid=Math.sqrt(+r.from_hz*+r.to_hz);
+    title=r.from_hz+' → '+r.to_hz+' Hz';
+    guide=[[[t0,mid],[t1,mid]]];guideName='Pitch midpoint';
+    note='The vertical line at '+marker.toFixed(3)+' s marks the acoustic midpoint crossing using component '+r.component+'f. The horizontal line is '+mid.toFixed(2)+' Hz.';
+    highlight=[+r.from_hz,+r.to_hz];
+  }
+  if(protocol()==='full')region='all';
+  q('title').textContent=(clip==='2602'?'KALIMBA':'CHROMAHARP')+' '+clip+'  /  '+t0.toFixed(3)+'–'+t1.toFixed(3)+' s';
+  q('headline').textContent=title;
+  q('intro').textContent=note;
+  q('guidelabel').textContent=guideName;
+  q('guidelabel').parentElement.style.display=guide.length?'inline-flex':'none';
+  q('shade').style.display=band?'inline-flex':'none';
+  return {clip,region,t0,t1,guide,band,marker,highlight};
+}
+function statistics(){
+  const matrix=D.scores[current()];
+  const isTurn=kind()==='turn',isWindow=kind()==='window';
+  const names=isWindow?['Suspect hops','Guide hops','Blanks','Affected starts','Analyzed hops']:
+    isTurn?['Crossings','Within 500 ms','At least 500 ms late','Median delay, ms','Early']:
+    ['Strict matches','Guide hops','Blanks','Wrong hops','Analyzed hops'];
+  let html='<div>Measure</div><div class="old">v0.0.12</div><div class="new">v0.0.13</div>';
+  names.forEach((name,i)=>{
+    html+='<div>'+name+'</div>';
+    for(let v=0;v<2;v++){
+      const list=D.pads.map(p=>matrix[p][v][i]).filter(x=>x!==null).sort((a,b)=>a-b);
+      const n=list.length;
+      let total=list.reduce((a,b)=>a+b,0);
+      if(isTurn&&i===3) total=n?Math.round((list[(n-1)>>1]+list[n>>1])*5)/10:'—';
+      html+='<div>'+total+'</div>';
+    }
+  });
+  q('overall').innerHTML=html;
+  q('legend2').textContent='Select an offset in samples to inspect that stream. Each pair shows v0.0.12 above v0.0.13 for '+(isWindow?'suspect hops.':isTurn?'delay in milliseconds. A dash means no crossing.':'strict acquisition.');
+  q('pads').innerHTML='';
+  for(const pad of D.pads){
+    const b=document.createElement('button');
+    const label=v=>isTurn?(v[3]===null?'—':Math.round(v[3])):isWindow?v[0]:v[0]?'Hit':'Miss';
+    b.innerHTML='<span>'+pad+'</span><span><b class="old">'+label(matrix[pad][0])+'</b><b class="new">'+label(matrix[pad][1])+'</b></span>';
+    b.setAttribute('aria-pressed',String(pad===+q('pad').value));
+    b.onclick=()=>{q('pad').value=pad;draw()};
+    q('pads').appendChild(b);
+  }
+}
+function inspect(i){
+  if(!series.length)return;
+  cursor=Math.max(0,Math.min(i,series.length-1));
+  const row=series[cursor], x=xs(row[0]);
+  const read=f=>f>0?(f.toFixed(2)+' Hz'):'Blank';
+  q('cursor').setAttribute('x1',x);q('cursor').setAttribute('x2',x);
+  q('detail').innerHTML='<b>'+row[0].toFixed(3)+' s</b><b class="old">v0.0.12 · '+read(row[1])+'</b><b class="new">v0.0.13 · '+read(row[2])+'</b>';
+}
+function draw(){
+  setup();
+  const {clip,region,t0,t1,guide,band,marker,highlight}=settings();
+  const [start,a,b]=D.traces[[clip,profile(),protocol(),region].join('/')][q('pad').value];
+  series=[];
+  let freq=guide.flat().map(a=>a[1]).concat(band||[],highlight||[]);
+  const shifts=D.shifts[clip];
+  const first=Math.max(0,Math.floor((t0*D.rate-start-Math.max(...shifts.map(s=>s[1])))/D.hop)-2);
+  for(let i=first;i<a.length;i++){
+    const pos=start+(i+1)*D.hop;
+    let offset=shifts[0][1];
+    for(const [edge,shift] of shifts)if(pos>=edge)offset=shift;
+    const t=(pos+offset)/D.rate;
+    if(t<t0)continue;
+    if(t>=t1)break;
+    const y=a[i]/100,z=b[i]/100;
+    series.push([t,y,z]);
+    if(y>0)freq.push(y);
+    if(z>0)freq.push(z);
+  }
+  const width=Math.floor(chart.getBoundingClientRect().width),height=width<500?252:282;
+  chart.setAttribute('viewBox','0 0 '+width+' '+height);
+  chart.style.height=height+'px';
+  const xL=51,xR=width-20,yT=23,yB=height-58;
+  scale=width;
+  xs=t=>xL+(t-t0)/(t1-t0)*(xR-xL);
+  let lo=Math.min(...freq),hi=Math.max(...freq);
+  const log=hi/lo>2;
+  const convert=f=>log?Math.log2(f):f;
+  const back=f=>log?Math.pow(2,f):f;
+  let top=convert(hi),bottom=convert(lo);
+  const gap=Math.max(log ? .15 : 2,(top-bottom)*.08);
+  top+=gap;bottom-=gap;
+  const ys=f=>f>0?yB-(convert(f)-bottom)/(top-bottom)*(yB-yT):yB+19;
+  const line=(x,y,u,v,c,style='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" '+style+'/>';
+  const text=(x,y,s,anchor='end')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+s+'</text>';
+  let svg='<defs><clipPath id="clip"><rect x="'+xL+'" y="'+yT+'" width="'+(xR-xL)+'" height="'+(yB-yT+30)+'"/></clipPath></defs>';
+  svg+=text(xL,12,log?'Hz · logarithmic':'Hz','start')+text(xR,12,'Video time · s');
+  if(band)svg+='<rect x="'+xL+'" y="'+ys(band[1])+'" width="'+(xR-xL)+'" height="'+(ys(band[0])-ys(band[1]))+'" fill="#fce7d3"/>';
+  for(let i=0;i<5;i++){
+    const y=yT+(yB-yT)*i/4, hz=back(top-(top-bottom)*i/4);
+    svg+=line(xL,y,xR,y,'#dae3e6')+text(xL-8,y+4,hz.toFixed(!log&&hi-lo<15?1:0));
+  }
+  const ticks=width<370?2:width<550?3:6;
+  for(let i=0;i<=ticks;i++){
+    const t=t0+(t1-t0)*i/ticks,x=xs(t);
+    svg+=line(x,yT,x,yB,'#e5ecef')+text(x,height-8,t.toFixed(t1-t0<.6?3:2),'middle');
+  }
+  svg+=text(xL-8,yB+23,'Blank')+line(xL,yB+19,xR,yB+19,'#d6dfe1');
+  svg+='<g clip-path="url(#clip)">';
+  if(marker)svg+=line(xs(marker),yT,xs(marker),yB,'#a96434','stroke-width="1.5" stroke-dasharray="3 2"');
+  for(const seg of guide){
+    if(!seg.length)continue;
+    svg+='<polyline points="'+seg.map(p=>xs(p[0])+','+ys(p[1])).join(' ')+'" fill="none" stroke="#334f60" stroke-width="2" stroke-dasharray="5 3"/>';
+  }
+  for(let v=1;v<=2;v++){
+    const c=v===1?'#7e5493':'#00725f';
+    const size=series.length>65?(v===1?2.2:1.3):(v===1?3.2:2.1);
+    let last=null, points='';
+    for(const sample of series){
+      const x=xs(sample[0]), hz=sample[v], y=ys(hz);
+      if(last&&hz>0&&last[2]>0&&Math.abs(Math.log2(hz/last[2]))<.09)
+        svg+=line(last[0],last[1],x,y,c,'stroke-width="1.3"');
+      points+=v===1?'<rect x="'+(x-size)+'" y="'+(y-size)+'" width="'+(2*size)+'" height="'+(2*size)+'" fill="none" stroke="'+c+'" stroke-width="1.3"/>':
+        '<circle cx="'+x+'" cy="'+y+'" r="'+size+'" fill="'+c+'"/>';
+      last=[x,y,hz];
+    }
+    svg+=points;
+  }
+  svg+='</g>'+line(xL,yT,xL,yB+26,'#183645','id="cursor" stroke-opacity=".53"');
+  chart.innerHTML=svg;
+  statistics();
+  inspect(Math.floor(series.length*.55));
+}
+function point(event){
+  const rect=chart.getBoundingClientRect();
+  const x=(event.clientX-rect.left)/rect.width*scale;
+  let index=0,nearest=Infinity;
+  series.forEach((r,i)=>{const d=Math.abs(xs(r[0])-x);if(d<nearest){nearest=d;index=i}});
+  inspect(index);
+}
+chart.addEventListener('pointermove',point);
+chart.addEventListener('click',point);
+chart.addEventListener('keydown',event=>{
+  if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+    inspect(cursor+(event.key==='ArrowLeft'?-1:1));event.preventDefault();
+  }
+});
+for(const id of ['mode','pick','pad','protocol'])q(id).onchange=draw;
+q('kind').onchange=()=>{list();draw()};
+for(const [key,d] of [['prev',-1],['next',1]])q(key).onclick=()=>{q('pick').selectedIndex+=d;draw()};
+list('K28');q('protocol').value='fresh';draw();
+window.addEventListener('resize',draw);
+</script>
+</body>
+</html>

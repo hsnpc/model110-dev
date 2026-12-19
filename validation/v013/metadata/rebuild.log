@@ -1,0 +1,4 @@
+PASS identical build core.a
+PASS identical build jobs
+PASS identical build play
+PASS identical build build.json

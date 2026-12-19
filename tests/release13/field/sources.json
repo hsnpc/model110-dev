@@ -1,0 +1,40 @@
+{
+  "2602": {
+    "video_name": "1000032602.mp4",
+    "video_sha256": "89a607c268a77ef42cae1da80c41cd1eea4e07ee029345bc7a05e4c56dce0af5",
+    "pcm_name": "2.f32",
+    "pcm_sha256": "d479758602368825b8c5e71c8fee7be7b28a0f6794e53efb8a62efad1e37baf8",
+    "samples": 5564416,
+    "clock_offsets": [
+      [
+        0,
+        1762
+      ]
+    ]
+  },
+  "2603": {
+    "video_name": "1000032603.mp4",
+    "video_sha256": "bf45644c8199004776420875480a6e9524c67a80f52a53a22c903add040186fb",
+    "pcm_name": "3.f32",
+    "pcm_sha256": "ffb77b9d61140d5cabe01c2ae8706f121b14b0b748b27f55700b989ce7f59421",
+    "samples": 11377664,
+    "clock_offsets": [
+      [
+        0,
+        1824
+      ],
+      [
+        5342208,
+        2855
+      ],
+      [
+        10525696,
+        2496
+      ],
+      [
+        11159552,
+        2991
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+mode,panel,trials,v012_n,v012_near,v012_off,v012_blank,v012_suspect,v012_other,v012_flagged,v012_max_suspect_run,v013_n,v013_near,v013_off,v013_blank,v013_suspect,v013_other,v013_flagged,v013_max_suspect_run,near_to_off,near_to_blank,off_to_near,off_to_blank,blank_to_near,blank_to_off
+standard,ringing_tail,9,283,141,106,36,0,106,0,0,283,141,106,36,0,106,0,0,0,0,0,0,0,0
+standard,weak_decay,9,272,136,0,136,0,0,0,0,272,136,0,136,0,0,0,0,0,0,0,0,0,0
+strong,ringing_tail,9,283,81,38,164,0,38,0,0,283,81,38,164,0,38,0,0,0,0,0,0,0,0
+strong,weak_decay,9,272,74,5,193,0,5,0,0,272,74,5,193,0,5,0,0,0,0,0,0,0,0

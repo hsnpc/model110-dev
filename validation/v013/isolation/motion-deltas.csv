@@ -1,0 +1,9 @@
+source,mode,path,old_cross_ms,P4_cross_ms,old_settle_ms,P4_settle_ms
+iop_viola_arco_sulc_mf_c3b3_054,standard,medium,266.67,195.24,289.52,289.52
+iop_viola_arco_sulc_mf_c3b3_054,strong,medium,266.67,195.24,289.52,289.52
+ext_diatonicharmonica_072_35e8b7a0,standard,wide,376.9,257.86,360.95,360.95
+ext_diatonicharmonica_072_35e8b7a0,strong,wide,376.9,257.86,360.95,337.14
+ext_diatonicharmonica_060_057bc98d,standard,medium,242.86,195.24,218.1,218.1
+ext_diatonicharmonica_060_057bc98d,strong,medium,242.86,171.43,218.1,194.29
+meta_053_1,standard,medium,434.67,315.5,410.0,410.0
+meta_053_1,strong,medium,410.83,315.5,410.0,410.0

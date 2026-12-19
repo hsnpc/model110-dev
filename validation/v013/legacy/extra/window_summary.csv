@@ -1,0 +1,9 @@
+mode,start_s,n,v012_frames,v012_near,v012_previous,v012_suspect,v012_other,v012_blank,v012_flagged,v012_suspect_runs,v012_suspect_run,v012_wrong_run,v013_frames,v013_near,v013_previous,v013_suspect,v013_other,v013_blank,v013_flagged,v013_suspect_runs,v013_suspect_run,v013_wrong_run,suspect_to_near,suspect_to_previous,suspect_to_other,suspect_to_blank,newly_suspect
+standard,all,6,135,119,14,2,0,0,0,0,2,4,135,119,14,2,0,0,0,0,2,4,0,0,0,0,0
+standard,58.076,2,68,62,4,2,0,0,0,0,2,4,68,62,4,2,0,0,0,0,2,4,0,0,0,0,0
+standard,72.212,2,41,36,5,0,0,0,0,0,0,3,41,36,5,0,0,0,0,0,0,3,0,0,0,0,0
+standard,86.587,2,26,21,5,0,0,0,0,0,0,3,26,21,5,0,0,0,0,0,0,3,0,0,0,0,0
+strong,all,6,135,119,14,2,0,0,0,0,2,4,135,119,14,2,0,0,0,0,2,4,0,0,0,0,0
+strong,58.076,2,68,62,4,2,0,0,0,0,2,4,68,62,4,2,0,0,0,0,2,4,0,0,0,0,0
+strong,72.212,2,41,36,5,0,0,0,0,0,0,3,41,36,5,0,0,0,0,0,0,3,0,0,0,0,0
+strong,86.587,2,26,21,5,0,0,0,0,0,0,3,26,21,5,0,0,0,0,0,0,3,0,0,0,0,0

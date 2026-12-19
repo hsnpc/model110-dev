@@ -1,0 +1,7 @@
+clip,mode,trials,hops,guide_12,guide_13,prior_12,prior_13,octave_up_12,octave_up_13,octave_down_12,octave_down_13,third_up_12,third_up_13,third_down_12,third_down_13,fourth_up_12,fourth_up_13,fourth_down_12,fourth_down_13,other_12,other_13,blank_12,blank_13,strict_12,strict_13,sustained_octave_12,sustained_octave_13,sustained_divisor_12,sustained_divisor_13,strict_new,strict_gone,sustained_octave_new,sustained_octave_gone,sustained_divisor_new,sustained_divisor_gone
+2602,standard,1692,28172,19005,20432,6124,5542,0,0,46,36,0,0,107,46,0,0,70,51,1209,807,1611,1258,1457,1559,7,6,14,8,109,7,2,3,0,6
+2602,strong,1692,28172,18807,20005,6674,6205,0,0,20,48,0,0,19,11,0,0,39,39,1084,777,1529,1087,1465,1537,4,9,5,5,86,14,7,2,0,0
+2599,standard,1314,22269,16999,17081,4213,4123,0,0,0,0,0,0,14,19,1,1,0,0,580,582,462,463,1244,1245,0,0,3,4,3,2,0,0,1,0
+2599,strong,1314,22269,16752,16902,4348,4241,0,0,0,0,0,0,3,1,10,9,0,0,453,450,703,666,1237,1240,0,0,0,0,4,1,0,0,0,0
+2594,standard,1908,19250,6102,6169,11541,11467,49,75,21,22,89,72,60,60,0,0,0,0,134,139,1254,1246,982,984,15,20,12,12,27,25,5,0,0,0
+2594,strong,1908,19250,6405,6543,11510,11324,34,61,11,10,87,75,65,64,0,10,0,0,123,146,1015,1017,1080,1096,9,13,12,12,35,19,4,0,0,0

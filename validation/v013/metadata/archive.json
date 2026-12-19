@@ -1,0 +1,25 @@
+{
+  "name": "InstrumentTuner110_Android_v0.0.13_AppOnly.zip",
+  "bytes": 431439,
+  "sha256": "824fddb21f90f209398ed1ecdb59f074fbfd3cde58f048365ffead41f507b076",
+  "members": 76,
+  "public_files": 75,
+  "changed_from_v012": [
+    "app/build.gradle",
+    "app/src/main/assets/app.js",
+    "app/src/main/assets/index.html",
+    "app/src/main/cpp/android_jni_bridge.cpp",
+    "app/src/main/cpp/device_trace.cpp",
+    "app/src/main/cpp/device_trace.hpp",
+    "app/src/main/cpp/mono/attack.cpp",
+    "app/src/main/cpp/mono/octave_decision.cpp",
+    "app/src/main/cpp/mono/strobe.cpp",
+    "app/src/main/java/com/model110/tuner/MainActivity.java"
+  ],
+  "added": [],
+  "settings_same": true,
+  "short_readme_same": true,
+  "gradlew_executable": true,
+  "ignored_local_sdk_retained": true,
+  "crc_check": "pass"
+}

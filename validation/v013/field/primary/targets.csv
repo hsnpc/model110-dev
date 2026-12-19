@@ -1,0 +1,59 @@
+mode,section,measure,reference,candidate,rule,threshold,met
+standard,protection,strict all,1457,1559,>=,1457,1
+standard,protection,strict clear,1439,1536,>=,1439,1
+standard,protection,strict changes,1206,1292,>=,1206,1
+standard,protection,strict fast,474,525,>=,474,1
+standard,protection,grace hits,1477,1567,>=,1477,1
+standard,A,K28 crop suspect hops,347,0,<=,173,1
+standard,A,K28 crop affected starts,9,0,<=,4,1
+standard,A,K28 crop E5,0,9,>=,5,1
+standard,A,K28 crop G5,0,9,>=,5,1
+standard,A,K28 crop E5 and G5 blank hops,24,22,<=,24,1
+standard,A,A5 and B4 strict matches,0,17,>=,6,1
+standard,A,A5 recovered,0,9,>=,1,1
+standard,A,B4 recovered,0,8,>=,1,1
+standard,protection,next C6 and E5 strict matches lost,0,0,<=,0,1
+standard,B,H155 crop suspect hops,268,31,<=,134,1
+standard,B,H155 crop affected starts,6,3,<=,3,1
+standard,B,H155 crop guide hops,846,1083,>=,946,1
+standard,C,H34 suspect hops,292,125,<=,146,1
+standard,C,H34 longest high run,82,22,<,82,1
+standard,C,H34 early guide hops,261,373,>,261,1
+standard,C,K83 suspect hops,110,48,<=,55,1
+standard,C,K83 guide hops,24,94,>=,60,1
+standard,D,crossings at least 500 ms late,19,11,<=,13,1
+standard,D,crossings within 500 ms,266,289,>=,272,1
+standard,protection,total crossings,285,300,>=,285,1
+standard,protection,previously successful crossings lost,0,0,<=,0,1
+standard,protection,paired crossing p90 ms,395.133,384.267,<=,395.133,1
+standard,D,168 s crossings within 500 ms,1,7,>=,6,1
+standard,protection,168 s previous crossings lost,0,0,<=,0,1
+strong,protection,strict all,1465,1537,>=,1465,1
+strong,protection,strict clear,1446,1515,>=,1446,1
+strong,protection,strict changes,1206,1267,>=,1206,1
+strong,protection,strict fast,469,506,>=,469,1
+strong,protection,grace hits,1483,1552,>=,1483,1
+strong,A,K28 crop suspect hops,295,0,<=,147,1
+strong,A,K28 crop affected starts,9,0,<=,4,1
+strong,A,K28 crop E5,0,9,>=,5,1
+strong,A,K28 crop G5,0,9,>=,5,1
+strong,A,K28 crop E5 and G5 blank hops,67,21,<=,67,1
+strong,A,A5 and B4 strict matches,0,10,>=,6,1
+strong,A,A5 recovered,0,9,>=,1,1
+strong,A,B4 recovered,0,1,>=,1,1
+strong,protection,next C6 and E5 strict matches lost,0,0,<=,0,1
+strong,B,H155 crop suspect hops,4,4,<=,4,1
+strong,B,H155 crop affected starts,0,0,<=,0,1
+strong,B,H155 crop guide hops,1241,1241,>=,1241,1
+strong,C,H34 suspect hops,417,207,<=,208,1
+strong,C,H34 longest high run,82,25,<,82,1
+strong,C,H34 early guide hops,237,345,>,237,1
+strong,C,K83 suspect hops,108,0,<=,54,1
+strong,C,K83 guide hops,28,133,>=,60,1
+strong,D,crossings at least 500 ms late,27,18,<=,18,1
+strong,D,crossings within 500 ms,265,286,>=,274,1
+strong,protection,total crossings,292,304,>=,292,1
+strong,protection,previously successful crossings lost,0,0,<=,0,1
+strong,protection,paired crossing p90 ms,495.283,414.717,<=,495.283,1
+strong,D,168 s crossings within 500 ms,1,6,>=,6,1
+strong,protection,168 s previous crossings lost,0,0,<=,0,1

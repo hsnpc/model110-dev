@@ -1,0 +1,145 @@
+{
+  "core_sha256": "e9809a02febba03624dd0e953c66a45d12818683eab7c2f1bb25a945e649ed6e",
+  "play_sha256": "17f2b3d8afd7dbdc6d2bcc89f48e004893ff2bfddd6677632e337ff6fbdcea04",
+  "driver_sha256": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+  "motion": {
+    "synthetic": {
+      "trials": 546,
+      "identical_frame_csv": true,
+      "frames": 73710,
+      "sha256": "0df7cbafe20dfe463b192b55bde0d7141cc4836fd1debf1ba005717e994c77bd"
+    },
+    "beat-holdout": {
+      "trials": 60,
+      "identical_frame_csv": true,
+      "frames": 8100,
+      "sha256": "009b315496dbd711ec153a494fb6f11372b85fbe5ad3913a300f3b401f2e7755"
+    },
+    "overlap": {
+      "trials": 32,
+      "identical_frame_csv": true,
+      "frames": 4096,
+      "sha256": "f14a47cf53384d6ace85df9ca503321fa8736204844d5f0997222eeb3d59c04a"
+    },
+    "recorded": {
+      "trials": 738,
+      "identical_frame_csv": false,
+      "frames": 23616,
+      "sha256": "336ecca1057673de6ecfad18a8d011106d3cd2935b833981eb2d6dcf7f327bdd"
+    }
+  },
+  "field": {
+    "standard": {
+      "n_frames": 45393,
+      "baseline_active": 33834,
+      "candidate_active": 33835,
+      "lost_active": 0,
+      "gained_active": 1,
+      "candidate_changed_ge50c": 14,
+      "candidate_changed_ge600c": 8,
+      "baseline_correct_anchor_frames": 4950,
+      "candidate_correct_anchor_frames": 4950,
+      "old_correct_anchor_untracked": 0,
+      "old_correct_anchor_replaced": 4,
+      "gained_correct_anchor_frames": 4,
+      "anchors": 428,
+      "baseline_acquired": 373,
+      "candidate_acquired": 373,
+      "gained": 0,
+      "lost": 0
+    },
+    "strong": {
+      "n_frames": 45393,
+      "baseline_active": 32761,
+      "candidate_active": 32761,
+      "lost_active": 0,
+      "gained_active": 0,
+      "candidate_changed_ge50c": 12,
+      "candidate_changed_ge600c": 5,
+      "baseline_correct_anchor_frames": 4978,
+      "candidate_correct_anchor_frames": 4978,
+      "old_correct_anchor_untracked": 0,
+      "old_correct_anchor_replaced": 4,
+      "gained_correct_anchor_frames": 4,
+      "anchors": 428,
+      "baseline_acquired": 374,
+      "candidate_acquired": 374,
+      "gained": 0,
+      "lost": 0
+    },
+    "candidate_streams": {
+      "41-standard.csv": {
+        "changed_frames": 0,
+        "sha256": "803962d7525e9cf7a88193107a09393c2895c79311db90c8aa399c9037607ef7"
+      },
+      "41-strong.csv": {
+        "changed_frames": 0,
+        "sha256": "78b7a08817a54bf61c11b8dba6607a6c409e5c6a3e1f81a78ef52a4426bf2dfd"
+      },
+      "84-standard.csv": {
+        "changed_frames": 2,
+        "sha256": "9f061f6c0ec2c8c63e8c3f69c6a9535352a1ad70d3f94eb7ca4a9aa5bffb8caa"
+      },
+      "84-strong.csv": {
+        "changed_frames": 0,
+        "sha256": "5b70fb4b79195ddf0877c7b1a5a5884dfb9d8a084b64af215e14795ee5ffd1b5"
+      },
+      "85-standard.csv": {
+        "changed_frames": 1400,
+        "sha256": "2188fe3d8915a88cd17349a318d97dd60de106222d3f103c0a8d57af40cf0c47"
+      },
+      "85-strong.csv": {
+        "changed_frames": 1063,
+        "sha256": "3fa7b3f60a16b2a57c01204e4f1d08c7cf65415387b62714898ee68823fe9f0f"
+      },
+      "86-standard-bands.csv": {
+        "changed_frames": 0,
+        "sha256": "69a88324fbb0dbee8691551cadb18132b2cc4727e1c5daea761179f1f75d7c90"
+      },
+      "86-standard.csv": {
+        "changed_frames": 0,
+        "sha256": "dd8c359ba8b9adfe8a9d672a5545bfd46744e0740a73dbdb04ae0d97e1983a60"
+      },
+      "86-strong-bands.csv": {
+        "changed_frames": 0,
+        "sha256": "9461bdbf0784fde9180727426dfbc91a42baa9cfc88c1dd5ea8260a97b633ee6"
+      },
+      "86-strong.csv": {
+        "changed_frames": 0,
+        "sha256": "eaa4353947885770c056cd85900a713fcc865cc1eaabe55f2c1f796bc5f0197b"
+      },
+      "87-standard-bands.csv": {
+        "changed_frames": 14,
+        "sha256": "d855693f4ef5fdef587d4eb5284dee886684bfd508ca9bbe9113559b1f26b04c"
+      },
+      "87-standard.csv": {
+        "changed_frames": 16,
+        "sha256": "3bf4bfdda15f82c4f6ea7fe43250531e176337f71732a975343c826de3d097ef"
+      },
+      "87-strong-bands.csv": {
+        "changed_frames": 13,
+        "sha256": "996fc46f53e631b2b411ace8b6524e957aac6ab283f678c083b15c894884f37b"
+      },
+      "87-strong.csv": {
+        "changed_frames": 29,
+        "sha256": "1711ab5b883725a60156bd554349d32bd15b5e26db37d38c68eae4efcb1a4ca9"
+      },
+      "88-standard-bands.csv": {
+        "changed_frames": 7,
+        "sha256": "ef98572329ed0d0c732389002118a633eeec8fb118a6f8d4984dcb54a1baf807"
+      },
+      "88-standard.csv": {
+        "changed_frames": 6,
+        "sha256": "b4468d8ec147ac64c95971c01fbc2e91f4c6474de03d9c4abb604536ca31f314"
+      },
+      "88-strong-bands.csv": {
+        "changed_frames": 2,
+        "sha256": "36f34bc5520d69c0f472df8869757a593938d54692c4c5a52695c005c6d22fa0"
+      },
+      "88-strong.csv": {
+        "changed_frames": 3,
+        "sha256": "ffd075a4bf2e0558c390c2ec278648f48accbcd1c89c278f8909617d71550169"
+      }
+    }
+  }
+}

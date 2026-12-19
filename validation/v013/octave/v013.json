@@ -1,0 +1,12 @@
+{
+  "play_sha256": "17f2b3d8afd7dbdc6d2bcc89f48e004893ff2bfddd6677632e337ff6fbdcea04",
+  "generator_sha256": "757602f496dee1deadb34b309dba7494551b20aea1042984e57820537f7c189a",
+  "scorer_sha256": "705c8099e435cac843c5e1abaef742d4d17bd357f35d4630a867cd1321df425c",
+  "numpy": "2.3.5",
+  "cases": 96,
+  "stage": "direct",
+  "input": "mic",
+  "reference_hz": 440,
+  "order": 2,
+  "tag": "v013"
+}
