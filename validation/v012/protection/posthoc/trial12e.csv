@@ -1,0 +1,11 @@
+build,clip,mode,start_s,end_s,low_hz,high_hz,frames,near_low,near_high,longest_high,blanks
+trial12e,88,standard,217.58,217.8,344,1080,9,1,8,8,0
+trial12e,88,standard,230.88,231.08,352,705,9,0,0,0,2
+trial12e,88,standard,237.35,238.31,237,949,40,0,26,15,14
+trial12e,88,strong,217.58,217.8,344,1080,9,1,8,8,0
+trial12e,88,strong,230.88,231.08,352,705,9,4,3,3,1
+trial12e,88,strong,237.35,238.31,237,949,40,0,27,16,13
+trial12e,89,standard,180.08,180.42,192,605,14,6,0,0,8
+trial12e,89,standard,180.75,181.96,193,2926,51,41,0,0,7
+trial12e,89,strong,180.08,180.42,192,605,14,0,3,3,11
+trial12e,89,strong,180.75,181.96,193,2926,51,0,50,50,1

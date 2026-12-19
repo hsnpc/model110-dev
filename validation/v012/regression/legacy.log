@@ -1,0 +1,31 @@
+384 alignment trials
+64 G# comparison trials
+{'driver_binary_sha256': '911f11b8c16279e7e41487504088335e5c33f5c5462ff6f188682d39b029eb83', 'clips': 657, 'manifest_sha256': 'a5cd6e76aefd55a250d5cc735e88efbe0c96abdb15fd9a24cca78aca9b1374a3', 'rates': [44100, 48000], 'stages': ['direct', 'mic'], 'numpy': '2.3.5', 'scipy': '1.17.0', 'soundfile': '0.14.0', 'python': '3.12.16', 'match': None}
+64 of 657 clips 512 trials
+128 of 657 clips 1024 trials
+192 of 657 clips 1536 trials
+256 of 657 clips 2048 trials
+320 of 657 clips 2560 trials
+384 of 657 clips 3072 trials
+448 of 657 clips 3584 trials
+512 of 657 clips 4096 trials
+576 of 657 clips 4608 trials
+640 of 657 clips 5120 trials
+657 of 657 clips 5256 trials
+direct 44100 standard both_hit 611
+direct 44100 standard both_miss 27
+direct 44100 strong both_hit 610
+direct 44100 strong both_miss 28
+direct 48000 standard both_hit 608
+direct 48000 standard both_miss 30
+direct 48000 strong both_hit 606
+direct 48000 strong both_miss 32
+mic 44100 standard both_hit 570
+mic 44100 standard both_miss 68
+mic 44100 strong both_hit 563
+mic 44100 strong both_miss 75
+mic 48000 standard both_hit 568
+mic 48000 standard both_miss 70
+mic 48000 strong both_hit 561
+mic 48000 strong both_miss 77
+Compared 5256 of 5256 baseline trials, including review cases

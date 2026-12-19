@@ -1,0 +1,9 @@
+{
+  "core": "51329702adaa808f16105cf8f6c34e318212ebc99b604b74d9498072c52bf5c5",
+  "player": "947b1f8a21669ee3d9bd5dabe635df956eb24b62bce88bdc5da662ccccd0bc14",
+  "attack_cpp": "726280c66195244ab295314a6d4f7954b9aaf283f529aa63f1b6faf3ab34b978",
+  "streams": {
+    "85-standard.csv": "6a4f94576d68c256cf337f3265ac92e7f6a9955be3263f5f90cf1983e68917da",
+    "85-strong.csv": "0bc4e2f8229794ca07f106e0bac1c2bab0b2a44ffb1dd233b7d3e56eec3aed60"
+  }
+}

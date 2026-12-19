@@ -1,0 +1,5 @@
+[PASS] [SYNTH] 1. Video 7 (1000031840.mp4) Bright 6E2 (1f=-84dB, pow1to4=4.8%, 8f/9f/17f..19f dominant) -- E2_plucks=5/5, E5_8f_false=0, B3_3f_false=0, other_false=0
+[PASS] [SYNTH] 2. Video 7 (0:20-0:24) Bright 5A2 (4f=A4 & 8f=A5 dominant) -> Unmuted 1E4 (3*5A2) switch -- A2=77, A4_A5_flips=0, switch_to_E4=103
+[SKIP] [FIELD] 3. video_1840_48k.f32 (disabled)
+
+Video 7 (1000031840.mp4) Bright-E2 Suite failures: 0

@@ -1,0 +1,25 @@
+{
+  "name": "InstrumentTuner110_Android_v0.0.12_AppOnly.zip",
+  "bytes": 425271,
+  "sha256": "4564323234c28f7a89cc28b896342e96743e34b9373cd1154af8ccbf39741c22",
+  "members": 76,
+  "public_files": 75,
+  "changed_from_v011": [
+    "app/build.gradle",
+    "app/src/main/assets/app.js",
+    "app/src/main/assets/index.html",
+    "app/src/main/cpp/core_sources.cmake",
+    "app/src/main/cpp/mono/mono_engine.cpp",
+    "app/src/main/cpp/mono/mono_engine.hpp",
+    "app/src/main/cpp/mono/selection.cpp",
+    "app/src/main/cpp/mono/treble.cpp"
+  ],
+  "added": [
+    "app/src/main/cpp/mono/attack.cpp"
+  ],
+  "settings_same": true,
+  "short_readme_same": true,
+  "gradlew_executable": true,
+  "ignored_local_sdk_retained": true,
+  "crc_check": "pass"
+}

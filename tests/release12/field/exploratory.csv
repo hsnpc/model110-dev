@@ -1,0 +1,3 @@
+id,category,clip,start_s,end_s,guide_hz,suspect_hz
+ringing_tail,exploratory,92,108.35,109.10,159.5,963
+weak_decay,exploratory,93,88.31,89.03,311,366

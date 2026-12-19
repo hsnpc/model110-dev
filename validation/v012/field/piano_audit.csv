@@ -1,0 +1,4 @@
+mode,pad,sequence,midi,note,onset_s,next_s,guide_hz,method,support,v011_state,v011_hit,v011_after_gap,v011_first_stable_ms,v011_near_run,v011_frames,v011_near,v011_blank,v011_off,v012_state,v012_hit,v012_after_gap,v012_first_stable_ms,v012_near_run,v012_frames,v012_near,v012_blank,v012_off,delta_ms,lost,gained,v011_strict,v012_strict,strict_lost,strict_gained,slower_gt_hop
+standard,1024,down,79,G5,30.45,30.66,787.5564541782506,line,1,hit,1,0,243.667,5,5,2,3,0,hit,1,0,124.5,10,5,5,0,0,-119.167,0,0,0,1,0,1,0
+standard,1024,down,58,A#3,34.93,35.15,233.2794347253821,line,1,hit,1,0,196.667,8,5,3,0,2,hit,1,0,244.333,6,5,1,0,4,47.666,0,0,1,0,1,0,1
+standard,1024,down,29,F1,41.43,41.66,43.3770403049117,comb,12,brief,0,0,,1,6,0,0,6,hit,1,0,322.333,3,6,0,0,6,,0,1,0,0,0,0,0

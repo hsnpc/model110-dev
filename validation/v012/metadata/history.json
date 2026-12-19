@@ -1,0 +1,199 @@
+{
+  "input_sha256": {
+    "app/build.gradle": "8973fd4f44ec833134011aac34ee69ea013a33ce5eeaa0fd7fedeb29a56ed1ed",
+    "app/src/main/assets/index.html": "2e0b404df41f2878c4749a2bef97ffd269c38915e5e75a03ee2b7a44c0459680",
+    "app/src/main/assets/app.js": "1f69ee6621e97f9085f97ff479c2b8f7b12976da1729b7944356912adc86cc99",
+    "app/src/main/assets/styles.css": "c70ee1f9349404c96459f9275e7cdc912e9d54af28bdf25791b6c5eb4da282d7"
+  },
+  "versionName": "0.0.12",
+  "versionCode": 12,
+  "applicationId": "com.model110.tuner",
+  "xml_files_parsed": 8,
+  "matching_jni_names": 10,
+  "jni_source_signatures": {
+    "nativeStart": [
+      "jboolean",
+      "JNIEnv*",
+      "jclass",
+      "jint",
+      "jint"
+    ],
+    "nativeStop": [
+      "void",
+      "JNIEnv*",
+      "jclass"
+    ],
+    "nativeUpdateConfig": [
+      "void",
+      "JNIEnv*",
+      "jclass",
+      "jstring"
+    ],
+    "nativeSetMuted": [
+      "void",
+      "JNIEnv*",
+      "jclass",
+      "jboolean"
+    ],
+    "nativePollFrame": [
+      "jstring",
+      "JNIEnv*",
+      "jclass"
+    ],
+    "nativeSetOutputVolume": [
+      "void",
+      "JNIEnv*",
+      "jclass",
+      "jfloat",
+      "jboolean"
+    ],
+    "nativeSetGuideTone": [
+      "void",
+      "JNIEnv*",
+      "jclass",
+      "jboolean",
+      "jdouble"
+    ],
+    "nativeTriggerUiSound": [
+      "void",
+      "JNIEnv*",
+      "jclass",
+      "jint"
+    ],
+    "nativeTraceCommand": [
+      "jstring",
+      "JNIEnv*",
+      "jclass",
+      "jint"
+    ],
+    "nativeTraceWeb": [
+      "void",
+      "JNIEnv*",
+      "jclass",
+      "jint",
+      "jlong",
+      "jint",
+      "jdouble",
+      "jboolean",
+      "jdouble",
+      "jdouble",
+      "jdouble",
+      "jdouble",
+      "jdouble"
+    ]
+  },
+  "wrapper_sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7",
+  "node_syntax": [
+    "app.js",
+    "presets.js"
+  ],
+  "release_entries": [
+    "v0.0.12",
+    "v0.0.11",
+    "v0.0.10",
+    "v0.0.9",
+    "v0.0.8",
+    "v0.0.7",
+    "v0.0.6",
+    "v0.0.5",
+    "v0.0.4",
+    "v0.0.3",
+    "v0.0.2",
+    "v0.0.1"
+  ],
+  "java_syntax": "Parsed 1 source file(s) as Java 17, syntax only",
+  "history": {
+    "node": [
+      "PASS Android version, About badge, 12 releases and EN/KO strings",
+      "PASS Basic en About navigation and scroll reset",
+      "PASS Pro en About navigation and scroll reset",
+      "PASS Basic ko About navigation and scroll reset",
+      "PASS Pro ko About navigation and scroll reset",
+      "PASS height, fixed header and vertical scroll declarations (static check only)",
+      "PASS 3 new entries in both languages"
+    ],
+    "current_notes": {
+      "en": [
+        "MONO picks up quick note changes more reliably while the previous note rings",
+        "Reduced jumps to high overtones on instruments such as the kalimba",
+        "Improved octave recognition when the lower note is still audible"
+      ],
+      "ko": [
+        "MONO에서 이전 음의 여운이 남아 있을 때도 빠른 음 전환을 더 정확하게 감지",
+        "칼림바 등에서 높은 부분음으로 잘못 전환되는 현상 완화",
+        "낮은 음이 계속 울리는 동안 새로 연주한 한 옥타브 위 음의 인식 개선"
+      ]
+    },
+    "qt_webengine": [
+      {
+        "lang": "ko",
+        "appMode": "pro",
+        "width": 320,
+        "height": 480,
+        "dialogTop": 72,
+        "dialogBottom": 408,
+        "bodyHeight": 291,
+        "maxScroll": 1650,
+        "title": "버전별 변경사항",
+        "newest": "v0.0.12"
+      },
+      {
+        "lang": "en",
+        "appMode": "basic",
+        "width": 360,
+        "height": 760,
+        "dialogTop": 170,
+        "dialogBottom": 590,
+        "bodyHeight": 373,
+        "maxScroll": 1730,
+        "title": "Version History",
+        "newest": "v0.0.12"
+      },
+      {
+        "lang": "en",
+        "appMode": "pro",
+        "width": 640,
+        "height": 320,
+        "dialogTop": 48,
+        "dialogBottom": 272,
+        "bodyHeight": 177,
+        "maxScroll": 1692,
+        "title": "Version History",
+        "newest": "v0.0.12"
+      },
+      {
+        "lang": "ko",
+        "appMode": "basic",
+        "width": 412,
+        "height": 915,
+        "dialogTop": 247.5,
+        "dialogBottom": 667.5,
+        "bodyHeight": 373,
+        "maxScroll": 1262,
+        "title": "버전별 변경사항",
+        "newest": "v0.0.12"
+      }
+    ]
+  },
+  "portable": {
+    "platform": "Linux host",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "flags": [
+      "-std=c++17",
+      "-O3",
+      "-fPIC",
+      "-fno-math-errno",
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ],
+    "sources": 28,
+    "link": "pass",
+    "excluded_sources": [
+      "android_jni_bridge.cpp",
+      "device_trace.cpp"
+    ],
+    "scope": "Portable DSP core only, JNI, Android debug tracing and Oboe excluded"
+  },
+  "scope": "Source and host checks only. Android packaging, Android WebView and device execution are not covered."
+}

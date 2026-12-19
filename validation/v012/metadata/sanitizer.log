@@ -1,0 +1,12 @@
+254552 90728
+254552 90728
+scene,trials,acquired,correct,wrong,missing
+full,6,4,130,44,48
+highpass,6,4,124,50,48
+sparse,6,6,130,42,50
+bright,6,6,128,46,48
+fourth_eighth,6,0,0,222,0
+seventh_eleventh,6,4,126,58,38
+fifth_tenth,6,4,118,56,48
+weak_ladder,6,4,123,51,48
+PASS instrumented lifecycle, 48 sub-bass entries and 144 third-partial cases

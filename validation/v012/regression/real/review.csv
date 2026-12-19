@@ -1,0 +1,20 @@
+id,reason,note,ref_delta_c,line_hz
+iowa_bass_arco_ff_sule_c2,spectral offset at least 50c,C2,-102.0,61.572
+iowa_bass_arco_ff_sule_e2,spectral offset at least 50c,E2,-196.0,73.684
+iowa_cello_arco_ff_sulc_c3,spectral offset at least 50c,C3,55.0,135.592
+iowa_flute_vib_ff_ab6,spectral offset at least 50c,G#6,51.68,1711.553
+iowa_piano_ff_a0,spectral offset at least 50c,A0,96.0,28.599
+iowa_piano_ff_bb7,spectral offset at least 50c,A#7,55.78,3851.415
+iowa_piano_mf_a7,spectral offset at least 50c,A7,-57.54,3404.938
+iowa_piano_mf_ab7,spectral offset at least 50c,G#7,-75.03,3181.531
+iowa_piano_mf_b7,Iowa mf G7-C8 sequence offset,B7,-45.13,3849.397
+iowa_piano_mf_bb7,spectral offset at least 50c,A#7,-55.88,3610.849
+iowa_piano_mf_c8,spectral offset at least 50c,C8,-55.92,4052.953
+iowa_piano_mf_g7,spectral offset at least 50c,G7,-66.76,3017.34
+iowa_piano_pp_bb7,spectral offset at least 50c,A#7,56.99,3854.107
+iowa_piano_pp_c1,spectral offset at least 50c,C1,-100.0,35.328
+iowa_violin_pizz_ff_sule_ab6,spectral offset at least 50c | weak spectral peak | shorter than 500 ms,G#6,-197.92,1481.754
+iowa_violin_pizz_ff_sule_c6,spectral offset at least 50c,C6,-218.86,922.227
+iowa_violin_pizz_ff_sule_c7,spectral offset at least 50c | weak spectral peak | shorter than 500 ms,C7,97.99,2214.892
+kw_023_H,spectral offset at least 50c,B0,-72.0,29.272
+kw_108_L,shorter than 500 ms,C8,36.42,4275.014

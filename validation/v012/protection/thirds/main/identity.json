@@ -1,0 +1,7 @@
+{
+  "play_sha256": "911f11b8c16279e7e41487504088335e5c33f5c5462ff6f188682d39b029eb83",
+  "script_sha256": "1cdac9b0be46ef48e9580986c933f9240a0e09cfe59b8cadba8f057e4ddf97c4",
+  "numpy": "2.3.5",
+  "trials": 144,
+  "pcm_manifest_sha256": "b32fd1b92ff222b5f9bd9612815f93d8675df4a557f508eb2dec7e07a1b7f8e0"
+}

@@ -1,0 +1,11 @@
+{
+  "experimental_core": "37da7d1cf8a85055ac5e01fe0e00d5186a6c28abbf15e21630dcac0518d6634c",
+  "experimental_player": "f8d3fb4084da834b571d4adc81879a53e19842262f1f3a51a54358a3453099be",
+  "attack_source": "01087613db999841391978ffcdbb7d9eb4d566728ec2e26923cfd4185295c648",
+  "traces": {
+    "88-standard.csv": "4169ed18fa68e8bf788a81023904ce52b7655f39aafbc89a89d7d9719a5ba2a0",
+    "88-strong.csv": "1fefccfd236f560fa7ba81252159298c32b0b8a2957949dbd84b8be90f32c36a",
+    "89-standard.csv": "58ddeabac17fd4e923dfed6afa5166f05c9d97e4ae91dbc9fae0c342f39eeee7",
+    "89-strong.csv": "6c0614ae0b7e6e270fb4a1edc144c8de34d4120cada283c4bd3c7f0372daaa2e"
+  }
+}

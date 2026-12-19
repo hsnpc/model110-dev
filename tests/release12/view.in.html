@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MODEL 110 · MONO attack replay</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:light;overflow-y:scroll}body{margin:0;color:#182e38;background:#f3f5f4;font:15px/1.48 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px 4% 44px}
+header,.row,.stats,.keys,.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}header{justify-content:space-between;border-bottom:1px solid #c6d0d2;padding-bottom:13px}header b{letter-spacing:.14em}h1,h2,p{margin:7px 0}h1{font-size:clamp(24px,4vw,36px);letter-spacing:-.04em}h2{font-size:22px;line-height:1.2}p,small{color:#506673}small{font-size:12px}button,select{font:inherit;color:inherit;border:1px solid #bccbce;background:white;padding:8px 10px;border-radius:6px;max-width:100%}button{cursor:pointer}button:hover,button:focus-visible,select:focus-visible{outline:2px solid #1a766b}button:disabled{opacity:.45;cursor:default}.stats{align-items:stretch;margin:18px 0}.stats div{background:#fff;flex:1 0 174px;border-radius:10px;padding:12px 16px;border:1px solid #dee6e5}.stats strong{display:block;font-size:22px;letter-spacing:-.03em;font-weight:650}.stats strong span{color:#006f62}
+.box{background:white;border-radius:12px;padding:18px clamp(9px,2vw,22px);border:1px solid #dce4e4;margin:10px 0 22px}.row{justify-content:space-between}.bar{margin:14px 0}.bar label{min-width:0;display:flex;align-items:center;gap:7px}.bar select{min-width:0}.keys{color:#51636b;font-size:13px;margin:12px 0}.key{display:inline-flex;gap:5px;align-items:center}.dot{width:10px;height:10px;border-radius:2px}.ok{background:#128677}.bad{background:#c06b37}.none{background:#d7dfe2}svg{width:100%;display:block;overflow:visible}svg text{font:12px system-ui;fill:#3b5663;font-variant-numeric:tabular-nums}svg rect:hover{stroke:#111;stroke-width:2px}#detail{margin:9px 0;padding:8px;background:#f1f5f5;font-size:13px;min-height:35px;font-variant-numeric:tabular-nums}#pair{font-variant-numeric:tabular-nums;font-weight:600}#topic{flex:1;min-width:min(195px,100%)}#topic select{width:100%}#alert{font-size:14px;color:#805325}footer{font-size:13px;color:#526571}a{color:#006f62}details{padding:6px 0}summary{cursor:pointer;font-weight:600}table{width:100%;border-collapse:collapse;font-size:13px;text-align:right}th,td{padding:5px 3px;border-bottom:1px solid #e3e9e9}td:first-child,th:first-child{text-align:left}#events button{font-size:13px;padding:4px 6px}#events{max-height:316px;overflow:auto}#events tr.selected{background:#eef7f3}@media(max-width:520px){main{padding:14px 10px}.stats{gap:6px}.stats div{flex-basis:125px;padding:9px}.stats strong{font-size:18px}header{font-size:13px}body{font-size:14px}th,td{padding:4px 2px}.bar{gap:6px}.bar label{width:100%}}
+</style></head><body><main>
+<header><b>MODEL 110</b><span>MONO &nbsp; / &nbsp; v0.0.11 → v0.0.12</span></header>
+<h1>Kalimba attack replay</h1>
+<p>146 strikes from one recording · 9 analysis starts · 48 kHz microphone simulation</p>
+<div class="bar"><label>Profile <select id="mode"><option value="standard">Standard</option><option value="strong">Strong</option></select></label>
+<label>Deadline <select id="rule"><option value="0">Legacy</option><option value="1">Before the next strike</option></select></label>
+<label>Show <select id="filter"><option value="all">All strikes</option><option value="gain">At least one gain</option><option value="loss">At least one loss</option><option value="miss">Any v0.0.12 miss</option><option value="fast">Quick changes</option><option value="same">Repeated notes</option></select></label></div>
+<div id="stats" class="stats"></div>
+<div class="box">
+<div class="bar"><button id="prev" aria-label="Previous event">←</button><label id="topic"><select id="pick" aria-label="Strike"></select></label><button id="next" aria-label="Next event">→</button></div>
+<section id="case"><div class="row"><h2 id="pitch"></h2><span id="pair"></span></div><p id="desc"></p>
+<div class="keys"><span class="key"><i class="dot ok"></i>Within 50 cents</span><span class="key"><i class="dot bad"></i>Other pitch</span><span class="key"><i class="dot none"></i>Blank</span></div>
+<small>Each start shows v0.0.11 above v0.0.12. Time is relative to the strike in milliseconds.</small>
+<div id="chart"></div><div id="detail" aria-live="polite">Point to or tap a cell to inspect one reading.</div>
+<p id="alert"></p></section>
+<details><summary id="summary">Browse all events</summary><div id="events"></div></details></div>
+<footer>Three consecutive correct readings confirm a hit. Legacy allows 100 ms past the next strike unless it repeats the same pitch. The stricter deadline stops at that strike. Both cap the interval at 500 ms. A matching note may already be present on repeats. Shaded cells before zero show the prior 100 ms. The three summary counts cover the whole profile under the selected deadline. Filters affect browsing only.<p>Results are from decoded audio. All nine starts use the same performance. The original screen recording used v0.0.11. It provides no measurement of the newer version on a phone.</p>
+<a href="kalimba/REVIEW.md">Performance review</a> · <a href="kalimba/regressions.csv">Starts to review</a> · <a href="attacks/README.md">Independent controls</a></footer>
+</main>
+<script>
+const [data,summaryData]=/*PAIRS*/[];
+const el=id=>document.getElementById(id);
+let id=data.findIndex(x=>x.t===58.076),list=[],m='standard',rule=0;
+const total=d=>[0,1].map(i=>d[m].reduce((n,p)=>n+p[2][i][rule],0));
+function refresh(){
+ m=el('mode').value;rule=Number(el('rule').value);
+ const kind=el('filter').value;
+ list=data.map((d,i)=>i).filter(i=>{
+ const d=data[i], groups=d[m], [a,b]=total(d);
+ if(kind==='gain')return groups.some(x=>x[2][0][rule]<x[2][1][rule]);
+ if(kind==='loss')return groups.some(x=>x[2][0][rule]>x[2][1][rule]);
+ if(kind==='miss')return b<9;
+ if(kind==='fast')return !d.repeat&&d.n-d.t<.4;
+ if(kind==='same')return !!d.repeat;
+ return true});
+ if(!list.includes(id))id=list.length?list[0]:-1;
+ el('stats').innerHTML=['all','fast','scale'].map((g,i)=>{
+ let r=summaryData[m][g],s=rule?'strict':'hit';
+ return '<div><small>'+['All strikes','Quick changes','Scale'][i]+'</small><strong>'+r['v011_'+s]+' → <span>'+r['v012_'+s]+'</span></strong><small>of '+r.n+' trials</small></div>'}).join('');
+ el('pick').innerHTML=list.map(i=>'<option value="'+i+'">'+data[i].t.toFixed(3)+' s · '+data[i].part+' · '+data[i].pitch+'</option>').join('');
+ el('summary').textContent='Browse '+list.length+' strikes';
+ el('events').innerHTML='<table><thead><tr><th>Onset (s)</th><th>Note</th><th>v0.0.11</th><th>v0.0.12</th></tr></thead><tbody>'+list.map(i=>{const d=data[i],[a,b]=total(d);return '<tr id="r'+i+'"><td><button data-pick="'+i+'">'+d.t.toFixed(3)+'</button></td><td>'+d.pitch+'</td><td>'+a+' / 9</td><td>'+b+' / 9</td></tr>'}).join('')+'</tbody></table>';
+ draw();
+}
+function draw(){
+ const d=data[id],j=list.indexOf(id);
+ el('case').hidden=!d;el('prev').disabled=j<=0;el('next').disabled=j>=list.length-1;
+ if(!d)return;
+ el('pick').value=id;
+ document.querySelectorAll('tr.selected').forEach(r=>r.classList.remove('selected'));el('r'+id).className='selected';
+ const [a,b]=total(d), end=rule?Math.min(d.deadline,(d.n-d.t)*1000):d.deadline;
+ el('pitch').textContent=(id?data[id-1].pitch+' → ':'')+d.pitch+' · '+d.hz.toFixed(2)+' Hz';
+ el('pair').textContent=a+' → '+b+' of 9';
+ el('desc').textContent=d.t.toFixed(3)+' s · '+d.part+(d.repeat?' · Same pitch as the previous strike':'')+' · '+Math.round(end)+' ms deadline';
+ const W=Math.max(250,el('chart').clientWidth), left=48,right=W-4, y0=28,h=34,H=y0+h*9+8;
+ const xx=t=>left+(t+100)/(end+100)*(right-left);
+ let parts=['<svg role="img" aria-label="Paired pitch match timelines for nine analysis starts" viewBox="0 0 '+W+' '+H+'">'];
+ parts.push('<text x="1" y="14">Lead</text>');
+ const step=W>600?100:200;
+ for(let k=0;xx(k)<right-36;k+=step)parts.push('<text text-anchor="middle" x="'+xx(k)+'" y="14">'+k+'</text>');
+ parts.push('<text text-anchor="end" x="'+right+'" y="14">'+Math.round(end)+'</text>');
+ d[m].forEach(([pad,times,pair],q)=>{
+ const y=y0+q*h;parts.push('<text x="2" y="'+(y+13)+'">'+pad+'</text>');
+ pair.forEach((line,v)=>times.forEach((t,i)=>{
+ if(t>=end)return;
+ const x=xx(Math.max(-100,t-11.9167)),r=xx(Math.min(end,t+11.9167)),c=['#128677','#c06b37','#d7dfe2'][Number(line[4][i])];
+ parts.push('<rect x="'+x+'" y="'+(y+v*12)+'" width="'+Math.max(0.6,r-x-.6)+'" height="11" rx="1" fill="'+c+'" opacity="'+(t < 0 ? .35 : 1)+'" data-hop="'+q+','+v+','+i+'"/>');
+ }))});
+ parts.push('<path d="M'+xx(0)+' 20V'+(H-12)+'" stroke="#132935" stroke-width="1.1"/></svg>');
+ el('chart').innerHTML=parts.join('');
+ el('detail').textContent='Point to or tap a cell to inspect one reading. Lead is in samples.';
+ const lost=d[m].filter(x=>x[2][0][rule]>x[2][1][rule]).length,gained=d[m].filter(x=>x[2][0][rule]<x[2][1][rule]).length;
+ el('alert').textContent=gained+' gained · '+lost+' lost · '+(9-gained-lost)+' unchanged';
+}
+function inspect(e){
+ const hit=e.target.getAttribute('data-hop');if(!hit)return;
+ const [q,v,i]=hit.split(',').map(Number), [pad,times,pair]=data[id][m][q],hz=pair[v][3][i];
+ el('detail').textContent='v0.0.'+(v+11)+' · '+pad+' samples · '+times[i].toFixed(1)+' ms · '+(hz?hz.toFixed(2)+' Hz':'Blank');
+}
+['mode','rule','filter'].forEach(k=>el(k).onchange=refresh);
+el('pick').onchange=e=>{id=Number(e.target.value);draw()};
+el('events').onclick=e=>{const t=e.target.getAttribute('data-pick');if(t!==null){id=Number(t);draw()}};
+el('prev').onclick=()=>{id=list[list.indexOf(id)-1];draw()};el('next').onclick=()=>{id=list[list.indexOf(id)+1];draw()};
+el('chart').onpointerover=inspect;el('chart').onclick=inspect;window.onresize=draw;refresh();
+</script></body></html>

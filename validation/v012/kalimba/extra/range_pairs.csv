@@ -1,0 +1,5 @@
+mode,pad,v011_frames,v011_high,v011_high_runs,v011_high_run,v011_low,v011_low_runs,v011_low_run,v011_blank,v011_blank_runs,v011_blank_run,v012_frames,v012_high,v012_high_runs,v012_high_run,v012_low,v012_low_runs,v012_low_run,v012_blank,v012_blank_runs,v012_blank_run
+standard,73,3906,137,16,21,9,2,5,331,21,45,3906,58,8,11,9,1,3,317,18,52
+standard,421,3906,149,18,18,9,1,5,371,22,57,3906,66,8,10,12,1,8,283,20,44
+strong,73,3906,144,15,21,4,0,2,281,16,45,3906,56,6,12,3,0,2,364,17,55
+strong,421,3906,168,20,21,8,1,8,324,21,46,3906,76,8,17,0,0,0,314,17,54

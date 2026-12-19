@@ -1,0 +1,114 @@
+{
+  "standard": {
+    "n_frames": 45393,
+    "baseline_active": 33834,
+    "candidate_active": 33834,
+    "lost_active": 0,
+    "gained_active": 0,
+    "candidate_changed_ge50c": 0,
+    "candidate_changed_ge600c": 0,
+    "baseline_correct_anchor_frames": 4950,
+    "candidate_correct_anchor_frames": 4950,
+    "old_correct_anchor_untracked": 0,
+    "old_correct_anchor_replaced": 0,
+    "gained_correct_anchor_frames": 0,
+    "anchors": 428,
+    "baseline_acquired": 373,
+    "candidate_acquired": 373,
+    "gained": 0,
+    "lost": 0
+  },
+  "strong": {
+    "n_frames": 45393,
+    "baseline_active": 32761,
+    "candidate_active": 32761,
+    "lost_active": 0,
+    "gained_active": 0,
+    "candidate_changed_ge50c": 0,
+    "candidate_changed_ge600c": 0,
+    "baseline_correct_anchor_frames": 4978,
+    "candidate_correct_anchor_frames": 4978,
+    "old_correct_anchor_untracked": 0,
+    "old_correct_anchor_replaced": 0,
+    "gained_correct_anchor_frames": 0,
+    "anchors": 428,
+    "baseline_acquired": 374,
+    "candidate_acquired": 374,
+    "gained": 0,
+    "lost": 0
+  },
+  "candidate_streams": {
+    "41-standard.csv": {
+      "changed_frames": 0,
+      "sha256": "803962d7525e9cf7a88193107a09393c2895c79311db90c8aa399c9037607ef7"
+    },
+    "41-strong.csv": {
+      "changed_frames": 0,
+      "sha256": "78b7a08817a54bf61c11b8dba6607a6c409e5c6a3e1f81a78ef52a4426bf2dfd"
+    },
+    "84-standard.csv": {
+      "changed_frames": 0,
+      "sha256": "ba9ab42a5ac3b16d2aef4b7006fb5bc5ea5d92bcf2ec14b66dd9cbd139e7fb65"
+    },
+    "84-strong.csv": {
+      "changed_frames": 0,
+      "sha256": "5b70fb4b79195ddf0877c7b1a5a5884dfb9d8a084b64af215e14795ee5ffd1b5"
+    },
+    "85-standard.csv": {
+      "changed_frames": 0,
+      "sha256": "3bad5d82d58ebe01f43874f1d6ee4c8d7e8e416808591855aef4fdf96378768a"
+    },
+    "85-strong.csv": {
+      "changed_frames": 0,
+      "sha256": "023fe921c7faae4201306c8d050e7aca189276c861b076cd328e4387a3f7e42c"
+    },
+    "86-standard-bands.csv": {
+      "changed_frames": 0,
+      "sha256": "69a88324fbb0dbee8691551cadb18132b2cc4727e1c5daea761179f1f75d7c90"
+    },
+    "86-standard.csv": {
+      "changed_frames": 0,
+      "sha256": "dd8c359ba8b9adfe8a9d672a5545bfd46744e0740a73dbdb04ae0d97e1983a60"
+    },
+    "86-strong-bands.csv": {
+      "changed_frames": 0,
+      "sha256": "9461bdbf0784fde9180727426dfbc91a42baa9cfc88c1dd5ea8260a97b633ee6"
+    },
+    "86-strong.csv": {
+      "changed_frames": 0,
+      "sha256": "eaa4353947885770c056cd85900a713fcc865cc1eaabe55f2c1f796bc5f0197b"
+    },
+    "87-standard-bands.csv": {
+      "changed_frames": 0,
+      "sha256": "7389bab72bed93435639348480effb2ddeff6cb296160b904a83a29d08dd9e0b"
+    },
+    "87-standard.csv": {
+      "changed_frames": 0,
+      "sha256": "080ebc2994acc69464303408b10b29bfef015d2c8ab382c9aa4fb6dc5895b1fa"
+    },
+    "87-strong-bands.csv": {
+      "changed_frames": 0,
+      "sha256": "2c83883728354f81e622b29190af59c8261155e44f79cc6c7ca125defde49548"
+    },
+    "87-strong.csv": {
+      "changed_frames": 0,
+      "sha256": "d55e60ae9d7083e26625068a4943a1a7e14a0aff17a2f421ae3bc4415047e38b"
+    },
+    "88-standard-bands.csv": {
+      "changed_frames": 0,
+      "sha256": "f44dc7c703426d65812461882a8f267528c613ea145493cce1c91ef91d105e1b"
+    },
+    "88-standard.csv": {
+      "changed_frames": 0,
+      "sha256": "a820c4f353db222c2f4ebb2af80b19dc8aee4258d3bc59b0fa2aaf60999ee598"
+    },
+    "88-strong-bands.csv": {
+      "changed_frames": 0,
+      "sha256": "92efec3f8b791da7a2a0e9eef563c5fc83e1fe4de9d9a126af263cc63983aefd"
+    },
+    "88-strong.csv": {
+      "changed_frames": 0,
+      "sha256": "afad50cf9070bbbe1ad3a7fc5d5d8d5edbc9ecd2b7a9478df1e64fe990c329db"
+    }
+  }
+}

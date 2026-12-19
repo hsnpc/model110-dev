@@ -1,0 +1,11 @@
+mode,group,anchors,baseline_hit,baseline_near,baseline_mismatch,baseline_missing,candidate_hit,candidate_near,candidate_mismatch,candidate_missing,gained,lost
+standard,85,317,271,2556,1802,779,268,2526,1815,796,1,4
+standard,piano below C2,30,17,103,333,16,14,87,343,22,0,3
+standard,piano C2-B5,95,86,641,669,23,86,627,673,33,1,1
+standard,piano C6-E7,93,90,1010,364,173,90,1010,364,173,0,0
+standard,piano F7-C8,99,78,802,436,567,78,802,435,568,0,0
+strong,85,317,270,2623,1902,612,271,2613,1911,613,3,2
+strong,piano below C2,30,15,92,332,28,16,95,327,30,2,1
+strong,piano C2-B5,95,85,659,662,12,85,647,673,13,1,1
+strong,piano C6-E7,93,90,1028,441,78,90,1027,444,76,0,0
+strong,piano F7-C8,99,80,844,467,494,80,844,467,494,0,0

@@ -1,0 +1,35 @@
+{
+  "v011": {
+    "mono_bytes": 254000,
+    "lockin_bytes": 90728,
+    "reset_equal": 616
+  },
+  "v012": {
+    "mono_bytes": 254552,
+    "lockin_bytes": 90728,
+    "reset_equal": 616
+  },
+  "checks": {
+    "live": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    },
+    "locked": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    },
+    "preset": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    },
+    "pickup": {
+      "frames": 344,
+      "changed": 0,
+      "references_changed": []
+    }
+  },
+  "old_core_sha256": "0c61fb2e699567547d79053aafb88892b0ed20ac8c50893606b3cc0b3db891e8"
+}

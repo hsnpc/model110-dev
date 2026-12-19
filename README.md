@@ -1,8 +1,12 @@
-# Instrument Tuner 110 · v0.0.11 development kit
+# Instrument Tuner 110 · v0.0.12 development kit
 
 This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
 
 ## Start here
+
+Open the [kalimba attack viewer](validation/v012/index.html) locally to compare individual strikes across nine starts. Filter for lost matches or use the strict next-strike deadline. The [v0.0.12 report](validation/v012/README.md) also covers independent instruments, pitch motion, beating, the recorded piano and chromaharps. The [engineering record](RELEASE_012.md) describes the decisions and remaining errors. The [reproduction guide](tests/release12/README.md) explains how to verify the paired archives and rerun each panel.
+
+## v0.0.11 reference
 
 Open the [MONO field viewer](validation/v011/index.html) to compare the two releases at nine analysis starts. The [validation report](validation/v011/README.md) separates wrong readings, missing readings, tuning response and beat stability. See the [engineering record](RELEASE_011.md), the [reproduction guide](tests/release11/README.md) and the [debug capture instructions](tests/release11/device/README.md). Saved numerical traces can be rescored without the original recordings.
 
@@ -54,7 +58,7 @@ If the app lives in a different directory, pass the folder that contains `app/`.
 To check the exact files from the companion Android ZIP before editing, run the following from this directory with GNU coreutils. Line-ending conversion in a Git checkout can change file hashes.
 
 ```sh
-(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/v011/app-files.sha256)
+(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/v012/app-files.sha256)
 ```
 
 ## Scope
