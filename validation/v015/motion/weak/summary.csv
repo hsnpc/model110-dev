@@ -1,0 +1,17 @@
+profile,control,n,v014_stable,v015_stable,v014_near,v015_near,v014_lower_stable,v015_lower_stable,v014_lower_near,v015_lower_near,v014_other,v015_other,v014_other_run,v015_other_run,v014_missing,v015_missing,stable_added,stable_lost,lower_stable_added,lower_stable_lost,other_run_added,other_run_lost,changed_trials
+direct_standard,source,45,30,30,321,321,0,0,0,0,0,0,0,0,624,624,0,0,0,0,0,0,0
+direct_standard,lowpass,45,0,0,0,0,0,0,0,0,0,0,0,0,945,945,0,0,0,0,0,0,0
+direct_standard,brief,45,0,0,0,0,0,0,0,0,0,0,0,0,945,945,0,0,0,0,0,0,0
+direct_standard,lower_root,45,2,2,25,25,9,9,55,55,0,0,0,0,865,865,0,0,0,0,0,0,0
+pro_standard,source,45,27,27,196,196,0,0,0,0,0,0,0,0,749,749,0,0,0,0,0,0,0
+pro_standard,lowpass,45,0,0,0,0,0,0,0,0,7,7,2,2,938,938,0,0,0,0,0,0,0
+pro_standard,brief,45,0,0,0,0,0,0,0,0,7,7,2,2,938,938,0,0,0,0,0,0,0
+pro_standard,lower_root,45,7,7,48,48,5,5,28,28,3,3,1,1,866,866,0,0,0,0,0,0,0
+pro_strong,source,45,4,23,21,198,0,0,0,0,0,0,0,0,924,747,19,0,0,0,0,0,25
+pro_strong,lowpass,45,0,0,0,0,0,0,0,0,0,0,0,0,945,945,0,0,0,0,0,0,0
+pro_strong,brief,45,0,0,0,0,0,0,0,0,0,0,0,0,945,945,0,0,0,0,0,0,0
+pro_strong,lower_root,45,0,7,0,73,1,1,15,15,0,0,0,0,930,857,7,0,0,0,0,0,13
+basic_strong,source,45,4,23,21,198,0,0,0,0,0,0,0,0,924,747,19,0,0,0,0,0,25
+basic_strong,lowpass,45,0,0,0,0,0,0,0,0,3,3,1,1,942,942,0,0,0,0,0,0,0
+basic_strong,brief,45,0,0,0,0,0,0,0,0,3,3,1,1,942,942,0,0,0,0,0,0,0
+basic_strong,lower_root,45,0,7,0,73,1,1,15,15,0,0,0,0,930,857,7,0,0,0,0,0,13

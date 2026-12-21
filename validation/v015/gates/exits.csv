@@ -1,0 +1,259 @@
+version,mode,gate,reason,priority,hypotheses,hops,no_matching_input,input_also_present,output_correct
+v014,standard,143,Initial fundamental or coprime harmonic evidence,1,189,146,49,97,102
+v014,standard,217,Frequency inside the current analysis window,0,16,16,0,16,16
+v014,standard,221,Resolvable target,0,46,31,12,19,18
+v014,standard,468,Decaying lower octave after upward switch,0,0,0,0,0,0
+v014,standard,797,Dominant upper fundamental,1,0,0,0,0,0
+v014,standard,853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0,0
+v014,standard,897,Treble-dominated power with weak low orders,0,0,0,0,0,0
+v014,standard,908,Isolated treble at 9–68 times the candidate,0,0,0,0,0,0
+v014,standard,942,Upper line without a supporting low series,0,0,0,0,0,0
+v014,standard,983,"Weak wake, lower line",0,0,0,0,0,0
+v014,standard,985,"Weak wake, upper line",0,0,0,0,0,0
+v014,standard,988,Zero qualified tonal components,1,1438,676,514,162,84
+v014,standard,998,Broadband friction,0,0,0,0,0,0
+v014,standard,1005,Broadband noise without an onset,0,17,15,11,4,4
+v014,standard,1008,Weak periodicity without an onset,0,0,0,0,0,0
+v014,standard,1015,"Strong, low raw purity below 880 Hz",0,0,0,0,0,0
+v014,standard,1076,"Single-line shape, persistence and concentration",1,797,489,375,114,54
+v014,standard,1079,Noisy preset far from target,0,0,0,0,0,0
+v014,standard,1084,"Strong, diffuse spectrum",1,0,0,0,0,0
+v014,standard,1094,Broad or unstable comb,1,0,0,0,0,0
+v014,standard,1215,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0,0
+v014,standard,1221,Weak low orders at 52–64 Hz,0,0,0,0,0,0
+v014,standard,1241,Midrange domination without orders 1–4,0,0,0,0,0,0
+v014,standard,1252,"No low anchor, ladder or calibration exception",0,0,0,0,0,0
+v014,standard,1257,Weak bass continuation,0,0,0,0,0,0
+v014,standard,1300,New low line after a high anchor,0,0,0,0,0,0
+v014,standard,1303,Harmonic order ambiguity without a root,0,1,1,0,1,1
+v014,standard,1311,Missing root related to a recent anchor,0,0,0,0,0,0
+v014,standard,1331,Missing root with insufficient power in orders 1–4,0,0,0,0,0,0
+v014,standard,1337,Insufficient prime and consecutive support,0,2,2,2,0,0
+v014,standard,1338,Insufficient run with one prime hit,0,0,0,0,0,0
+v014,standard,1347,No strong second or third harmonic,0,0,0,0,0,0
+v014,standard,1348,Low-order power share,0,0,0,0,0,0
+v014,standard,1352,Two-note overlap mimicking a lower root,0,1,1,1,0,0
+v014,standard,1605,Upper harmonic pair of a midrange note,1,84,52,42,10,1
+v014,standard,1617,Insufficient first and second partial support,1,7,4,4,0,0
+v014,standard,1646,Isolated 880–1150 Hz line with weak concentration,1,0,0,0,0,0
+v014,standard,1655,Weak treble fundamental,1,0,0,0,0,0
+v014,standard,1661,Diffuse treble spike,1,0,0,0,0,0
+v014,standard,1667,"Strong, breath-like spectrum",1,0,0,0,0,0
+v014,standard,1684,Midrange continuum masking a treble spike,1,1,1,1,0,0
+v014,standard,1739,Treble with competing low components,1,180,113,74,39,15
+v014,standard,1758,Minimum comb score,1,1004,448,110,338,352
+v014,prostrong,143,Initial fundamental or coprime harmonic evidence,1,168,125,37,88,87
+v014,prostrong,217,Frequency inside the current analysis window,0,12,12,0,12,12
+v014,prostrong,221,Resolvable target,0,42,30,15,15,12
+v014,prostrong,468,Decaying lower octave after upward switch,0,0,0,0,0,0
+v014,prostrong,797,Dominant upper fundamental,1,0,0,0,0,0
+v014,prostrong,853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0,0
+v014,prostrong,897,Treble-dominated power with weak low orders,0,0,0,0,0,0
+v014,prostrong,908,Isolated treble at 9–68 times the candidate,0,0,0,0,0,0
+v014,prostrong,942,Upper line without a supporting low series,0,0,0,0,0,0
+v014,prostrong,983,"Weak wake, lower line",0,0,0,0,0,0
+v014,prostrong,985,"Weak wake, upper line",0,0,0,0,0,0
+v014,prostrong,988,Zero qualified tonal components,1,1767,753,568,185,100
+v014,prostrong,998,Broadband friction,0,0,0,0,0,0
+v014,prostrong,1005,Broadband noise without an onset,0,14,12,6,6,6
+v014,prostrong,1008,Weak periodicity without an onset,0,0,0,0,0,0
+v014,prostrong,1015,"Strong, low raw purity below 880 Hz",0,0,0,0,0,0
+v014,prostrong,1076,"Single-line shape, persistence and concentration",1,896,500,374,126,60
+v014,prostrong,1079,Noisy preset far from target,0,0,0,0,0,0
+v014,prostrong,1084,"Strong, diffuse spectrum",1,0,0,0,0,0
+v014,prostrong,1094,Broad or unstable comb,1,0,0,0,0,0
+v014,prostrong,1215,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0,0
+v014,prostrong,1221,Weak low orders at 52–64 Hz,0,0,0,0,0,0
+v014,prostrong,1241,Midrange domination without orders 1–4,0,0,0,0,0,0
+v014,prostrong,1252,"No low anchor, ladder or calibration exception",0,0,0,0,0,0
+v014,prostrong,1257,Weak bass continuation,0,0,0,0,0,0
+v014,prostrong,1300,New low line after a high anchor,0,0,0,0,0,0
+v014,prostrong,1303,Harmonic order ambiguity without a root,0,4,3,0,3,3
+v014,prostrong,1311,Missing root related to a recent anchor,0,0,0,0,0,0
+v014,prostrong,1331,Missing root with insufficient power in orders 1–4,0,0,0,0,0,0
+v014,prostrong,1337,Insufficient prime and consecutive support,0,1,1,1,0,0
+v014,prostrong,1338,Insufficient run with one prime hit,0,0,0,0,0,0
+v014,prostrong,1347,No strong second or third harmonic,0,0,0,0,0,0
+v014,prostrong,1348,Low-order power share,0,0,0,0,0,0
+v014,prostrong,1352,Two-note overlap mimicking a lower root,0,0,0,0,0,0
+v014,prostrong,1605,Upper harmonic pair of a midrange note,1,44,27,19,8,1
+v014,prostrong,1617,Insufficient first and second partial support,1,8,4,4,0,0
+v014,prostrong,1646,Isolated 880–1150 Hz line with weak concentration,1,0,0,0,0,0
+v014,prostrong,1655,Weak treble fundamental,1,0,0,0,0,0
+v014,prostrong,1661,Diffuse treble spike,1,0,0,0,0,0
+v014,prostrong,1667,"Strong, breath-like spectrum",1,0,0,0,0,0
+v014,prostrong,1684,Midrange continuum masking a treble spike,1,0,0,0,0,0
+v014,prostrong,1739,Treble with competing low components,1,137,90,63,27,10
+v014,prostrong,1758,Minimum comb score,1,832,431,94,337,324
+v014,basic,143,Initial fundamental or coprime harmonic evidence,1,168,125,37,88,87
+v014,basic,217,Frequency inside the current analysis window,0,12,12,0,12,12
+v014,basic,221,Resolvable target,0,42,30,15,15,12
+v014,basic,468,Decaying lower octave after upward switch,0,0,0,0,0,0
+v014,basic,797,Dominant upper fundamental,1,0,0,0,0,0
+v014,basic,853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0,0
+v014,basic,897,Treble-dominated power with weak low orders,0,0,0,0,0,0
+v014,basic,908,Isolated treble at 9–68 times the candidate,0,0,0,0,0,0
+v014,basic,942,Upper line without a supporting low series,0,0,0,0,0,0
+v014,basic,983,"Weak wake, lower line",0,0,0,0,0,0
+v014,basic,985,"Weak wake, upper line",0,0,0,0,0,0
+v014,basic,988,Zero qualified tonal components,1,1767,753,568,185,100
+v014,basic,998,Broadband friction,0,0,0,0,0,0
+v014,basic,1005,Broadband noise without an onset,0,14,12,6,6,6
+v014,basic,1008,Weak periodicity without an onset,0,0,0,0,0,0
+v014,basic,1015,"Strong, low raw purity below 880 Hz",0,0,0,0,0,0
+v014,basic,1076,"Single-line shape, persistence and concentration",1,896,500,374,126,60
+v014,basic,1079,Noisy preset far from target,0,0,0,0,0,0
+v014,basic,1084,"Strong, diffuse spectrum",1,0,0,0,0,0
+v014,basic,1094,Broad or unstable comb,1,0,0,0,0,0
+v014,basic,1215,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0,0
+v014,basic,1221,Weak low orders at 52–64 Hz,0,0,0,0,0,0
+v014,basic,1241,Midrange domination without orders 1–4,0,0,0,0,0,0
+v014,basic,1252,"No low anchor, ladder or calibration exception",0,0,0,0,0,0
+v014,basic,1257,Weak bass continuation,0,0,0,0,0,0
+v014,basic,1300,New low line after a high anchor,0,0,0,0,0,0
+v014,basic,1303,Harmonic order ambiguity without a root,0,4,3,0,3,3
+v014,basic,1311,Missing root related to a recent anchor,0,0,0,0,0,0
+v014,basic,1331,Missing root with insufficient power in orders 1–4,0,0,0,0,0,0
+v014,basic,1337,Insufficient prime and consecutive support,0,1,1,1,0,0
+v014,basic,1338,Insufficient run with one prime hit,0,0,0,0,0,0
+v014,basic,1347,No strong second or third harmonic,0,0,0,0,0,0
+v014,basic,1348,Low-order power share,0,0,0,0,0,0
+v014,basic,1352,Two-note overlap mimicking a lower root,0,0,0,0,0,0
+v014,basic,1605,Upper harmonic pair of a midrange note,1,44,27,19,8,1
+v014,basic,1617,Insufficient first and second partial support,1,8,4,4,0,0
+v014,basic,1646,Isolated 880–1150 Hz line with weak concentration,1,0,0,0,0,0
+v014,basic,1655,Weak treble fundamental,1,0,0,0,0,0
+v014,basic,1661,Diffuse treble spike,1,0,0,0,0,0
+v014,basic,1667,"Strong, breath-like spectrum",1,0,0,0,0,0
+v014,basic,1684,Midrange continuum masking a treble spike,1,0,0,0,0,0
+v014,basic,1739,Treble with competing low components,1,137,90,63,27,10
+v014,basic,1758,Minimum comb score,1,832,431,94,337,324
+v015,standard,143,Initial fundamental or coprime harmonic evidence,1,189,146,49,97,103
+v015,standard,217,Frequency inside the current analysis window,0,16,16,0,16,16
+v015,standard,221,Resolvable target,0,46,31,12,19,18
+v015,standard,468,Decaying lower octave after upward switch,0,0,0,0,0,0
+v015,standard,797,Dominant upper fundamental,1,0,0,0,0,0
+v015,standard,853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0,0
+v015,standard,897,Treble-dominated power with weak low orders,0,0,0,0,0,0
+v015,standard,908,Isolated treble at 9–68 times the candidate,0,0,0,0,0,0
+v015,standard,942,Upper line without a supporting low series,0,0,0,0,0,0
+v015,standard,983,"Weak wake, lower line",0,0,0,0,0,0
+v015,standard,985,"Weak wake, upper line",0,0,0,0,0,0
+v015,standard,988,Zero qualified tonal components,1,1438,676,514,162,120
+v015,standard,998,Broadband friction,0,0,0,0,0,0
+v015,standard,1005,Broadband noise without an onset,0,17,15,11,4,4
+v015,standard,1008,Weak periodicity without an onset,0,0,0,0,0,0
+v015,standard,1015,"Strong, low raw purity below 880 Hz",0,0,0,0,0,0
+v015,standard,1076,"Single-line shape, persistence and concentration",1,797,489,375,114,78
+v015,standard,1079,Noisy preset far from target,0,0,0,0,0,0
+v015,standard,1084,"Strong, diffuse spectrum",1,0,0,0,0,0
+v015,standard,1094,Broad or unstable comb,1,0,0,0,0,0
+v015,standard,1215,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0,0
+v015,standard,1221,Weak low orders at 52–64 Hz,0,0,0,0,0,0
+v015,standard,1241,Midrange domination without orders 1–4,0,0,0,0,0,0
+v015,standard,1252,"No low anchor, ladder or calibration exception",0,0,0,0,0,0
+v015,standard,1257,Weak bass continuation,0,0,0,0,0,0
+v015,standard,1300,New low line after a high anchor,0,0,0,0,0,0
+v015,standard,1303,Harmonic order ambiguity without a root,0,1,1,0,1,1
+v015,standard,1311,Missing root related to a recent anchor,0,0,0,0,0,0
+v015,standard,1331,Missing root with insufficient power in orders 1–4,0,0,0,0,0,0
+v015,standard,1337,Insufficient prime and consecutive support,0,2,2,2,0,0
+v015,standard,1338,Insufficient run with one prime hit,0,0,0,0,0,0
+v015,standard,1347,No strong second or third harmonic,0,0,0,0,0,0
+v015,standard,1348,Low-order power share,0,0,0,0,0,0
+v015,standard,1352,Two-note overlap mimicking a lower root,0,1,1,1,0,0
+v015,standard,1605,Upper harmonic pair of a midrange note,1,84,52,42,10,1
+v015,standard,1617,Insufficient first and second partial support,1,7,4,4,0,0
+v015,standard,1646,Isolated 880–1150 Hz line with weak concentration,1,0,0,0,0,0
+v015,standard,1655,Weak treble fundamental,1,0,0,0,0,0
+v015,standard,1661,Diffuse treble spike,1,0,0,0,0,0
+v015,standard,1667,"Strong, breath-like spectrum",1,0,0,0,0,0
+v015,standard,1684,Midrange continuum masking a treble spike,1,1,1,1,0,0
+v015,standard,1739,Treble with competing low components,1,180,113,74,39,25
+v015,standard,1758,Minimum comb score,1,1004,448,110,338,363
+v015,prostrong,143,Initial fundamental or coprime harmonic evidence,1,168,125,37,88,92
+v015,prostrong,217,Frequency inside the current analysis window,0,12,12,0,12,12
+v015,prostrong,221,Resolvable target,0,42,30,15,15,12
+v015,prostrong,468,Decaying lower octave after upward switch,0,0,0,0,0,0
+v015,prostrong,797,Dominant upper fundamental,1,0,0,0,0,0
+v015,prostrong,853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0,0
+v015,prostrong,897,Treble-dominated power with weak low orders,0,0,0,0,0,0
+v015,prostrong,908,Isolated treble at 9–68 times the candidate,0,0,0,0,0,0
+v015,prostrong,942,Upper line without a supporting low series,0,0,0,0,0,0
+v015,prostrong,983,"Weak wake, lower line",0,0,0,0,0,0
+v015,prostrong,985,"Weak wake, upper line",0,0,0,0,0,0
+v015,prostrong,988,Zero qualified tonal components,1,1767,753,568,185,201
+v015,prostrong,998,Broadband friction,0,0,0,0,0,0
+v015,prostrong,1005,Broadband noise without an onset,0,14,12,6,6,6
+v015,prostrong,1008,Weak periodicity without an onset,0,0,0,0,0,0
+v015,prostrong,1015,"Strong, low raw purity below 880 Hz",0,0,0,0,0,0
+v015,prostrong,1076,"Single-line shape, persistence and concentration",1,896,500,374,126,106
+v015,prostrong,1079,Noisy preset far from target,0,0,0,0,0,0
+v015,prostrong,1084,"Strong, diffuse spectrum",1,0,0,0,0,0
+v015,prostrong,1094,Broad or unstable comb,1,0,0,0,0,0
+v015,prostrong,1215,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0,0
+v015,prostrong,1221,Weak low orders at 52–64 Hz,0,0,0,0,0,0
+v015,prostrong,1241,Midrange domination without orders 1–4,0,0,0,0,0,0
+v015,prostrong,1252,"No low anchor, ladder or calibration exception",0,0,0,0,0,0
+v015,prostrong,1257,Weak bass continuation,0,0,0,0,0,0
+v015,prostrong,1300,New low line after a high anchor,0,0,0,0,0,0
+v015,prostrong,1303,Harmonic order ambiguity without a root,0,4,3,0,3,3
+v015,prostrong,1311,Missing root related to a recent anchor,0,0,0,0,0,0
+v015,prostrong,1331,Missing root with insufficient power in orders 1–4,0,0,0,0,0,0
+v015,prostrong,1337,Insufficient prime and consecutive support,0,1,1,1,0,0
+v015,prostrong,1338,Insufficient run with one prime hit,0,0,0,0,0,0
+v015,prostrong,1347,No strong second or third harmonic,0,0,0,0,0,0
+v015,prostrong,1348,Low-order power share,0,0,0,0,0,0
+v015,prostrong,1352,Two-note overlap mimicking a lower root,0,0,0,0,0,0
+v015,prostrong,1605,Upper harmonic pair of a midrange note,1,44,27,19,8,2
+v015,prostrong,1617,Insufficient first and second partial support,1,8,4,4,0,0
+v015,prostrong,1646,Isolated 880–1150 Hz line with weak concentration,1,0,0,0,0,0
+v015,prostrong,1655,Weak treble fundamental,1,0,0,0,0,0
+v015,prostrong,1661,Diffuse treble spike,1,0,0,0,0,0
+v015,prostrong,1667,"Strong, breath-like spectrum",1,0,0,0,0,0
+v015,prostrong,1684,Midrange continuum masking a treble spike,1,0,0,0,0,0
+v015,prostrong,1739,Treble with competing low components,1,137,90,63,27,50
+v015,prostrong,1758,Minimum comb score,1,832,431,94,337,333
+v015,basic,143,Initial fundamental or coprime harmonic evidence,1,168,125,37,88,92
+v015,basic,217,Frequency inside the current analysis window,0,12,12,0,12,12
+v015,basic,221,Resolvable target,0,42,30,15,15,12
+v015,basic,468,Decaying lower octave after upward switch,0,0,0,0,0,0
+v015,basic,797,Dominant upper fundamental,1,0,0,0,0,0
+v015,basic,853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0,0
+v015,basic,897,Treble-dominated power with weak low orders,0,0,0,0,0,0
+v015,basic,908,Isolated treble at 9–68 times the candidate,0,0,0,0,0,0
+v015,basic,942,Upper line without a supporting low series,0,0,0,0,0,0
+v015,basic,983,"Weak wake, lower line",0,0,0,0,0,0
+v015,basic,985,"Weak wake, upper line",0,0,0,0,0,0
+v015,basic,988,Zero qualified tonal components,1,1767,753,568,185,201
+v015,basic,998,Broadband friction,0,0,0,0,0,0
+v015,basic,1005,Broadband noise without an onset,0,14,12,6,6,6
+v015,basic,1008,Weak periodicity without an onset,0,0,0,0,0,0
+v015,basic,1015,"Strong, low raw purity below 880 Hz",0,0,0,0,0,0
+v015,basic,1076,"Single-line shape, persistence and concentration",1,896,500,374,126,106
+v015,basic,1079,Noisy preset far from target,0,0,0,0,0,0
+v015,basic,1084,"Strong, diffuse spectrum",1,0,0,0,0,0
+v015,basic,1094,Broad or unstable comb,1,0,0,0,0,0
+v015,basic,1215,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0,0
+v015,basic,1221,Weak low orders at 52–64 Hz,0,0,0,0,0,0
+v015,basic,1241,Midrange domination without orders 1–4,0,0,0,0,0,0
+v015,basic,1252,"No low anchor, ladder or calibration exception",0,0,0,0,0,0
+v015,basic,1257,Weak bass continuation,0,0,0,0,0,0
+v015,basic,1300,New low line after a high anchor,0,0,0,0,0,0
+v015,basic,1303,Harmonic order ambiguity without a root,0,4,3,0,3,3
+v015,basic,1311,Missing root related to a recent anchor,0,0,0,0,0,0
+v015,basic,1331,Missing root with insufficient power in orders 1–4,0,0,0,0,0,0
+v015,basic,1337,Insufficient prime and consecutive support,0,1,1,1,0,0
+v015,basic,1338,Insufficient run with one prime hit,0,0,0,0,0,0
+v015,basic,1347,No strong second or third harmonic,0,0,0,0,0,0
+v015,basic,1348,Low-order power share,0,0,0,0,0,0
+v015,basic,1352,Two-note overlap mimicking a lower root,0,0,0,0,0,0
+v015,basic,1605,Upper harmonic pair of a midrange note,1,44,27,19,8,2
+v015,basic,1617,Insufficient first and second partial support,1,8,4,4,0,0
+v015,basic,1646,Isolated 880–1150 Hz line with weak concentration,1,0,0,0,0,0
+v015,basic,1655,Weak treble fundamental,1,0,0,0,0,0
+v015,basic,1661,Diffuse treble spike,1,0,0,0,0,0
+v015,basic,1667,"Strong, breath-like spectrum",1,0,0,0,0,0
+v015,basic,1684,Midrange continuum masking a treble spike,1,0,0,0,0,0
+v015,basic,1739,Treble with competing low components,1,137,90,63,27,50
+v015,basic,1758,Minimum comb score,1,832,431,94,337,333

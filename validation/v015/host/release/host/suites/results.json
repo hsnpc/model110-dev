@@ -1,0 +1,748 @@
+{
+  "guarded_cutoff": true,
+  "cpp_dir": "app/src/main/cpp",
+  "core_sources": [
+    "analysis.cpp",
+    "config.cpp",
+    "dsp/front_end.cpp",
+    "dsp/kalman.cpp",
+    "dsp/partials.cpp",
+    "dsp/spectrum.cpp",
+    "mono/bass.cpp",
+    "mono/attack.cpp",
+    "mono/candidates.cpp",
+    "mono/legato.cpp",
+    "mono/lock_in.cpp",
+    "mono/mono_engine.cpp",
+    "mono/octave_decision.cpp",
+    "mono/overlap.cpp",
+    "mono/periodicity.cpp",
+    "mono/persistence.cpp",
+    "mono/scoring.cpp",
+    "mono/selection.cpp",
+    "mono/stiffness.cpp",
+    "mono/strobe.cpp",
+    "mono/tracker.cpp",
+    "mono/transitions.cpp",
+    "mono/treble.cpp",
+    "mono/treble_guard.cpp",
+    "mono/treble_sidecar.cpp",
+    "poly/string_tracker.cpp",
+    "realtime_tuner.cpp",
+    "tuner.cpp"
+  ],
+  "hygiene": {
+    "files": {
+      "tuner.hpp": {
+        "bytes": 7460,
+        "sha256": "a59b25c855bf937cb0fc5f5ffba967676e22e71e1a2cd40cb35df696e2a0cba0",
+        "non_ascii": 0
+      },
+      "analysis.cpp": {
+        "bytes": 17098,
+        "sha256": "1cfe10f7efbd450375ce9092cdf382cf902c213878bd3852e430b97452a06f8b",
+        "non_ascii": 0
+      },
+      "config.cpp": {
+        "bytes": 3240,
+        "sha256": "c896b3a7d58d4561980ad6fd2bd884ddc4e721f8cd1ee84a456c6909bf021ebb",
+        "non_ascii": 0
+      },
+      "dsp/front_end.cpp": {
+        "bytes": 4380,
+        "sha256": "dd1ba0f55f7c73eccd29813972c3f01a4cd9ddbdc7274b3b697d8bf9fba20f86",
+        "non_ascii": 0
+      },
+      "dsp/kalman.cpp": {
+        "bytes": 6503,
+        "sha256": "489635255477a1f8fd8fa54b63f38e392bc9dfde4d0ecc5d1837950417a9058a",
+        "non_ascii": 0
+      },
+      "dsp/partials.cpp": {
+        "bytes": 16586,
+        "sha256": "6aa745194c354264f4b006ef260ee6444490a1fd9146995adb94347670cdf329",
+        "non_ascii": 0
+      },
+      "dsp/spectrum.cpp": {
+        "bytes": 30653,
+        "sha256": "1e84d3dea8f495662eefd0e1df43b8fb6a03d4822e3396a53852d368f3864a0a",
+        "non_ascii": 0
+      },
+      "mono/bass.cpp": {
+        "bytes": 20700,
+        "sha256": "e048c226d331a0d634f6a162dbd2c65ec74b80a1ba2ce203d8838cd25703f9fb",
+        "non_ascii": 0
+      },
+      "mono/attack.cpp": {
+        "bytes": 28649,
+        "sha256": "063ef6f07fbf7a00fd4c026a671580e970a95a07c332ebe3b6c727fd7f4b33e4",
+        "non_ascii": 0
+      },
+      "mono/candidates.cpp": {
+        "bytes": 13338,
+        "sha256": "4c1d6eb1f6709ef63f6e0b513ac68e59b63db60c153fd3578c2eeb997887106e",
+        "non_ascii": 0
+      },
+      "mono/legato.cpp": {
+        "bytes": 24348,
+        "sha256": "578fbbb1085dd4f4b1758c8206465535a65826f7c57ab55561bf30f0d89198ce",
+        "non_ascii": 0
+      },
+      "mono/lock_in.cpp": {
+        "bytes": 38494,
+        "sha256": "bb52090f1f2d7f99fcc8e8034cbd8a14a4c90e8c559cc3d46d6707685a53cdee",
+        "non_ascii": 0
+      },
+      "mono/mono_engine.cpp": {
+        "bytes": 21703,
+        "sha256": "345a95f8ff21e0bebda43456801a9a604b20118b6836e445b8dfd3161d4ea217",
+        "non_ascii": 0
+      },
+      "mono/octave_decision.cpp": {
+        "bytes": 57269,
+        "sha256": "9e32d6c490e69568deb26fd68084f65aaeae82d61084ec36fa5c0392e9a43566",
+        "non_ascii": 0
+      },
+      "mono/overlap.cpp": {
+        "bytes": 12743,
+        "sha256": "90f73384ad543eb3f11b5288a4da152c874ce68346a272048bcc28a4a500c77e",
+        "non_ascii": 0
+      },
+      "mono/periodicity.cpp": {
+        "bytes": 23879,
+        "sha256": "4f278806daa1ca6a7eb4b447d218c195b2c6ab595538989ae27b5564f34632c1",
+        "non_ascii": 0
+      },
+      "mono/persistence.cpp": {
+        "bytes": 11540,
+        "sha256": "1bcbc9057978de2fa068380b956b737ecb79697e7f759d51eab30e61ac3dc2a8",
+        "non_ascii": 0
+      },
+      "mono/scoring.cpp": {
+        "bytes": 121904,
+        "sha256": "fd19d7f6663ca98abfda249f9da6e1252dc478a991eb66b61781374265053177",
+        "non_ascii": 0
+      },
+      "mono/selection.cpp": {
+        "bytes": 22814,
+        "sha256": "bc1e1d9204303da17194af4b797e6d16539234a5abea77f02a3c599403a15d00",
+        "non_ascii": 0
+      },
+      "mono/stiffness.cpp": {
+        "bytes": 5444,
+        "sha256": "d21d8db3c5539224b1169fa8714c7bae901bcae3db48cae83aa4febdbcc9f928",
+        "non_ascii": 0
+      },
+      "mono/strobe.cpp": {
+        "bytes": 42828,
+        "sha256": "6d1a074c431cf65c05a4fbd4e461b1b54dcaa44f99d95d269fa1c25dd41345f1",
+        "non_ascii": 0
+      },
+      "mono/tracker.cpp": {
+        "bytes": 23939,
+        "sha256": "433fc4493d5bd7d3dc4b8aaa630235aeab87be9bf0ec9dd37eb538f8fe9b92d8",
+        "non_ascii": 0
+      },
+      "mono/transitions.cpp": {
+        "bytes": 10915,
+        "sha256": "c1e2966aedcfadf0f89f4defe2757174feb2ca6b3d7b8e01e49d3a006b236430",
+        "non_ascii": 0
+      },
+      "mono/treble.cpp": {
+        "bytes": 53161,
+        "sha256": "b6c815c3b3b7e51d69af9b379da58f78cd64be4b67021603091aefac3f4c674d",
+        "non_ascii": 0
+      },
+      "mono/treble_guard.cpp": {
+        "bytes": 30657,
+        "sha256": "5a1225380375e6e72c304d8e6b1507b189e62397b1bf24979f9cd890ca8b2527",
+        "non_ascii": 0
+      },
+      "mono/treble_sidecar.cpp": {
+        "bytes": 16897,
+        "sha256": "59540d3793214ad3652e5619cb78a823acf64c800d1303756837dc5e1fa314bc",
+        "non_ascii": 0
+      },
+      "poly/string_tracker.cpp": {
+        "bytes": 20566,
+        "sha256": "f371262a34777b1fbb1ea0477fbf36a652f51f0dbeb6072500c6ec16018d5059",
+        "non_ascii": 0
+      },
+      "realtime_tuner.cpp": {
+        "bytes": 10282,
+        "sha256": "0eadd4bb5f1ded91d0c8160419fe1fb873e5dbbc030cc38899c63f5b9f9e1922",
+        "non_ascii": 0
+      },
+      "tuner.cpp": {
+        "bytes": 3044,
+        "sha256": "61e854f1afd8aad45bfd95339b8394d22cecb2f8a786c337b41e9a5cf333505c",
+        "non_ascii": 0
+      },
+      "tone_synth.hpp": {
+        "bytes": 12057,
+        "sha256": "9476958d5477a3a4597d9023fe1213e358f735754ece1ed5eda381fd64c2a038",
+        "non_ascii": 0
+      },
+      "android_jni_bridge.cpp": {
+        "bytes": 35227,
+        "sha256": "081f2445cdf45fd01934f0c23a5a221da84d92a32d93d1953ed7e89094ebec6f",
+        "non_ascii": 0
+      },
+      "core_sources.cmake": {
+        "bytes": 640,
+        "sha256": "dc654e3a8dc6bfc9162daebfa32560c127f381909dad1685b22da2f1e93e7de1",
+        "non_ascii": 0
+      },
+      "analysis_context.hpp": {
+        "bytes": 1111,
+        "sha256": "4d5f06594e99985196968ae1958c4b9efab3c429fe0f9d6bc1326fdae2a3a6ec",
+        "non_ascii": 0
+      },
+      "device_trace.hpp": {
+        "bytes": 784,
+        "sha256": "17d1755bfe0bb83dacba647453a8724c59388c7729ae2682fe805ebc7c75e2c4",
+        "non_ascii": 0
+      },
+      "dsp/common.hpp": {
+        "bytes": 2353,
+        "sha256": "d39b4b12cc62ba4acdeabe2adac566f357cd887800f17197e145f28cbe084198",
+        "non_ascii": 0
+      },
+      "dsp/front_end.hpp": {
+        "bytes": 1274,
+        "sha256": "9e860915298b8fdf62467af0ce0ff4c6cdbec4f2c60da561a4138db960ae3a2e",
+        "non_ascii": 0
+      },
+      "dsp/kalman.hpp": {
+        "bytes": 2137,
+        "sha256": "6574f5bfc6dbdbbc81641d9529e6f115da83145acfc771ce04a627413b1ff632",
+        "non_ascii": 0
+      },
+      "dsp/partials.hpp": {
+        "bytes": 1265,
+        "sha256": "ac3a82bca08aac2acffa2b0acfefb93c23f6a0f14abba71d3e2ffd7f1fc98875",
+        "non_ascii": 0
+      },
+      "dsp/spectrum.hpp": {
+        "bytes": 8774,
+        "sha256": "dec60e1cd35756b82ccc37f437fc179389b37604fd95aa882b5566b2a2331c41",
+        "non_ascii": 0
+      },
+      "engine.hpp": {
+        "bytes": 1019,
+        "sha256": "45f94c47918c18ee2b753c92916293289adc91b2d6127a42884faadc0467e5f2",
+        "non_ascii": 0
+      },
+      "mono/evidence.hpp": {
+        "bytes": 1530,
+        "sha256": "b863fe17c2734b4a77b77fcd60379a816e1a840afd5a03b6e1814467276cf052",
+        "non_ascii": 0
+      },
+      "mono/lock_in.hpp": {
+        "bytes": 6097,
+        "sha256": "9eb8619db5b8761f61b3bb0a862c43342a4139d361dc9b9cf295f60e0e1bc92d",
+        "non_ascii": 0
+      },
+      "mono/mono_engine.hpp": {
+        "bytes": 12199,
+        "sha256": "f5bc2d4d0059a9512b580a15585fd479d0e2d1692e24734f9ba02a54db9a219f",
+        "non_ascii": 0
+      },
+      "mono/periodicity.hpp": {
+        "bytes": 3100,
+        "sha256": "7fe46e7ee3f854a702b36d91f0d4f66d32791c774e3462426e4c783532776f48",
+        "non_ascii": 0
+      },
+      "mono/stiffness.hpp": {
+        "bytes": 1068,
+        "sha256": "65af5f4947d9564ccd5112c1faaa77cf5125a597d87300efb6086fcef5e3fd97",
+        "non_ascii": 0
+      },
+      "mono/tracker.hpp": {
+        "bytes": 3688,
+        "sha256": "ebf0252cb974c6c30593cbc1ff05d277643036e7f5c105867049e71a1a729bb0",
+        "non_ascii": 0
+      },
+      "mono/treble_sidecar.hpp": {
+        "bytes": 2757,
+        "sha256": "09ea4d28329f62ec0e39449386064ec252b29df01b5f08b2fa3367900758f112",
+        "non_ascii": 0
+      },
+      "poly/string_tracker.hpp": {
+        "bytes": 1714,
+        "sha256": "9fc661453ac24de83182beb3470af8b8a7aef3a523fb81fde9f88748c0c02647",
+        "non_ascii": 0
+      }
+    },
+    "abi_ok": true,
+    "ascii_ok": true,
+    "comments_ok": true,
+    "notes": [],
+    "expected_constants": {
+      "minAnalysisHz": "13.5",
+      "maxAnalysisHz": "4900.0",
+      "harmonicCount": "4",
+      "minPolyAnalysisHz": "16.0",
+      "maxPolyAnalysisHz": "4800.0"
+    }
+  },
+  "core_lib": "core.a",
+  "core_lib_sha256": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+  "compiler": "g++",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "jobs": 1,
+  "jni_portable": {
+    "ran": true,
+    "passed": true,
+    "json_bytes": 697
+  },
+  "compile_tuner_seconds": 0.0,
+  "total_seconds": 189.142,
+  "suites_total": 20,
+  "suites_passed": 20,
+  "suites_failed": 0,
+  "failed_suite_names": [],
+  "require_fixtures": false,
+  "no_fixtures": true,
+  "suites": [
+    {
+      "suite": "test_advanced_dsp_v3.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 3.656,
+      "active_checks_passed": 4,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Late-decay anti-phase polarization beat immunity (Zero +-4c whip) — sustain=1.69c (55 frames), tailFrames=92, maxLateTailWhip=0.005c",
+        "[PASS] 2. Micro-peg nudge (-1.6c -> 0.0c @ 1.1c/s) viscous damping & zero runaway jitter — rmsHopStep=0.051c, maxHopStep=0.200c, maxOvershoot=-0.01c, final=0.09c",
+        "[PASS] 3. Body/shirt friction (66Hz wood & 105.5Hz Helmholtz) rejection + D4 natural harmonic pass — falseBodyFrictionLocks=0 (sample=0.00Hz), genuineD4HarmonicLocks=66",
+        "[PASS] 4. POLY -66dB post-chord 5A soundhole Helmholtz ghost rejection — chordAll6Frames=46, postChord5AHelmholtzGhosts=0",
+        "Advanced v3 DSP failures: 0"
+      ]
+    },
+    {
+      "suite": "test_four_layer_architecture.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 5.282,
+      "active_checks_passed": 4,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 4 Midnight Soft Stiff-6E2 (1 single HMM segment, 0 C1 2/5 drops, Fletcher de-stretched) — E2=193, segments=1 (no mid-reset/reseed!), C1_2of5=0, wrong=0, cents=[-3.61..-2.12] span=1.50c",
+        "[PASS] [SYNTH] 2. Video 4 (0:47) 1E4 pluck over sympathetic 6E2 (Zero 6E2 1/4 flash) — 1E4_frames=110, false_6E2_flash_frames=0",
+        "[PASS] 3. Chromatic cross-semitone peg bend (Ab2 -> A2 seamless Viterbi handoff) — Ab2=37 -> A2=79, midBendDropouts=0, finalA2Cents=-0.01c",
+        "[PASS] [SYNTH] 4. Video 4 All-6-String Midnight Soft Untouched Plucks (1 segment each, 0 wrong strings, <2.2c span) — S6(153,seg=1,w=0,0.85c) S5(153,seg=1,w=0,0.43c) S4(153,seg=1,w=0,1.04c) S3(153,seg=1,w=0,1.22c) S2(153,seg=1,w=0,0.59c) S1(153,seg=1,w=0,1.34c)",
+        "Four-Layer Architecture failures: 0"
+      ]
+    },
+    {
+      "suite": "test_low_bass_and_peg_sustain.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 5.221,
+      "active_checks_passed": 10,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Strong-Sustain 6E2 +12c/150ms Peg-Turn Responsiveness (MIC) -- reach_+10c_from_start=221ms (was ~350ms), settled=12.06c",
+        "[PASS] 2a. Dimmed Late-Sustain (-28dB) +12c/150ms Peg Turn & Strobe Ring (MIC) -- MIC: reach_+10c=239ms, post_turn=11.94c (was frozen -0.09c!), 2f_strobe=12.32c",
+        "[PASS] 2b. Dimmed Late-Sustain (-28dB) +12c/150ms Peg Turn & Strobe Ring (LINE/Piezo) -- LINE: reach_+10c=239ms, post_turn=11.98c (was frozen -0.09c!), 2f_strobe=12.33c",
+        "[PASS] 3. Dimmed Late-Sustain +2.4c Micro-Peg Fine Adjustment (No 4.6c Deadband Lock) -- pre=-2.45c -> post=-0.00c (shift=+2.45c vs +2.40c target)",
+        "[PASS] 4. Weak 1/4-Amplitude E1 (41.20 Hz) Chromatic MIC Multi-Frame Persistence Sensitivity -- tracked=61/61 frames (was 0/25!), medErr=0.00c, maxSteadyErr=0.02c",
+        "[PASS] 5. Weak-1f B0 (30.87 Hz) + 60 Hz Mains Hum Sub-Cent Consensus Accuracy -- frames=71, median_abs_err=0.04c (was 2.74c with 60Hz hum!)",
+        "[PASS] 6. Slack Guitar 6th-String Stepwise Detune Sweep (E2 82Hz -> F#1 46Hz, +32c Sag, 5f=0) -- passed=5/5 (target -4.20c) | E2(94fr,-4.09c) D2(94fr,-4.10c) C2(94fr,-4.10c) A1(94fr,-4.10c) F#1(94fr,-4.00c)",
+        "[PASS] 7. Semitone-Boundary Strobe Ring Reference Sync (E2 -> F2, 0 Jump) -- E2=1 -> F2=1, max_1f_gap=5.21c, max_2f_gap=5.99c (was >80c before shiftReference!)",
+        "[PASS] 8. Stationary 60 Hz AC Mains Waveform & Overtone Comb Rejection (MIC) -- false_mains_hum_locks=0/83",
+        "[PASS] 9. Deep-Bass B0 (30.9 Hz) & E1 (41.2 Hz) Late-Sustain +12c Peg Turn (MIC) -- passed=2/2 | 30.9Hz(+12.22c) 41.2Hz(+11.93c)",
+        "Low-Bass Sensitivity/Accuracy & Sustain Peg-Turn Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_stability_kalman.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 1.425,
+      "active_checks_passed": 1,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "1. Hold stability : frames=132 | mean=1.38c | std=0.092c | p2p=0.36c [1.24 .. 1.60]",
+        "2. 12c Peg-turn   : 90% settle lag = 7 ms",
+        "3. 3.2c Fine-turn : pre=-2.74c -> post=0.45c (measured shift = +3.20c)",
+        "[PASS] Unified Adaptive Stability & Peg-Turn Suite (hold=1, peg=1, fine=1)"
+      ]
+    },
+    {
+      "suite": "test_subbass_and_hard_pluck.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 6.195,
+      "active_checks_passed": 8,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Hard-plucked 6E2 at 1/5 node (5f=0, 1f<1.8%, +40c glide, 30.35Hz room wave, after B3) -- locked=6/6, maxLat=136ms, B0=0, B3=0, maxSustainErr=2.64c [P1(72,136ms) P2(77,18ms) P3(77,21ms) P4(77,23ms) P5(78,1ms) P6(78,3ms) ]",
+        "[PASS] 2. Close-mic violent 6E2 slap through JNI smooth pre-gain ceiling (9.5x -> 2.3x) -- E2=150, wrong=0, steadyCents=+0.21c, finalGain=9.50x",
+        "[PASS] 3. 5-String Bass B0 (30.87 Hz) on steep 125 Hz cutoff phone MIC (1f..3f weak, 4f..14f dominant) -- B0=189, firstLock=200ms, steadyCents=-0.00c, overtoneFlips=0, otherWrong=0",
+        "[PASS] 4. 88-Key Piano Bottom A0 (27.50 Hz) on Smartphone MIC (1f..3f rolled off, 4f..15f ladder) -- A0=190, wrong=0, steadyCents=-0.01c",
+        "[PASS] 5. EXTREME C0 (16.35 Hz) Direct Pickup/USB from cold idle (Zero deadlock, 1024-comb strobe lock) -- C0=189, firstLock=250ms, strobe1fLit=189, wrong=0, steadyCents=-0.01c",
+        "[PASS] 6. EXTREME C0 (16.35 Hz) on Phone MIC (1f..4f = 0, only 5f..16f over 30.35 Hz room fan!) -- C0=171, firstLock=344ms, steadyCents=-0.00c, B0_fan_false=0, upper_false=0",
+        "[PASS] 7. Sub-octave & C1+G1 fifth-dyad immunity (Never hallucinates C0 16.35 Hz from {2k} or {2k}U{3k}) -- C1_hits=151, falseC0_on_C1=0, falseC0_on_C1+G1_dyad=0",
+        "[PASS] [SYNTH] 8. Video 6 (0:48-0:51) D3 polarization null + +32% A4 (3f) beat swell -> Hard 6E2 pluck -- D3=116, A4_3f_excursions=0, post_E2=108, B0_false=0",
+        "Sub-Bass (C0-B0) & Hard-Pluck (6E2) Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_tone_synth.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 0.118,
+      "active_checks_passed": 2,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Native C++17 Guide Tone Pitch Accuracy & Equal-Loudness Headroom (A4, E2, B0) -- A4_err=-0.000c(pk=0.22), E2_err=+0.036c(pk=0.38), B0_err=+0.045c(pk=0.45)",
+        "[PASS] 2. Native C++17 UI Click, Footswitch Clunk, Int16 Render & Zero-CPU Idle Silence -- idleMax=0.000000, clickPeak=0.066, clickTail=0.000000, clunkI16=3277",
+        "Native C++17 ToneSynthCore Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_torture_cases.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 1.964,
+      "active_checks_passed": 4,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] A. Reverse unmuted 4D3 -> 5A2 switch — A2=88, D1_subharm=0, stuckD3=0",
+        "[PASS] B. POLY single-string 6E2 pluck harmonic isolation — 6E_lit=101, false_other_strings=0",
+        "[PASS] C. 6E2 decay over 41.4 Hz room swell (No E1 drop) — E2=170, E1_suboctave_drop=0",
+        "[PASS] D. Full 6-string unmuted Chromatic walk (6E->1E in Stable mode) — S6(43) S5(44) S4(43) S3(43) S2(43) S1(43) sub70_err=0",
+        "Torture failures: 0"
+      ]
+    },
+    {
+      "suite": "test_tuner_dsp.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 4.555,
+      "active_checks_passed": 7,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Unmuted 5A2 -> 4D3 (No D1 36.7Hz subharmonic lock) — D3=94, D1_subharm=0, sampleHz=146.84",
+        "[PASS] 2. Unmuted 4D3 -> 3G3 (No G1 49.0Hz subharmonic lock) — G3=94, G1_subharm=0, sampleHz=196.02",
+        "[PASS] 3. Unmuted B3->E4 (4th) & Violin G3->D4 (5th) dyad immunity — E4=77(E2=0), ViolinD4=77(G2=0)",
+        "[PASS] 4. 6E2 decay tail & idle 58.6Hz/46Hz/35Hz room rumble swells (No F#1/C#1/Bb1) — E2=165, sub68_false=0, idle_false=0 (sample=0.00Hz), worstCents=0.3",
+        "[PASS] 5. POLY 6-string idle 5A ghost immunity & anti-flicker chord sustain — idleGhosts=0, all6Frames=74/74, drops=[0,0,0,0,0,0]",
+        "[PASS] 6. Regression: 5-String Bass B0/D1/E1/G1/A1 missing-1f on Phone MIC — 30.9Hz(77/0) 36.7Hz(77/0) 41.2Hz(77/0) 49.0Hz(77/0) 55.0Hz(77/0)",
+        "[PASS] 7. Regression: Pure sine (440/55/2093Hz), Piezo 41Hz, & weak-1f 6E2 — sine440(65) sine55(65) sine2093(65) piezo41Hz(65) weak6E2(76/0)",
+        "Total failures: 0"
+      ]
+    },
+    {
+      "suite": "test_v004_field_and_peg.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 24.964,
+      "active_checks_passed": 12,
+      "optional_fixture_checks_skipped": 9,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Slow Peg Turn (+6c @ 6c/s in -26dB Decay + 6f Spur) Tracking -- pre=-2.91c -> post=2.67c (shift=+5.58c vs +6.00c @ 6c/s with 6f spur)",
+        "[PASS] 2. Lone Surviving 1f (<102 Hz MIC G2) Late-Decay +8c Peg Turn -- pre=-4.00c -> post=3.99c (shift=+7.99c vs +8.00c; was clamped <=2.2c!)",
+        "[PASS] 3. High-Register Piano F6..C8 (1397..4186 Hz) Detection Over Hammer Keybed Thud -- hit=6/6, falseBassThuds=0 | F6(34) A6(34) C7(32) E7(32) A7(6) C8(6)",
+        "[PASS] 4. LINE 60Hz/E0 Hum Block + MIC Ab1 Octave Guard + Harp 8f/3 (60Hz) Guard -- LINE_60Hz_locks=0, Ab1_ok=70(Ab2_jump=0), Harp_false_60Hz=0",
+        "[SKIP] [FIELD] 5. cb_2031_48k.f32 (disabled)",
+        "[SKIP] [FIELD] 6. fp30x_48k.f32 (disabled)",
+        "[PASS] 7. Sequential E6..C8 (inc. B7) + A0 + 15.5x Ducking + 66.7ms Slow-Poll SeqLock Latch -- keys=13/13 (B7=1, C8=4), A0=23, falseBass(E0/F0/Ab2)=0, falseSubOct(C7/G6)=0",
+        "[PASS] [SYNTH] 8a. Strong-mode high piano F6..C8 -- synth_strong=8/8(falseLow=0)",
+        "[SKIP] [FIELD] 8b. v32047_48k.f32 (disabled)",
+        "[PASS] [SYNTH] 9a. Piano C3..C6 and Ab6->E4 recovery -- C3..C6=11/11(2f..6f=0, 3/2_fifth=0, sub=0), Ab6->E4_recov=49(stuck=0)",
+        "[SKIP] [FIELD] 9b. fp30x_48k.f32 (disabled)",
+        "[PASS] 10. Noisy HVAC Hiss Brief-Flash Guard (0 A7..C#8 Spikes, 0 Oct2..3 Tail Blips, 5/5 C7..C8 Crisp) -- mid=6/6, ultraHi(C7..C8)=5/5, rogueHiFlashes=0, tailLowBlips(F#2..D3)=0, aboveC8(C#8)=0",
+        "[PASS] [SYNTH] 11. 1000032051.mp4 Guard (Strong F5->0 G2 Dark-Strobe, 12/12 C6->0 C7/Eb6, 0 Click C8/A6, Crisp C7/C8) -- F5(std=309,str=304,G2=0,darkSub=0/0), C6=12/12(falseC7=0,Eb6=0,realC7=31), clicks(falseC8=0,A6=0,realC8=19)",
+        "[SKIP] [FIELD] 12a. v32058_48k.f32 (disabled)",
+        "[SKIP] [FIELD] 12b. v32060_48k.f32 (disabled)",
+        "[SKIP] [FIELD] 13. v32066_48k.f32 (disabled)",
+        "[PASS] [SYNTH] 14a. Tricord E6/Eb1 -- triE6=6/6, Eb1_lowFalse=0",
+        "[SKIP] [FIELD] 14b. v32068_48k.f32 (disabled)",
+        "[PASS] 15. Electric Piano (EP) Extreme Low-Register A0..F3 Guard (21/21 1f Locks, 0 2f/3f/4f Jumps, 0 60Hz Hum) -- EP_keys_1f=21/21, special(softF1+hollowA0)=2/2, overtoneJumps=0, mains60_120_false=0",
+        "[SKIP] [FIELD] 16. v32077_48k.f32 (disabled)",
+        "[PASS] [SYNTH] 17. 1000032102.mp4 Multi-Voice Guard (10/10 G1 No-Deadlock/3f, Organ C2 No-C3, Soft F1 No-F2, Legato G2->F2 0 B0) -- G1_strikes=10/10(dropouts=0), softF1=2/2(F2_jumps=0), organC2_fr=37(C3_false=0), legatoF2_fr=38(sub64_B0=0)",
+        "v0.0.4 Field-Test & Sustain Peg Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_v005_harp_buzz_and_noise.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 8.46,
+      "active_checks_passed": 6,
+      "optional_fixture_checks_skipped": 4,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1a. High-crest lever buzz F2/Eb3 -- std=9/9,str=9/9,hiFalse=0/0",
+        "[SKIP] [FIELD] 1b. repro_buzz_real.f32 (disabled)",
+        "[PASS] [SYNTH] 2a. 25-string C#6 harp plucks -- std=10/10,str=10/10",
+        "[SKIP] [FIELD] 2b. repro_cs6_real.f32 (disabled)",
+        "[PASS] 3. Harp C6 (1f+2f+4f) -> 0 C7 Octave Jumps & 0 F4 (1/3f) Subharmonic Locks + Crisp True C7 -- C6_1f2f4f=6/6, falseC7_2f=0, falseF4_1over3=0, trueC7_fr=41",
+        "[PASS] 4. Harp C#6 (1113 Hz) Decay Over Sub-Bass Standing Wave -> 0 Ab0 (1/44f) Hallucinations -- C#6_plucks=5/5, sub55Hz_Ab0_false=0",
+        "[PASS] 5. Midrange Harp Dual-Polarization Beat-Trough Guard (0 Unplucked 2f Jumps + Crisp Fresh Octave) -- A3_fr=85(2f_jump=0), D4_fr=90(2f_jump=0), freshD5_fr=54",
+        "[PASS] [SYNTH] 6a. Friction and sigh -- std=0,str=0",
+        "[SKIP] [FIELD] 6b. v32058_48k.f32 (disabled)",
+        "[SKIP] [FIELD] 6c. v32060_48k.f32 (disabled)",
+        "v0.0.5 Harp, Buzzing-String & Standard/Strong Noise Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_v005_legato_all_registers.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 24.097,
+      "active_checks_passed": 153,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "=== Suite 20: All-Register Semitone, Whole-Tone & Melodic Leap Legato ===",
+        "[PASS] G6 -> A6 (upward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] G#6 -> A6 (upward semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] C7 -> D7 (upward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] C#7 -> D7 (upward semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] D7 -> E7 (upward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] A7 -> B7 (top-octave whole) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] B7 -> C8 (top-octave semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] A6 -> G6 (downward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] A6 -> G#6 (downward semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] D7 -> C7 (downward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] D6 -> C6 (across 1145 Hz down) [48000Hz Std amp2=0.48] n1=11 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] G6 -> D7 (upward 5th leap) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] D7 -> G6 (downward 5th leap) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0",
+        "[PASS] E2 -> F#2 (bass whole-tone) [48kHz Std amp2=0.52] n1=11 n2=31 delay=190.7ms bounce=0 wrong=0",
+        "[PASS] A2 -> B2 (bass whole-tone) [48kHz Std amp2=0.52] n1=11 n2=32 delay=169.3ms bounce=0 wrong=0",
+        "[PASS] C3 -> D3 (low-mid whole-tone) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0",
+        "[PASS] E3 -> G3 (low-mid minor 3rd) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0",
+        "[PASS] B3 -> C4 (midrange semitone) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0",
+        "[PASS] C4 -> D4 (midrange whole-tone) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0",
+        "[PASS] C4 -> E4 (midrange major 3rd) [48kHz Std amp2=0.52] n1=11 n2=34 delay=121.3ms bounce=0 wrong=0",
+        "[PASS] C4 -> G4 (midrange perfect 5th) [48kHz Std amp2=0.52] n1=11 n2=34 delay=121.3ms bounce=0 wrong=0",
+        "[PASS] G4 -> C4 (downward perfect 5th) [48kHz Std amp2=0.52] n1=11 n2=34 delay=121.3ms bounce=0 wrong=0",
+        "[PASS] G5 -> A5 (upper-mid whole-tone) [48kHz Std amp2=0.52] n1=13 n2=34 delay=121.3ms bounce=0 wrong=0",
+        "[PASS] A5 -> D6 (cross-1145Hz 4th leap) [48kHz Std amp2=0.52] n1=13 n2=36 delay=73.3ms bounce=0 wrong=0",
+        "[PASS] Return trill G6 -> A6 -> G6 hits=(12, 11, 33) returnDelay=76.0ms",
+        "[PASS] Return trill C7 -> D7 -> C7 hits=(12, 11, 33) returnDelay=76.0ms",
+        "[PASS] 4-note undamped run C7 -> C#7 -> D7 -> D#7 hits=(11, 11, 10, 36) lateBounce=0",
+        "[PASS] Beating G6 + -24 dB sympathetic A6 immunity mainHits=70 falseSwitch=0",
+        "[PASS] Continuous peg bend G3 -> G#3 -> G3 unblocked g3Early=15 gs3Mid=17 g3Return=14",
+        "=== Suite 20 Summary: 153 passed, 0 failed ==="
+      ]
+    },
+    {
+      "suite": "test_v005_mono_crossval_and_octave.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 7.182,
+      "active_checks_passed": 5,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Sustain A2 Beat-Null Immunity & -3c Peg-Turn Coexistence (Std & Strong) -- A2_beatHold(std=0.006c, strong=0.060c), A2_-3c_turnErr(std=0.171c, strong=0.112c)",
+        "[PASS] 2. Treble Carrier Modulo-Pi Trichord Phase-Reversal Stability (Std & Strong) -- C7_trichordReversal(std_fr=48 maxErr=0.036c, strong_fr=48 maxErr=0.268c)",
+        "[PASS] 3. C8 +55c tracking and +57c rejection at A4 = 440 Hz and 490 Hz -- C8+55c(440=30/55.01c,490=29/55.02c,wrongTarget=0), +57c(440=0,490=0)",
+        "[PASS] 4. 44.1/48 kHz Treble Decay 1/2 & 1/3 Subharmonic Guard + C8 Over Thud -- 44.1_48k_trebleKeys=8/8, subharmonicOrThudWrong=0",
+        "[PASS] 5. Seamless Upward-Octave-Over-Resonance (C6->C7, C7->C8, G5->G6) vs Bright-Note Immunity -- upwardOctaves_44_48k=6/6(lateWrong=0), singleBrightCollision=4/4(falseOctave=0)",
+        "v0.0.5 Cross-Validated MONO & Upward-Octave Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_v005_piano_repeat_and_semitone.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 23.236,
+      "active_checks_passed": 7,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. Same-Key High-Treble Re-Strikes (C7/G7/B7/C8 x6 Over Keybed Thud + D7 Click Guard) -- sameKeyRestrikes=24/24 (C7/G7/B7/C8 x6), falseD7ClickJumps=0, falseLowThuds=0",
+        "[PASS] 2. F7 & A7 Strikes With ~993 Hz (B5) Keybed Impact Knock -> 0 B5 Hop-1 Flashes -- F7_A7_locked=12/12, false_B5_993Hz_Hop1_flashes=0",
+        "[PASS] 3. D7 & G7 1/2 Sub-Octave Click-Ripple Veto (0 D6/G6 Inversions + 2/2 Real D6/G6) -- D7_G7_locked=10/10, false_D6_G6_subOctave=0, genuine_offAxis_D6_G6=2/2",
+        "[PASS] 4. Sustain-Pedaled Semitone Pairs B3->C4 (6/6 Switches, 0 F2, 0 Midpoint Stalls, 0 Dropouts) -- B3=6/6, pedaled_C4=6/6, F2_1over3=0, midpointStalls=0, dropouts=0, maxMeanC4Err=0.64c",
+        "[PASS] 5. Overlapping C4->B3 17f Even-Only 1/2 Sub-Octave Guard (0 B2 Flashes) -- C4=5/5, B3=5/5, false_B2_123Hz_subOctave_flashes=0",
+        "[PASS] 6. Cold B2->C3 & Fast 0.32s Staccato B3->C4 (4/4 B3 Captured, <=3.5c First-Frame Snap) -- coldB2Delay=127ms, firstC3Err=2.14c, fast0.32s_B3=4/4, C4=4/4, worstFirstC4Err=1.93c",
+        "[PASS] 7. Ducked Top-Octave C7..B7..C8 Over 918..988 Hz Bb5/B5 Wooden Action Knock (192/192 Detected, 0 Bb5 Ghosts) -- Std=96/96(Bb5_B5_ghosts=0), Strong=96/96(Bb5_B5_ghosts=0), otherFalse=0",
+        "v0.0.5 Piano Repeat, Impact-Knock & Semitone-Overlap Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_v005_treble_sidecar_48k.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 12.66,
+      "active_checks_passed": 5,
+      "optional_fixture_checks_skipped": 3,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] 1. 4.8..18.5 kHz Stiff-String 2f..4f Sidecar Lock & Live Strobe Rings (D7..C8 Std & Strong) -- std=8/8(maxDelay=63.3ms), strong=8/8, falseLow=0, rings>4.8k(2f=77,3f=52,4f=40,stiffStretch=129)",
+        "[PASS] 2. Sidecar 1/2 Sub-Octave Click Veto & Genuine Off-Axis F6/A6 Protection -- D7_F7_A7=6/6(falseSubOct=0), genuine_F6_A6=4/4(falseUpOct=0, rings>4.8k=79)",
+        "[SKIP] [FIELD] 3a. v32047_48k.f32 (disabled)",
+        "[SKIP] [FIELD] 3b. fp30x_48k.f32 (disabled)",
+        "[SKIP] [FIELD] 4a. v32058_48k.f32 (disabled)",
+        "[PASS] [SYNTH] 4b. 7..13 kHz Sibilance & 16.99 kHz Hardware Coil-Spur Immunity -- sibilance_17kSpur_false=0, true_C8_over_17kSpur_frames=22",
+        "[PASS] 5. 16 kHz Auto-Bypass Safety & 48 kHz Lock-Free RealtimeTuner Sidecar Streaming -- 16kHz_A4_frames=61(err=0.00c), 48kHz_RealtimeTuner_F7=21(rings>5k=21,dropped=0)",
+        "[PASS] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=0.96%, bassMid(0% wake)=10.72%, mixed=8.51%, continuousTreble(100% wake)=8.68%",
+        "v0.0.5 48 kHz Conditional Treble-Overtone Sidecar Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_video_1838_regressions.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 6.317,
+      "active_checks_passed": 6,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 5 (0:08/0:12/1:21/1:40) 6E2 with 16x resonant 3f (B3) — Zero B0 chimera & Zero B3 flip — E2=152, B0_chimera=0, B3_3f_flip=0, otherWrong=0",
+        "[PASS] [SYNTH] 2. Video 5 (0:22-0:24) 5A2 soft pluck — Zero F1 (43.5Hz) / Eb1 (38.9Hz) / B0 chimeras — A2=152, F1_Eb1_B0_chimeras=0, wrong=0",
+        "[PASS] [SYNTH] 3. Video 5 (0:43/1:15/1:19) Bridge-plucked 1E4 (2f E5 6.2x stronger than 1f) — Zero E5 flip & Zero B0 ghost — E4=152, E5_2f_flip=0, B0_tail_ghost=0, wrong=0",
+        "[PASS] [SYNTH] 4. Video 5 (0:29-0:32) 3G3 decay with lingering 3f (D5 589.1Hz) — Zero D5 jump & Zero B0 ghost — G3=155, D5_3f_jump=0, B0_ghost=0, otherWrong=0",
+        "[PASS] [SYNTH] 5. Video 5 (0:09/0:50/1:02/1:15/1:22) 30.33 Hz room fan + 5 guitar plucks/decays — Zero B0 latch — guitarFrames=628, B0_30.3Hz_fan_latch_frames=0",
+        "[PASS] [SYNTH] 6. Video 6 (1000031839.mp4) 14x-gain 30.35Hz room wave (8.5x gate!) + 8 whisper-soft plucks — B0_Bb0=0, flips=0, plucks=8/8 [P1(81/0) P2(81/0) P3(81/0) P4(81/0) P5(81/0) P6(81/0) P7(80/0) P8(81/0) ]",
+        "Video 5 (1000031838.mp4) Regression failures: 0"
+      ]
+    },
+    {
+      "suite": "test_video_1840_bright_e2.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 2.016,
+      "active_checks_passed": 2,
+      "optional_fixture_checks_skipped": 1,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 7 (1000031840.mp4) Bright 6E2 (1f=-84dB, pow1to4=4.8%, 8f/9f/17f..19f dominant) -- E2_plucks=5/5, E5_8f_false=0, B3_3f_false=0, other_false=0",
+        "[PASS] [SYNTH] 2. Video 7 (0:20-0:24) Bright 5A2 (4f=A4 & 8f=A5 dominant) -> Unmuted 1E4 (3*5A2) switch -- A2=77, A4_A5_flips=0, switch_to_E4=103",
+        "[SKIP] [FIELD] 3. video_1840_48k.f32 (disabled)",
+        "Video 7 (1000031840.mp4) Bright-E2 Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_video_1841_e2_sustain_stiffness_peg.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 4.538,
+      "active_checks_passed": 6,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 8 (0:03-0:19) Bridgeward 6E2 with +24dB 21f (A6 1742Hz) spike (6/6 locked, 0 A6) -- E2_plucks=6/6 (minFrames=63 ~ 1.50s), A6_21f_flashes=0, other_overtones=0",
+        "[PASS] [SYNTH] 2. Video 8 (1:30) 2.5s+ Sustain Coasting on lone surviving 3f partial + clean silence release -- sustain=3.88s (164 frames, segs=1), wrong=0, postSilenceHang=0",
+        "[PASS] [SYNTH] 3. Video 8 Live Peg Wind on Single Pluck (E2 -> Eb2 -> D2 -> C#2 -> E2 on 2f+3f tail) -- visited(Eb2=1,D2=1,C#2=1), midWindDropouts=0, settledReturnE2=-0.83c",
+        "[PASS] [SYNTH] 4. Video 8 Gentle vs Hard Pluck Stiffness & Tension-Stretch Invariance -- true=-0.90c | gentle(early=-0.10c, settled=-0.73c) vs hard(early=+1.05c, settled=-0.98c) | diff=0.25c",
+        "[PASS] 5. Clean switch from 3f-coasting 6E2 -> newly plucked 2B3 (3*6E2) -- E2_coast_before_2s=35, B3_switched_after_2s=73",
+        "[PASS] 6. Vocal Portamento & Vibrato (A2 -> E3 continuous glide + +-26c vibrato, 0 dropouts) -- glide(A2=1 -> C/C#3=1 -> E3=1), dropouts=0, E3_vibratoMean=-1.21c (59 frames)",
+        "Video 8 (1000031841.mp4) E2 Sustain, Stiffness, Peg-Wind & Vocal Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_video_1842_real_audio.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 2.881,
+      "active_checks_passed": 2,
+      "optional_fixture_checks_skipped": 1,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 9 Post-Loud-A5 Sub-Gate Silence Recovery (4/4 quiet 6E2 plucks locked) -- quiet6E2PlucksAfterLoudA5=4/4",
+        "[PASS] [SYNTH] 2. Video 9 Stationary 60.6Hz Appliance Comb (243.15Hz spur next to E2-3f & B3-1f) -- B1_B0_false=0, E2=141 [-5.05..-4.47c vs -5.0c], B3=125 [-0.57..-0.32c vs 0.0c]",
+        "[SKIP] [FIELD] 3. video_1842_48k.f32 (disabled)",
+        "Video 9 (1000031842.mp4) Stationary-Spur & Release-Guard Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_video_1844_mic_strong_sustain.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 3.77,
+      "active_checks_passed": 2,
+      "optional_fixture_checks_skipped": 1,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 10/11 Strong Mode (-66 dB): 4/4 Low-Gain 6E2 Plucks, 0 A6 Spikes, 0 B1 Decay Drops -- strong6E2Plucks=4/4, A6_1742Hz_spikes=0, B1_61Hz_drops=0",
+        "[PASS] 2. Built-In MIC (15.5x Pre-Gain + Strong NS) Multi-Second Sustain (>=2.8s E2, >=3.2s D3) -- E2_sustain=204_fr(4.86s), D3_sustain=232_fr(5.52s)",
+        "[SKIP] [FIELD] 3. video_1844_48k.f32 (disabled)",
+        "Video 10/11 (1000031843/1844) Built-In MIC Strong & Sustain Suite failures: 0"
+      ]
+    },
+    {
+      "suite": "test_video_1845_e2_consistency_and_modes.cpp",
+      "passed": true,
+      "returncode": 0,
+      "duration_s": 7.491,
+      "active_checks_passed": 4,
+      "optional_fixture_checks_skipped": 0,
+      "checks_failed": 0,
+      "field_checks_passed": 0,
+      "field_checks_failed": 0,
+      "lines": [
+        "[PASS] [SYNTH] 1. Video 12 Untouched-Peg 6E2 Inter-Pluck Cent Repeatability (Soft Thumb vs Hard Bridge Slap) -- ok=8/8, spread=0.42c [-7.38..-6.96c vs -7.50c] | P1(-7.38c) P2(-7.14c) P3(-7.28c) P4(-7.00c) P5(-7.27c) P6(-7.05c) P7(-7.29c) P8(-6.96c)",
+        "[PASS] [SYNTH] 2. Video 12 Standard Mode (15.5x Pre-Gain): Zero E0/Ab1/A1/C2/D2 Breath/Air Ghosts + Long E2 Sustain -- E2_p1=140_fr, E2_p2=121_fr, sub75Hz_ghosts(E0/Ab1/C2/D2)=0",
+        "[PASS] 3. Standard vs Strong Role Separation (Quiet-Room Sustain vs Noisy-Room Rejection) -- Quiet[Std=215_fr(5.12s) > Str=203_fr(4.83s)], NoisyStr[false=0, E2=163_fr]",
+        "[PASS] [SYNTH] 4. Video 12 Release/Mute Overtone Flash Guard (Zero C5/B3/E4 Tail Flash, Real B3 Pluck Instant) -- E2=179, false_C5_B3_E4_on_release=0, real_B3_pluck=90",
+        "Video 12 (1000031845.mp4) E2 Repeatability, Mode Separation & Flash Guard Suite failures: 0"
+      ]
+    }
+  ],
+  "active_checks_passed": 250,
+  "optional_fixture_checks_skipped": 19,
+  "checks_failed": 0,
+  "field_checks_passed": 0,
+  "field_checks_failed": 0
+}

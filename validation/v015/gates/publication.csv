@@ -1,0 +1,7 @@
+version,mode,frames,changed,to_target,to_prior,to_blank,to_other,correct_added,correct_lost,events,pre_hits,post_hits,hits_added,hits_lost
+v014,standard,1278,0,0,0,0,0,0,0,150,87,87,0,0
+v014,prostrong,1278,0,0,0,0,0,0,0,150,99,99,0,0
+v014,basic,1278,0,0,0,0,0,0,0,150,99,99,0,0
+v015,standard,1278,48,42,5,0,1,42,0,150,87,95,8,0
+v015,prostrong,1278,115,108,6,0,1,108,0,150,99,110,11,0
+v015,basic,1278,115,108,6,0,1,108,0,150,99,110,11,0

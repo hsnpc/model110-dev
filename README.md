@@ -1,8 +1,12 @@
-# Instrument Tuner 110 · v0.0.14 development kit
+# Instrument Tuner 110 · v0.0.15 development kit
 
 This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
 
 ## Start here
+
+Open the [v0.0.15 piano viewer](validation/v015/piano/index.html) locally. Select a microphone profile, register and individual start to compare native pitch readings. The [validation report](validation/v015/README.md) includes earlier-note returns, late hits and uncovered cases. See the [engineering record](RELEASE_015.md), [original plan](PLAN_015.md), [replay guide](tests/release15/README.md) and [portable build checks](validation/v015/host/README.md). Original recordings and the instrument bank remain separate.
+
+## v0.0.14 reference
 
 Open the [v0.0.14 field viewer](validation/v014/field/index.html) in a browser. Compare the same strike or tuning turn across builds, starting offsets and MIC settings. The [validation report](validation/v014/README.md) covers gains, losses, false readings and unresolved cases. See the [engineering record](RELEASE_014.md), [original plan](PLAN_014.md), [replay guide](tests/release14/README.md) and [Android build and device checks](validation/v014/android.md). The two source videos and the external instrument bank stay private.
 
@@ -66,7 +70,7 @@ If the app lives in a different directory, pass the folder that contains `app/`.
 To check the exact files from the companion Android ZIP before editing, run the following from this directory with GNU coreutils. Line-ending conversion in a Git checkout can change file hashes.
 
 ```sh
-(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/v012/app-files.sha256)
+(cd ../InstrumentTuner110_Android && sha256sum -c ../InstrumentTuner110_Dev/validation/v015/app-files.sha256)
 ```
 
 ## Scope

@@ -1,0 +1,7 @@
+mode,protocol,region,db,window,starts,affected_14,affected_15,frames_14,frames_15,suspect_14,suspect_15,reference_14,reference_15,flash1_14,flash1_15,flash2_14,flash2_15,other_14,other_15,blank_14,blank_15,worst_run_14,worst_blank_14,worst_run_15,worst_blank_15
+standard,fresh,K20,0,K22,3,1,1,42,42,7,7,29,29,0,0,2,2,0,0,6,6,3,2,3,2
+standard,fresh,K20,0,K26,3,2,2,39,39,8,8,31,31,0,0,1,1,0,0,0,0,3,0,3,0
+basic,fresh,K20,0,K22,3,2,2,42,42,8,8,28,28,0,0,1,1,0,0,6,6,3,2,3,2
+basic,fresh,K20,0,K26,3,2,2,39,39,8,8,31,31,0,0,1,1,0,0,0,0,3,0,3,0
+standard,fresh,K37,0,K39,3,2,2,190,190,57,57,0,0,0,0,1,1,87,87,46,46,52,24,52,24
+basic,fresh,K37,0,K39,3,2,2,190,190,72,72,0,0,0,0,1,1,99,99,19,19,59,8,59,8

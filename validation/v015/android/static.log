@@ -1,0 +1,4 @@
+Version metadata, SDK location, README, wrapper and build configuration passed
+APK, AAB, metadata and local.properties ignore coverage passed
+8 XML files parsed, both JS files passed syntax check
+51 localized history bullets for 15 versions passed

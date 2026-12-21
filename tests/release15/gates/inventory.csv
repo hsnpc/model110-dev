@@ -1,0 +1,44 @@
+v005_tuner_line,v014_scoring_line,reason,prior_audit_hypotheses,prior_individual_bypass,new_split_probe,proposed_action,proposed_contrast
+5486,143,Initial fundamental or coprime harmonic evidence,8239164,no,none,Trace first,Soft pitched attack versus action click and no physical peak
+5560,217,Frequency inside the current analysis window,6454,no,none,Contract check,"Boundary notes, calibration and target resolution"
+5564,221,Resolvable target,73417,no,none,Contract check,"Boundary notes, calibration and target resolution"
+5811,468,Decaying lower octave after upward switch,32,no,none,Octave control,Genuine octave switch and decaying earlier note
+6140,797,Dominant upper fundamental,2653232,no,none,Trace first,New upper onset versus existing lower series and its strong partials
+6196,853,34–55 Hz subharmonic of a buzzing string,557461,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6240,897,Treble-dominated power with weak low orders,119859,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6251,908,Isolated treble at 9–68 times the candidate,2710,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6285,942,Upper line without a supporting low series,315466,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6296,983,"Weak wake, lower line",0,no,none,Add coverage,Weak MIC wake near the floor
+6298,985,"Weak wake, upper line",0,no,none,Add coverage,Weak MIC wake near the floor
+6301,988,Zero qualified tonal components,1238145,yes,none,Trace first,Soft pitched attack versus action click and no physical peak
+6311,998,Broadband friction,206956,no,none,Regression control,"Mixed note and noise, then noise alone"
+6318,1005,Broadband noise without an onset,24617,no,none,Regression control,"Mixed note and noise, then noise alone"
+6321,1008,Weak periodicity without an onset,279934,yes,none,Separate follow-up,Quiet midrange note without sharp onset versus prior-note return
+6328,1015,"Strong, low raw purity below 880 Hz",96184,no,none,Regression control,"Mixed note and noise, then noise alone"
+6389,1076,"Single-line shape, persistence and concentration",780365,yes,above 1150 Hz only,Trace first,"Separate shape and concentration above 1150 Hz, then isolate periodicity at 880 to 1150 Hz"
+6392,1079,Noisy preset far from target,0,no,none,Add coverage,"Preset, detuning, noisy background"
+6397,1084,"Strong, diffuse spectrum",29703,no,none,Trace first,Short high note over diffuse noise versus noise alone
+6407,1094,Broad or unstable comb,37031,no,none,Trace first,Check margins for rejected true notes and false pitches before any bypass
+6528,1215,"Automatic MIC below 52 Hz, deep comb",761784,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6534,1221,Weak low orders at 52–64 Hz,139337,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6554,1241,Midrange domination without orders 1–4,12861,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6565,1252,"No low anchor, ladder or calibration exception",256787,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6570,1257,Weak bass continuation,764,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6613,1300,New low line after a high anchor,76966,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6616,1303,Harmonic order ambiguity without a root,9022,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6624,1311,Missing root related to a recent anchor,14133,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6644,1331,Missing root with insufficient power in orders 1–4,232354,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6650,1337,Insufficient prime and consecutive support,229051,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6651,1338,Insufficient run with one prime hit,11384,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6660,1347,No strong second or third harmonic,34915,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6661,1348,Low-order power share,5673,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6665,1352,Two-note overlap mimicking a lower root,61546,no,none,Regression control,"Missing root, overlapping bass, upper-only note and genuine low onset"
+6918,1605,Upper harmonic pair of a midrange note,57417,no,none,Trace first,New upper onset versus existing lower series and its strong partials
+6930,1617,Insufficient first and second partial support,28114,no,none,Trace first,New upper onset versus existing lower series and its strong partials
+6959,1646,Isolated 880–1150 Hz line with weak concentration,9379,no,none,Trace first,Upper note versus lower series or impact near 880 to 1150 Hz
+6968,1655,Weak treble fundamental,2,no,none,Trace first,Soft pitched attack versus action click and no physical peak
+6974,1661,Diffuse treble spike,1408,no,none,Trace first,Short high note over diffuse noise versus noise alone
+6980,1667,"Strong, breath-like spectrum",1767,no,none,Trace first,Short high note over diffuse noise versus noise alone
+6997,1684,Midrange continuum masking a treble spike,4648,no,none,Trace first,Short high note over diffuse noise versus noise alone
+7058,1739,Treble with competing low components,79755,no,none,Trace first,New upper onset versus existing lower series and its strong partials
+7074,1758,Minimum comb score,775235,no,none,Trace first,Check margins for rejected true notes and false pitches before any bypass

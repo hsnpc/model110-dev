@@ -1,0 +1,5 @@
+# Rejected tracker-level handoff
+
+These [totals](summary.csv) and [affected trials](changes.csv) compare the v0.0.14 reference with a development experiment (core df081001665f9bd60cedb9445d36f259206ace73789e2ad9bb565170fb566966). The 15 suffix in this directory identifies that experiment. The accepted [release results](../piano/summary.csv) are separate.
+
+The experiment injected a strongly rising short peak into the tracker and eased a Strong background test if there was a preceding high note. On the original performance in Basic with 768 leading samples, missed lower changes occurred after the high-register passage. Standard with pads 256 and 1,536 produced a false 415 Hz line over the G♯2 region. Pro Strong at pad 1,792 lost the third matching hop after the 80.85 s C8. The accepted method keeps the high change separate at publication. All ten native fields match the baseline at the three affected lower-register starts from 36.8 to 44 seconds, and the louder C8 regained its original three readings. The full performance is included as numerical streams in the piano directory. The rejected binary and source tree are excluded.

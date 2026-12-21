@@ -1,0 +1,7 @@
+mode,protocol,region,db,window,starts,affected_release,affected_omitted,frames_release,frames_omitted,suspect_release,suspect_omitted,reference_release,reference_omitted,flash1_release,flash1_omitted,flash2_release,flash2_omitted,other_release,other_omitted,blank_release,blank_omitted,worst_run_release,worst_blank_release,worst_run_omitted,worst_blank_omitted
+standard,fresh,K20,0,K22,3,1,1,42,42,7,7,29,29,0,0,2,2,0,0,6,6,3,2,3,2
+standard,fresh,K20,0,K26,3,2,2,39,39,8,8,31,31,0,0,1,1,0,0,0,0,3,0,3,0
+basic,fresh,K20,0,K22,3,2,2,42,42,8,8,28,28,0,0,1,1,0,0,6,6,3,2,3,2
+basic,fresh,K20,0,K26,3,2,2,39,39,8,8,31,31,0,0,1,1,0,0,0,0,3,0,3,0
+standard,fresh,K37,0,K39,3,2,2,190,190,57,57,0,0,0,0,1,1,87,87,46,46,52,24,52,24
+basic,fresh,K37,0,K39,3,2,2,190,190,72,72,0,0,0,0,1,1,99,99,19,19,59,8,59,8

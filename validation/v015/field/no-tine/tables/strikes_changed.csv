@@ -1,0 +1,4 @@
+clip,mode,pad,protocol,region,db,idx,note,onset_s,repeat,fast,certain,strict_14,strict_15,stable_ms_14,stable_ms_15,preexisting_14,preexisting_15,reverted_14,reverted_15,frames_14,frames_15,good_14,good_15,previous_14,previous_15,wrong_14,wrong_15,blank_14,blank_15,blank_only_14,blank_only_15,low_14,low_15,high_14,high_15,flash1_14,flash1_15,flash2_14,flash2_15,sustained_14,sustained_15,octave_14,octave_15,divisor_14,divisor_15
+2607,standard,1024,fresh,K37,0,67,G4,38.248,0,0,1,1,1,192.5,192.5,0,0,0,0,21,21,15,15,0,0,0,1,6,5,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+2607,standard,2048,fresh,K37,0,67,G4,38.248,0,0,1,1,1,195.0,195.0,0,0,0,0,21,21,15,15,0,0,0,1,6,5,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+2607,basic,1024,fresh,K37,0,67,G4,38.248,0,0,1,1,1,168.6667,168.6667,0,0,0,0,21,21,16,16,0,0,0,1,5,4,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0

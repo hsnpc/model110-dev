@@ -1,0 +1,36 @@
+{
+  "synthetic": {
+    "frames": 73710,
+    "sha256": "0df7cbafe20dfe463b192b55bde0d7141cc4836fd1debf1ba005717e994c77bd"
+  },
+  "beat-holdout": {
+    "frames": 8100,
+    "sha256": "009b315496dbd711ec153a494fb6f11372b85fbe5ad3913a300f3b401f2e7755"
+  },
+  "overlap": {
+    "frames": 4096,
+    "sha256": "f14a47cf53384d6ace85df9ca503321fa8736204844d5f0997222eeb3d59c04a"
+  },
+  "recorded": {
+    "frames": 23616,
+    "sha256": "336ecca1057673de6ecfad18a8d011106d3cd2935b833981eb2d6dcf7f327bdd"
+  },
+  "intervals": {
+    "core_sha256": "65d8ce12d74df0de8f246ccd1f3d078172249eb5e08abdbcfeca04130db2caad",
+    "driver_sha256": "81eac7dac969a82b91dd78e8901b2f407751b631684cf6505bce6d43632c3160",
+    "trials": 783,
+    "match_native_play": 12,
+    "inputs_sha256": "ecee46ff93994e32815c556d742844156c032561b959c95b677ce9b3c32411b0",
+    "frames_sha256": "6b8861c4aceb98a3e13a4cb9382ca7362233a09802d9d224ba2d8f08e1c7ca06",
+    "numpy": "2.3.5"
+  },
+  "harp": {
+    "core_sha256": "65d8ce12d74df0de8f246ccd1f3d078172249eb5e08abdbcfeca04130db2caad",
+    "play_sha256": "d29b98c6f3f07fa971206f4d4ead211425596a84613411421387011584deacc0",
+    "pcm_sha256": "ffb77b9d61140d5cabe01c2ae8706f121b14b0b748b27f55700b989ce7f59421",
+    "mono_sha256": "1e5b1dddfe10d70987bc1015a6b15b362fb17534da9f562061883b71f185ff88",
+    "frames_sha256": "8fca85a91d9552ff03d4f7bb21842655b1d344ed5baa7f00954e3705a93ae163"
+  },
+  "core_sha256": "65d8ce12d74df0de8f246ccd1f3d078172249eb5e08abdbcfeca04130db2caad",
+  "play_sha256": "d29b98c6f3f07fa971206f4d4ead211425596a84613411421387011584deacc0"
+}

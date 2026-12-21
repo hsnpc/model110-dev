@@ -1,0 +1,28 @@
+{
+  "native": {
+    "cases": 0,
+    "v014": {
+      "trials": 0,
+      "frames": 0,
+      "all_fields_match": true
+    },
+    "v015": {
+      "trials": 0,
+      "frames": 0,
+      "all_fields_match": true
+    }
+  },
+  "probes": {
+    "cases": 1,
+    "v014": {
+      "trials": 2,
+      "frames": 42,
+      "all_fields_match": true
+    },
+    "v015": {
+      "trials": 2,
+      "frames": 42,
+      "all_fields_match": true
+    }
+  }
+}

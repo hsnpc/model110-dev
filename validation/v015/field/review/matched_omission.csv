@@ -1,0 +1,13 @@
+trace,hops,release_original_equal,without_veto_original_equal,changed_hops
+2607-standard-fresh-K20-0-0,335,1,0,1
+2607-standard-fresh-K20-1024-0,336,1,0,1
+2607-standard-fresh-K20-2048-0,337,1,1,0
+2607-basic-fresh-K20-0-0,335,1,1,0
+2607-basic-fresh-K20-1024-0,336,1,1,0
+2607-basic-fresh-K20-2048-0,337,1,1,0
+2607-standard-fresh-K37-0-0,209,1,1,0
+2607-standard-fresh-K37-1024-0,210,1,0,1
+2607-standard-fresh-K37-2048-0,211,1,0,1
+2607-basic-fresh-K37-0-0,209,1,1,0
+2607-basic-fresh-K37-1024-0,210,1,0,1
+2607-basic-fresh-K37-2048-0,211,1,1,0

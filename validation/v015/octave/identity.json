@@ -1,0 +1,12 @@
+{
+  "name": "v0.0.15 MONO combined release",
+  "core_sha256": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+  "jobs_sha256": "61029b28e4e4e9cbad71147d72a3d3c7021243e1a9be0653299bd850af2a29b0",
+  "play_sha256": "ed0d8a0b69036285ada06d58b2f76c754518e29033cf7cf4213d77dd56f41ccf",
+  "sources": {
+    "octave_decision.cpp": "9e32d6c490e69568deb26fd68084f65aaeae82d61084ec36fa5c0392e9a43566",
+    "treble_guard.cpp": "5a1225380375e6e72c304d8e6b1507b189e62397b1bf24979f9cd890ca8b2527",
+    "treble.cpp": "b6c815c3b3b7e51d69af9b379da58f78cd64be4b67021603091aefac3f4c674d",
+    "mono_engine.hpp": "f5bc2d4d0059a9512b580a15585fd479d0e2d1692e24734f9ba02a54db9a219f"
+  }
+}

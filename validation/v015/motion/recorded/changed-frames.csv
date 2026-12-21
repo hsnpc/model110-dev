@@ -1,0 +1,2 @@
+id,family,band,path,mode,sample,t_s,expected_c,v014_warped_c,v014_control_mapped_c,v014_paired,v014_relative_abs_error_c,v015_warped_c,v015_control_mapped_c,v015_paired,v015_relative_abs_error_c,common_error_delta_c
+orch_sviolinvib_096_p_02b077,Bowed,C7-C8,wide,standard,42000,0.45238,93.69489,3.72997,6.68647,0,,79.15909,6.68647,1,21.22227,

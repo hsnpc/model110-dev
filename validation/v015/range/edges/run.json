@@ -1,0 +1,20 @@
+{
+  "builds": {
+    "v014": {
+      "trials": "ce4ae8fda8c0a13d4058246a725029fb248132db4fb4f4608c07df602566b721"
+    },
+    "v015": {
+      "archive": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327"
+    }
+  },
+  "driver_sha256": "9817441ff43df651b8293097f6a243dad7e1c61eb7d752b3f5de559478931896",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror"
+  ],
+  "trials": 2864
+}

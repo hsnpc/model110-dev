@@ -1,0 +1,3 @@
+clip,mode,pad,protocol,region,db,idx,note,onset_s,repeat,fast,certain,up_14,up_15,down_14,down_15,third_14,third_15,fourth_14,fourth_15,low_14,low_15,high_14,high_15,added_up,removed_up,added_down,removed_down,added_third,removed_third,added_fourth,removed_fourth,added_low,removed_low,added_high,removed_high,after_only,before_only,strict_14,strict_15,trajectory_14,trajectory_15
+2607,prostrong,1792,full,all,0,44,G4,23.433,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,high,,1,1,0.0x3 2510.3x2 390.3x7 0.0x3,0.0x2 2509.7x3 390.3x7 0.0x3
+2607,basic,1792,full,all,0,44,G4,23.433,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,high,,1,1,0.0x3 2510.3x2 390.3x7 0.0x3,0.0x2 2509.7x3 390.3x7 0.0x3

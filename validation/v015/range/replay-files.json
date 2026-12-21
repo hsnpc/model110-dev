@@ -1,0 +1,346 @@
+{
+  "README.md": {
+    "storage": "full",
+    "sha256": "0d27c4a5ea2032661af9c338825df65378bf7b804dd69990223e32854d4a1e13"
+  },
+  "binary-digests.json": {
+    "storage": "full",
+    "sha256": "1226db23a4203556ade76cd5433266b500ce15b4b3e5289d5a3025770ca80724"
+  },
+  "changed-input-replay.json": {
+    "storage": "full",
+    "sha256": "2bcef9bf4f468741fdefe6a0ab39b13370c1117be156f4273ab84a9f2edb9f5f"
+  },
+  "controlled-changed-frames.csv": {
+    "storage": "full",
+    "sha256": "30b8ede4621e3c3a32bf09726069e12f6dc36df973a4026ee9ab1a1a1ad78d77"
+  },
+  "controlled-changes.csv": {
+    "storage": "full",
+    "sha256": "b1b3f69d07ff5fd3f4f3e7fc39174e3a6779a8499ca51acbc8463b3fb6b71f2e"
+  },
+  "controlled-summary.csv": {
+    "storage": "full",
+    "sha256": "e78a5e5dc775020c5edf47f4dad13907d0019ff1ab5aa3b558bab0193cfc3e1c"
+  },
+  "descending/summary.csv": {
+    "storage": "full",
+    "sha256": "5c5093d1aac1e9a668783ef2694b0b0bc167901c628cd48a300cfcbc9be8708a"
+  },
+  "descending/v014.csv": {
+    "storage": "full",
+    "sha256": "ae850d8f2e448e83489ef69d534a7fad4ff9659e542a10bb9562c6de96aa598f"
+  },
+  "descending/v014.json": {
+    "storage": "full",
+    "sha256": "d67c61d52a62f0262e1e91de313c87c03edc91fbe27b271e64a9b4d6d01d5277"
+  },
+  "descending/v015.csv": {
+    "storage": "full",
+    "sha256": "ae850d8f2e448e83489ef69d534a7fad4ff9659e542a10bb9562c6de96aa598f"
+  },
+  "descending/v015.json": {
+    "storage": "full",
+    "sha256": "dbddbf04100bade3bad4d4b47c54852bce579eb2cd4faeb4f0c1c5feeb0d818e"
+  },
+  "edges/changed.csv": {
+    "storage": "full",
+    "sha256": "4b3826e34326d24deb89a963fa914268918d03407f6ac48cb4e397a52ff5ec2d"
+  },
+  "edges/run.json": {
+    "storage": "full",
+    "sha256": "12309e77ff9378c774e4aa3d9bf4804aef7d6854f43b3b2905b351e1397fce2a"
+  },
+  "edges/summary.csv": {
+    "storage": "full",
+    "sha256": "f95a236606bd62fe5bb43201fbe0d1af5a4254919b4de6647cb29c6dcd498f78"
+  },
+  "edges/trials.csv": {
+    "storage": "full",
+    "sha256": "5e69b1d9abb76219511b0a13d4f5bf9f6f5a3279c710f2cfc3c2cc1c9ec47db9"
+  },
+  "families.csv": {
+    "storage": "full",
+    "sha256": "82b5af65f95e551a54e475f709f448431ab250cc9ecdbae4b7562209940031bd"
+  },
+  "integer-runs.csv": {
+    "storage": "full",
+    "sha256": "6b111504a96eed2fdc3c069f878aa06d1f871340ec5c4cd48b42f9657f333fc4"
+  },
+  "native-changed-frames.csv": {
+    "storage": "full",
+    "sha256": "30b8ede4621e3c3a32bf09726069e12f6dc36df973a4026ee9ab1a1a1ad78d77"
+  },
+  "native-changes.csv": {
+    "storage": "full",
+    "sha256": "b1b3f69d07ff5fd3f4f3e7fc39174e3a6779a8499ca51acbc8463b3fb6b71f2e"
+  },
+  "native-summary.csv": {
+    "storage": "full",
+    "sha256": "3b5924e8050649d1bdf5b39e0455fef1f63d501262b68bf264109d77750cc34f"
+  },
+  "neighbors/changes.csv": {
+    "storage": "full",
+    "sha256": "aca51ecfa4566c5f5ccf9484aa7bf4f4368add7f88e661e215b5a5f0446923be"
+  },
+  "neighbors/flagged-frames.csv": {
+    "storage": "full",
+    "sha256": "07dbf9d6b738d9f3683896a5624bed6e4cbbb979a50fe03afe4cfc81e7bc6f81"
+  },
+  "neighbors/frame-pairs.csv": {
+    "storage": "full",
+    "sha256": "d43f3c18ce7834908a364271baa1534dfeaabbc8f9046c3f728884d5b3ee531e"
+  },
+  "neighbors/paired-timing.csv": {
+    "storage": "full",
+    "sha256": "560fa649ded4ada5335103c2309cb9d31dca6ef3e16b1d3f24991b5a5a6e7a83"
+  },
+  "neighbors/summary.csv": {
+    "storage": "full",
+    "sha256": "09cbed2e7bfc705ab43c3f644a168c4ca5c91fe3427435e7ac8b0e1650633a3e"
+  },
+  "neighbors/v014.csv": {
+    "storage": "full",
+    "sha256": "78a622ccc30e99671ba0fd200519468cf4e768a45cd2b3a81fde4c883cf9e1d2"
+  },
+  "neighbors/v014.json": {
+    "storage": "full",
+    "sha256": "29b51f7922409c14bc6c41975d7a863015d8039149aabcc120f2e0b52c810c14"
+  },
+  "neighbors/v015.csv": {
+    "storage": "full",
+    "sha256": "288fe8b8bceb6f329cb3adceb89163ff3f5fde2352f660e5c16e40aeb811ba0f"
+  },
+  "neighbors/v015.json": {
+    "storage": "full",
+    "sha256": "18384af249433583cd057846d032b4071f9b729f6d58fec72df1159bd780d30e"
+  },
+  "new-integer-runs.csv": {
+    "storage": "full",
+    "sha256": "af06d15a041066951c23a1db50b64126bbf5dec43c85b8ec165c3a546e7a4325"
+  },
+  "onset-and-partials.csv": {
+    "storage": "full",
+    "sha256": "65d59ddbad124baa0f97bf3f9f035c92a1f229bdb718583577fdb3d924155b2c"
+  },
+  "paired-timing.csv": {
+    "storage": "full",
+    "sha256": "98462e8d18a1f058f5644343a6ae091329a3445f9f38962b2b011cbce84e6383"
+  },
+  "poly/summary.json": {
+    "storage": "full",
+    "sha256": "e58406e7ec3703ef852fd36cab6fd1e299528727cc65cd42e02367a861e59d2b"
+  },
+  "poly/v014.tsv": {
+    "storage": "full",
+    "sha256": "b4ee88678900a6b6c61974433aff93d9434b561ced4d4bfb0fcb6f885640a066"
+  },
+  "poly/v015.tsv": {
+    "storage": "full",
+    "sha256": "b4ee88678900a6b6c61974433aff93d9434b561ced4d4bfb0fcb6f885640a066"
+  },
+  "pro-mic/summary.csv": {
+    "storage": "full",
+    "sha256": "476e846269aff9a9a516d58b4cd848eaeacf24cf9690b10f54ba503d7afdfc15"
+  },
+  "pro-mic/v014.csv": {
+    "storage": "full",
+    "sha256": "86c5791de227ae3b2887f0fd72e23946890fc39eb05556a1c2553b8a2d4c3e7a"
+  },
+  "pro-mic/v014.json": {
+    "storage": "full",
+    "sha256": "bb64ab6ccc4065ea94008e8b3f76a5db83ba6c611125f4a2da1f386aa773913d"
+  },
+  "pro-mic/v015.csv": {
+    "storage": "full",
+    "sha256": "24ba02fe2990014510ec202b21d08d14344b6159b5a4a269e448e174d2e1911e"
+  },
+  "pro-mic/v015.json": {
+    "storage": "full",
+    "sha256": "87474d764adb6352728f3b1c46e54a446975fa29baf4e304050e6491145ca125"
+  },
+  "probes-changed-frames.csv": {
+    "storage": "full",
+    "sha256": "b42bb618e9065763c31700123971a45e4a65bf9e8bc78daac98eb299c71d4141"
+  },
+  "probes-changes.csv": {
+    "storage": "full",
+    "sha256": "fc1de21674fa09b11614064b3dba0317e5bc62c5674f43d976fa535adbe1a5b7"
+  },
+  "probes-summary.csv": {
+    "storage": "full",
+    "sha256": "598f5f736a74dfff040b007b7efd61c4c27d6f2664433726bca9c78e1dc70517"
+  },
+  "range/catalog.csv": {
+    "storage": "v009",
+    "sha256": "f5ae3452141d8a79848ed1092f8f09b91ca47d66bb83b7163b6e7e8e3f8ef5ec"
+  },
+  "range/controlled/comparison.json": {
+    "storage": "full",
+    "sha256": "13f6e61907de369141224378458c5f5211fad27831a57efd5f6d95c78d10231d"
+  },
+  "range/controlled/frames.csv.gz": {
+    "storage": "v009",
+    "sha256": "1b6b0a504129fcfdd0c7b6301496dac0efeb3f5b715fbf8efac8595f9b54f869"
+  },
+  "range/controlled/trials.csv": {
+    "storage": "v009",
+    "sha256": "d5d9c53b7fb2acaf8962482202b3c1c38e747f32a68a738ea09f88199033ea27"
+  },
+  "range/integrity.json": {
+    "storage": "full",
+    "sha256": "11f33ae5f26c49deb92410e01a3c4e4bef197c8352a9ca74e5dab8a5b057a8a1"
+  },
+  "range/native/comparison.json": {
+    "storage": "full",
+    "sha256": "215f86f5cf33cf4f4b606325972146f3444207ffa35bba12cc9dd2ccfe4e78bb"
+  },
+  "range/native/frames.csv.gz": {
+    "storage": "changed-lines",
+    "sha256": "7a6e1f6059eb3cb127dc90e29dcecd7b7829e54669b0f6736232141914faaa69",
+    "reference_sha256": "576ac54de18354d25841e606939cb300fd2c4d7f6531c279a779a3a18182dd46",
+    "changed_lines": 76
+  },
+  "range/native/run.json": {
+    "storage": "full",
+    "sha256": "9c2b55236f90776d5b7d45625e26b9ca956c0acc90f1d004de62f063f7013a60"
+  },
+  "range/native/trials.csv": {
+    "storage": "changed-lines",
+    "sha256": "5565592d25c99c2d8c27510463ec0bd1a5036c473826637c14cce2a11df8113a",
+    "reference_sha256": "7545f7a731bd32db43acbefd521c38718a7163ebaf101ac401818b0ba5f8d091",
+    "changed_lines": 36
+  },
+  "range/native.csv": {
+    "storage": "v009",
+    "sha256": "523fdf6e171d7c2508679ec7336a8205115a0c469ea331cceff1e3e73de97400"
+  },
+  "range/probes/comparison.json": {
+    "storage": "full",
+    "sha256": "445b631757add23a555aed6c8273758f916e6efb7c591919c30013fff77dd9a6"
+  },
+  "range/probes/frames.csv.gz": {
+    "storage": "changed-lines",
+    "sha256": "415144455e7b4dda92de71c8324263d538147747521dab777529e3c0c1202014",
+    "reference_sha256": "b5c011ada7d9148761bb4cf874fa0b65665ee4ad1da21305057b19a33c101426",
+    "changed_lines": 9
+  },
+  "range/probes/run.json": {
+    "storage": "full",
+    "sha256": "0d201bdf448fe6152322fcc309ca6c099c52772f554cf00476dbd24bd03d3d9d"
+  },
+  "range/probes/trials.csv": {
+    "storage": "changed-lines",
+    "sha256": "fedb58bcc7ebf68c01c37f60f34ffed354f56ae3d9f1db8541a9a68a4cfadc10",
+    "reference_sha256": "5b18a6b8ab97d391bf4ab14de5bd1d703fd3c58d705d1ab8dcdb4b95021f882f",
+    "changed_lines": 7
+  },
+  "range/probes.csv": {
+    "storage": "v009",
+    "sha256": "7283b43fc666b37657715cc5b2f843aff0ae432d778e3b14531e1242e0efe24b"
+  },
+  "real/alignment.csv": {
+    "storage": "full",
+    "sha256": "22fce32ff5bffa9ae9f9ba40dd0832a92579355be64a7cd5d1d95f34d6d817a2"
+  },
+  "real/all-changed-frames.csv": {
+    "storage": "full",
+    "sha256": "fedd9d5b728c941bc7233cceec4ed31b01ef4aec99de13803969603da2b87a37"
+  },
+  "real/changed-frames.csv": {
+    "storage": "full",
+    "sha256": "875b4ff868896ea3be113bdf67c3e311c800b46d9fd74b13942b42eb25ec386f"
+  },
+  "real/changes.csv": {
+    "storage": "full",
+    "sha256": "8e41a751f043c880fe4187cedba8f9d11ee1fe1ed4810337dc3f300454885d7a"
+  },
+  "real/comparison.csv": {
+    "storage": "changed-lines",
+    "sha256": "7d677e8b9cd8e36d018ac7d6dce6b9ab0fdbb52a02e07842bbeaffb56156b922",
+    "reference_sha256": "344ff47b8abaf4a827fceeeeb228dd51cf3cd44b2bdc196ffb3770d8b8d58d87",
+    "changed_lines": 4
+  },
+  "real/continuity-trials.csv": {
+    "storage": "v009",
+    "sha256": "1466e602c3cc46ed005564da761ba9667440c7a712bec4488027a922bd02164c"
+  },
+  "real/continuity.csv": {
+    "storage": "full",
+    "sha256": "899858cdf6ae127ea2bd5c73398327d8dcba7566473003df08813a36b72040f4"
+  },
+  "real/decay-trials.csv": {
+    "storage": "full",
+    "sha256": "679e96bc0091cf6bfd80480f8657da24c3a48a122ff8b390c591eaee9ae0ef0a"
+  },
+  "real/decay.csv": {
+    "storage": "full",
+    "sha256": "8e7d34a4ed92f3a7994b6e5b5c7324a249c617ecdb4bd58d916f1403c6bc0cfc"
+  },
+  "real/exact.json": {
+    "storage": "full",
+    "sha256": "5900c2b054e2f219c7ddd310047e1b38816d9456362346c81ffa4cc14c2ae618"
+  },
+  "real/focus.csv": {
+    "storage": "full",
+    "sha256": "53a83c42abe56ea517ffb704499c33c4a07e9e88d3ff71f7571bca9267cd6719"
+  },
+  "real/frames.csv.gz": {
+    "storage": "changed-lines",
+    "sha256": "f6f6870aa9f0c17a8f882cc1d8e674cf5a3a60677f1e24f6511b9ff318d69388",
+    "reference_sha256": "ba6fd51afca74a92f10f90594b14b92ba8ba7c4b3eaadd2d0c587d51ec62c53c",
+    "changed_lines": 16
+  },
+  "real/handoff-frames.csv": {
+    "storage": "v009",
+    "sha256": "2ae062d9c5386777449683716bcee1a04e70de2bacdddcb53b385a67e30d42a1"
+  },
+  "real/handoff.csv": {
+    "storage": "full",
+    "sha256": "f5daa9e3ef68f32e017d2f69b529f5dd2f68b238d9866b3eda8b685a1226040e"
+  },
+  "real/isolated-replay.json": {
+    "storage": "full",
+    "sha256": "11a3da832fcaee7bde600a297dfe5cba38d87e427d342ee2e5e404059d542eda"
+  },
+  "real/paired.csv": {
+    "storage": "full",
+    "sha256": "722f4f70d01078722b0ffe43ad30ebb2d804dbf9377dc49601fad90df9fe6f1c"
+  },
+  "real/review.csv": {
+    "storage": "full",
+    "sha256": "0c851db20826e89fce9bef0cf9172edc05982c8ae02a38831fd2415daadcee5f"
+  },
+  "real/run.json": {
+    "storage": "full",
+    "sha256": "858383ff31fab4a2ab8d1750afb3a815e6a245ab8b8bd42e68425c8b833a2ac6"
+  },
+  "real/summary.csv": {
+    "storage": "changed-lines",
+    "sha256": "82946806f052236a0408d06cefe5d9fb7a08e4638580354403d4e3de0d13d4b7",
+    "reference_sha256": "ae6e61ff20f7d390bbc7bbbb8c75d093054ee7c53bdd24766d3de4dcfe931f9b",
+    "changed_lines": 56
+  },
+  "real/trials.csv": {
+    "storage": "changed-lines",
+    "sha256": "dcd81bee8fae3f9d5eca5a0e912a1954fdc1e2d482ce512f9918e16d9b806332",
+    "reference_sha256": "ac8f72b668bc87d50600b4609111b7f408452c7b84c229e2bae854594379f8a5",
+    "changed_lines": 6
+  },
+  "real/windows.csv": {
+    "storage": "full",
+    "sha256": "1a7b25869fdf8eeeb100b50a480dd27c7b11eb2e251cd7c6568f29b500f3aa41"
+  },
+  "review-changes.csv": {
+    "storage": "full",
+    "sha256": "d5f8738bf94403ad1f0564bc4334cc3f0de41d9d058ea6861b08ee0d796e00b9"
+  },
+  "strikes.csv": {
+    "storage": "full",
+    "sha256": "dbfbe7049b783b72dbf423b385f25f368d823a3da1a7dfd8cfa04c03258cedbb"
+  },
+  "v014-crosscheck.json": {
+    "storage": "full",
+    "sha256": "2f9625e466eb1a8497b787b87bc7223843cbee58e3218ceb036092c55356944f"
+  }
+}

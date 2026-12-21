@@ -1,0 +1,44 @@
+line,reason,v015_piano_rejected_candidates,isolated_probe,trials,gained,lost,follow_up
+143,Initial fundamental or coprime harmonic evidence,525,none,,,,Soft pitched attack versus action click and no physical peak
+217,Frequency inside the current analysis window,40,none,,,,"Boundary notes, calibration and target resolution"
+221,Resolvable target,130,none,,,,"Boundary notes, calibration and target resolution"
+468,Decaying lower octave after upward switch,0,none,,,,Genuine octave switch and decaying earlier note
+797,Dominant upper fundamental,0,none,,,,New upper onset versus existing lower series and its strong partials
+853,34–55 Hz subharmonic of a buzzing string,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+897,Treble-dominated power with weak low orders,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+908,Isolated treble at 9–68 times the candidate,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+942,Upper line without a supporting low series,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+983,"Weak wake, lower line",0,v014 generated contexts with a rejection,18,0,0,Weak MIC wake near the floor
+985,"Weak wake, upper line",0,v014 generated contexts with a rejection,36,1,0,Weak MIC wake near the floor
+988,Zero qualified tonal components,4972,v013 kalimba,1260,4,0,Soft pitched attack versus action click and no physical peak
+998,Broadband friction,0,none,,,,"Mixed note and noise, then noise alone"
+1005,Broadband noise without an onset,45,none,,,,"Mixed note and noise, then noise alone"
+1008,Weak periodicity without an onset,0,v013 kalimba,1260,10,1,Quiet midrange note without sharp onset versus prior-note return
+1015,"Strong, low raw purity below 880 Hz",0,none,,,,"Mixed note and noise, then noise alone"
+1076,"Single-line shape, persistence and concentration",2589,v013 kalimba,1260,9,3,"Separate shape and concentration above 1150 Hz, then isolate periodicity at 880 to 1150 Hz"
+1079,Noisy preset far from target,0,v014 generated contexts with a rejection,15,5,0,"Preset, detuning, noisy background"
+1084,"Strong, diffuse spectrum",0,none,,,,Short high note over diffuse noise versus noise alone
+1094,Broad or unstable comb,0,none,,,,Check margins for rejected true notes and false pitches before any bypass
+1215,"Automatic MIC below 52 Hz, deep comb",0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1221,Weak low orders at 52–64 Hz,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1241,Midrange domination without orders 1–4,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1252,"No low anchor, ladder or calibration exception",0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1257,Weak bass continuation,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1300,New low line after a high anchor,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1303,Harmonic order ambiguity without a root,9,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1311,Missing root related to a recent anchor,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1331,Missing root with insufficient power in orders 1–4,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1337,Insufficient prime and consecutive support,4,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1338,Insufficient run with one prime hit,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1347,No strong second or third harmonic,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1348,Low-order power share,0,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1352,Two-note overlap mimicking a lower root,1,none,,,,"Missing root, overlapping bass, upper-only note and genuine low onset"
+1605,Upper harmonic pair of a midrange note,172,v014 piano above 1150 Hz,450,17,5,New upper onset versus existing lower series and its strong partials
+1617,Insufficient first and second partial support,23,v014 piano above 1150 Hz,450,0,0,New upper onset versus existing lower series and its strong partials
+1646,Isolated 880–1150 Hz line with weak concentration,0,none,,,,Upper note versus lower series or impact near 880 to 1150 Hz
+1655,Weak treble fundamental,0,none,,,,Soft pitched attack versus action click and no physical peak
+1661,Diffuse treble spike,0,none,,,,Short high note over diffuse noise versus noise alone
+1667,"Strong, breath-like spectrum",0,none,,,,Short high note over diffuse noise versus noise alone
+1684,Midrange continuum masking a treble spike,1,none,,,,Short high note over diffuse noise versus noise alone
+1739,Treble with competing low components,454,v014 piano above 1150 Hz,450,15,15,New upper onset versus existing lower series and its strong partials
+1758,Minimum comb score,2668,none,,,,Check margins for rejected true notes and false pitches before any bypass

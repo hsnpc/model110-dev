@@ -1,0 +1,11 @@
+{
+  "octave_cpp": "c4a6ed40033cb32637e664534416eb6fd4e54bfcd9fdfb937a0a360c75ee066b",
+  "base_core": "65d8ce12d74df0de8f246ccd1f3d078172249eb5e08abdbcfeca04130db2caad",
+  "tables": {
+    "synthetic.csv": "78d35216648efa2e8f956fa9b6d98dcdc9d6821dc9f8a48c581b20f0ef880b52",
+    "phase_dev.csv": "00850f769107b84ee4bdcaed91648d8b24a731d2bdc2846cd6dc31828d5e663e",
+    "attack_hashes.csv": "a5a8bc6cccec46e66a8947aa5060fb254fed462774326b694d323a9953c13f31",
+    "rejected_d003.csv": "e01811dc604f7965562c0902ca897cad13b96cb2deb8d34979b95090e4240180",
+    "octave_only.patch": "f5f7654f995ba15595b18469219e9a763c7dcf52a166e99bddb0d72943b1a5b3"
+  }
+}

@@ -1,0 +1,6 @@
+clip,mode,pad,protocol,region,db,idx,note,onset_s,repeat,fast,certain,up_release,up_omitted,down_release,down_omitted,third_release,third_omitted,fourth_release,fourth_omitted,low_release,low_omitted,high_release,high_omitted,added_up,removed_up,added_down,removed_down,added_third,removed_third,added_fourth,removed_fourth,added_low,removed_low,added_high,removed_high,after_only,before_only,strict_release,strict_omitted,trajectory_release,trajectory_omitted
+2607,standard,0,fresh,K20,0,45,A4,23.778,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,,high,1,1,2511.0x3 437.7x17 0.0x1,2511.5x2 2813.1x1 437.7x17 0.0x1
+2607,standard,1024,fresh,K20,0,45,A4,23.778,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,,high,1,1,2510.6x3 437.8x14 0.0x4,2510.2x2 2813.3x1 437.8x14 0.0x4
+2607,standard,1024,fresh,K37,0,67,G4,38.248,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1,1,0.0x6 390.2x15,0.0x2 2506.7x1 0.0x3 390.2x15
+2607,standard,2048,fresh,K37,0,67,G4,38.248,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1,1,0.0x6 390.1x15,0.0x2 2506.0x1 0.0x3 390.1x15
+2607,basic,1024,fresh,K37,0,67,G4,38.248,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,1,1,0.0x5 390.1x16,0.0x2 2506.7x1 0.0x2 390.1x16

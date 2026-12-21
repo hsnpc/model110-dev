@@ -1,0 +1,8 @@
+group,n,established_014,established_015,acquired_014,acquired_015,endpoint_014,endpoint_015,sustained_third_014,sustained_third_015,third_014,third_015,blank_014,blank_015,correct_014,correct_015,held_014,held_015,other_014,other_015,acquired_added,acquired_lost,endpoint_added,endpoint_lost,sustained_third_added,sustained_third_lost,changed,slower
+all,108,108,108,108,108,108,108,0,0,0,0,0,0,1784,1784,484,484,0,0,0,0,0,0,0,0,0,0
+standard,36,36,36,36,36,36,36,0,0,0,0,0,0,580,580,176,176,0,0,0,0,0,0,0,0,0,0
+plain,36,36,36,36,36,36,36,0,0,0,0,0,0,575,575,181,181,0,0,0,0,0,0,0,0,0,0
+prostrong,36,36,36,36,36,36,36,0,0,0,0,0,0,602,602,154,154,0,0,0,0,0,0,0,0,0,0
+basic,36,36,36,36,36,36,36,0,0,0,0,0,0,602,602,154,154,0,0,0,0,0,0,0,0,0,0
+bright,36,36,36,36,36,36,36,0,0,0,0,0,0,606,606,150,150,0,0,0,0,0,0,0,0,0,0
+odd,36,36,36,36,36,36,36,0,0,0,0,0,0,603,603,153,153,0,0,0,0,0,0,0,0,0,0

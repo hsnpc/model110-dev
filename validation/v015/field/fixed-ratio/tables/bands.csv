@@ -1,0 +1,11 @@
+mode,protocol,region,db,window,starts,affected_14,affected_15,frames_14,frames_15,suspect_14,suspect_15,reference_14,reference_15,flash1_14,flash1_15,flash2_14,flash2_15,other_14,other_15,blank_14,blank_15,worst_run_14,worst_blank_14,worst_run_15,worst_blank_15
+prostrong,full,all,0,K22,1,0,0,15,15,1,1,12,12,1,1,0,0,2,2,0,0,1,0,1,0
+prostrong,full,all,0,K26,1,1,1,13,13,3,3,10,10,0,0,0,0,0,0,0,0,3,0,3,0
+prostrong,full,all,0,K39,1,0,0,63,63,0,0,0,0,0,0,0,0,63,63,0,0,0,0,0,0
+prostrong,full,all,0,K47,1,0,0,42,42,0,0,0,0,0,0,0,0,39,39,3,3,0,3,0,3
+prostrong,full,all,0,K50,1,0,0,41,41,0,0,0,0,0,0,0,0,34,34,7,7,0,7,0,7
+basic,full,all,0,K22,1,0,0,15,15,1,1,12,12,1,1,0,0,2,2,0,0,1,0,1,0
+basic,full,all,0,K26,1,1,1,13,13,3,3,10,10,0,0,0,0,0,0,0,0,3,0,3,0
+basic,full,all,0,K39,1,0,0,63,63,0,0,0,0,0,0,0,0,63,63,0,0,0,0,0,0
+basic,full,all,0,K47,1,0,0,42,42,0,0,0,0,0,0,0,0,39,39,3,3,0,3,0,3
+basic,full,all,0,K50,1,0,0,41,41,0,0,0,0,0,0,0,0,34,34,7,7,0,7,0,7

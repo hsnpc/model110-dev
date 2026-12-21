@@ -1,0 +1,11 @@
+{
+  "core_sha256": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+  "driver_sha256": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+  "driver_binary_sha256": "ed0d8a0b69036285ada06d58b2f76c754518e29033cf7cf4213d77dd56f41ccf",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "batch_driver_sha256": "fbe32c13e717faa7cb792b7daa57cb70feb14e40e78be4048f44033be935b1b2",
+  "binary_sha256": "61029b28e4e4e9cbad71147d72a3d3c7021243e1a9be0653299bd850af2a29b0",
+  "plan": "523fdf6e171d7c2508679ec7336a8205115a0c469ea331cceff1e3e73de97400",
+  "cases": 3247,
+  "trials": 6494
+}
