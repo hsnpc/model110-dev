@@ -1,0 +1,4 @@
+mode,protocol,region,db,trials,terminal_abs_median_15,terminal_abs_median_16,crossed_15,crossed_16,timely_15,timely_16,late_15,late_16,early_15,early_16,reversal_15,reversal_16,blank_15,blank_16,terminal_missing_15,terminal_missing_16,out_of_band_15,out_of_band_16,gained,lost,median_ms_15,p90_ms_15,paired_median_ms_15,paired_p90_ms_15,median_ms_16,p90_ms_16,paired_median_ms_16,paired_p90_ms_16,common,slower_gt_hop,faster_gt_hop
+standard,full,all,0,225,2.695,2.695,207,207,167,167,37,37,3,3,6,6,627,627,21,21,195,195,0,0,229.0,699.233,229.0,699.233,229.0,699.233,229.0,699.233,207,0,0
+prostrong,full,all,0,225,2.633,2.633,207,207,157,157,44,44,6,6,7,7,447,447,21,21,158,158,0,0,222.0,737.6,222.0,737.6,222.0,737.6,222.0,737.6,207,0,0
+basic,full,all,0,225,2.637,2.637,209,209,161,161,42,42,6,6,6,6,434,434,20,20,161,161,0,0,225.833,733.633,225.833,733.633,225.833,733.633,225.833,733.633,209,0,0

@@ -1,0 +1,9 @@
+[PASS] 1. 4.8..18.5 kHz Stiff-String 2f..4f Sidecar Lock & Live Strobe Rings (D7..C8 Std & Strong) -- std=8/8(maxDelay=63.3ms), strong=8/8, falseLow=0, rings>4.8k(2f=77,3f=52,4f=40,stiffStretch=129)
+[PASS] 2. Sidecar 1/2 Sub-Octave Click Veto & Genuine Off-Axis F6/A6 Protection -- D7_F7_A7=6/6(falseSubOct=0), genuine_F6_A6=4/4(falseUpOct=0, rings>4.8k=79)
+[SKIP] [FIELD] 3a. v32047_48k.f32 (disabled)
+[SKIP] [FIELD] 3b. fp30x_48k.f32 (disabled)
+[SKIP] [FIELD] 4a. v32058_48k.f32 (disabled)
+[PASS] [SYNTH] 4b. 7..13 kHz Sibilance & 16.99 kHz Hardware Coil-Spur Immunity -- sibilance_17kSpur_false=0, true_C8_over_17kSpur_frames=22
+[PASS] 5. 16 kHz Auto-Bypass Safety & 48 kHz Lock-Free RealtimeTuner Sidecar Streaming -- 16kHz_A4_frames=61(err=0.00c), 48kHz_RealtimeTuner_F7=21(rings>5k=21,dropped=0)
+[FAIL] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=2.19%, bassMid(0% wake)=35.97%, mixed=29.16%, continuousTreble(100% wake)=31.50%
+v0.0.5 48 kHz Conditional Treble-Overtone Sidecar Suite failures: 1

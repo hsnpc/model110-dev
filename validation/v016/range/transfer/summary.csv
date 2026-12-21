@@ -1,0 +1,19 @@
+group,mode,n,hit_old,hit_new,gained,lost,blank_old,blank_new,wrong_old,wrong_new,wrong_added,changed,faster,later
+Bowed,standard,20,20,20,0,0,0,0,9,9,0,0,0,0
+Bowed,strong,20,19,19,0,0,0,0,4,4,0,0,0,0
+Brass,standard,28,27,27,0,0,1,1,12,12,0,0,0,0
+Brass,strong,28,26,26,0,0,1,1,19,19,0,0,0,0
+Free reed,standard,12,12,12,0,0,0,0,0,0,0,3,1,0
+Free reed,strong,12,12,12,0,0,0,0,1,1,0,1,1,0
+Organ,standard,8,7,7,0,0,0,0,52,52,0,0,0,0
+Organ,strong,8,7,7,0,0,0,0,51,51,0,0,0,0
+Piano,standard,12,11,11,0,0,0,0,0,0,0,0,0,0
+Piano,strong,12,11,11,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,standard,60,48,48,0,0,4,4,73,73,0,1,1,0
+Pitched percussion,strong,60,40,42,2,0,7,7,49,49,0,3,1,0
+Plucked,standard,56,47,48,1,0,4,3,68,68,0,3,1,0
+Plucked,strong,56,44,45,1,0,6,5,46,46,0,2,0,0
+Woodwind,standard,88,88,88,0,0,0,0,8,8,0,1,1,0
+Woodwind,strong,88,87,87,0,0,1,1,9,9,0,1,1,0
+all,standard,284,260,261,1,0,9,8,222,222,0,8,4,0
+all,strong,284,246,249,3,0,15,14,179,179,0,7,3,0

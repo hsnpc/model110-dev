@@ -1,0 +1,10 @@
+{
+  "trials": 332,
+  "numpy": "2.3.5",
+  "matched_play_checks": 16,
+  "driver_sha256": "bbf5b560ba4281098ee532b1e06937a51831c34a9f73b27e7cbf47f1b3ab58a5",
+  "binary_sha256": "1825ff688dbd447ff34ce1a2d6763ea5bd498869efc738b6b380649411ca7efb",
+  "core_sha256": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+  "inputs_sha256": "00fb590ecce569b365c50ab858aa5b6dc592e1f9865cff716a412e14c535fa15",
+  "frames_sha256": "2ac78c03bf0696845454a8ab6485894ff5c39dc8ee63c4a87f3d22c70b334ce1"
+}

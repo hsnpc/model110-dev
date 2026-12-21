@@ -1,0 +1,7 @@
+scene,profile,n,hit,held3,other3,suspect3,blank,ghost_frames
+rise,pickup,70,37,65,15,8,98,78
+rise,pickupstrong,70,35,66,14,5,60,63
+fall,pickup,33,24,32,1,0,67,0
+fall,pickupstrong,33,18,31,1,0,94,0
+third,pickup,23,17,19,2,0,61,0
+third,pickupstrong,23,19,20,1,0,49,0

@@ -1,0 +1,839 @@
+panel,case,mode,family,review,instrument,note,disabled,shipped,gain,blank_delta,correct_delta,time_delta_ms
+native,raw_iowa_flute_vib_ff_a4,standard,Woodwind,,FluteVibrato,A4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iowa_flute_vib_ff_a4,strong,Woodwind,,FluteVibrato,A4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iowa_piano_pp_a4,standard,Piano,,Piano,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iowa_piano_pp_a4,strong,Piano,,Piano,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iowa_violin_pizz_ff_sule_e5,standard,Plucked,,ViolinPizz,E5,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+native,raw_iowa_violin_pizz_ff_sule_e5,strong,Plucked,,ViolinPizz,E5,------+----++++++++++,------+----++++++++++,0,0,0,0.0
+native,raw_kw_054_L,standard,Piano,,KawaiUpright,F#3,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_kw_054_L,strong,Piano,,KawaiUpright,F#3,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_meta_049_3,standard,Piano,,FeltUpright,C#3,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_meta_049_3,strong,Piano,,FeltUpright,C#3,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_meta_050_3,standard,Piano,,FeltUpright,D3,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_meta_050_3,strong,Piano,,FeltUpright,D3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_meta_056_1,standard,Piano,,FeltUpright,G#3,-----------++++++++++,---------++++++++++++,0,-2,2,-47.666
+native,raw_meta_056_1,strong,Piano,,FeltUpright,G#3,----------+++++++++++,---------++++++++++++,0,-1,1,-23.833
+native,raw_meta_056_2,standard,Piano,,FeltUpright,G#3,--------dd-----------,-------++++++++++++++,1,-12,14,
+native,raw_meta_056_2,strong,Piano,,FeltUpright,G#3,--------dd-----------,-------++++++++++++++,1,-12,14,
+native,raw_meta_060_1,standard,Piano,,FeltUpright,C4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_meta_060_1,strong,Piano,,FeltUpright,C4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_meta_062_1,standard,Piano,,FeltUpright,D4,-----------++++++++++,----------+++++++++++,0,-1,1,-23.833
+native,raw_meta_062_1,strong,Piano,,FeltUpright,D4,-----------++++++++++,----------+++++++++++,0,-1,1,-23.833
+native,raw_meta_064_1,standard,Piano,,FeltUpright,E4,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_meta_064_1,strong,Piano,,FeltUpright,E4,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_meta_065_1,standard,Piano,,FeltUpright,F4,--------+++++++++++++,-------++++++++++++++,0,-1,1,-23.833
+native,raw_meta_065_1,strong,Piano,,FeltUpright,F4,--------+++++++++++++,-------++++++++++++++,0,-1,1,-23.833
+native,raw_meta_068_4,standard,Piano,,FeltUpright,G#4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_meta_068_4,strong,Piano,,FeltUpright,G#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_meta_070_1,standard,Piano,,FeltUpright,A#4,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_meta_070_1,strong,Piano,,FeltUpright,A#4,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_meta_070_2,standard,Piano,,FeltUpright,A#4,-------++++++++++++++,-----++++++++++++++++,0,-2,2,-47.667
+native,raw_meta_070_2,strong,Piano,,FeltUpright,A#4,-------++++++++++++++,-----++++++++++++++++,0,-2,2,-47.667
+native,raw_meta_071_1,standard,Piano,,FeltUpright,B4,---------++++++++++++,-----+---++++++++++++,0,-1,1,0.0
+native,raw_meta_071_1,strong,Piano,,FeltUpright,B4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+native,raw_meta_072_1,standard,Piano,,FeltUpright,C5,-------------++++++++,------+++++++++++++++,0,-7,7,-166.833
+native,raw_meta_072_1,strong,Piano,,FeltUpright,C5,-------------++++++++,------+++++++++++++++,0,-7,7,-166.833
+native,raw_meta_073_1,standard,Piano,,FeltUpright,C#5,-----+---++++++++++++,-----++++++++++++++++,0,-3,3,-95.334
+native,raw_meta_073_1,strong,Piano,,FeltUpright,C#5,-----+---++++++++++++,-----++++++++++++++++,0,-3,3,-95.334
+native,raw_meta_074_2,standard,Piano,,FeltUpright,D5,-------+--+++++++++++,-------++++++++++++++,0,-2,2,-71.5
+native,raw_meta_074_2,strong,Piano,,FeltUpright,D5,-------+--+++++++++++,-------++++++++++++++,0,-2,2,-71.5
+native,raw_meta_075_1,standard,Piano,,FeltUpright,D#5,--------------+++++++,-------++++++++++++++,0,-7,7,-166.833
+native,raw_meta_075_1,strong,Piano,,FeltUpright,D#5,--------------+++++++,-------++++++++++++++,0,-7,7,-166.833
+native,raw_meta_076_2,standard,Piano,,FeltUpright,E5,---------++++++++++++,--------+++++++++++++,0,-1,1,-23.834
+native,raw_meta_076_2,strong,Piano,,FeltUpright,E5,---------++++++++++++,--------+++++++++++++,0,-1,1,-23.834
+native,raw_meta_076_3,standard,Piano,,FeltUpright,E5,---------++++++++++++,--------+++++++++++++,0,-1,1,-23.834
+native,raw_meta_076_3,strong,Piano,,FeltUpright,E5,---------++++++++++++,--------+++++++++++++,0,-1,1,-23.834
+native,raw_meta_077_1,standard,Piano,,FeltUpright,F5,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_meta_077_1,strong,Piano,,FeltUpright,F5,--------------+++++++,---------++++++++++++,0,-5,5,-119.166
+native,raw_meta_077_4,standard,Piano,,FeltUpright,F5,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_meta_077_4,strong,Piano,,FeltUpright,F5,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_meta_079_1,standard,Piano,,FeltUpright,G5,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_meta_079_1,strong,Piano,,FeltUpright,G5,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_meta_080_2,standard,Piano,,FeltUpright,G#5,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_meta_080_2,strong,Piano,,FeltUpright,G#5,---------------++++++,----------+++++++++++,0,-5,5,-119.167
+native,raw_plk_cg_059_015,standard,Plucked,,ClassicalGuitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_plk_cg_059_015,strong,Plucked,,ClassicalGuitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_plk_cg_064_020,standard,Plucked,,ClassicalGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_plk_cg_064_020,strong,Plucked,,ClassicalGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+native,raw_plk_cg_072_027,standard,Plucked,,ClassicalGuitar,C5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_plk_cg_072_027,strong,Plucked,,ClassicalGuitar,C5,-------+++++++++++++-,-------+++++++++++++-,0,0,0,0.0
+native,raw_plk_eg_061_065,standard,Plucked,,ElectricGuitar,C#4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_plk_eg_061_065,strong,Plucked,,ElectricGuitar,C#4,------++-+++++++U++++,------++-+++++++U++++,0,0,0,0.0
+native,raw_plk_eg_064_076,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+native,raw_plk_eg_064_076,strong,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+native,raw_plk_gla_075_016,standard,Pitched percussion,,WaterGlass,D#5,----+++-+------------,----+++-+------------,0,0,0,0.0
+native,raw_plk_gla_075_016,strong,Pitched percussion,,WaterGlass,D#5,--------+------------,--------+------------,0,0,0,
+native,raw_plk_gla_075_017,standard,Pitched percussion,,WaterGlass,D#5,----+++++++++++------,----+++++++++++------,0,0,0,0.0
+native,raw_plk_gla_075_017,strong,Pitched percussion,,WaterGlass,D#5,-------+++++++-------,-------+++++++-------,0,0,0,0.0
+native,raw_plk_gla_075_018,standard,Pitched percussion,,WaterGlass,D#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_gla_075_018,strong,Pitched percussion,,WaterGlass,D#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_gla_076_020,standard,Pitched percussion,,WaterGlass,E5,-----++-x++++++++++++,-----++-x++++++++++++,0,0,0,0.0
+native,raw_plk_gla_076_020,strong,Pitched percussion,,WaterGlass,E5,-----++-x++++++++++++,-----++-x++++++++++++,0,0,0,0.0
+native,raw_plk_gla_076_021,standard,Pitched percussion,,WaterGlass,E5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_gla_076_021,strong,Pitched percussion,,WaterGlass,E5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_gla_079_029,standard,Pitched percussion,,WaterGlass,G5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_gla_079_029,strong,Pitched percussion,,WaterGlass,G5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_062_007,standard,Pitched percussion,,Hang,D4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_plk_han_062_007,strong,Pitched percussion,,Hang,D4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_062_011,standard,Pitched percussion,,Hang,D4,----xx+++++++++++++++,----xx+++++++++++++++,0,0,0,0.0
+native,raw_plk_han_062_011,strong,Pitched percussion,,Hang,D4,-------+++++-x-------,-------+++++-x-------,0,0,0,0.0
+native,raw_plk_han_062_012,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+native,raw_plk_han_062_012,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+native,raw_plk_han_065_019,standard,Pitched percussion,,Hang,F4,----x++++++++++++++++,----x++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_065_019,strong,Pitched percussion,,Hang,F4,-------+-------------,-------+-------------,0,0,0,
+native,raw_plk_han_067_027,standard,Pitched percussion,,Hang,G4,----------------x----,----------------x----,0,0,0,
+native,raw_plk_han_067_027,strong,Pitched percussion,,Hang,G4,-------+++-xxx-------,-------+++-xxx-------,0,0,0,0.0
+native,raw_plk_han_070_039,standard,Pitched percussion,,Hang,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_070_039,strong,Pitched percussion,,Hang,A#4,---------+++++-------,---------+++++-------,0,0,0,0.0
+native,raw_plk_han_072_043,standard,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_072_043,strong,Pitched percussion,,Hang,C5,---------------u-----,---------------u-----,0,0,0,
+native,raw_plk_han_072_044,standard,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_072_044,strong,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_072_045,standard,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_072_045,strong,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_072_046,standard,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_072_046,strong,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_074_047,standard,Pitched percussion,,Hang,D5,----++++++++++++++xxx,----++++++++++++++xxx,0,0,0,0.0
+native,raw_plk_han_074_047,strong,Pitched percussion,,Hang,D5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_plk_han_074_048,standard,Pitched percussion,,Hang,D5,------++++++++-------,------++++++++-------,0,0,0,0.0
+native,raw_plk_han_074_048,strong,Pitched percussion,,Hang,D5,------++++++++-------,------++++++++-------,0,0,0,0.0
+native,raw_plk_uke_081_012,standard,Plucked,,Ukulele,A5,-------+-------------,-------+-------------,0,0,0,
+native,raw_plk_uke_081_012,strong,Plucked,,Ukulele,A5,---------------------,---------------------,0,0,0,
+native,raw_orch_bassoonsus_069_v2_f3d5c7,standard,Woodwind,,Bassoon,A4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_orch_bassoonsus_069_v2_f3d5c7,strong,Woodwind,,Bassoon,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_bassoonvib_055_v1_acd5d0,standard,Woodwind,,Bassoon,G3,----d++++++++++++++++,----+++++++++++++++++,0,0,1,-23.833
+native,raw_orch_bassoonvib_055_v1_acd5d0,strong,Woodwind,,Bassoon,G3,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_orch_celloenspizz_060_v1_633538,standard,Plucked,,CelloPizz,C4,----------------+----,----------++----+----,0,-2,2,
+native,raw_orch_celloenspizz_060_v1_633538,strong,Plucked,,CelloPizz,C4,----------------+----,----------------+----,0,0,0,
+native,raw_orch_celloenspizz_067_v1_e97f81,standard,Plucked,,CelloPizz,G4,-----------++-+++++++,---------++++++++++++,0,-3,3,-119.166
+native,raw_orch_celloenspizz_067_v1_e97f81,strong,Plucked,,CelloPizz,G4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+native,raw_orch_celloenspizz_071_v1_ded9d0,standard,Plucked,,CelloPizz,B4,-----------++++++++++,-----------++++++++++,0,0,0,0.0
+native,raw_orch_celloenspizz_071_v1_ded9d0,strong,Plucked,,CelloPizz,B4,-----------++++++++++,-----------++++++++++,0,0,0,0.0
+native,raw_orch_celloensspic_053_v1_3ca1e1,standard,Bowed,,CelloArco,F3,---------++++++++++++,--------+++++++++++++,0,-1,1,-23.834
+native,raw_orch_celloensspic_053_v1_3ca1e1,strong,Bowed,,CelloArco,F3,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_orch_celloensspic_064_v2_1daf39,standard,Bowed,,CelloArco,E4,------+++++++++++++--,------+++++++++++++--,0,0,0,0.0
+native,raw_orch_celloensspic_064_v2_1daf39,strong,Bowed,,CelloArco,E4,---------+++++-+++++-,---------+++++-+++++-,0,0,0,0.0
+native,raw_orch_celloensspic_067_v1_aac27c,standard,Bowed,,CelloArco,G4,--------++++++++++++-,--------++++++++++++-,0,0,0,0.0
+native,raw_orch_celloensspic_067_v1_aac27c,strong,Bowed,,CelloArco,G4,--------++++++++++++-,--------++++++++++++-,0,0,0,0.0
+native,raw_orch_celloenssusvib_067_v1_8d6583,standard,Bowed,,CelloArco,G4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_celloenssusvib_067_v1_8d6583,strong,Bowed,,CelloArco,G4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetstac_058_v1_7b189a,standard,Woodwind,,Clarinet,A#3,------+-++++++++-----,------+-++++++++-----,0,0,0,0.0
+native,raw_orch_clarinetstac_058_v1_7b189a,strong,Woodwind,,Clarinet,A#3,-----+++++-----------,-----+++++-----------,0,0,0,0.0
+native,raw_orch_clarinetstac_062_v1_86f8fc,standard,Woodwind,shorter than 500 ms,Clarinet,D4,----+++--------d-----,----+++--------d-----,0,0,0,0.0
+native,raw_orch_clarinetstac_062_v1_86f8fc,strong,Woodwind,shorter than 500 ms,Clarinet,D4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetstac_065_v2_07bed0,standard,Woodwind,,Clarinet,F4,----+---x++++++++++++,----+---x++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetstac_065_v2_07bed0,strong,Woodwind,,Clarinet,F4,----+++++++++++-----+,----+++++++++++-----+,0,0,0,0.0
+native,raw_orch_clarinetstac_089_v1_bbfac0,standard,Woodwind,,Clarinet,F6,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetstac_089_v1_bbfac0,strong,Woodwind,,Clarinet,F6,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_050_v3_346775,standard,Woodwind,,Clarinet,D3,---+++++xxxxx++++++++,---+++++xxxxx++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_050_v3_346775,strong,Woodwind,,Clarinet,D3,--++++++xxxxx++++++++,--++++++xxxxx++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_058_v3_45db5a,standard,Woodwind,,Clarinet,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_058_v3_45db5a,strong,Woodwind,,Clarinet,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_062_v2_30e686,standard,Woodwind,,Clarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_062_v2_30e686,strong,Woodwind,,Clarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_082_v3_6867f4,standard,Woodwind,,Clarinet,A#5,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_082_v3_6867f4,strong,Woodwind,,Clarinet,A#5,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_089_v2_2f0247,standard,Woodwind,,Clarinet,F6,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_clarinetsus_089_v2_2f0247,strong,Woodwind,,Clarinet,F6,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_contrabasspizz_034_v1_c17238,standard,Plucked,,DoubleBassPizz,A#1,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+native,raw_orch_contrabasspizz_034_v1_c17238,strong,Plucked,,DoubleBassPizz,A#1,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+native,raw_orch_contrabasspizz_038_v1_c4db29,standard,Plucked,,DoubleBassPizz,D2,---------------++++++,---------------++++++,0,0,0,0.0
+native,raw_orch_contrabasspizz_038_v1_c4db29,strong,Plucked,,DoubleBassPizz,D2,---------------++++++,---------------++++++,0,0,0,0.0
+native,raw_orch_contrabassspic_059_v1_8d3be1,standard,Bowed,,DoubleBassArco,B3,-----+-++++++++++++++,-----++++++++++++++++,0,-1,1,-47.667
+native,raw_orch_contrabassspic_059_v1_8d3be1,strong,Bowed,,DoubleBassArco,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_contrabasssusnv_059_v3_e38aaa,standard,Bowed,,DoubleBassArco,B3,---------++++--------,---------++++++++++++,0,-8,8,0.0
+native,raw_orch_contrabasssusnv_059_v3_e38aaa,strong,Bowed,,DoubleBassArco,B3,---------++++--------,---------++++++++++++,0,-8,8,0.0
+native,raw_orch_contrabasstrem_059_v1_e3e065,standard,Bowed,,DoubleBassArco,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_contrabasstrem_059_v1_e3e065,strong,Bowed,,DoubleBassArco,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_fhornmute_063_v2_e59902,standard,Brass,,Horn,D#4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_orch_fhornmute_063_v2_e59902,strong,Brass,,Horn,D#4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_fhornmute_074_v1_4fe62f,standard,Brass,,Horn,D5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_fhornmute_074_v1_4fe62f,strong,Brass,,Horn,D5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_fhornstac_053_v2_13e10a,standard,Brass,,Horn,F3,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_fhornstac_053_v2_13e10a,strong,Brass,,Horn,F3,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_fhornsus_060_v3_75156c,standard,Brass,,Horn,C4,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_fhornsus_060_v3_75156c,strong,Brass,,Horn,C4,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_flutesusnv_069_v3_8a2475,standard,Woodwind,,Flute,A4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_flutesusnv_069_v3_8a2475,strong,Woodwind,,Flute,A4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_orch_flutesusnv_072_v3_9e09ce,standard,Woodwind,,Flute,C5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_flutesusnv_072_v3_9e09ce,strong,Woodwind,,Flute,C5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_flutesusnv_076_v3_670c72,standard,Woodwind,,Flute,E5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_flutesusnv_076_v3_670c72,strong,Woodwind,,Flute,E5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_marimba_065_loud_379e74,standard,Pitched percussion,,Marimba,F4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_marimba_065_loud_379e74,strong,Pitched percussion,,Marimba,F4,------+++++++++-U----,------+++++++++-U----,0,0,0,0.0
+native,raw_orch_oboestac_074_v1_4508e0,standard,Woodwind,,Oboe,D5,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_oboestac_074_v1_4508e0,strong,Woodwind,,Oboe,D5,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_orch_oboesusvib_074_v1_ef5a68,standard,Woodwind,,Oboe,D5,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_oboesusvib_074_v1_ef5a68,strong,Woodwind,,Oboe,D5,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_organquiet_057_quiet_c39ec6,standard,Organ,,PipeOrgan,A3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_organquiet_057_quiet_c39ec6,strong,Organ,,PipeOrgan,A3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_organquiet_060_quiet_55b246,standard,Organ,,PipeOrgan,C4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_organquiet_060_quiet_55b246,strong,Organ,,PipeOrgan,C4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinpizz_060_p_95b9db,standard,Plucked,,ViolinPizz,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinpizz_060_p_95b9db,strong,Plucked,,ViolinPizz,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinpizz_067_f_006bd7,standard,Plucked,,ViolinPizz,G4,--------++-----------,--------++-----------,0,0,0,
+native,raw_orch_sviolinpizz_067_f_006bd7,strong,Plucked,,ViolinPizz,G4,--------++-----------,--------++-----------,0,0,0,
+native,raw_orch_sviolinspic_060_v2_004ab9,standard,Bowed,,ViolinArco,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinspic_060_v2_004ab9,strong,Bowed,,ViolinArco,C4,------+++++-++-++----,------+++++-++-++----,0,0,0,0.0
+native,raw_orch_sviolinspic_064_v1_a6b5f0,standard,Bowed,,ViolinArco,E4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinspic_064_v1_a6b5f0,strong,Bowed,,ViolinArco,E4,---------++----------,---------++----------,0,0,0,
+native,raw_orch_sviolinspic_064_v2_b4a9d9,standard,Bowed,,ViolinArco,E4,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_sviolinspic_064_v2_b4a9d9,strong,Bowed,,ViolinArco,E4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolintrem_081_v2_8b16f9,standard,Bowed,,ViolinArco,A5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolintrem_081_v2_8b16f9,strong,Bowed,,ViolinArco,A5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinvib_081_p_204834,standard,Bowed,,ViolinArco,A5,+++++++++++++++++++++,+++++++++++++++++++++,0,0,0,0.0
+native,raw_orch_sviolinvib_081_p_204834,strong,Bowed,,ViolinArco,A5,--+++++++++++++++++++,--+++++++++++++++++++,0,0,0,0.0
+native,raw_orch_trombonestac_058_v2_9ebd53,standard,Brass,,Trombone,A#3,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_trombonestac_058_v2_9ebd53,strong,Brass,,Trombone,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_trombonestac_065_v4_bc3ba0,standard,Brass,,Trombone,F4,---------++++++++++++,-------++++++++++++++,0,-2,2,-47.667
+native,raw_orch_trombonestac_065_v4_bc3ba0,strong,Brass,,Trombone,F4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetharmonmutesus_058_v1_61771f,standard,Brass,,Trumpet,A#3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetharmonmutesus_058_v1_61771f,strong,Brass,,Trumpet,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetharmonmutesus_060_v1_60da8a,standard,Brass,,Trumpet,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetharmonmutesus_060_v1_60da8a,strong,Brass,,Trumpet,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetstac_063_v3_04d9ce,standard,Brass,,Trumpet,D#4,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_orch_trumpetstac_063_v3_04d9ce,strong,Brass,,Trumpet,D#4,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_orch_trumpetstac_065_v2_2c134b,standard,Brass,,Trumpet,F4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_orch_trumpetstac_065_v2_2c134b,strong,Brass,,Trumpet,F4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetstac_067_v2_1819a3,standard,Brass,,Trumpet,G4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetstac_067_v2_1819a3,strong,Brass,,Trumpet,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_orch_trumpetstac_067_v3_fc88e8,standard,Brass,,Trumpet,G4,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_orch_trumpetstac_067_v3_fc88e8,strong,Brass,,Trumpet,G4,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_trumpetsus_053_v1_abda84,standard,Brass,,Trumpet,F3,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_orch_trumpetsus_053_v1_abda84,strong,Brass,,Trumpet,F3,--------+++++++++++++,------+++++++++++++++,0,-2,2,-47.666
+native,raw_orch_trumpetsus_057_v1_151613,standard,Brass,,Trumpet,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetsus_057_v1_151613,strong,Brass,,Trumpet,A3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetsus_060_v3_4a55ab,standard,Brass,,Trumpet,C4,--------+++++++++++++,-------++++++++++++++,0,-1,1,-23.833
+native,raw_orch_trumpetsus_060_v3_4a55ab,strong,Brass,,Trumpet,C4,--------+++++++++++++,-------++++++++++++++,0,-1,1,-23.833
+native,raw_orch_trumpetsusvib_063_v1_8c3b05,standard,Brass,,Trumpet,D#4,--------+++++++++++++,-------++++++++++++++,0,-1,1,-23.833
+native,raw_orch_trumpetsusvib_063_v1_8c3b05,strong,Brass,,Trumpet,D#4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_orch_trumpetsusvib_065_v2_da060a,standard,Brass,,Trumpet,F4,---------++++++++++++,--------+++++++++++++,0,-1,1,-23.834
+native,raw_orch_trumpetsusvib_065_v2_da060a,strong,Brass,,Trumpet,F4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+native,raw_orch_tubastac_062_v1_6dc4df,standard,Brass,,Tuba,D4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_tubastac_062_v1_6dc4df,strong,Brass,,Tuba,D4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_tubasus_053_v2_b521e5,standard,Brass,,Tuba,F3,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_tubasus_053_v2_b521e5,strong,Brass,,Tuba,F3,-------++++++++++++++,------+++++++++++++++,0,-1,1,-23.833
+native,raw_orch_tubasus_058_v1_4b1992,standard,Brass,,Tuba,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_tubasus_058_v1_4b1992,strong,Brass,,Tuba,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_orch_violaenspizz_059_v1_3114d2,standard,Plucked,,ViolaPizz,B3,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_violaenspizz_059_v1_3114d2,strong,Plucked,,ViolaPizz,B3,--------++--+++------,--------++--+++------,0,0,0,0.0
+native,raw_orch_violaensspic_059_v1_385801,standard,Bowed,,ViolaArco,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_violaensspic_059_v1_385801,strong,Bowed,,ViolaArco,B3,------------+++++----,------------+++++----,0,0,0,0.0
+native,raw_orch_violaensspic_059_v2_1d9b8a,standard,Bowed,,ViolaArco,B3,------+xxxxxx++++++++,------+xxxxxx++++++++,0,0,0,0.0
+native,raw_orch_violaensspic_059_v2_1d9b8a,strong,Bowed,,ViolaArco,B3,-------------++--++++,-------------++--++++,0,0,0,0.0
+native,raw_orch_violaensspic_062_v2_7eab07,standard,Bowed,,ViolaArco,D4,--------++-+++++++++-,--------++-+++++++++-,0,0,0,0.0
+native,raw_orch_violaensspic_062_v2_7eab07,strong,Bowed,,ViolaArco,D4,-----------+---------,-----------+---------,0,0,0,
+native,raw_orch_violaensspic_065_v1_d7af73,standard,Bowed,,ViolaArco,F4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_orch_violaensspic_065_v1_d7af73,strong,Bowed,,ViolaArco,F4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_orch_violaensspic_072_v2_3b4c06,standard,Bowed,,ViolaArco,C5,------+++uuu++++++---,------+++uuu++++++---,0,0,0,0.0
+native,raw_orch_violaensspic_072_v2_3b4c06,strong,Bowed,,ViolaArco,C5,----------++++++++---,--------++++++++++---,0,-2,2,-47.667
+native,raw_orch_violaensspic_076_v2_d66d31,standard,Bowed,,ViolaArco,E5,------+++++++++++++--,------+++++++++++++--,0,0,0,0.0
+native,raw_orch_violaensspic_076_v2_d66d31,strong,Bowed,,ViolaArco,E5,------+++++++++++++--,------+++++++++++++--,0,0,0,0.0
+native,raw_orch_violaensspic_086_v2_b4dfbd,standard,Bowed,,ViolaArco,D6,----++++++++++++++---,----++++++++++++++---,0,0,0,0.0
+native,raw_orch_violaensspic_086_v2_b4dfbd,strong,Bowed,,ViolaArco,D6,----++++++++++++-----,----++++++++++++-----,0,0,0,0.0
+native,raw_orch_violaenstrem_072_v2_d3e0ff,standard,Bowed,,ViolaArco,C5,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_orch_violaenstrem_072_v2_d3e0ff,strong,Bowed,,ViolaArco,C5,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_orch_violaenstrem_083_v2_d6f9dc,standard,Bowed,,ViolaArco,B5,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_violaenstrem_083_v2_d6f9dc,strong,Bowed,,ViolaArco,B5,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_orch_violinenspizz_057_v1_056e2e,standard,Plucked,,ViolinPizz,A3,----------+++++++++++,---------++++++++++++,0,-1,1,-23.833
+native,raw_orch_violinenspizz_057_v1_056e2e,strong,Plucked,,ViolinPizz,A3,----------+++++++++++,---------++++++++++++,0,-1,1,-23.833
+native,raw_orch_violinenspizz_066_v1_a4b60e,standard,Plucked,,ViolinPizz,F#4,--------+++++++++++++,-------++++++++++++++,0,-1,1,-23.833
+native,raw_orch_violinenspizz_066_v1_a4b60e,strong,Plucked,,ViolinPizz,F#4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+native,raw_orch_violinensspic_069_v1_63ac2d,standard,Bowed,,ViolinArco,A4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_orch_violinensspic_069_v1_63ac2d,strong,Bowed,,ViolinArco,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_violinensspic_086_v2_959a93,standard,Bowed,,ViolinArco,D6,--+++++++++++++++++++,--+++++++++++++++++++,0,0,0,0.0
+native,raw_orch_violinensspic_086_v2_959a93,strong,Bowed,,ViolinArco,D6,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_orch_violinenstrem_069_v2_700fa9,standard,Bowed,,ViolinArco,A4,-------++++++++++++++,-----++++++++++++++++,0,-2,2,-47.667
+native,raw_orch_violinenstrem_069_v2_700fa9,strong,Bowed,,ViolinArco,A4,---------++++++++++++,-----++++++++++++++++,0,-4,4,-95.334
+native,raw_orch_violinenstrem_083_v2_0be5ee,standard,Bowed,,ViolinArco,B5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_orch_violinenstrem_083_v2_0be5ee,strong,Bowed,,ViolinArco,B5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_ff_c4b4_066,standard,Woodwind,,AltoFlute,F#4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_ff_c4b4_066,strong,Woodwind,,AltoFlute,F#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_ff_c4b4_069,standard,Woodwind,,AltoFlute,A4,---+-++++++++++++++++,---+-++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_ff_c4b4_069,strong,Woodwind,,AltoFlute,A4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_ff_c4b4_070,standard,Woodwind,,AltoFlute,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_ff_c4b4_070,strong,Woodwind,,AltoFlute,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_mf_c4b4_065,standard,Woodwind,,AltoFlute,F4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_mf_c4b4_065,strong,Woodwind,,AltoFlute,F4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_mf_c4b4_069,standard,Woodwind,,AltoFlute,A4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altoflute_mf_c4b4_069,strong,Woodwind,,AltoFlute,A4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_ff_c4b4_062,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_ff_c4b4_062,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_ff_c4b4_067,standard,Woodwind,,AltoSaxVibrato,G4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_ff_c4b4_067,strong,Woodwind,,AltoSaxVibrato,G4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_ff_c4b4_069,standard,Woodwind,,AltoSaxVibrato,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_ff_c4b4_069,strong,Woodwind,,AltoSaxVibrato,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_mf_c4b4_062,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_mf_c4b4_062,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_mf_c4b4_066,standard,Woodwind,,AltoSaxVibrato,F#4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_mf_c4b4_066,strong,Woodwind,,AltoSaxVibrato,F#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_mf_c4b4_071,standard,Woodwind,,AltoSaxVibrato,B4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_altosax_vib_mf_c4b4_071,strong,Woodwind,,AltoSaxVibrato,B4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_060,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_060,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_063,standard,Woodwind,,BassClarinet,D#4,-++++++++++++++++++++,-++++++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_063,strong,Woodwind,,BassClarinet,D#4,--+++++++++++++++++++,--+++++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_065,standard,Woodwind,,BassClarinet,F4,----+++++++++++++++++,---++++++++++++++++++,0,-1,1,-23.833
+native,raw_iop_bassclarinet_pp_c4b4_065,strong,Woodwind,,BassClarinet,F4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_066,standard,Woodwind,,BassClarinet,F#4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_iop_bassclarinet_pp_c4b4_066,strong,Woodwind,,BassClarinet,F#4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_iop_bassflute_mf_c4b4_060,standard,Woodwind,,BassFlute,C4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassflute_mf_c4b4_060,strong,Woodwind,,BassFlute,C4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_iop_bassflute_pp_c4b4_060,standard,Woodwind,,BassFlute,C4,---+-++++++++++++++++,---+-++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassflute_pp_c4b4_060,strong,Woodwind,,BassFlute,C4,---+-++++++++++++++++,---+-++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassflute_pp_c4b4_061,standard,Woodwind,,BassFlute,C#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bassflute_pp_c4b4_061,strong,Woodwind,,BassFlute,C#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bbclar_ff_c4b4_060,standard,Woodwind,,BbClarinet,C4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bbclar_ff_c4b4_060,strong,Woodwind,,BbClarinet,C4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bbclar_ff_c4b4_061,standard,Woodwind,,BbClarinet,C#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bbclar_ff_c4b4_061,strong,Woodwind,,BbClarinet,C#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bbclar_ff_c4b4_070,standard,Woodwind,,BbClarinet,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_bbclar_ff_c4b4_070,strong,Woodwind,,BbClarinet,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_ebclar_ff_c4b4_070,standard,Woodwind,,EbClarinet,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_ebclar_ff_c4b4_070,strong,Woodwind,,EbClarinet,A#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_ebclar_ff_c4b4_071,standard,Woodwind,,EbClarinet,B4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_ebclar_ff_c4b4_071,strong,Woodwind,,EbClarinet,B4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_ebclar_mf_c4b4_061,standard,Woodwind,,EbClarinet,C#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_ebclar_mf_c4b4_061,strong,Woodwind,,EbClarinet,C#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_guitar_ff_sulg_g3b3_stereo_058,standard,Plucked,,Guitar,A#3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_guitar_ff_sulg_g3b3_stereo_058,strong,Plucked,,Guitar,A#3,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_iop_guitar_ff_sulg_g3b3_stereo_059,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_guitar_ff_sulg_g3b3_stereo_059,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_iop_guitar_pp_sulg_g3b3_stereo_059,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_guitar_pp_sulg_g3b3_stereo_059,strong,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_marimba_yarn_pp_c3b3_057,standard,Pitched percussion,,MarimbaYarn,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_marimba_yarn_pp_c3b3_057,strong,Pitched percussion,,MarimbaYarn,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_marimba_yarn_pp_c3b3_058,standard,Pitched percussion,,MarimbaYarn,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_marimba_yarn_pp_c3b3_058,strong,Pitched percussion,,MarimbaYarn,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_marimba_yarn_pp_c3b3_059,standard,Pitched percussion,,MarimbaYarn,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_marimba_yarn_pp_c3b3_059,strong,Pitched percussion,,MarimbaYarn,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_sopsax_novib_ff_c5b5_074,standard,Woodwind,,SopranoSaxNonVibrato,D5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_sopsax_novib_ff_c5b5_074,strong,Woodwind,,SopranoSaxNonVibrato,D5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_sopsax_novib_pp_c5b5_073,standard,Woodwind,,SopranoSaxNonVibrato,C#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_iop_sopsax_novib_pp_c5b5_073,strong,Woodwind,,SopranoSaxNonVibrato,C#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_bassrecorder_062_1a000b69,standard,Woodwind,,BassRecorder,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_bassrecorder_062_1a000b69,strong,Woodwind,,BassRecorder,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_bassrecorder_062_1eb19cf1,standard,Woodwind,,BassRecorder,D4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_bassrecorder_062_1eb19cf1,strong,Woodwind,,BassRecorder,D4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_ext_bassrecorder_064_f2c82d0e,standard,Woodwind,,BassRecorder,E4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_bassrecorder_064_f2c82d0e,strong,Woodwind,,BassRecorder,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_chromaticharmonica_060_535427ff,standard,Free reed,,ChromaticHarmonica,C4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_chromaticharmonica_060_535427ff,strong,Free reed,,ChromaticHarmonica,C4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_060_057bc98d,standard,Free reed,,DiatonicHarmonica,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_060_057bc98d,strong,Free reed,,DiatonicHarmonica,C4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_064_4b8276c1,standard,Free reed,,DiatonicHarmonica,E4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_064_4b8276c1,strong,Free reed,,DiatonicHarmonica,E4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_072_e6b2f8a8,standard,Free reed,,DiatonicHarmonica,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_072_e6b2f8a8,strong,Free reed,,DiatonicHarmonica,C5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_076_0ff58c05,standard,Free reed,,DiatonicHarmonica,E5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_diatonicharmonica_076_0ff58c05,strong,Free reed,,DiatonicHarmonica,E5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_handchimes_060_54f24cd6,standard,Pitched percussion,,HandChimes,C4,-----+-+++++++++-----,-----+-+++++++++-----,0,0,0,0.0
+native,raw_ext_handchimes_060_54f24cd6,strong,Pitched percussion,,HandChimes,C4,--------+------------,--------+------------,0,0,0,
+native,raw_ext_renaissanceorgan_050_2cc4e60d,standard,Organ,,RenaissanceOrgan,D3,---------------++++++,--------+++++++++++++,0,-7,7,-166.834
+native,raw_ext_renaissanceorgan_050_2cc4e60d,strong,Organ,,RenaissanceOrgan,D3,---------------++++++,--------+++++++++++++,0,-7,7,-166.834
+native,raw_ext_renaissanceorgan_060_db8c40cf,standard,Organ,,RenaissanceOrgan,C4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_renaissanceorgan_060_db8c40cf,strong,Organ,,RenaissanceOrgan,C4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_renaissanceorgan_062_b495fcdc,standard,Organ,,RenaissanceOrgan,D4,---x-++++++++++++++++,---x-++++++++++++++++,0,0,0,0.0
+native,raw_ext_renaissanceorgan_062_b495fcdc,strong,Organ,,RenaissanceOrgan,D4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+native,raw_ext_saxello_066_7a3dda63,standard,Woodwind,,Saxello,F#4,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+native,raw_ext_saxello_066_7a3dda63,strong,Woodwind,,Saxello,F#4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+native,raw_ext_strumstick_069_39a97b56,standard,Plucked,,Strumstick,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+native,raw_ext_strumstick_069_39a97b56,strong,Plucked,,Strumstick,A4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,reference_iop_altosax_vib_pp_c4b4_062_480_0_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_altosax_vib_pp_c4b4_062_480_0_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_altosax_vib_pp_c4b4_062_490_0_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_altosax_vib_pp_c4b4_062_490_0_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_-10_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_-10_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_15_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_15_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_48_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_48_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_49_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_49_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_51_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_51_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_52_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_52_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_75_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_75_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_150_0_48000,standard,Woodwind,,AltoSaxVibrato,D4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_altosax_vib_pp_c4b4_062_440_150_0_48000,strong,Woodwind,,AltoSaxVibrato,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_415_0_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_415_0_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_430_0_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_430_0_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_432_0_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_432_0_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_440_0_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_440_0_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_442_0_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_442_0_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_444_0_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,reference_iop_bassclarinet_pp_c4b4_060_444_0_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-100_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-100_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-75_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-75_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-52_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-52_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-51_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-51_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-50_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-50_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-49_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-49_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-48_0_48000,standard,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-48_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-45_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-45_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-40_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-40_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-30_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-30_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-20_0_48000,standard,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-20_0_48000,strong,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-15_0_48000,standard,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-15_0_48000,strong,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-10_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-10_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-5_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-5_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-3_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-3_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-2_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-2_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-1_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_-1_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_1_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_1_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_2_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_2_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_3_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_3_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_5_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_5_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_10_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_10_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_15_0_48000,standard,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_15_0_48000,strong,Woodwind,,BassClarinet,C4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_20_0_48000,standard,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_iop_bassclarinet_pp_c4b4_060_440_20_0_48000,strong,Woodwind,,BassClarinet,C4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,locked_iop_bassflute_ff_c4b4_064_440_-100_1_48000,standard,Woodwind,,BassFlute,E4,----+++++++++++++++++,---++++++++++++++++++,0,-1,1,-23.833
+probes,locked_iop_bassflute_ff_c4b4_064_440_-100_1_48000,strong,Woodwind,,BassFlute,E4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,reference_orch_bassoonstac_067_v1_efbc0a_415_0_0_48000,standard,Woodwind,,Bassoon,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,reference_orch_bassoonstac_067_v1_efbc0a_415_0_0_48000,strong,Woodwind,,Bassoon,G4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_-75_0_48000,standard,Woodwind,,Bassoon,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_-75_0_48000,strong,Woodwind,,Bassoon,G4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_-48_0_48000,standard,Woodwind,,Bassoon,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_-48_0_48000,strong,Woodwind,,Bassoon,G4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_5_0_48000,standard,Woodwind,,Bassoon,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_5_0_48000,strong,Woodwind,,Bassoon,G4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_200_0_48000,standard,Woodwind,,Bassoon,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,detune_orch_bassoonstac_067_v1_efbc0a_440_200_0_48000,strong,Woodwind,,Bassoon,G4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,locked_orch_bassoonstac_067_v1_efbc0a_440_200_1_48000,standard,Woodwind,,Bassoon,G4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,locked_orch_bassoonstac_067_v1_efbc0a_440_200_1_48000,strong,Woodwind,,Bassoon,G4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_30_0_48000,standard,Plucked,,CelloPizz,A3,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_30_0_48000,strong,Plucked,,CelloPizz,A3,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_40_0_48000,standard,Plucked,,CelloPizz,A3,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_40_0_48000,strong,Plucked,,CelloPizz,A3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_45_0_48000,standard,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_45_0_48000,strong,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_48_0_48000,standard,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_48_0_48000,strong,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_49_0_48000,standard,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_49_0_48000,strong,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_50_0_48000,standard,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_50_0_48000,strong,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_51_0_48000,standard,Plucked,,CelloPizz,A3,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_51_0_48000,strong,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_52_0_48000,standard,Plucked,,CelloPizz,A3,----+-+++++++++++++++,----+-+++++++++++++++,0,0,0,0.0
+probes,detune_iop_cello_pizz_pp_suld_d3b3_057_440_52_0_48000,strong,Plucked,,CelloPizz,A3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_390_0_0_48000,standard,Plucked,,ClassicalGuitar,A#4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_390_0_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------+----++++++++++,------+----++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_400_0_0_48000,standard,Plucked,,ClassicalGuitar,A#4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_400_0_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------+---+++++++++++,------+---+++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_415_0_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_415_0_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------+---+++++++++++,------+---+++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_430_0_0_48000,standard,Plucked,,ClassicalGuitar,A#4,---uuu+++++++++++++++,---uuu+++++++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_430_0_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_442_0_0_48000,standard,Plucked,,ClassicalGuitar,A#4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,reference_plk_cg_070_025_442_0_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++---++++++++++,------++---++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-100_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-100_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------+---+++++++++++,------+---+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-75_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-75_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------+---+++++++++++,------+---+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-52_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-52_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-51_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-51_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-45_0_48000,standard,Plucked,,ClassicalGuitar,A#4,---uuu+++++++++++++++,---uuu+++++++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-45_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-40_0_48000,standard,Plucked,,ClassicalGuitar,A#4,---uuu+++++++++++++++,---uuu+++++++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-40_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-30_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-30_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-20_0_48000,standard,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-20_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-15_0_48000,standard,Plucked,,ClassicalGuitar,A#4,-----------++++++++++,-----------++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_-15_0_48000,strong,Plucked,,ClassicalGuitar,A#4,-------+---++++++++++,-------+---++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_10_0_48000,standard,Plucked,,ClassicalGuitar,A#4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_10_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_20_0_48000,standard,Plucked,,ClassicalGuitar,A#4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_20_0_48000,strong,Plucked,,ClassicalGuitar,A#4,------++--+++++++++++,------++--+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_52_0_48000,standard,Plucked,,ClassicalGuitar,A#4,------+---+++++++++++,------+---+++++++++++,0,0,0,0.0
+probes,detune_plk_cg_070_025_440_52_0_48000,strong,Plucked,,ClassicalGuitar,A#4,----------+++++++++++,----------+++++++++++,0,0,0,0.0
+probes,reference_iop_ebclar_ff_c4b4_062_390_0_0_48000,standard,Woodwind,,EbClarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_ebclar_ff_c4b4_062_390_0_0_48000,strong,Woodwind,,EbClarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_ebclar_ff_c4b4_062_400_0_0_48000,standard,Woodwind,,EbClarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_ebclar_ff_c4b4_062_400_0_0_48000,strong,Woodwind,,EbClarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_ebclar_ff_c4b4_062_440_-200_0_48000,standard,Woodwind,,EbClarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_ebclar_ff_c4b4_062_440_-200_0_48000,strong,Woodwind,,EbClarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_390_0_0_48000,standard,Plucked,,ElectricGuitar,E4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_390_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_392_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_392_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_400_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----++--++++++++++++,-----++--++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_400_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++++x+++++,-----+--+++++++x+++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_415_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_415_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_430_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_430_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_432_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_432_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_440_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_440_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_442_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_442_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_444_0_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_444_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-------+++++++x++++++,-------+++++++x++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_460_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_460_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++x+++++++,-----+--+++++x+++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_466_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_466_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++x+++++++,-----+-++++++x+++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_480_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_480_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++x+++++++,-----+--+++++x+++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_490_0_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,reference_plk_eg_064_076_490_0_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++x+++++++,-----+--+++++x+++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-200_0_48000,standard,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-200_0_48000,strong,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-150_0_48000,standard,Plucked,,ElectricGuitar,E4,------+--++++++++++++,------+--++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-150_0_48000,strong,Plucked,,ElectricGuitar,E4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-100_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-100_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-75_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-75_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++x+++++,-----+-++++++++x+++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-52_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-52_0_48000,strong,Plucked,,ElectricGuitar,E4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-50_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-50_0_48000,strong,Plucked,,ElectricGuitar,E4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-49_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-49_0_48000,strong,Plucked,,ElectricGuitar,E4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-48_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-48_0_48000,strong,Plucked,,ElectricGuitar,E4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-45_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-45_0_48000,strong,Plucked,,ElectricGuitar,E4,--------+++++++++++++,--------+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-40_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-40_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-30_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-30_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-20_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-20_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-15_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-15_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++++x++++++,-----+--++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-10_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-10_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++++x++++++,-----+--++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-5_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-5_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-3_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-3_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++++x++++++,-----+--++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-2_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-2_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++++x++++++,-----+--++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-1_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_-1_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++++x++++++,-----+--++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_1_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_1_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_2_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_2_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_3_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_3_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_5_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_5_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-+++++++x++++++,-----+-+++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_10_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_10_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_15_0_48000,standard,Plucked,,ElectricGuitar,E4,---------++++++++++++,---------++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_15_0_48000,strong,Plucked,,ElectricGuitar,E4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_20_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_20_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_30_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_30_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++++x++++++,-----+--++++++x++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_40_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_40_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++xx++++++,-----+-++++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_45_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_45_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++xx++++++,-----+--+++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_48_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_48_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++xx++++++,-----+-++++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_49_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_49_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++xx++++++,-----+--+++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_50_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_50_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++xx++++++,-----+--+++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_51_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_51_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++xx++++++,-----+-++++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_52_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+---++++++++++++,-----+---++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_52_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+-++++++xx++++++,-----+-++++++xx++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_75_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_75_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++x+++++++,-----+--+++++x+++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_100_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_100_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++x+++++++,-----+--+++++x+++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_150_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_150_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--+++++x+++++++,-----+--+++++x+++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_200_0_48000,standard,Plucked,,ElectricGuitar,E4,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,detune_plk_eg_064_076_440_200_0_48000,strong,Plucked,,ElectricGuitar,E4,-----+--++++xx+++++++,-----+--++++xx+++++++,0,0,0,0.0
+probes,rate_plk_eg_064_076_440_0_0_44100,standard,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,rate_plk_eg_064_076_440_0_0_44100,strong,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,rate_plk_eg_064_076_490_0_0_44100,standard,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,rate_plk_eg_064_076_490_0_0_44100,strong,Plucked,,ElectricGuitar,E4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_meta_075_2_440_3_0_48000,standard,Piano,,FeltUpright,D#5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_meta_075_2_440_3_0_48000,strong,Piano,,FeltUpright,D#5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_meta_075_2_440_30_0_48000,standard,Piano,,FeltUpright,D#5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_meta_075_2_440_30_0_48000,strong,Piano,,FeltUpright,D#5,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_400_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_400_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_415_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_415_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_440_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_440_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_442_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_442_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_444_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_444_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_460_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_460_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_480_0_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_iop_guitar_ff_sulg_g3b3_stereo_059_480_0_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-100_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-100_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-75_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-75_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-20_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-20_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-15_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-15_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-10_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-10_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-5_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-5_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-3_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-3_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-2_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-2_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-1_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_-1_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_1_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_1_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_2_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_2_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_3_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_3_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_5_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_5_0_48000,strong,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_10_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_10_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_15_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_15_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_75_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_75_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_150_0_48000,standard,Plucked,,Guitar,B3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_iop_guitar_ff_sulg_g3b3_stereo_059_440_150_0_48000,strong,Plucked,,Guitar,B3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_plk_han_062_012_390_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_390_0_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_392_0_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++++--,-------++++++++++++--,0,0,0,0.0
+probes,reference_plk_han_062_012_392_0_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_400_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_400_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_415_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_415_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_430_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_430_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_432_0_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_432_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_440_0_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_440_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_442_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_442_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_444_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_444_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_460_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_460_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_466_0_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_466_0_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,reference_plk_han_062_012_480_0_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,reference_plk_han_062_012_480_0_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_490_0_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,reference_plk_han_062_012_490_0_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-200_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++++--,-------++++++++++++--,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-200_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-150_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-150_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-100_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-100_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-75_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-75_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-52_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++++--,-------++++++++++++--,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-52_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-51_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-51_0_48000,strong,Pitched percussion,,Hang,D4,---------+++++++++---,---------+++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-50_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-50_0_48000,strong,Pitched percussion,,Hang,D4,---------+++++++++---,---------+++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-49_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-49_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-48_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-48_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-45_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-45_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-40_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-40_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-30_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-30_0_48000,strong,Pitched percussion,,Hang,D4,-------+++--+++++----,-------+++--+++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-20_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-20_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-15_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-15_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-10_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-10_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-5_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-5_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-3_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-3_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-2_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-2_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-1_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_-1_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_1_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_1_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_2_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_2_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_3_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_3_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_5_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_5_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_10_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_10_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_15_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_15_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_20_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_20_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_30_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_30_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_40_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_40_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_45_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_45_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_48_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_48_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_49_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_49_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_50_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_50_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_51_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_51_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_52_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_52_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_75_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_75_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_100_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_100_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_150_0_48000,standard,Pitched percussion,,Hang,D4,-------+++++++++++---,-------+++++++++++---,0,0,0,0.0
+probes,detune_plk_han_062_012_440_150_0_48000,strong,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_200_0_48000,standard,Pitched percussion,,Hang,D4,-------++++++++++----,-------++++++++++----,0,0,0,0.0
+probes,detune_plk_han_062_012_440_200_0_48000,strong,Pitched percussion,,Hang,D4,-------+++++++++-----,-------+++++++++-----,0,0,0,0.0
+probes,rate_plk_han_062_012_440_0_0_44100,standard,Pitched percussion,,Hang,D4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,rate_plk_han_062_012_440_0_0_44100,strong,Pitched percussion,,Hang,D4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,rate_plk_han_062_012_490_0_0_44100,standard,Pitched percussion,,Hang,D4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,rate_plk_han_062_012_490_0_0_44100,strong,Pitched percussion,,Hang,D4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,reference_orch_oboesusvib_082_v1_562f00_400_0_0_48000,standard,Woodwind,,Oboe,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_orch_oboesusvib_082_v1_562f00_400_0_0_48000,strong,Woodwind,,Oboe,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_renaissanceorgan_056_938a8c3d_466_0_0_48000,standard,Organ,,RenaissanceOrgan,G#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_renaissanceorgan_056_938a8c3d_466_0_0_48000,strong,Organ,,RenaissanceOrgan,G#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_renaissanceorgan_056_938a8c3d_490_0_0_48000,standard,Organ,,RenaissanceOrgan,G#3,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,reference_ext_renaissanceorgan_056_938a8c3d_490_0_0_48000,strong,Organ,,RenaissanceOrgan,G#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_renaissanceorgan_056_938a8c3d_440_100_0_48000,standard,Organ,,RenaissanceOrgan,G#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_renaissanceorgan_056_938a8c3d_440_100_0_48000,strong,Organ,,RenaissanceOrgan,G#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_renaissanceorgan_056_938a8c3d_440_150_0_48000,standard,Organ,,RenaissanceOrgan,G#3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_ext_renaissanceorgan_056_938a8c3d_440_150_0_48000,strong,Organ,,RenaissanceOrgan,G#3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_ext_renaissanceorgan_056_938a8c3d_440_200_0_48000,standard,Organ,,RenaissanceOrgan,G#3,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,detune_ext_renaissanceorgan_056_938a8c3d_440_200_0_48000,strong,Organ,,RenaissanceOrgan,G#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_strumstick_069_39a97b56_440_0_0_48000,standard,Plucked,,Strumstick,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,reference_ext_strumstick_069_39a97b56_440_0_0_48000,strong,Plucked,,Strumstick,A4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-5_0_48000,standard,Plucked,,Strumstick,A4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-5_0_48000,strong,Plucked,,Strumstick,A4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-3_0_48000,standard,Plucked,,Strumstick,A4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-3_0_48000,strong,Plucked,,Strumstick,A4,-------++++++++++++++,-------++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-2_0_48000,standard,Plucked,,Strumstick,A4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-2_0_48000,strong,Plucked,,Strumstick,A4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-1_0_48000,standard,Plucked,,Strumstick,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_-1_0_48000,strong,Plucked,,Strumstick,A4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_1_0_48000,standard,Plucked,,Strumstick,A4,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_1_0_48000,strong,Plucked,,Strumstick,A4,---------------------,---------------------,0,0,0,
+probes,detune_ext_strumstick_069_39a97b56_440_2_0_48000,standard,Plucked,,Strumstick,A4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_2_0_48000,strong,Plucked,,Strumstick,A4,---------------------,---------------------,0,0,0,
+probes,detune_ext_strumstick_069_39a97b56_440_3_0_48000,standard,Plucked,,Strumstick,A4,-----+-++++++++++++++,-----+-++++++++++++++,0,0,0,0.0
+probes,detune_ext_strumstick_069_39a97b56_440_3_0_48000,strong,Plucked,,Strumstick,A4,---------------------,---------------------,0,0,0,
+probes,rate_ext_strumstick_069_39a97b56_440_0_0_44100,standard,Plucked,,Strumstick,A4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,rate_ext_strumstick_069_39a97b56_440_0_0_44100,strong,Plucked,,Strumstick,A4,------+---x----------,------+---x----------,0,0,0,
+probes,reference_ext_tenorsaxophone_082_5697bce5_392_0_0_48000,standard,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_tenorsaxophone_082_5697bce5_392_0_0_48000,strong,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_tenorsaxophone_082_5697bce5_415_0_0_48000,standard,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,reference_ext_tenorsaxophone_082_5697bce5_415_0_0_48000,strong,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_tenorsaxophone_082_5697bce5_440_-200_0_48000,standard,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_tenorsaxophone_082_5697bce5_440_-200_0_48000,strong,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_tenorsaxophone_082_5697bce5_440_-150_0_48000,standard,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_tenorsaxophone_082_5697bce5_440_-150_0_48000,strong,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_tenorsaxophone_082_5697bce5_440_-100_0_48000,standard,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_ext_tenorsaxophone_082_5697bce5_440_-100_0_48000,strong,Woodwind,,TenorSaxophone,A#5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,detune_orch_trumpetsusvib_060_v2_a8bf99_440_-150_0_48000,standard,Brass,,Trumpet,C4,------xxxxxxxx+++++++,------xxxxxxxx+++++++,0,0,0,0.0
+probes,detune_orch_trumpetsusvib_060_v2_a8bf99_440_-150_0_48000,strong,Brass,,Trumpet,C4,----------+++++++++++,-------++++++++++++++,0,-3,3,-71.5
+probes,reference_orch_violaenspizz_065_v2_fe2602_480_0_0_48000,standard,Plucked,,ViolaPizz,F4,---------------++++++,---------------++++++,0,0,0,0.0
+probes,reference_orch_violaenspizz_065_v2_fe2602_480_0_0_48000,strong,Plucked,,ViolaPizz,F4,--------------+-+++++,--------------+-+++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_40_0_48000,standard,Plucked,,ViolaPizz,F4,---------------++++++,---------------++++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_40_0_48000,strong,Plucked,,ViolaPizz,F4,-----------------++++,-----------------++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_48_0_48000,standard,Plucked,,ViolaPizz,F4,---------------++++++,---------------++++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_48_0_48000,strong,Plucked,,ViolaPizz,F4,-----------------++++,-----------------++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_49_0_48000,standard,Plucked,,ViolaPizz,F4,--------------+++++++,--------------+++++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_49_0_48000,strong,Plucked,,ViolaPizz,F4,-----------------++++,-----------------++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_51_0_48000,standard,Plucked,,ViolaPizz,F4,---------------+-++++,---------------+-++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_51_0_48000,strong,Plucked,,ViolaPizz,F4,-----------------++++,-----------------++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_52_0_48000,standard,Plucked,,ViolaPizz,F4,---------------++++++,---------------++++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_52_0_48000,strong,Plucked,,ViolaPizz,F4,-----------------++++,-----------------++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_200_0_48000,standard,Plucked,,ViolaPizz,F4,-----------++-+++++++,-----------++-+++++++,0,0,0,0.0
+probes,detune_orch_violaenspizz_065_v2_fe2602_440_200_0_48000,strong,Plucked,,ViolaPizz,F4,--------------+-+++++,--------------+-+++++,0,0,0,0.0
+probes,random_15,standard,Woodwind,,Flute,E4,--+++++++++++++++++++,--+++++++++++++++++++,0,0,0,0.0
+probes,random_15,strong,Woodwind,,Flute,E4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,random_25,standard,Brass,,Horn,A3,-----++++++++++++++++,----+++++++++++++++++,0,-1,1,-23.81
+probes,random_25,strong,Brass,,Horn,A3,-----++++++++++++++++,----+++++++++++++++++,0,-1,1,-23.81
+probes,random_58,standard,Free reed,,ButtonAccordion,G3,-----++++++++++++++++,----+++++++++++++++++,0,-1,1,-23.809
+probes,random_58,strong,Free reed,,ButtonAccordion,G3,-----++++++++++++++++,-----++++++++++++++++,0,0,0,0.0
+probes,random_66,standard,Free reed,,ButtonAccordion,D5,--+++++++++++++++++++,--+++++++++++++++++++,0,0,0,0.0
+probes,random_66,strong,Free reed,,ButtonAccordion,D5,-------++++++++++++++,-----++++++++++++++++,0,-2,2,-47.619
+probes,random_111,standard,Woodwind,,AltoFlute,D#4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,random_111,strong,Woodwind,,AltoFlute,D#4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,random_125,standard,Pitched percussion,,HandChimes,C4,----+++++++++++------,----+++++++++++------,0,0,0,0.0
+probes,random_125,strong,Pitched percussion,,HandChimes,C4,-------x----x----x---,-------x----x----x---,0,0,0,
+probes,random_141,standard,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,random_141,strong,Pitched percussion,,Hang,C5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,random_207,standard,Woodwind,,Clarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,random_207,strong,Woodwind,,Clarinet,D4,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,random_224,standard,Bowed,,ViolaArco,F4,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.81
+probes,random_224,strong,Bowed,,ViolaArco,F4,------+++++++++++++++,------+++++++++++++++,0,0,0,0.0
+probes,random_260,standard,Piano,,FeltUpright,G5,-----+--+++++++++++++,-----+--+++++++++++++,0,0,0,0.0
+probes,random_260,strong,Piano,,FeltUpright,G5,--------------+------,--------------+------,0,0,0,
+probes,random_287,standard,Woodwind,,AltoSaxVibrato,G#4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,random_287,strong,Woodwind,,AltoSaxVibrato,G#4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,random_306,standard,Free reed,,DiatonicHarmonica,C4,---++++++++++++++++++,---++++++++++++++++++,0,0,0,0.0
+probes,random_306,strong,Free reed,,DiatonicHarmonica,C4,---+-++++++++++++++++,---+-++++++++++++++++,0,0,0,0.0
+probes,random_324,standard,Piano,,FeltUpright,D4,-----------++++++++++,----------+++++++++++,0,-1,1,-23.833
+probes,random_324,strong,Piano,,FeltUpright,D4,---------------------,---------------------,0,0,0,
+probes,random_361,standard,Brass,,Trombone,A#3,------+++++++++++++++,-----++++++++++++++++,0,-1,1,-23.834
+probes,random_361,strong,Brass,,Trombone,A#3,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,random_369,standard,Brass,,Horn,D5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0
+probes,random_369,strong,Brass,,Horn,D5,----+++++++++++++++++,----+++++++++++++++++,0,0,0,0.0

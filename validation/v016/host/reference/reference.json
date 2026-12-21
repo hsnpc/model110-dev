@@ -1,0 +1,9 @@
+{
+  "core_sha256": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+  "ambient_equal_traces": 116,
+  "low_rate_equal_traces": 96,
+  "active_checks_passed": 250,
+  "checks_failed": 0,
+  "skipped": 19,
+  "benchmark": "[PASS] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=0.68%, bassMid(0% wake)=10.09%, mixed=12.16%, continuousTreble(100% wake)=12.67%"
+}

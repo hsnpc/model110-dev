@@ -1,0 +1,7 @@
+mode,band,trials,first_15,first_16,first_added,first_removed,verified_15,verified_16,verified_added,verified_removed,prior3_15,prior3_16,prior3_added,prior3_removed
+standard,C6-B6,216,6,6,0,0,6,6,0,0,1,1,0,0
+standard,C7-C8,234,18,13,0,5,4,5,1,0,4,4,0,0
+prostrong,C6-B6,216,6,6,0,0,6,6,0,0,0,0,0,0
+prostrong,C7-C8,234,30,27,0,3,5,8,3,0,2,2,0,0
+basic,C6-B6,216,6,6,0,0,6,6,0,0,0,0,0,0
+basic,C7-C8,234,30,27,0,3,5,8,3,0,2,2,0,0

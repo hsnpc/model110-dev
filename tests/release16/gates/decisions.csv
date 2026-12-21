@@ -1,0 +1,35 @@
+site,decision,note
+143,Keep,An unsupported seed can be near a guide by accident. Single bypass occasionally finds a pluck but also introduces errors. Preserve the coprime or tracked partial requirement.
+217,Contract,Refinement can leave the active frequency window. Exercise both sides of each endpoint with different A4 settings and preserve the check.
+221,Contract,An in-band frequency can lack a valid target in this configuration. Check auto and explicit targets and preserve the resolver.
+468,Keep for review,This exit rarely rejects a near-guide candidate. A clean octave change and the fading previous octave remain difficult to separate with a single snapshot.
+797,Keep,Broad removal helps some overlaps but sacrifices previously stable single notes including bowed strings. The selective pickup change tests the independent upper source outside this gate.
+853,Keep,Without the guard a buzzing string can produce a convincing 34–55 Hz subharmonic. Little consistent evidence for opening it.
+897,Keep for review,A bright resonator occasionally changes timing. A power imbalance alone offers insufficient evidence for a new low note.
+908,Keep,Removing the high-line coincidence test delays some onsets. A key impact and one remote treble partial can support many artificial roots.
+942,Keep,Releasing the unsupported upper-line check trades some recoveries for new errors and lost horn acquisitions.
+998,Keep for review,Earlier acquisitions are possible. Revisit with independent periodic evidence during friction before changing both profiles.
+1005,Inconclusive,Few near-guide exits. Test again with an established fan bed and weak notes that have no sharp onset. See the paired controls with 1008.
+1015,Inconclusive,Strong raw purity competes with the later single-line test. Inspect conditional results with 1076. No evidence that a global threshold change improves recognition.
+1084,Inconclusive,This Strong diffuse-spectrum veto can be masked by comb qualification. Include 1094 as a second intervention before attributing misses.
+1094,Keep,Some attacks arrive earlier but a kalimba loses acquisition. The 988 interaction merits a targeted test on inharmonic resonators.
+1215,Keep,Transposed extreme bass loses 19 timely acquisitions and gains six when this is opened. An additional 25 octave runs outweigh earlier entries.
+1221,Keep,Weak low orders at 52–64 Hz also occur in octave aliases of higher instruments. The bypass loses a pizzicato bass acquisition.
+1241,Inconclusive,Very few near-guide candidates survive to this midrange dominance test. Opening 1252 alongside it checks whether a later veto is hiding its effect.
+1252,Conditional,Permit a fresh coherent measured fundamental plus octave from 52 Hz below 74.8 Hz with strong time-domain agreement. Keep mains and recent-upper protections. Full removal loses real notes.
+1257,Keep for review,The weak bass continuation check sees many near-guide hypotheses. Changed streams and changed onset classifications are distinct outcomes.
+1300,Keep for review,Without a new onset after a much higher note require evidence of both the root and octave. Review downward legato separately.
+1303,Keep for review,Shared factors across upper partials leave several possible roots. A near-guide rejection does not establish the missing fundamental.
+1311,Keep for review,A candidate related to the old pitch can prolong an overtone. Explicit lower transitions remain an important opposing control.
+1331,Keep,Opening the first-four-orders check can help some quiet strings and also exposes spurious roots. Test upper-only radiation independently.
+1337,Keep for review,Prime and consecutive evidence screens sparse missing-root fits. Numerous near-guide rejections translate into few measured improvements.
+1338,Keep for review,This check runs after the previous prime-count test. A second consecutive interval is weak evidence when there is only one prime order.
+1347,Keep for review,Direct contributions are limited. Weak 2f or 3f remains ambiguous without a verified ladder or a prior track.
+1348,Keep for review,Lower-order power competes with the previous amplitude checks. No general reason emerged for accepting a series dominated by remote orders.
+1352,Keep,The two-note veto can reject real bass attacks but its full removal also accepts false common divisors. The pickup correction uses prior source history.
+1646,Keep,The isolated 880–1150 Hz concentration test protects real upper attacks including transformed glockenspiel C6 cases. Unconditional bypass costs acquisitions.
+1655,Keep for review,The null-pointer check is structural. Only the amplitude portion is tested. Isolated timing changes do not justify accepting every weak peak.
+1661,Inconclusive,Diffuse treble spikes rarely coincide with the guide. Inspect the paired breath and masking tests before simplifying this branch.
+1667,Inconclusive,Strong breath rejection has sparse near-guide coverage. Open the midrange veto separately to inspect the dependency.
+1684,Keep for review,An intense midrange continuum can mask a real high attack. A competing upper needs local evidence before this condition can be loosened.
+1758,Keep,The score floor has large effects in both directions. A trial continuation exception also disturbed longer passage histories. Renew measured high lines in the short path instead.

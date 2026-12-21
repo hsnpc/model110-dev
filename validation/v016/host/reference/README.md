@@ -1,0 +1,3 @@
+# Replayed v0.0.15 reference
+
+The archive hash in [reference.json](reference.json) is for the Linux portable core. It matches the archived v0.0.15 release. [Table digests](tables.csv) are SHA-256 of the uncompressed content. [Gemini results](gemini.csv) exclude the variable 48 kHz benchmark line only from the final text-difference column. The fresh timing and stream summary retains the benchmark itself. Both 50- and 60-Hz background scenes are included in 116 ambient comparisons. All 96 low-rate sweeps also match the previous release. Reproduce the reference-only comparison with [the host procedures](../../../../tests/release16/host/README.md).

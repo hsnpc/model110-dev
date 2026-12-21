@@ -1,0 +1,7 @@
+scene,profile,n,hit,hit_more,hit_fewer,held3,held3_more,held3_fewer,other3,other3_more,other3_fewer,suspect3,suspect3_more,suspect3_fewer,blank,blank_more,blank_fewer,ghost_frames,ghost_frames_more,ghost_frames_fewer,changed
+rise,pickup,70,43,3,0,65,0,0,13,0,3,5,0,4,61,4,1,49,0,5,5
+rise,pickupstrong,70,44,3,0,65,0,0,13,0,2,4,0,3,69,3,1,42,0,5,5
+fall,pickup,33,25,0,0,33,0,0,0,0,0,0,0,0,31,0,0,0,0,0,0
+fall,pickupstrong,33,24,0,0,32,0,0,1,0,0,0,0,0,41,0,0,0,0,0,0
+third,pickup,23,20,0,0,21,0,0,1,0,0,0,0,0,30,0,0,0,0,0,0
+third,pickupstrong,23,20,0,0,20,0,0,0,0,0,0,0,0,54,0,0,0,0,0,0

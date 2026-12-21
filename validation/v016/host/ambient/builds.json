@@ -1,0 +1,12 @@
+{
+  "v015": {
+    "core_sha256": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+    "mic": "e2e99a82303a97110279d29b825c38329fb7ff3a17fcc9e8fc1d1bd69098be8f",
+    "external": "2cfda07f29e3bd95f83607f9a95db2a7be97eace784e247c02bcbee2d25f03fe"
+  },
+  "v016": {
+    "core_sha256": "d9722ce1a64a40146775a73abb2e8d5c02bfd03e5b32493421ffb0a83ee32d06",
+    "mic": "2f974f4cba67295cec7cd6c7e9fb11f41beccfe3b86acf2dbc0c20dc4d590dbe",
+    "external": "c77fefc6d906e7784dc968383531fe62b1c2a05a0fae9ecfab94ffd71a1873ec"
+  }
+}

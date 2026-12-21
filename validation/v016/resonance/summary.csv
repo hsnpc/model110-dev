@@ -1,0 +1,5 @@
+panel,mode,trials,changed_streams,changed_classes,root_frames_15,root_runs_15,root_frames_16,root_runs_16,added_root_runs,lost_root_runs,new_root_frames,upper_frames_15,upper_runs_15,upper_frames_16,upper_runs_16,added_upper_runs,lost_upper_runs,new_upper_frames,other_frames_15,other_runs_15,other_frames_16,other_runs_16,added_other_runs,lost_other_runs,new_other_frames,blank_frames_15,blank_runs_15,blank_frames_16,blank_runs_16,added_blank_runs,lost_blank_runs,new_blank_frames
+initial,standard,228,0,0,1407,88,1407,88,0,0,0,2306,140,2306,140,0,0,0,0,0,0,0,0,0,0,1075,228,1075,228,0,0,0
+initial,strong,228,0,0,1401,88,1401,88,0,0,0,2298,141,2298,141,0,0,0,0,0,0,0,0,0,0,1089,228,1089,228,0,0,0
+extension,standard,228,0,0,1435,85,1435,85,0,0,0,2532,144,2532,144,0,0,0,0,0,0,0,0,0,0,821,186,821,186,0,0,0
+extension,strong,228,0,0,1511,90,1511,90,0,0,0,2443,143,2443,143,0,0,0,0,0,0,0,0,0,0,834,192,834,192,0,0,0

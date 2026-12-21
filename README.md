@@ -1,8 +1,12 @@
-# Instrument Tuner 110 · v0.0.15 development kit
+# Instrument Tuner 110 · v0.0.16 development kit
 
 This kit contains the host tests, engineering notes and reference results for [MODEL 110](https://github.com/hsnpc/model110). The companion Android ZIP contains the app source. Keep the two folders separate.
 
 ## Start here
+
+Read the [v0.0.16 engineering record](RELEASE_016.md) and [validation report](validation/v016/README.md). Open the [34-gate review](validation/v016/gates/index.html) locally to explore results by instrument family, source panel and noise profile. The [replay guide](tests/release16/README.md) describes the external source archives and the baseline checks. The app package contains the Android source only.
+
+## v0.0.15 reference
 
 Open the [v0.0.15 piano viewer](validation/v015/piano/index.html) locally. Select a microphone profile, register and individual start to compare native pitch readings. The [validation report](validation/v015/README.md) includes earlier-note returns, late hits and uncovered cases. See the [engineering record](RELEASE_015.md), [original plan](PLAN_015.md), [replay guide](tests/release15/README.md) and [portable build checks](validation/v015/host/README.md). Original recordings and the instrument bank remain separate.
 

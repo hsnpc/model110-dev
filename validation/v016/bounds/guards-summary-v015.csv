@@ -1,0 +1,17 @@
+scene,profile,trials,hit,held3,other3,low3,suspect3,blank,ghost_frames
+bass,basic,16,12,0,4,0,0,112,0
+bass,pickup,16,11,0,6,0,0,94,0
+bass,prostrong,16,12,0,4,0,0,112,0
+bass,standard,16,12,0,4,0,0,112,0
+bright_bass,basic,9,3,0,6,0,0,21,0
+bright_bass,pickup,9,9,0,9,0,0,9,0
+bright_bass,prostrong,9,3,0,6,0,0,21,0
+bright_bass,standard,9,3,0,6,0,0,21,0
+pair,basic,48,48,48,0,0,0,0,0
+pair,pickup,48,40,48,8,8,8,11,108
+pair,prostrong,48,48,48,0,0,0,0,0
+pair,standard,48,48,48,0,0,0,0,0
+upper,basic,27,27,0,0,0,0,48,0
+upper,pickup,27,27,0,0,0,0,28,0
+upper,prostrong,27,27,0,0,0,0,48,0
+upper,standard,27,27,0,0,0,0,48,0

@@ -1,0 +1,4 @@
+group,trials,stable_015,stable_016,stable_gained,stable_lost,clean_015,clean_016,clean_gained,clean_lost,wrong_only_015,wrong_only_016,wrong_only_gained,wrong_only_lost,octave_015,octave_016,octave_gained,octave_lost,no_output_015,no_output_016,no_output_gained,no_output_lost,track_changed,native_sha256_changed
+treble,500,472,472,0,0,446,446,0,0,6,6,0,0,14,14,0,0,18,18,0,0,0,0
+lower_mid,320,275,279,4,0,248,251,3,0,17,16,0,1,18,18,0,0,23,21,0,2,15,16
+tail,128,118,118,0,0,17,17,0,0,10,10,0,0,25,25,0,0,0,0,0,0,0,0

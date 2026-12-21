@@ -1,0 +1,13 @@
+kind,mode,n,acquired,flagged,voiced
+harmonic,standard,44,44,0,736
+harmonic,prostrong,44,44,0,744
+harmonic,basic,44,44,0,744
+interference,standard,24,0,7,115
+interference,prostrong,24,0,7,116
+interference,basic,24,0,7,116
+recorded,standard,32,27,2,482
+recorded,prostrong,32,27,2,468
+recorded,basic,32,27,2,468
+sine,standard,44,40,0,686
+sine,prostrong,44,40,0,668
+sine,basic,44,40,0,668

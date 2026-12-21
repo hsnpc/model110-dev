@@ -1,0 +1,17 @@
+order,version,scene,thread_pct,wall_pct
+forward,v015,idle,0.98583,3.746171
+forward,v015,bassMid,10.37394,31.469896
+forward,v015,mixed,9.899264,22.431839
+forward,v015,continuousTreble,10.486009,24.424265
+forward,v016,idle,0.749891,1.688711
+forward,v016,bassMid,9.455854,21.96241
+forward,v016,mixed,10.285771,26.985938
+forward,v016,continuousTreble,10.867833,27.275729
+reverse,v016,idle,0.98493,2.11751
+reverse,v016,bassMid,9.60884,24.575637
+reverse,v016,mixed,9.614713,24.877141
+reverse,v016,continuousTreble,12.895737,28.799679
+reverse,v015,idle,0.990265,2.321549
+reverse,v015,bassMid,11.320226,27.741633
+reverse,v015,mixed,11.628114,25.024027
+reverse,v015,continuousTreble,12.022285,27.703442

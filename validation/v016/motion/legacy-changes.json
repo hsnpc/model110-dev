@@ -1,0 +1,67 @@
+{
+  "synthetic": {
+    "frames": 73710,
+    "changed_hops": 0,
+    "changed_cases": 0,
+    "mono": 0,
+    "target": 0,
+    "any_band": 0
+  },
+  "beat-holdout": {
+    "frames": 8100,
+    "changed_hops": 0,
+    "changed_cases": 0,
+    "mono": 0,
+    "target": 0,
+    "any_band": 0
+  },
+  "recorded": {
+    "frames": 23616,
+    "changed_hops": 126,
+    "changed_cases": 4,
+    "mono": 125,
+    "timing": {
+      "three_frame_midpoint_delay_ms": {
+        "gains": 0,
+        "losses": 0,
+        "common": 499,
+        "slower": 0,
+        "faster": 0,
+        "max_delay_change_ms": 0
+      },
+      "scaled_settle_delay_ms": {
+        "gains": 0,
+        "losses": 0,
+        "common": 384,
+        "slower": 1,
+        "faster": 1,
+        "max_delay_change_ms": 23.81
+      },
+      "v015": {
+        "post_frames": 23616,
+        "post_missing": 2720,
+        "post_wrong": 1248,
+        "post_octave": 212,
+        "post_double_octave": 0,
+        "post_valid_pairs": 19117,
+        "late_pairs": 9011
+      },
+      "v016": {
+        "post_frames": 23616,
+        "post_missing": 2720,
+        "post_wrong": 1248,
+        "post_octave": 212,
+        "post_double_octave": 0,
+        "post_valid_pairs": 19117,
+        "late_pairs": 9011
+      }
+    }
+  },
+  "overlap": {
+    "frames": 4096,
+    "changed_hops": 0,
+    "changed_cases": 0,
+    "mono": 0,
+    "target": 0
+  }
+}

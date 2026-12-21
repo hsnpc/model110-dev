@@ -1,0 +1,16 @@
+scene,group,level,n,held_upper,opening_eligible,inside_late,upper_late,late_n,late_outside,late_blank,valley_n,valley_outside,valley_blank,cross,early,p50_ms,p90_ms
+close,all,all,108,15,0,108,108,5292,63,0,1221,136,0,0,0,,
+close,mode,basic,36,5,0,36,36,1764,21,0,407,46,0,0,0,,
+close,mode,prostrong,36,5,0,36,36,1764,21,0,407,46,0,0,0,,
+close,mode,standard,36,5,0,36,36,1764,21,0,407,44,0,0,0,,
+close,path,close,108,15,0,108,108,5292,63,0,1221,136,0,0,0,,
+open,all,all,108,15,15,105,17,5292,345,0,1824,51,0,4,0,284.0,307.833
+open,mode,basic,36,5,5,35,5,1764,116,0,608,17,0,1,0,307.833,307.833
+open,mode,prostrong,36,5,5,35,5,1764,116,0,608,17,0,1,0,307.833,307.833
+open,mode,standard,36,5,5,35,7,1764,113,0,608,17,0,2,0,176.75,243.483
+open,path,open,108,15,15,105,17,5292,345,0,1824,51,0,4,0,284.0,307.833
+still,all,all,108,15,0,108,29,5292,326,0,1863,51,0,0,0,,
+still,mode,basic,36,5,0,36,10,1764,107,0,621,17,0,0,0,,
+still,mode,prostrong,36,5,0,36,10,1764,109,0,621,17,0,0,0,,
+still,mode,standard,36,5,0,36,9,1764,110,0,621,17,0,0,0,,
+still,path,still,108,15,0,108,29,5292,326,0,1863,51,0,0,0,,

@@ -1,0 +1,7 @@
+panel,mode,n,first_15,first_16,first_added,first_removed,verified_15,verified_16,verified_added,verified_removed,prior3_15,prior3_16,prior3_added,prior3_removed,octave_15,octave_16,octave_added,octave_removed,acquired_15,acquired_16,acquired_added,acquired_removed
+balanced,standard,320,4,4,0,0,0,0,0,0,0,0,0,0,1,1,0,0,204,204,0,0
+balanced,prostrong,320,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,200,200,0,0
+balanced,basic,320,5,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,200,200,0,0
+neighbors,standard,354,22,19,0,3,3,2,0,1,0,0,0,0,0,0,0,0,289,291,2,0
+neighbors,prostrong,354,39,33,0,6,12,11,1,2,1,1,0,0,0,0,0,0,281,283,2,0
+neighbors,basic,354,39,33,0,6,12,11,1,2,1,1,0,0,0,0,0,0,280,282,2,0

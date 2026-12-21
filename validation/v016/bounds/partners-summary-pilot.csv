@@ -1,0 +1,13 @@
+scene,kind,profile,n,hit,hit_more,hit_fewer,other3,other3_more,other3_fewer,low3,low3_more,low3_fewer,suspect3,suspect3_more,suspect3_fewer,ghost_frames,ghost_frames_more,ghost_frames_fewer,blank,blank_more,blank_fewer
+bass,all,pickup,16,11,0,0,6,0,0,0,0,0,0,0,0,0,0,0,94,0,0
+bright_bass,all,pickup,9,9,0,0,9,0,0,0,0,0,0,0,0,0,0,0,9,0,0
+duo,pair0,pickup,20,19,5,0,1,0,5,1,0,5,1,0,5,13,0,5,16,0,0
+duo,pair1,pickup,20,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+duo,pair2,pickup,20,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+incoming,hollow,pickup,30,19,0,0,8,0,0,0,0,0,0,0,0,0,0,0,15,0,0
+incoming,real,pickup,30,29,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,0,0
+incoming,sparse,pickup,30,0,0,2,17,1,0,0,0,0,0,0,0,0,0,0,1,0,3
+pair,down_fifth,pickup,16,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pair,up_fifth,pickup,16,16,8,0,0,0,8,0,0,8,0,0,8,0,0,8,11,0,0
+pair,up_fourth,pickup,16,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+upper,all,pickup,27,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,28,0,0
