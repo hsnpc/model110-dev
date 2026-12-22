@@ -1,0 +1,2 @@
+trial,group,id,path,base,stop,sr,mode,a4,profile,route,target,pcm_sha256,matched_output_sha256,hops,analysed,tracked,limits,rearm,common_null,checked,against_motion,landing,dip,motion
+0,external,custom,custom,440.0,0.0,48000,standard,440.0,auto,mic,440.0,0cece9a2f60859a577c3bc4923814fc56495d58d0528eeee00fda7c248fcff66,40d96aae9e839f591e2ff3ff3d09e1c5391f68c6974d2959c1b86ece4b5f613a,8255,8205,6107,649,542,4,2507,0,0,0,40

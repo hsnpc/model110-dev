@@ -1,0 +1,7 @@
+stage,order,upper,best_upper,best_near,winner_upper,winner_near,publish_upper,publish_near,recovery_upper,recovery_near,lower_tried,second_tested,second_no_prior,second_period,second_clarity,second_all,third_tested
+initial,2,17,13,1,17,0,17,0,17,0,13,13,13,2,10,0,13
+initial,3,92,91,0,92,0,92,0,92,0,88,25,25,0,10,0,25
+initial,4,101,94,0,101,0,101,0,101,0,87,53,53,23,28,0,53
+prior,2,224,184,35,224,0,224,0,224,0,129,125,3,55,46,40,65
+prior,3,2,1,1,2,0,2,0,2,0,0,0,0,0,0,0,0
+prior,7,3,3,0,3,0,3,0,3,0,3,3,3,0,3,0,3

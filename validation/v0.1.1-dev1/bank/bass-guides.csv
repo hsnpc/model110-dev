@@ -1,0 +1,686 @@
+id,note,family,review,tick,kind,guide,orders,pair,root_db
+iowa_bass_arco_ff_sulc_c1,C1,Bowed,,300,upper_only,32.5599,2 3 4 5 6 7,2 3,
+iowa_bass_arco_ff_sulc_c1,C1,Bowed,,500,upper_only,32.6865,2 3 4 5 6 7,2 3,
+iowa_bass_arco_ff_sulc_c1,C1,Bowed,,700,upper_only,32.7081,2 3 4 5 6 7,2 3,
+iowa_bass_arco_ff_sulc_c1,C1,Bowed,,900,upper_only,32.6978,2 3 4 5 6 7,2 3,
+iowa_bass_arco_ff_sule_a1,A1,Bowed,,300,root,53.7295,1 2 3 4 5 6 8,2 3,-13.563
+iowa_bass_arco_ff_sule_a1,A1,Bowed,,500,root,53.6908,1 2 3 4 5 6 8,2 3,-13.067
+iowa_bass_arco_ff_sule_a1,A1,Bowed,,700,root,53.7839,1 2 3 4 5 6 8,2 3,-12.361
+iowa_bass_arco_ff_sule_a1,A1,Bowed,,900,root,53.7556,1 2 3 4 5 6 8,2 3,-12.127
+iowa_bass_arco_ff_sule_e1,E1,Bowed,,300,root,41.2487,1 2 3 4 5 6 7,2 3,-27.302
+iowa_bass_arco_ff_sule_e1,E1,Bowed,,500,root,41.2239,1 2 3 4 5 6 7,2 3,-26.797
+iowa_bass_arco_ff_sule_e1,E1,Bowed,,700,root,41.2624,1 2 3 4 5 6 7,2 3,-27.06
+iowa_bass_arco_ff_sule_e1,E1,Bowed,,900,root,41.1649,1 2 3 4 5 6 7,2 3,-26.828
+iowa_bass_arco_ff_sule_f1,F1,Bowed,,300,upper_only,44.0372,2 3 4 6 8,2 3,
+iowa_bass_arco_ff_sule_f1,F1,Bowed,,500,upper_only,44.0747,2 3 4 6 8,2 3,
+iowa_bass_arco_ff_sule_f1,F1,Bowed,,700,upper_only,44.0673,2 3 4 6 8,2 3,
+iowa_bass_arco_ff_sule_f1,F1,Bowed,,900,upper_only,44.0364,2 3 4 6 7 8,2 3,
+iowa_bass_pizz_ff_sulc_c1,C1,Plucked,,300,upper_only,32.7709,2 3 4 6 7 8,2 3,
+iowa_bass_pizz_ff_sulc_c1,C1,Plucked,,500,upper_only,32.6387,2 3 4 6 7 8,2 7,
+iowa_bass_pizz_ff_sulc_c1,C1,Plucked,,700,upper_only,32.84,2 3 4 5 6 7 8,3 7,
+iowa_bass_pizz_ff_sulc_c1,C1,Plucked,,900,inconclusive,0.0,2 3 4,,
+iowa_bass_pizz_ff_sule_a1,A1,Plucked,,300,root,54.6148,1 2 3 4 5 6,2 3,0.0
+iowa_bass_pizz_ff_sule_a1,A1,Plucked,,500,upper_only,55.2414,2 3 4 6,2 3,
+iowa_bass_pizz_ff_sule_a1,A1,Plucked,,700,root,54.1453,1 2 3 4 6,2 3,-6.777
+iowa_bass_pizz_ff_sule_a1,A1,Plucked,,900,root,54.3988,1 2 3 4 6,2 3,-7.814
+iowa_bass_pizz_ff_sule_e1,E1,Plucked,,300,root,41.5065,1 2 3 4 5,3 5,-22.797
+iowa_bass_pizz_ff_sule_e1,E1,Plucked,,500,root,41.3621,1 2 3 4,,-20.214
+iowa_bass_pizz_ff_sule_e1,E1,Plucked,,700,root,41.3579,1 2 3 4,3 4,-17.581
+iowa_bass_pizz_ff_sule_e1,E1,Plucked,,900,root,41.3123,1 2 3 4,,-15.514
+iowa_bass_pizz_ff_sule_f1,F1,Plucked,,300,root,44.2545,1 2 3 4 5,3 4,-24.002
+iowa_bass_pizz_ff_sule_f1,F1,Plucked,,500,upper_only,44.4725,2 3 4 5,3 4,
+iowa_bass_pizz_ff_sule_f1,F1,Plucked,,700,root,43.7227,1 2 4 5,4 5,-27.827
+iowa_bass_pizz_ff_sule_f1,F1,Plucked,,900,upper_only,44.1489,2 3 4 5,2 3,
+iowa_bassoon_ff_bb1,A#1,Woodwind,,300,root,58.4554,1 2 3 4 5 6 7 8,2 3,-8.042
+iowa_bassoon_ff_bb1,A#1,Woodwind,,500,root,58.4216,1 2 3 4 5 6 7 8,2 3,-7.622
+iowa_bassoon_ff_bb1,A#1,Woodwind,,700,root,58.382,1 2 3 4 5 6 7 8,2 3,-7.702
+iowa_bassoon_ff_bb1,A#1,Woodwind,,900,root,58.3576,1 2 3 4 5 6 7 8,2 3,-7.699
+iowa_horn_ff_bb1,A#1,Brass,,300,root,58.757,1 2 3 4 5 6 7 8,2 3,-18.48
+iowa_horn_ff_bb1,A#1,Brass,,500,root,58.4676,1 2 3 4 5 6 7 8,2 3,-19.366
+iowa_horn_ff_bb1,A#1,Brass,,700,root,58.7002,1 2 3 4 5 6 7 8,2 3,-17.826
+iowa_horn_ff_bb1,A#1,Brass,,900,root,58.4046,1 2 3 4 5 6 7 8,2 3,-18.0
+iowa_piano_ff_a0,A0,Piano,spectral offset at least 50c,300,inconclusive,0.0,,,
+iowa_piano_ff_a0,A0,Piano,spectral offset at least 50c,500,inconclusive,0.0,,,
+iowa_piano_ff_a0,A0,Piano,spectral offset at least 50c,700,inconclusive,0.0,,,
+iowa_piano_ff_a0,A0,Piano,spectral offset at least 50c,900,inconclusive,0.0,,,
+iowa_piano_ff_c1,C1,Piano,,300,upper_only,32.4211,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_c1,C1,Piano,,500,upper_only,32.4171,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_c1,C1,Piano,,700,upper_only,32.403,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_c1,C1,Piano,,900,upper_only,32.4124,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_e1,E1,Piano,,300,upper_only,40.8937,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_e1,E1,Piano,,500,upper_only,40.9394,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_e1,E1,Piano,,700,upper_only,40.9739,2 3 4 5 6 7 8,2 3,
+iowa_piano_ff_e1,E1,Piano,,900,upper_only,40.9722,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_a1,A1,Piano,,300,upper_only,54.8229,2 3 4 5 6 7,2 3,
+iowa_piano_mf_a1,A1,Piano,,500,upper_only,54.8391,2 3 4 5 6 7,2 3,
+iowa_piano_mf_a1,A1,Piano,,700,upper_only,54.8315,2 3 4 5 6 7,2 3,
+iowa_piano_mf_a1,A1,Piano,,900,root,54.7044,1 2 3 4 5 6 7,2 3,-27.065
+iowa_piano_mf_ab1,G#1,Piano,,300,upper_only,51.6447,2 3 4 5 6 7,2 3,
+iowa_piano_mf_ab1,G#1,Piano,,500,upper_only,51.6711,2 3 4 5 6 7,2 3,
+iowa_piano_mf_ab1,G#1,Piano,,700,upper_only,51.6503,2 3 4 5 6 7,2 3,
+iowa_piano_mf_ab1,G#1,Piano,,900,upper_only,51.6573,2 3 4 5 6 7,2 3,
+iowa_piano_mf_b0,B0,Piano,,300,upper_only,30.6508,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_b0,B0,Piano,,500,upper_only,30.6499,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_b0,B0,Piano,,700,upper_only,30.6358,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_b0,B0,Piano,,900,upper_only,30.6143,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_b1,B1,Piano,,300,root,61.3173,1 2 3 4 5 6 7,2 3,-22.277
+iowa_piano_mf_b1,B1,Piano,,500,root,61.3454,1 2 3 4 5 6 7,2 3,-19.508
+iowa_piano_mf_b1,B1,Piano,,700,root,61.3394,1 2 3 4 5 6 7,2 3,-18.217
+iowa_piano_mf_b1,B1,Piano,,900,root,61.3043,1 2 3 4 5 6 7,2 3,-17.526
+iowa_piano_mf_bb1,A#1,Piano,,300,upper_only,58.0328,2 3 4 5 6 7,2 3,
+iowa_piano_mf_bb1,A#1,Piano,,500,root,57.795,1 2 3 4 5 6,2 3,-27.116
+iowa_piano_mf_bb1,A#1,Piano,,700,root,57.8399,1 2 3 4 5 6 7 8,2 3,-25.755
+iowa_piano_mf_bb1,A#1,Piano,,900,root,57.7938,1 2 3 4 5 6 7 8,2 3,-21.494
+iowa_piano_mf_c1,C1,Piano,,300,upper_only,32.3889,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_c1,C1,Piano,,500,upper_only,32.3784,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_c1,C1,Piano,,700,upper_only,32.386,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_c1,C1,Piano,,900,upper_only,32.3589,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_d1,D1,Piano,,300,upper_only,36.496,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_d1,D1,Piano,,500,upper_only,36.497,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_d1,D1,Piano,,700,upper_only,36.4946,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_d1,D1,Piano,,900,upper_only,36.4969,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_db1,C#1,Piano,,300,upper_only,34.3714,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_db1,C#1,Piano,,500,upper_only,34.3678,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_db1,C#1,Piano,,700,upper_only,34.3744,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_db1,C#1,Piano,,900,upper_only,34.3624,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_e1,E1,Piano,,300,upper_only,40.8864,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_e1,E1,Piano,,500,upper_only,40.9229,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_e1,E1,Piano,,700,upper_only,40.9473,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_e1,E1,Piano,,900,upper_only,40.9477,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_eb1,D#1,Piano,,300,upper_only,38.7427,2 3 4 5 7 8,2 3,
+iowa_piano_mf_eb1,D#1,Piano,,500,upper_only,38.7611,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_eb1,D#1,Piano,,700,upper_only,38.7649,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_eb1,D#1,Piano,,900,upper_only,38.7735,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_f1,F1,Piano,,300,upper_only,43.4114,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_f1,F1,Piano,,500,upper_only,43.4081,2 3 4 5 6 7,2 3,
+iowa_piano_mf_f1,F1,Piano,,700,upper_only,43.4188,2 3 4 5 6 7,2 3,
+iowa_piano_mf_f1,F1,Piano,,900,upper_only,43.4048,2 3 4 5 6 7 8,2 3,
+iowa_piano_mf_g1,G1,Piano,,300,upper_only,48.8842,2 3 4 5 6 7,2 3,
+iowa_piano_mf_g1,G1,Piano,,500,upper_only,48.8752,2 3 4 5 6 7,2 3,
+iowa_piano_mf_g1,G1,Piano,,700,upper_only,48.8784,2 3 4 5 6 7,2 3,
+iowa_piano_mf_g1,G1,Piano,,900,upper_only,48.8799,2 3 4 5 6 7,2 3,
+iowa_piano_mf_gb1,F#1,Piano,,300,upper_only,46.1596,2 3 4 5 6 7,2 3,
+iowa_piano_mf_gb1,F#1,Piano,,500,upper_only,46.1551,2 3 4 5 6 7,2 3,
+iowa_piano_mf_gb1,F#1,Piano,,700,upper_only,46.1605,2 3 4 5 6 7,2 3,
+iowa_piano_mf_gb1,F#1,Piano,,900,upper_only,46.1586,2 3 4 5 6,2 3,
+iowa_piano_pp_c1,C1,Piano,spectral offset at least 50c,300,inconclusive,0.0,,,
+iowa_piano_pp_c1,C1,Piano,spectral offset at least 50c,500,inconclusive,0.0,,,
+iowa_piano_pp_c1,C1,Piano,spectral offset at least 50c,700,inconclusive,0.0,,,
+iowa_piano_pp_c1,C1,Piano,spectral offset at least 50c,900,inconclusive,0.0,,,
+iowa_piano_pp_e1,E1,Piano,,300,upper_only,40.9186,2 3 4 5 6 7,2 3,
+iowa_piano_pp_e1,E1,Piano,,500,upper_only,40.9477,2 3 4 5 6 7,2 3,
+iowa_piano_pp_e1,E1,Piano,,700,upper_only,40.9479,2 3 4 5 6 7 8,2 3,
+iowa_piano_pp_e1,E1,Piano,,900,upper_only,40.9282,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_bb1,A#1,Brass,,300,root,59.0751,1 2 3 4 5 6 7 8,2 3,-26.982
+iowa_tuba_ff_bb1,A#1,Brass,,500,root,59.0003,1 2 3 4 5 6 7 8,2 3,-26.709
+iowa_tuba_ff_bb1,A#1,Brass,,700,root,59.0743,1 2 3 4 5 6 7 8,2 3,-25.969
+iowa_tuba_ff_bb1,A#1,Brass,,900,root,59.4132,1 2 3 4 5 6 7 8,2 3,-25.253
+iowa_tuba_ff_c1,C1,Brass,,300,upper_only,33.2776,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_c1,C1,Brass,,500,upper_only,32.7878,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_c1,C1,Brass,,700,upper_only,32.5251,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_e1,E1,Brass,,300,upper_only,41.6629,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_e1,E1,Brass,,500,upper_only,41.4721,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_e1,E1,Brass,,700,upper_only,41.5127,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_g1,G1,Brass,,300,upper_only,49.1204,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_g1,G1,Brass,,500,upper_only,49.0642,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_g1,G1,Brass,,700,upper_only,48.9783,2 3 4 5 6 7 8,2 3,
+iowa_tuba_ff_g1,G1,Brass,,900,upper_only,48.9116,2 3 4 5 6 7 8,2 3,
+kw_021_H,A0,Piano,,300,upper_only,27.0451,2 3 4 5 6 7 8,3 4,
+kw_021_H,A0,Piano,,500,upper_only,26.8559,2 3 4 5 6 7 8,2 3,
+kw_021_H,A0,Piano,,700,upper_only,26.8994,2 3 4 5 6 7 8,2 3,
+kw_021_H,A0,Piano,,900,upper_only,26.8962,2 3 4 5 6 7 8,2 3,
+kw_021_L,A0,Piano,,300,upper_only,26.8586,2 3 4 5 6 7 8,2 3,
+kw_021_L,A0,Piano,,500,upper_only,26.9027,2 3 4 5 6 7 8,2 3,
+kw_021_L,A0,Piano,,700,upper_only,26.8711,2 3 4 5 6 7 8,2 3,
+kw_021_L,A0,Piano,,900,upper_only,26.8894,2 3 4 5 6 7 8,2 3,
+kw_023_H,B0,Piano,spectral offset at least 50c,300,inconclusive,0.0,,,
+kw_023_H,B0,Piano,spectral offset at least 50c,500,inconclusive,0.0,,,
+kw_023_H,B0,Piano,spectral offset at least 50c,700,inconclusive,0.0,,,
+kw_023_H,B0,Piano,spectral offset at least 50c,900,inconclusive,0.0,,,
+kw_024_H,C1,Piano,,300,upper_only,31.9903,2 3 4 5 6 7 8,2 3,
+kw_024_H,C1,Piano,,500,upper_only,32.072,2 3 4 5 6 7 8,2 3,
+kw_024_H,C1,Piano,,700,upper_only,32.0044,2 3 4 5 6 7 8,2 3,
+kw_024_H,C1,Piano,,900,upper_only,32.0143,2 3 4 5 6 7 8,2 3,
+kw_024_L,C1,Piano,,300,upper_only,31.9791,2 3 4 5 6 7,2 3,
+kw_024_L,C1,Piano,,500,upper_only,32.0538,2 3 4 5 6 7,2 3,
+kw_024_L,C1,Piano,,700,upper_only,31.9804,2 3 4 5 6 7,2 3,
+kw_024_L,C1,Piano,,900,upper_only,32.0237,2 3 4 5 6 7,2 3,
+kw_027_H,D#1,Piano,,300,upper_only,37.9599,3 4 5 6 7,3 4,
+kw_027_H,D#1,Piano,,500,upper_only,37.8812,3 4 5 6 7,3 4,
+kw_027_H,D#1,Piano,,700,upper_only,37.95,3 4 5 6 7,3 4,
+kw_027_H,D#1,Piano,,900,upper_only,37.8954,3 4 5 6 7,3 4,
+kw_027_L,D#1,Piano,,300,upper_only,37.9651,3 4 5 6 7,3 4,
+kw_027_L,D#1,Piano,,500,upper_only,38.038,4 5 6 7,4 5,
+kw_027_L,D#1,Piano,,700,upper_only,37.9408,3 4 5 6 7,3 4,
+kw_027_L,D#1,Piano,,900,upper_only,37.8573,2 3 4 5 6 7,2 3,
+kw_030_H,F#1,Piano,,300,upper_only,45.0248,2 3 4 5 6 7 8,2 3,
+kw_030_H,F#1,Piano,,500,upper_only,45.1475,2 3 4 5 6 7 8,2 3,
+kw_030_H,F#1,Piano,,700,upper_only,45.1103,2 3 4 5 6 7 8,2 3,
+kw_030_H,F#1,Piano,,900,upper_only,45.1389,2 3 4 5 6 7 8,2 3,
+kw_030_L,F#1,Piano,,300,upper_only,45.029,2 3 4 5 6 7 8,2 3,
+kw_030_L,F#1,Piano,,500,upper_only,45.1638,2 3 4 5 6 7 8,2 3,
+kw_030_L,F#1,Piano,,700,upper_only,45.0722,2 3 4 5 6 7 8,2 3,
+kw_030_L,F#1,Piano,,900,upper_only,45.1553,2 3 4 5 6 7 8,2 3,
+kw_033_H,A1,Piano,,300,root,54.0606,1 2 3 4 5 6 7 8,2 3,-18.613
+kw_033_H,A1,Piano,,500,root,54.1712,1 2 3 4 5 6 7,2 3,-16.966
+kw_033_H,A1,Piano,,700,root,54.2319,1 2 4 5 6 7 8,2 5,-15.198
+kw_033_H,A1,Piano,,900,root,54.1592,1 2 3 4 6 7 8,2 3,-15.276
+kw_033_L,A1,Piano,,300,root,54.1102,1 2 3 4 5 6 7 8,2 3,-13.055
+kw_033_L,A1,Piano,,500,root,54.2022,1 2 3 4 5 6 7 8,2 3,-12.817
+kw_033_L,A1,Piano,,700,root,54.2635,1 2 3 4 5 6 7,2 3,-13.14
+kw_033_L,A1,Piano,,900,root,54.2316,1 2 3 4 5 6 7,2 3,-14.494
+kw_035_H,B1,Piano,,300,root,61.3111,1 2 3 4 5 6 7 8,2 3,-13.496
+kw_035_H,B1,Piano,,500,root,61.2423,1 2 3 4 5 6 7 8,2 3,-8.458
+kw_035_H,B1,Piano,,700,root,61.3894,1 2 3 4 5 6 7 8,2 3,-6.176
+kw_035_H,B1,Piano,,900,root,61.1162,1 2 3 4 5 6 7 8,2 3,-7.797
+meta_021_1,A0,Piano,,300,upper_only,27.18,2 3 4 5 6 7,2 3,
+meta_021_1,A0,Piano,,500,upper_only,27.0436,2 3 4 5 6 7,2 3,
+meta_021_1,A0,Piano,,700,upper_only,27.0471,2 3 4 5 6 7,2 3,
+meta_021_1,A0,Piano,,900,upper_only,27.029,3 4 5 6 7,3 4,
+meta_021_2,A0,Piano,,300,upper_only,27.113,3 4 5 6 7,3 4,
+meta_021_2,A0,Piano,,500,upper_only,27.022,3 4 5 6 7,3 4,
+meta_021_2,A0,Piano,,700,upper_only,27.0487,2 3 4 5 6 7,2 3,
+meta_021_2,A0,Piano,,900,upper_only,27.0109,2 3 4 5 6 7,2 3,
+meta_021_3,A0,Piano,,300,upper_only,27.1133,3 4 5 6 7,3 4,
+meta_021_3,A0,Piano,,500,upper_only,26.9813,2 3 4 5 6 7,2 3,
+meta_021_3,A0,Piano,,700,upper_only,27.075,2 3 4 5 6 7,2 3,
+meta_021_3,A0,Piano,,900,upper_only,27.0377,2 3 4 5 6 7,2 3,
+meta_021_4,A0,Piano,,300,upper_only,27.1663,2 3 4 5 6 7 8,2 3,
+meta_021_4,A0,Piano,,500,upper_only,27.0329,3 4 5 6 7,3 4,
+meta_021_4,A0,Piano,,700,upper_only,27.0377,2 3 4 5 6 7,2 3,
+meta_021_4,A0,Piano,,900,upper_only,27.0356,2 3 4 5 6 7,2 3,
+meta_022_1,A#0,Piano,,300,upper_only,28.702,3 4 5 6 7 8,3 4,
+meta_022_1,A#0,Piano,,500,upper_only,28.662,3 4 5 6 7 8,3 4,
+meta_022_1,A#0,Piano,,700,upper_only,28.6867,2 3 4 5 6 7 8,2 3,
+meta_022_1,A#0,Piano,,900,upper_only,28.6867,3 4 5 6 7 8,3 4,
+meta_022_2,A#0,Piano,,300,upper_only,28.7003,3 4 5 6 7 8,3 4,
+meta_022_2,A#0,Piano,,500,upper_only,28.68,3 4 5 6 7 8,3 4,
+meta_022_2,A#0,Piano,,700,upper_only,28.7532,2 3 4 5 6 7 8,2 3,
+meta_022_2,A#0,Piano,,900,upper_only,28.7084,3 4 5 6 7 8,3 4,
+meta_022_3,A#0,Piano,,300,upper_only,28.6613,2 3 4 5 6 7 8,2 3,
+meta_022_3,A#0,Piano,,500,upper_only,28.6289,2 3 4 5 6 7 8,2 3,
+meta_022_3,A#0,Piano,,700,upper_only,28.6721,2 3 4 5 6 7 8,2 3,
+meta_022_3,A#0,Piano,,900,upper_only,28.7129,2 3 4 5 6 7 8,2 3,
+meta_022_4,A#0,Piano,,300,upper_only,28.6643,2 3 4 5 6 7 8,2 3,
+meta_022_4,A#0,Piano,,500,upper_only,28.6644,2 3 4 5 6 7 8,2 3,
+meta_022_4,A#0,Piano,,700,upper_only,28.6695,2 3 4 5 6 7 8,2 3,
+meta_022_4,A#0,Piano,,900,upper_only,28.7029,3 4 5 6 7 8,3 4,
+meta_023_1,B0,Piano,,300,upper_only,30.4364,3 4 5 6 7 8,3 4,
+meta_023_1,B0,Piano,,500,upper_only,30.3463,2 3 4 5 6 7 8,2 3,
+meta_023_1,B0,Piano,,700,upper_only,30.4432,2 3 4 5 6 7 8,2 3,
+meta_023_1,B0,Piano,,900,upper_only,30.3999,2 3 4 5 6 7 8,2 3,
+meta_023_2,B0,Piano,,300,upper_only,30.4415,3 4 5 6 7 8,3 4,
+meta_023_2,B0,Piano,,500,upper_only,30.4092,3 4 5 6 7 8,3 4,
+meta_023_2,B0,Piano,,700,upper_only,30.4293,2 3 4 5 6 7 8,2 3,
+meta_023_2,B0,Piano,,900,upper_only,30.399,2 3 4 5 6 7 8,2 3,
+meta_023_3,B0,Piano,,300,upper_only,30.4383,3 4 5 6 7 8,3 4,
+meta_023_3,B0,Piano,,500,upper_only,30.3452,2 3 4 5 6 7 8,2 3,
+meta_023_3,B0,Piano,,700,upper_only,30.3904,2 3 4 5 6 7 8,2 3,
+meta_023_3,B0,Piano,,900,upper_only,30.3964,2 3 4 5 6 7 8,2 3,
+meta_023_4,B0,Piano,,300,upper_only,30.4449,3 4 5 6 7 8,3 4,
+meta_023_4,B0,Piano,,500,upper_only,30.4047,3 4 5 6 7 8,3 4,
+meta_023_4,B0,Piano,,700,upper_only,30.3903,2 3 4 5 6 7 8,2 3,
+meta_023_4,B0,Piano,,900,upper_only,30.4164,2 3 4 5 6 7 8,2 3,
+meta_024_1,C1,Piano,,300,upper_only,32.1685,2 3 4 5 6 7 8,2 3,
+meta_024_1,C1,Piano,,500,upper_only,32.2543,2 3 4 5 6 7 8,2 3,
+meta_024_1,C1,Piano,,700,upper_only,32.2563,3 4 5 6 7 8,3 4,
+meta_024_1,C1,Piano,,900,upper_only,32.263,3 4 5 6 7 8,3 4,
+meta_024_2,C1,Piano,,300,upper_only,32.2755,3 4 5 6 7 8,3 4,
+meta_024_2,C1,Piano,,500,upper_only,32.2416,3 4 5 6 7 8,3 4,
+meta_024_2,C1,Piano,,700,upper_only,32.2509,3 4 5 6 7 8,3 4,
+meta_024_2,C1,Piano,,900,upper_only,32.2569,3 4 5 6 7 8,3 4,
+meta_024_3,C1,Piano,,300,upper_only,32.2751,3 4 5 6 7 8,3 4,
+meta_024_3,C1,Piano,,500,upper_only,32.2463,3 4 5 6 7 8,3 4,
+meta_024_3,C1,Piano,,700,upper_only,32.2532,3 4 5 6 7 8,3 4,
+meta_024_3,C1,Piano,,900,upper_only,32.2555,3 4 5 6 7 8,3 4,
+meta_024_4,C1,Piano,,300,upper_only,32.2703,3 4 5 6 7 8,3 4,
+meta_024_4,C1,Piano,,500,upper_only,32.2527,3 4 5 6 7 8,3 4,
+meta_024_4,C1,Piano,,700,upper_only,32.2575,3 4 5 6 7,3 4,
+meta_024_4,C1,Piano,,900,upper_only,32.2605,3 4 5 6 7 8,3 4,
+meta_025_1,C#1,Piano,,300,upper_only,34.2056,2 3 4 5 6 7,2 3,
+meta_025_1,C#1,Piano,,500,upper_only,34.2047,2 3 4 5 6 7,2 3,
+meta_025_1,C#1,Piano,,700,upper_only,34.1967,2 3 4 5 6 7,2 3,
+meta_025_1,C#1,Piano,,900,upper_only,34.2008,2 3 4 5 6 7,2 3,
+meta_025_2,C#1,Piano,,300,upper_only,34.1827,2 3 4 5 6 7 8,2 3,
+meta_025_2,C#1,Piano,,500,upper_only,34.194,2 3 4 5 6 7,2 3,
+meta_025_2,C#1,Piano,,700,upper_only,34.1705,2 3 4 5 6 7,2 3,
+meta_025_2,C#1,Piano,,900,upper_only,34.2001,2 3 4 5 6 7,2 3,
+meta_025_3,C#1,Piano,,300,upper_only,34.178,2 3 4 5 6 7 8,2 3,
+meta_025_3,C#1,Piano,,500,upper_only,34.1819,2 3 4 5 6 7,2 3,
+meta_025_3,C#1,Piano,,700,upper_only,34.1667,2 3 4 5 6 7 8,2 3,
+meta_025_3,C#1,Piano,,900,upper_only,34.1938,2 3 4 5 6 7 8,2 3,
+meta_025_4,C#1,Piano,,300,upper_only,34.182,2 3 4 5 6 7 8,2 3,
+meta_025_4,C#1,Piano,,500,upper_only,34.1936,2 3 4 5 6 7 8,2 3,
+meta_025_4,C#1,Piano,,700,upper_only,34.187,2 3 4 5 6 7 8,2 3,
+meta_025_4,C#1,Piano,,900,upper_only,34.1849,2 3 4 5 6 7 8,2 3,
+meta_026_1,D1,Piano,,300,upper_only,36.2053,2 3 4 5 6 7 8,2 3,
+meta_026_1,D1,Piano,,500,upper_only,36.2374,2 3 4 5 6 7 8,2 3,
+meta_026_1,D1,Piano,,700,upper_only,36.2211,2 3 4 5 6 7 8,2 3,
+meta_026_1,D1,Piano,,900,upper_only,36.2065,2 3 4 5 6 7,2 3,
+meta_026_2,D1,Piano,,300,upper_only,36.1967,2 3 4 5 6 7 8,2 3,
+meta_026_2,D1,Piano,,500,upper_only,36.2266,2 3 4 5 6 7 8,2 3,
+meta_026_2,D1,Piano,,700,upper_only,36.2187,2 3 4 5 6 7 8,2 3,
+meta_026_2,D1,Piano,,900,upper_only,36.2068,2 3 4 5 6 7 8,2 3,
+meta_026_3,D1,Piano,,300,upper_only,36.1968,2 3 4 5 6 7 8,2 3,
+meta_026_3,D1,Piano,,500,upper_only,36.2326,2 3 4 5 6 7 8,2 3,
+meta_026_3,D1,Piano,,700,upper_only,36.1966,2 3 4 5 6 7 8,2 3,
+meta_026_3,D1,Piano,,900,upper_only,36.2213,2 3 4 5 6 7 8,2 3,
+meta_026_4,D1,Piano,,300,upper_only,36.2088,2 3 4 5 6 7 8,2 3,
+meta_026_4,D1,Piano,,500,upper_only,36.2154,2 3 4 5 6 7 8,2 3,
+meta_026_4,D1,Piano,,700,upper_only,36.2052,2 3 4 5 6 7 8,2 3,
+meta_026_4,D1,Piano,,900,upper_only,36.2109,2 3 4 5 6 7 8,2 3,
+meta_027_1,D#1,Piano,,300,upper_only,38.4323,2 3 4 5 6 7 8,2 3,
+meta_027_1,D#1,Piano,,500,upper_only,38.3764,2 3 4 5 6 7 8,2 3,
+meta_027_1,D#1,Piano,,700,root,38.1882,1 2 3 4 5 6 7 8,2 3,-21.181
+meta_027_1,D#1,Piano,,900,root,38.347,1 2 3 4 5 6 7 8,2 3,-16.894
+meta_027_2,D#1,Piano,,300,upper_only,38.4335,2 3 4 5 6 7 8,2 3,
+meta_027_2,D#1,Piano,,500,root,38.7229,1 2 3 4 5 6 7 8,2 3,-25.359
+meta_027_2,D#1,Piano,,700,upper_only,38.3947,2 3 4 5 6 7 8,2 3,
+meta_027_2,D#1,Piano,,900,upper_only,38.395,2 3 4 5 6 7 8,2 3,
+meta_027_3,D#1,Piano,,300,upper_only,38.4267,2 3 4 5 6 7 8,2 3,
+meta_027_3,D#1,Piano,,500,upper_only,38.3993,2 3 4 5 6 7 8,2 3,
+meta_027_3,D#1,Piano,,700,upper_only,38.4047,2 3 4 5 6 7 8,2 3,
+meta_027_3,D#1,Piano,,900,upper_only,38.4301,2 3 4 5 6 7 8,2 3,
+meta_027_4,D#1,Piano,,300,upper_only,38.4288,2 3 4 5 6 7 8,2 3,
+meta_027_4,D#1,Piano,,500,root,38.2494,1 2 3 4 5 6 7 8,2 3,-26.012
+meta_027_4,D#1,Piano,,700,root,38.434,1 2 3 4 5 6 7 8,2 3,-26.626
+meta_027_4,D#1,Piano,,900,root,38.446,1 2 3 4 5 6 7 8,2 3,-27.718
+meta_028_1,E1,Piano,,300,upper_only,40.6739,2 3 4 5 6 7 8,2 3,
+meta_028_1,E1,Piano,,500,upper_only,40.636,2 3 4 5 6 7,2 3,
+meta_028_1,E1,Piano,,700,root,40.5757,1 2 3 4 5 6 7,2 3,-16.253
+meta_028_1,E1,Piano,,900,upper_only,40.6268,2 3 4 5 6 7,2 3,
+meta_028_2,E1,Piano,,300,root,40.5555,1 2 3 4 5 6 7 8,2 3,-17.471
+meta_028_2,E1,Piano,,500,upper_only,40.6511,2 3 4 5 6 7 8,2 3,
+meta_028_2,E1,Piano,,700,upper_only,40.6885,2 3 4 5 6 7 8,2 3,
+meta_028_2,E1,Piano,,900,upper_only,40.7069,2 3 4 5 6 7,2 3,
+meta_028_3,E1,Piano,,300,root,40.7165,1 2 3 4 5 6 7 8,2 3,-19.093
+meta_028_3,E1,Piano,,500,root,40.6171,1 2 3 4 5 6 7 8,2 3,-18.644
+meta_028_3,E1,Piano,,700,root,40.7512,1 2 3 4 5 6 7 8,2 3,-19.006
+meta_028_3,E1,Piano,,900,root,40.659,1 2 3 4 5 6 7 8,2 3,-17.606
+meta_028_4,E1,Piano,,300,upper_only,40.705,2 3 4 5 6 7 8,2 3,
+meta_028_4,E1,Piano,,500,upper_only,40.6969,2 3 4 5 6 7 8,2 3,
+meta_028_4,E1,Piano,,700,root,40.6497,1 2 3 4 5 6 7 8,2 3,-16.46
+meta_028_4,E1,Piano,,900,root,40.6954,1 2 3 4 5 6 7 8,2 3,-16.251
+meta_029_1,F1,Piano,,300,upper_only,43.1987,2 3 4 5 6 7,2 3,
+meta_029_1,F1,Piano,,500,upper_only,43.2005,2 3 4 5 6 7,2 3,
+meta_029_1,F1,Piano,,700,upper_only,43.1942,2 3 4 5 6 7,2 3,
+meta_029_1,F1,Piano,,900,upper_only,43.1626,2 3 4 5 6 7,2 3,
+meta_029_2,F1,Piano,,300,root,43.5647,1 2 3 4 5 6 7,2 3,-11.973
+meta_029_2,F1,Piano,,500,root,42.9971,1 2 3 4 5 6 7,2 3,-13.062
+meta_029_2,F1,Piano,,700,root,43.1992,1 2 3 4 5 6 7,2 3,-13.045
+meta_029_2,F1,Piano,,900,root,43.0827,1 2 3 4 5 6 7,2 3,-13.635
+meta_029_3,F1,Piano,,300,upper_only,43.1846,2 3 4 5 6 7,2 3,
+meta_029_3,F1,Piano,,500,root,43.3101,1 2 3 4 5 6 7,2 3,-16.281
+meta_029_3,F1,Piano,,700,root,43.0112,1 2 3 4 5 6 7,2 3,-17.628
+meta_029_3,F1,Piano,,900,root,43.0656,1 2 3 4 5 6 7,2 3,-17.508
+meta_029_4,F1,Piano,,300,upper_only,43.1963,2 3 4 5 6 7,2 3,
+meta_029_4,F1,Piano,,500,root,43.2198,1 2 3 4 5 6 7,2 3,-12.27
+meta_029_4,F1,Piano,,700,root,43.1108,1 2 3 4 5 6 7,2 3,-13.087
+meta_029_4,F1,Piano,,900,root,43.0845,1 2 3 4 5 6 7,2 3,-12.583
+meta_030_1,F#1,Piano,,300,root,45.9305,1 2 3 4 5 6 7,2 3,-4.641
+meta_030_1,F#1,Piano,,500,root,45.6941,1 2 3 4 5 6 7,2 3,-4.38
+meta_030_1,F#1,Piano,,700,root,45.7328,1 2 3 4 5 6 7,2 3,-4.007
+meta_030_1,F#1,Piano,,900,root,45.6952,1 2 3 4 5 6 7,2 3,-2.99
+meta_030_2,F#1,Piano,,300,root,45.8121,1 2 3 4 5 6 7,2 3,-7.055
+meta_030_2,F#1,Piano,,500,root,45.8304,1 2 3 4 5 6 7,2 3,-6.795
+meta_030_2,F#1,Piano,,700,root,45.596,1 2 3 4 5 6 7,2 3,-7.128
+meta_030_2,F#1,Piano,,900,root,45.8178,1 2 3 4 5 6 7,2 3,-5.649
+meta_030_3,F#1,Piano,,300,root,46.0747,1 2 3 4 5 6 7,2 3,-6.337
+meta_030_3,F#1,Piano,,500,root,45.6724,1 2 3 4 5 6 7,2 3,-5.803
+meta_030_3,F#1,Piano,,700,root,45.7214,1 2 3 4 5 6 7,2 3,-4.958
+meta_030_3,F#1,Piano,,900,root,45.7029,1 2 3 4 5 6 7,2 3,-4.929
+meta_030_4,F#1,Piano,,300,root,45.894,1 2 3 4 5 6 7,2 3,-7.871
+meta_030_4,F#1,Piano,,500,root,45.7409,1 2 3 4 5 6 7,2 3,-7.222
+meta_030_4,F#1,Piano,,700,root,45.6441,1 2 3 4 5 6 7,2 3,-6.581
+meta_030_4,F#1,Piano,,900,root,45.8048,1 2 3 4 5 6 7,2 3,-5.962
+meta_031_1,G1,Piano,,300,upper_only,48.4941,2 3 4 5 6 7,2 3,
+meta_031_1,G1,Piano,,500,root,48.5677,1 2 3 4 5 6 7,2 3,-0.743
+meta_031_1,G1,Piano,,700,root,48.3667,1 2 3 4 5 6 7,2 3,0.0
+meta_031_1,G1,Piano,,900,root,48.571,1 2 3 4 5 6 7,2 3,0.0
+meta_031_2,G1,Piano,,300,root,48.5405,1 2 3 4 5 6 7,2 3,-4.802
+meta_031_2,G1,Piano,,500,root,48.4574,1 2 3 4 5 6 7 8,2 3,-1.342
+meta_031_2,G1,Piano,,700,root,48.4359,1 2 3 4 5 6 7 8,2 3,0.0
+meta_031_2,G1,Piano,,900,root,48.4732,1 2 3 4 5 6 7 8,2 3,0.0
+meta_031_3,G1,Piano,,300,root,48.2824,1 2 3 4 5 6 7,2 3,-3.459
+meta_031_3,G1,Piano,,500,root,48.4599,1 2 3 4 5 6 7 8,2 3,-0.443
+meta_031_3,G1,Piano,,700,root,48.4724,1 2 3 4 5 6 7 8,2 3,0.0
+meta_031_3,G1,Piano,,900,root,48.4576,1 2 3 4 5 6 7 8,2 3,0.0
+meta_031_4,G1,Piano,,300,root,48.3461,1 2 3 4 5 6 7,2 3,-4.925
+meta_031_4,G1,Piano,,500,root,48.4901,1 2 3 4 5 6 7 8,2 3,-1.728
+meta_031_4,G1,Piano,,700,root,48.47,1 2 3 4 5 6 7 8,2 3,0.0
+meta_031_4,G1,Piano,,900,root,48.453,1 2 3 4 5 6 7 8,2 3,0.0
+meta_032_1,G#1,Piano,,300,upper_only,51.4306,2 3 4 5 6 7,2 3,
+meta_032_1,G#1,Piano,,500,root,51.265,1 2 3 4 5 6 7,2 3,-9.909
+meta_032_1,G#1,Piano,,700,root,51.4246,1 2 3 4 5 6 7,2 3,-9.403
+meta_032_1,G#1,Piano,,900,root,51.3248,1 2 3 4 5 6 7,2 3,-9.087
+meta_032_2,G#1,Piano,,300,root,51.1322,1 2 3 4 5 6 7,2 3,-10.608
+meta_032_2,G#1,Piano,,500,root,51.3359,1 2 3 4 5 6 7,2 3,-10.643
+meta_032_2,G#1,Piano,,700,root,51.4704,1 2 3 4 5 6 7,2 3,-9.768
+meta_032_2,G#1,Piano,,900,root,51.2102,1 2 3 4 5 6 7,2 3,-8.85
+meta_032_3,G#1,Piano,,300,upper_only,51.4455,2 3 4 5 6 7,2 3,
+meta_032_3,G#1,Piano,,500,root,51.2794,1 2 3 4 5 6 7,2 3,-10.809
+meta_032_3,G#1,Piano,,700,root,51.4294,1 2 3 4 5 6 7,2 3,-10.053
+meta_032_3,G#1,Piano,,900,root,51.3378,1 2 3 4 5 6 7,2 3,-9.067
+meta_032_4,G#1,Piano,,300,upper_only,51.4477,2 3 4 5 6 7,2 3,
+meta_032_4,G#1,Piano,,500,root,51.2453,1 2 3 4 5 6 7,2 3,-9.547
+meta_032_4,G#1,Piano,,700,root,51.4633,1 2 3 4 5 6 7,2 3,-9.078
+meta_032_4,G#1,Piano,,900,root,51.3334,1 2 3 4 5 6 7,2 3,-7.898
+meta_033_1,A1,Piano,,300,upper_only,54.3686,2 3 4 5 6 7,2 3,
+meta_033_1,A1,Piano,,500,upper_only,54.3917,2 3 4 5 6 7,2 3,
+meta_033_1,A1,Piano,,700,upper_only,54.3742,2 3 4 5 6 7,2 3,
+meta_033_1,A1,Piano,,900,upper_only,54.4005,2 3 4 5 6 7,2 3,
+meta_033_2,A1,Piano,,300,upper_only,54.3651,2 3 4 5 6 7,2 3,
+meta_033_2,A1,Piano,,500,upper_only,54.3938,2 3 4 5 6 7,2 3,
+meta_033_2,A1,Piano,,700,upper_only,54.3704,2 3 4 5 6 7,2 3,
+meta_033_2,A1,Piano,,900,upper_only,54.3943,2 3 4 5 6 7,2 3,
+meta_033_3,A1,Piano,,300,upper_only,54.3706,2 3 4 5 6 7,2 3,
+meta_033_3,A1,Piano,,500,upper_only,54.3988,2 3 4 5 6 7,2 3,
+meta_033_3,A1,Piano,,700,upper_only,54.3624,2 3 4 5 6 7,2 3,
+meta_033_3,A1,Piano,,900,upper_only,54.3822,2 3 4 5 6 7,2 3,
+meta_033_4,A1,Piano,,300,upper_only,54.3863,2 3 4 5 6 7,2 3,
+meta_033_4,A1,Piano,,500,upper_only,54.3982,2 3 4 5 6 7,2 3,
+meta_033_4,A1,Piano,,700,upper_only,54.3534,2 3 4 5 6 7,2 3,
+meta_033_4,A1,Piano,,900,upper_only,54.3568,2 3 4 5 6 7,2 3,
+meta_034_1,A#1,Piano,,300,upper_only,57.9099,2 3 4 5 6 7,2 3,
+meta_034_1,A#1,Piano,,500,root,57.872,1 2 3 4 5 6 7,2 3,-24.206
+meta_034_1,A#1,Piano,,700,root,58.069,1 2 3 4 5 6 7,2 3,-20.28
+meta_034_1,A#1,Piano,,900,root,57.798,1 2 3 4 5 6 7,2 3,-18.364
+meta_034_2,A#1,Piano,,300,upper_only,57.9076,2 3 4 5 6 7,2 3,
+meta_034_2,A#1,Piano,,500,root,57.8751,1 2 3 4 5 6 7,2 3,-26.448
+meta_034_2,A#1,Piano,,700,root,57.8413,1 2 3 4 5 6 7,2 3,-22.629
+meta_034_2,A#1,Piano,,900,root,57.848,1 2 3 4 5 6 7,2 3,-16.815
+meta_034_3,A#1,Piano,,300,upper_only,57.9112,2 3 4 5 6 7,2 3,
+meta_034_3,A#1,Piano,,500,root,57.9713,1 2 3 4 5 6 7,2 3,-25.634
+meta_034_3,A#1,Piano,,700,root,57.8952,1 2 3 4 5 6 7,2 3,-21.931
+meta_034_3,A#1,Piano,,900,root,57.8272,1 2 3 4 5 6 7,2 3,-16.482
+meta_034_4,A#1,Piano,,300,upper_only,57.9159,2 3 4 5 6 7,2 3,
+meta_034_4,A#1,Piano,,500,root,57.9165,1 2 3 4 5 6 7,2 3,-25.684
+meta_034_4,A#1,Piano,,700,root,57.7736,1 2 3 4 5 6 7,2 3,-22.792
+meta_034_4,A#1,Piano,,900,root,57.8419,1 2 3 4 5 6 7,2 3,-17.089
+meta_035_1,B1,Piano,,300,root,61.1969,1 2 3 5 6,2 3,-16.22
+meta_035_1,B1,Piano,,500,root,61.2132,1 2 3 4 5 6,2 3,-14.963
+meta_035_1,B1,Piano,,700,root,61.2233,1 2 3 4 5 6,2 3,-14.186
+meta_035_1,B1,Piano,,900,root,61.2425,1 2 3 4 5 6 7,2 3,-12.651
+meta_035_2,B1,Piano,,300,root,61.3047,1 2 3 4 5 6 7,2 3,-17.22
+meta_035_2,B1,Piano,,500,root,61.2232,1 2 3 5 6 7,2 3,-15.208
+meta_035_2,B1,Piano,,700,root,61.3016,1 2 3 4 5 6 7,2 3,-13.947
+meta_035_2,B1,Piano,,900,root,61.2902,1 2 3 4 5 6 7,2 3,-12.798
+meta_035_3,B1,Piano,,300,root,61.3138,1 2 3 4 5 6 7,2 3,-16.925
+meta_035_3,B1,Piano,,500,root,61.2767,1 2 3 5 6 7,2 3,-14.673
+meta_035_3,B1,Piano,,700,root,61.2994,1 2 3 4 5 6 7,2 3,-13.752
+meta_035_3,B1,Piano,,900,root,61.3062,1 2 3 4 5 6 7,2 3,-12.897
+meta_035_4,B1,Piano,,300,root,61.2696,1 2 3 4 5 6 7,2 3,-16.139
+meta_035_4,B1,Piano,,500,root,61.3131,1 2 3 5 6 7,2 3,-13.948
+meta_035_4,B1,Piano,,700,root,61.2936,1 2 3 4 5 6 7,2 3,-12.905
+meta_035_4,B1,Piano,,900,root,61.2797,1 2 3 4 5 6 7,2 3,-11.812
+plk_bas_028_001,E1,Plucked,,300,root,40.911,1 2 3 4 5 6 7 8,2 3,-5.426
+plk_bas_028_001,E1,Plucked,,500,root,40.9578,1 2 3 4 5 6 7,2 3,-6.721
+plk_bas_028_001,E1,Plucked,,700,root,41.0157,1 2 3 4 5 6 7,2 3,-7.981
+plk_bas_028_001,E1,Plucked,,900,root,41.057,1 2 3 4 5 6 7,2 3,-9.248
+plk_bas_028_013,E1,Plucked,,300,root,41.3204,1 2 3 4 5 6 7,2 5,-5.142
+plk_bas_028_013,E1,Plucked,,500,root,41.4469,1 2 3 4 5 6 7 8,2 3,-6.8
+plk_bas_028_013,E1,Plucked,,700,root,41.4065,1 2 3 4 6 7 8,2 3,-9.251
+plk_bas_028_013,E1,Plucked,,900,root,41.3875,1 2 3 4 6 7 8,2 3,-12.686
+plk_bas_029_002,F1,Plucked,,300,root,43.7952,1 2 3 4 5 6,2 3,-4.5
+plk_bas_029_002,F1,Plucked,,500,root,43.6923,1 2 3 4 5 6,2 3,-7.145
+plk_bas_029_002,F1,Plucked,,700,root,43.5178,1 2 3 5 6,2 3,-9.509
+plk_bas_029_002,F1,Plucked,,900,root,43.5892,1 2 5 6,2 5,-11.484
+plk_bas_029_014,F1,Plucked,,300,root,43.8918,1 2 3 4 5 6 7 8,2 3,-5.061
+plk_bas_029_014,F1,Plucked,,500,root,43.7465,1 2 3 4 5 6 7 8,2 3,-5.654
+plk_bas_029_014,F1,Plucked,,700,root,43.7002,1 2 3 4 5 6 7 8,2 3,-6.348
+plk_bas_029_014,F1,Plucked,,900,root,43.6957,1 2 3 4 5 6 7,2 3,-6.845
+plk_bas_030_003,F#1,Plucked,,300,root,46.7326,1 2 3 5 6 7,2 3,-3.728
+plk_bas_030_003,F#1,Plucked,,500,root,46.6039,1 2 3 5 6 7,2 3,-4.722
+plk_bas_030_003,F#1,Plucked,,700,root,46.5444,1 2 3 5 6,2 3,-5.487
+plk_bas_030_003,F#1,Plucked,,900,root,46.4516,1 2 3 4 5 6,2 3,-6.08
+plk_bas_030_015,F#1,Plucked,,300,root,46.5681,1 2 3 4 5 6 7 8,2 3,-4.884
+plk_bas_030_015,F#1,Plucked,,500,root,46.5133,1 2 3 4 5 6 7 8,2 3,-5.539
+plk_bas_030_015,F#1,Plucked,,700,root,46.3938,1 2 3 5 6 7 8,2 3,-6.077
+plk_bas_030_015,F#1,Plucked,,900,root,46.3438,1 2 3 4 5 6 7 8,2 3,-5.958
+plk_bas_031_004,G1,Plucked,,300,root,49.261,1 2 3 4 5 6 8,2 3,-1.892
+plk_bas_031_004,G1,Plucked,,500,root,49.2756,1 2 3 4 5 6 8,2 3,-2.49
+plk_bas_031_004,G1,Plucked,,700,root,49.248,1 2 3 4 5 6 8,2 3,-3.114
+plk_bas_031_004,G1,Plucked,,900,root,49.2346,1 2 3 4 5 6,2 3,-3.696
+plk_bas_031_016,G1,Plucked,,300,root,49.1561,1 2 3 4 5 6 7 8,2 3,-5.412
+plk_bas_031_016,G1,Plucked,,500,root,49.0929,1 2 3 4 5 6 7 8,2 3,-5.249
+plk_bas_031_016,G1,Plucked,,700,root,49.0521,1 2 3 4 5 6 7 8,2 3,-4.991
+plk_bas_031_016,G1,Plucked,,900,root,49.0381,1 2 3 4 5 6 7 8,2 3,-4.65
+plk_bas_032_005,G#1,Plucked,,300,root,52.1084,1 2 3 4 5 6 8,2 3,-0.28
+plk_bas_032_005,G#1,Plucked,,500,root,52.0527,1 2 3 4 5 6 8,2 3,-0.49
+plk_bas_032_005,G#1,Plucked,,700,root,52.0081,1 2 3 4 5 6 8,2 3,-0.687
+plk_bas_032_005,G#1,Plucked,,900,root,51.9765,1 2 3 4 5 6 8,2 3,-0.779
+plk_bas_032_017,G#1,Plucked,,300,root,52.1653,1 2 3 4 5 6 7,2 3,-5.371
+plk_bas_032_017,G#1,Plucked,,500,root,52.0767,1 2 3 4 5 6 7,2 3,-5.068
+plk_bas_032_017,G#1,Plucked,,700,root,52.0264,1 2 4 5 6 7,2 5,-4.857
+plk_bas_032_017,G#1,Plucked,,900,root,52.0109,1 2 3 4 5 6 7,2 3,-4.708
+plk_bas_033_006,A1,Plucked,,300,root,55.3529,1 2 3 4 5 6 7,2 3,-8.446
+plk_bas_033_006,A1,Plucked,,500,root,55.3505,1 2 3 4 5,2 3,-12.158
+plk_bas_033_006,A1,Plucked,,700,root,55.4692,1 2 3 4 5 8,2 3,-15.542
+plk_bas_033_006,A1,Plucked,,900,root,55.3613,1 2 3 4 5 8,2 3,-17.249
+plk_bas_033_018,A1,Plucked,,300,root,54.848,1 2 3 4 5 6 7 8,2 3,-9.167
+plk_bas_033_018,A1,Plucked,,500,root,54.8081,1 2 3 4 5 6 7,2 3,-10.922
+plk_bas_033_018,A1,Plucked,,700,root,54.848,1 2 3 4 5 6 7 8,2 3,-12.587
+plk_bas_033_018,A1,Plucked,,900,root,54.8959,1 2 3 4 5 6 7 8,2 3,-14.073
+plk_bas_034_007,A#1,Plucked,,300,root,58.6732,1 2 3 4 6 7,2 3,-3.802
+plk_bas_034_007,A#1,Plucked,,500,root,58.5396,1 2 3 4 6,2 3,-3.947
+plk_bas_034_007,A#1,Plucked,,700,root,58.4454,1 2 3 4,2 3,-4.382
+plk_bas_034_007,A#1,Plucked,,900,root,58.3996,1 2 3 4,2 3,-5.077
+plk_bas_034_019,A#1,Plucked,,300,root,58.4201,1 2 3 4 5 6 7 8,2 3,-6.279
+plk_bas_034_019,A#1,Plucked,,500,root,58.3609,1 2 3 4 5 7 8,2 3,-7.459
+plk_bas_034_019,A#1,Plucked,,700,root,58.3667,1 2 3 4 5 7 8,2 3,-9.137
+plk_bas_034_019,A#1,Plucked,,900,root,58.3759,1 2 3 4 5 7 8,2 3,-10.866
+plk_bas_035_008,B1,Plucked,,300,root,61.948,1 2 3 4 6,2 3,-0.827
+plk_bas_035_008,B1,Plucked,,500,root,61.8763,1 2 3 4 5 6,2 3,-0.177
+plk_bas_035_008,B1,Plucked,,700,root,61.8065,1 2 3 4 5,2 3,0.0
+plk_bas_035_008,B1,Plucked,,900,root,61.7643,1 2 3 4 5,2 3,0.0
+plk_bas_035_020,B1,Plucked,,300,root,61.8152,1 2 3 4 5 6 7 8,2 3,-5.996
+plk_bas_035_020,B1,Plucked,,500,root,61.7353,1 2 3 4 5 6 7 8,2 3,-6.078
+plk_bas_035_020,B1,Plucked,,700,root,61.7215,1 2 3 4 5 6 7 8,2 3,-6.899
+plk_bas_035_020,B1,Plucked,,900,root,61.7169,1 2 3 4 5 6 7 8,2 3,-7.345
+orch_bassoonstac_034_v2_f7eb4e,A#1,Woodwind,,300,upper_only,58.5798,2 3 4 5 6 7 8,2 5,
+orch_bassoonsus_034_v1_266347,A#1,Woodwind,,300,upper_only,58.2684,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v1_266347,A#1,Woodwind,,500,upper_only,58.2554,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v1_266347,A#1,Woodwind,,700,upper_only,58.2742,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v1_266347,A#1,Woodwind,,900,upper_only,58.2557,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v2_6d3a27,A#1,Woodwind,,300,upper_only,58.2564,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v2_6d3a27,A#1,Woodwind,,500,upper_only,58.2715,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v2_6d3a27,A#1,Woodwind,,700,upper_only,58.2677,2 3 4 5 6 7 8,2 3,
+orch_bassoonsus_034_v2_6d3a27,A#1,Woodwind,,900,upper_only,58.2699,2 3 4 5 6 7 8,2 3,
+orch_contrabasspizz_028_v1_7901d4,E1,Plucked,,300,upper_only,41.2115,2 4 5 7,4 5,
+orch_contrabasspizz_028_v1_7901d4,E1,Plucked,,500,upper_only,41.2087,2 4 5,4 5,
+orch_contrabasspizz_028_v1_7901d4,E1,Plucked,,700,upper_only,41.2167,2 4 5,4 5,
+orch_contrabasspizz_028_v1_7901d4,E1,Plucked,,900,upper_only,41.0076,2 3 4 5,2 3,
+orch_contrabasspizz_028_v3_790d1a,E1,Plucked,,300,root,41.3907,1 2 3 4 7 8,3 4,-26.751
+orch_contrabasspizz_028_v3_790d1a,E1,Plucked,,500,upper_only,41.2084,2 3 4 5 6 8,3 4,
+orch_contrabasspizz_028_v3_790d1a,E1,Plucked,,700,upper_only,41.2892,2 3 4 5 6,3 4,
+orch_contrabasspizz_028_v3_790d1a,E1,Plucked,,900,root,41.0275,1 2 3 4 5 6,3 4,-27.088
+orch_contrabasspizz_030_v1_8d1337,F#1,Plucked,,300,root,46.2899,1 2 4 5,4 5,-8.556
+orch_contrabasspizz_030_v1_8d1337,F#1,Plucked,,500,root,46.3435,1 2 3 4 5,3 5,-3.232
+orch_contrabasspizz_030_v1_8d1337,F#1,Plucked,,700,inconclusive,0.0,2 3 4,,
+orch_contrabasspizz_030_v1_8d1337,F#1,Plucked,,900,inconclusive,0.0,,,
+orch_contrabasspizz_030_v3_4bfdab,F#1,Plucked,,300,root,46.3404,1 2 3 4 5 7,3 4,-11.903
+orch_contrabasspizz_030_v3_4bfdab,F#1,Plucked,,500,root,46.2222,1 2 3 4 5 6 7 8,3 4,-5.889
+orch_contrabasspizz_030_v3_4bfdab,F#1,Plucked,,700,root,46.2251,1 2 3 4 5 6 7 8,3 4,-7.659
+orch_contrabasspizz_030_v3_4bfdab,F#1,Plucked,,900,upper_only,46.1466,2 3 4 5 6 7 8,2 3,
+orch_contrabasspizz_031_v1_6c8ed0,G1,Plucked,,300,root,48.3694,1 2 3 4 5 6,3 4,-9.189
+orch_contrabasspizz_031_v1_6c8ed0,G1,Plucked,,500,upper_only,48.6646,3 4 5 6,3 4,
+orch_contrabasspizz_031_v1_6c8ed0,G1,Plucked,,700,inconclusive,0.0,,,
+orch_contrabasspizz_031_v3_9dc3c0,G1,Plucked,,300,upper_only,49.1591,2 3 4 5 6 7 8,3 4,
+orch_contrabasspizz_031_v3_9dc3c0,G1,Plucked,,500,root,48.9468,1 3 4 5 6 7 8,3 4,-10.291
+orch_contrabasspizz_031_v3_9dc3c0,G1,Plucked,,700,upper_only,48.9962,3 4 5 6 7 8,3 4,
+orch_contrabasspizz_031_v3_9dc3c0,G1,Plucked,,900,upper_only,48.9849,3 4 5 6 7 8,3 4,
+orch_contrabasspizz_034_v1_c17238,A#1,Plucked,,300,root,57.9467,1 2 3 4,,0.0
+orch_contrabasspizz_034_v1_c17238,A#1,Plucked,,500,root,58.038,1 2 3 4,2 3,0.0
+orch_contrabasspizz_034_v1_c17238,A#1,Plucked,,700,root,58.1519,1 2 3,2 3,0.0
+orch_contrabasspizz_034_v1_c17238,A#1,Plucked,,900,root,58.1541,1 2 3,2 3,0.0
+orch_contrabasspizz_034_v3_ffdcf7,A#1,Plucked,,300,root,57.9522,1 2 3 4 6,2 3,-3.913
+orch_contrabasspizz_034_v3_ffdcf7,A#1,Plucked,,500,root,57.9211,1 2 3 4 5 6 8,2 3,0.0
+orch_contrabasspizz_034_v3_ffdcf7,A#1,Plucked,,700,root,58.016,1 2 3 4 5 6 8,2 3,0.0
+orch_contrabasspizz_034_v3_ffdcf7,A#1,Plucked,,900,root,58.0324,1 2 3 4 5 6 7,2 3,0.0
+orch_contrabassspic_028_v1_5a3e8c,E1,Bowed,,300,upper_only,41.1722,2 3 4 6 7 8,2 3,
+orch_contrabassspic_028_v1_5a3e8c,E1,Bowed,,500,upper_only,41.167,2 4 5 6 7 8,4 5,
+orch_contrabassspic_028_v1_5a3e8c,E1,Bowed,,700,upper_only,41.0736,2 3 4 5 6 7 8,2 5,
+orch_contrabassspic_028_v1_5a3e8c,E1,Bowed,,900,upper_only,41.3331,2 3 4 5 6 7 8,3 5,
+orch_contrabassspic_028_v3_c15c0e,E1,Bowed,,300,upper_only,41.2513,2 3 4 5 6 7 8,2 3,
+orch_contrabassspic_028_v3_c15c0e,E1,Bowed,,500,root,41.2084,1 2 3 4 5 6 7 8,2 7,-24.77
+orch_contrabassspic_028_v3_c15c0e,E1,Bowed,,700,root,41.0617,1 2 3 4 5 6 7 8,2 7,-24.041
+orch_contrabassspic_028_v3_c15c0e,E1,Bowed,,900,upper_only,41.1147,2 3 4 5 6 7 8,3 4,
+orch_contrabassspic_030_v1_17c2f1,F#1,Bowed,,300,upper_only,45.5821,2 3 4 5 7 8,2 3,
+orch_contrabassspic_030_v1_17c2f1,F#1,Bowed,,500,root,45.2868,1 2 3 4 5 8,3 4,-20.173
+orch_contrabassspic_030_v1_17c2f1,F#1,Bowed,,700,upper_only,45.8607,2 3 4 5,3 4,
+orch_contrabassspic_030_v1_17c2f1,F#1,Bowed,,900,upper_only,45.4385,2 3 4,2 3,
+orch_contrabassspic_030_v3_738f83,F#1,Bowed,,300,root,45.5866,1 2 3 4 5 6 7 8,2 3,-14.266
+orch_contrabassspic_030_v3_738f83,F#1,Bowed,,500,upper_only,46.2267,2 3 4 5 6 7 8,3 4,
+orch_contrabassspic_030_v3_738f83,F#1,Bowed,,700,upper_only,46.3055,2 3 4 5 6 8,3 4,
+orch_contrabassspic_030_v3_738f83,F#1,Bowed,,900,root,45.012,1 2 3 4 5 6,3 4,-4.911
+orch_contrabassspic_031_v1_eb98fd,G1,Bowed,,300,upper_only,48.9643,2 3 4 8,2 3,
+orch_contrabassspic_031_v1_eb98fd,G1,Bowed,,500,inconclusive,0.0,2 3,,
+orch_contrabassspic_031_v1_eb98fd,G1,Bowed,,700,root,48.8018,1 3 4,,-17.775
+orch_contrabassspic_031_v1_eb98fd,G1,Bowed,,900,inconclusive,0.0,,,
+orch_contrabassspic_031_v3_239a92,G1,Bowed,,300,upper_only,49.0145,2 3 4 8,2 3,
+orch_contrabassspic_031_v3_239a92,G1,Bowed,,500,upper_only,49.0783,3 5 6 8,3 5,
+orch_contrabassspic_031_v3_239a92,G1,Bowed,,700,root,48.3552,1 2 3 4 6 7,3 7,-11.426
+orch_contrabassspic_031_v3_239a92,G1,Bowed,,900,upper_only,49.1443,3 4 6 7,3 4,
+orch_contrabassspic_034_v1_39d136,A#1,Bowed,,300,root,58.4771,1 2 3 4 7,2 3,-6.587
+orch_contrabassspic_034_v1_39d136,A#1,Bowed,,500,root,58.1941,1 2 3 4 6 7,2 7,0.0
+orch_contrabassspic_034_v1_39d136,A#1,Bowed,,700,inconclusive,0.0,3 6,,
+orch_contrabassspic_034_v3_34280d,A#1,Bowed,,300,root,58.421,1 2 3 5 6 7 8,2 3,-8.706
+orch_contrabassspic_034_v3_34280d,A#1,Bowed,,500,root,58.1859,1 2 3 4 7,2 3,-3.114
+orch_contrabassspic_034_v3_34280d,A#1,Bowed,,700,root,58.0706,1 2 3,,0.0
+orch_contrabassspic_034_v3_34280d,A#1,Bowed,,900,root,58.1148,1 2 3,,0.0
+orch_contrabasssusnv_028_v1_b510c6,E1,Bowed,,300,upper_only,41.2434,2 3 4 7 8,2 3,
+orch_contrabasssusnv_028_v1_b510c6,E1,Bowed,,500,upper_only,41.1531,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_028_v1_b510c6,E1,Bowed,,700,upper_only,41.2593,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_028_v1_b510c6,E1,Bowed,,900,upper_only,41.1946,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_028_v3_a40e0e,E1,Bowed,,300,upper_only,41.2077,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_028_v3_a40e0e,E1,Bowed,,500,upper_only,41.2094,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_028_v3_a40e0e,E1,Bowed,,700,upper_only,41.1945,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_028_v3_a40e0e,E1,Bowed,,900,upper_only,41.1954,2 3 4 5 6 7 8,2 3,
+orch_contrabasssusnv_030_v1_416f46,F#1,Bowed,,300,upper_only,45.776,2 3 4 5 7 8,2 3,
+orch_contrabasssusnv_030_v1_416f46,F#1,Bowed,,500,root,46.9948,1 2 3 4 7 8,2 3,-22.998
+orch_contrabasssusnv_030_v1_416f46,F#1,Bowed,,700,upper_only,46.1541,2 3 4 5 7 8,2 3,
+orch_contrabasssusnv_030_v1_416f46,F#1,Bowed,,900,upper_only,46.2789,2 3 4 5 7 8,2 3,
+orch_contrabasssusnv_030_v3_a6e1d3,F#1,Bowed,,300,root,46.3449,1 2 3 4 5 6 7 8,2 3,-21.851
+orch_contrabasssusnv_030_v3_a6e1d3,F#1,Bowed,,500,root,46.2867,1 2 3 4 5 7 8,2 3,-21.371
+orch_contrabasssusnv_030_v3_a6e1d3,F#1,Bowed,,700,root,46.1092,1 2 3 4 5 7 8,2 3,-20.306
+orch_contrabasssusnv_030_v3_a6e1d3,F#1,Bowed,,900,root,46.2104,1 2 3 4 5 7 8,2 3,-21.143
+orch_contrabasssusnv_031_v1_d363b0,G1,Bowed,,300,root,48.9486,1 2 3 4 6 7,2 3,-22.28
+orch_contrabasssusnv_031_v1_d363b0,G1,Bowed,,500,upper_only,49.0229,2 3 4 6 7 8,2 3,
+orch_contrabasssusnv_031_v1_d363b0,G1,Bowed,,700,upper_only,48.9397,2 3 4 6 7 8,2 3,
+orch_contrabasssusnv_031_v1_d363b0,G1,Bowed,,900,upper_only,48.9177,2 3 4 6 7 8,2 3,
+orch_contrabasssusnv_031_v3_129f18,G1,Bowed,,300,root,49.0304,1 2 3 4 6 7 8,2 3,-17.042
+orch_contrabasssusnv_031_v3_129f18,G1,Bowed,,500,root,48.7422,1 2 3 4 5 6 7 8,2 3,-18.394
+orch_contrabasssusnv_031_v3_129f18,G1,Bowed,,700,root,49.049,1 2 3 4 5 6 7,2 3,-17.767
+orch_contrabasssusnv_031_v3_129f18,G1,Bowed,,900,root,49.3188,1 2 3 4 5 6 7 8,2 3,-18.248
+orch_contrabasssusnv_034_v1_b38005,A#1,Bowed,,300,root,58.4243,1 2 3 4 5 6 7,2 3,-9.374
+orch_contrabasssusnv_034_v1_b38005,A#1,Bowed,,500,root,58.3273,1 2 3 4 5 6 7,2 3,-8.159
+orch_contrabasssusnv_034_v1_b38005,A#1,Bowed,,700,root,58.1541,1 2 3 4 5 6 7,2 3,-7.828
+orch_contrabasssusnv_034_v1_b38005,A#1,Bowed,,900,root,58.3621,1 2 3 4 5 6 7,2 3,-7.106
+orch_contrabasssusnv_034_v3_3a8ba2,A#1,Bowed,,300,root,58.3095,1 2 3 5 6 7 8,2 3,-9.434
+orch_contrabasssusnv_034_v3_3a8ba2,A#1,Bowed,,500,root,58.3708,1 2 3 4 5 6 7 8,2 3,-8.108
+orch_contrabasssusnv_034_v3_3a8ba2,A#1,Bowed,,700,root,58.3173,1 2 3 4 5 6 7 8,2 3,-7.843
+orch_contrabasssusnv_034_v3_3a8ba2,A#1,Bowed,,900,root,58.2908,1 2 3 4 5 6 7 8,2 3,-7.971
+orch_contrabasssusvb_030_v1_b96555,F#1,Bowed,,300,upper_only,46.1328,2 3 5 7 8,2 3,
+orch_contrabasssusvb_030_v1_b96555,F#1,Bowed,,500,root,45.7898,1 2 3 5 7 8,2 3,-20.848
+orch_contrabasssusvb_030_v1_b96555,F#1,Bowed,,700,upper_only,46.249,2 3 5 7 8,2 3,
+orch_contrabasssusvb_030_v1_b96555,F#1,Bowed,,900,upper_only,46.217,2 3 5 7 8,2 3,
+orch_contrabasssusvb_030_v3_bc9070,F#1,Bowed,,300,upper_only,46.2834,2 3 5 7 8,2 3,
+orch_contrabasssusvb_030_v3_bc9070,F#1,Bowed,,500,root,46.1265,1 2 3 4 5 7 8,2 3,-18.82
+orch_contrabasssusvb_030_v3_bc9070,F#1,Bowed,,700,root,46.1066,1 2 3 4 5 7 8,2 3,-18.199
+orch_contrabasssusvb_030_v3_bc9070,F#1,Bowed,,900,root,46.3376,1 2 3 5 7 8,2 3,-18.95
+orch_contrabasssusvb_031_v1_b73fed,G1,Bowed,,300,upper_only,48.5663,2 3 4 6 7 8,2 3,
+orch_contrabasssusvb_031_v1_b73fed,G1,Bowed,,500,root,48.8582,1 2 3 4 6 7 8,2 3,-20.851
+orch_contrabasssusvb_031_v1_b73fed,G1,Bowed,,700,upper_only,48.8799,2 3 4 6 7 8,2 3,
+orch_contrabasssusvb_031_v1_b73fed,G1,Bowed,,900,upper_only,48.848,2 3 4 6 7 8,2 3,
+orch_contrabasssusvb_031_v3_6d841b,G1,Bowed,,300,root,49.0145,1 2 3 4 6 7 8,2 3,-17.746
+orch_contrabasssusvb_031_v3_6d841b,G1,Bowed,,500,root,49.0108,1 2 3 4 5 6 7 8,2 3,-15.147
+orch_contrabasssusvb_031_v3_6d841b,G1,Bowed,,700,root,48.9365,1 2 3 4 5 6 7 8,2 3,-15.364
+orch_contrabasssusvb_031_v3_6d841b,G1,Bowed,,900,root,49.1789,1 2 3 4 5 6 7 8,2 3,-16.797
+orch_contrabasssusvb_034_v1_bfed36,A#1,Bowed,,300,root,58.2141,1 2 3 5 6,2 3,-11.193
+orch_contrabasssusvb_034_v1_bfed36,A#1,Bowed,,500,root,58.4682,1 2 3 5,2 3,-10.299
+orch_contrabasssusvb_034_v1_bfed36,A#1,Bowed,,700,root,58.1564,1 2 3 5 6,2 3,-10.18
+orch_contrabasssusvb_034_v1_bfed36,A#1,Bowed,,900,root,58.378,1 2 3 5 6,2 3,-10.845
+orch_contrabasssusvb_034_v3_f5fca5,A#1,Bowed,,300,root,58.4587,1 2 3 4 5 6,2 3,-11.936
+orch_contrabasssusvb_034_v3_f5fca5,A#1,Bowed,,500,root,58.2286,1 2 3 4 5 6,2 3,-11.738
+orch_contrabasssusvb_034_v3_f5fca5,A#1,Bowed,,700,root,58.2119,1 2 3 5 6,2 3,-11.763
+orch_contrabasssusvb_034_v3_f5fca5,A#1,Bowed,,900,root,58.3027,1 2 3 5 6,2 3,-11.467
+orch_contrabasstrem_028_v1_963b8d,E1,Bowed,spectral offset at least 50c,300,inconclusive,0.0,7,,
+orch_contrabasstrem_028_v1_963b8d,E1,Bowed,spectral offset at least 50c,500,inconclusive,0.0,7,,
+orch_contrabasstrem_028_v1_963b8d,E1,Bowed,spectral offset at least 50c,700,upper_only,42.1391,3 5 6 7 8,3 5,
+orch_contrabasstrem_028_v1_963b8d,E1,Bowed,spectral offset at least 50c,900,inconclusive,0.0,7,,
+orch_contrabasstrem_028_v2_2c89e6,E1,Bowed,,300,upper_only,41.3762,2 3 4 5 6 7 8,2 5,
+orch_contrabasstrem_028_v2_2c89e6,E1,Bowed,,500,inconclusive,0.0,5,,
+orch_contrabasstrem_028_v2_2c89e6,E1,Bowed,,700,inconclusive,0.0,6,,
+orch_contrabasstrem_028_v2_2c89e6,E1,Bowed,,900,upper_only,42.1044,2 3 4 8,2 3,
+orch_contrabasstrem_031_v1_1cae60,G1,Bowed,,300,upper_only,49.8196,5 6 8,5 8,
+orch_contrabasstrem_031_v1_1cae60,G1,Bowed,,500,upper_only,48.3304,3 4 6 7,6 7,
+orch_contrabasstrem_031_v1_1cae60,G1,Bowed,,700,upper_only,49.4388,3 5 6 7 8,3 8,
+orch_contrabasstrem_031_v1_1cae60,G1,Bowed,,900,inconclusive,0.0,3 7 8,,
+orch_contrabasstrem_031_v2_534b53,G1,Bowed,,300,root,49.128,1 2 3 4 5 6 7 8,2 3,-19.648
+orch_contrabasstrem_031_v2_534b53,G1,Bowed,,500,upper_only,49.4031,3 4 5 6 7 8,3 5,
+orch_contrabasstrem_031_v2_534b53,G1,Bowed,,700,upper_only,49.1837,3 4 6 7 8,3 8,
+orch_contrabasstrem_031_v2_534b53,G1,Bowed,,900,upper_only,49.0496,3 4 5 8,3 5,
+orch_fhornstac_033_v1_a34f47,A1,Brass,,300,inconclusive,0.0,3 7 8,,
+orch_fhornstac_033_v1_a34f47,A1,Brass,,500,upper_only,54.8524,4 5 7 8,4 5,
+orch_fhornstac_033_v1_a34f47,A1,Brass,,700,inconclusive,0.0,,,
+orch_fhornstac_033_v1_a34f47,A1,Brass,,900,inconclusive,0.0,,,
+orch_fhornsus_033_v1_cf7121,A1,Brass,,300,upper_only,54.4324,3 4 5 6 7,3 4,
+orch_fhornsus_033_v1_cf7121,A1,Brass,,500,upper_only,54.9722,3 4 5 6 7 8,3 4,
+orch_fhornsus_033_v1_cf7121,A1,Brass,,700,upper_only,54.7845,3 4 5 6 7 8,3 4,
+orch_fhornsus_033_v1_cf7121,A1,Brass,,900,upper_only,54.6244,3 4 5 6 7 8,3 4,
+orch_harp_028_f_70f534,E1,Plucked,,300,upper_only,40.6471,2 3 5 6 7 8,2 3,
+orch_harp_028_f_70f534,E1,Plucked,,500,upper_only,40.6132,2 3 4 5 6 7 8,2 3,
+orch_harp_028_f_70f534,E1,Plucked,,700,root,40.7843,1 2 3 4 5 6 7 8,2 3,-9.522
+orch_harp_028_f_70f534,E1,Plucked,,900,root,40.7456,1 2 3 4 5 6 7 8,2 3,-8.559
+orch_harp_031_mp_f9fa1a,G1,Plucked,,300,upper_only,48.1088,3 4 5 6 7 8,3 4,
+orch_harp_031_mp_f9fa1a,G1,Plucked,,500,upper_only,48.256,3 4 5 6 7 8,3 4,
+orch_harp_031_mp_f9fa1a,G1,Plucked,,700,upper_only,48.2307,3 4 5 6 7 8,3 4,
+orch_harp_031_mp_f9fa1a,G1,Plucked,,900,upper_only,48.2355,3 4 5 6 7 8,3 4,
+orch_harp_035_mf_284034,B1,Plucked,,300,upper_only,61.0934,2 3 4 5 6 7 8,2 3,
+orch_harp_035_mf_284034,B1,Plucked,,500,upper_only,61.0878,2 3 4 5 6 7 8,2 3,
+orch_harp_035_mf_284034,B1,Plucked,,700,upper_only,61.1249,2 3 4 5 6 7 8,2 3,
+orch_harp_035_mf_284034,B1,Plucked,,900,upper_only,61.0804,2 3 4 5 6 7 8,2 3,
+orch_trombonestac_034_v1_802fb2,A#1,Brass,,300,upper_only,58.9069,3 4 5 6 8,3 8,
+orch_trombonestac_034_v1_802fb2,A#1,Brass,,500,inconclusive,0.0,,,
+orch_trombonestac_034_v2_07aabc,A#1,Brass,,300,upper_only,58.609,5 8,5 8,
+orch_trombonestac_034_v2_07aabc,A#1,Brass,,500,inconclusive,0.0,,,
+orch_trombonestac_034_v2_07aabc,A#1,Brass,,700,inconclusive,0.0,,,
+orch_trombonestac_034_v2_07aabc,A#1,Brass,,900,inconclusive,0.0,,,
+orch_trombonestac_034_v3_117335,A#1,Brass,,300,upper_only,57.8904,3 4 7 8,3 7,
+orch_trombonestac_034_v3_117335,A#1,Brass,,500,inconclusive,0.0,,,
+orch_trombonestac_034_v3_117335,A#1,Brass,,700,inconclusive,0.0,,,
+orch_trombonestac_034_v4_87b33f,A#1,Brass,,300,upper_only,58.3357,3 4 5 6 7 8,3 4,
+orch_trombonestac_034_v4_87b33f,A#1,Brass,,500,upper_only,58.7226,2 5 6 7 8,5 6,
+orch_trombonestac_034_v4_87b33f,A#1,Brass,,700,inconclusive,0.0,,,
+orch_trombonesus_034_v1_44a231,A#1,Brass,,300,root,58.3196,1 2 3 4 5 6 7 8,2 3,-7.054
+orch_trombonesus_034_v1_44a231,A#1,Brass,,500,root,58.2744,1 2 3 4 5 6 7 8,2 3,-7.103
+orch_trombonesus_034_v1_44a231,A#1,Brass,,700,root,58.2893,1 2 3 4 5 6 7 8,2 3,-7.416
+orch_trombonesus_034_v1_44a231,A#1,Brass,,900,root,58.261,1 2 3 4 5 6 7 8,2 3,-6.851
+orch_trombonesus_034_v2_c81925,A#1,Brass,,300,root,58.245,1 2 3 4 5 6 7 8,2 3,-10.675
+orch_trombonesus_034_v2_c81925,A#1,Brass,,500,root,58.2268,1 2 3 4 5 6 7 8,2 3,-11.312
+orch_trombonesus_034_v2_c81925,A#1,Brass,,700,root,58.2078,1 2 3 4 5 6 7 8,2 3,-11.782
+orch_trombonesus_034_v2_c81925,A#1,Brass,,900,root,58.2759,1 2 3 4 5 6 7 8,2 3,-11.539
+orch_tubastac_034_v1_50d7b0,A#1,Brass,,300,upper_only,58.4435,3 4 5 6 8,5 6,
+orch_tubastac_034_v1_50d7b0,A#1,Brass,,500,upper_only,58.5712,2 5 6 7 8,2 5,
+orch_tubastac_034_v2_8ffdd2,A#1,Brass,,300,root,57.3288,1 2 4 6 7 8,4 7,-21.361
+orch_tubastac_034_v2_8ffdd2,A#1,Brass,,500,upper_only,58.076,3 5 6 7 8,3 7,
+orch_tubasus_029_v1_cfcf17,F1,Brass,,300,upper_only,42.853,3 4 5 6 7 8,3 4,
+orch_tubasus_029_v1_cfcf17,F1,Brass,,500,upper_only,42.9326,2 3 4 5 6 7 8,2 3,
+orch_tubasus_029_v1_cfcf17,F1,Brass,,700,upper_only,43.1141,2 3 4 5 6 7 8,2 3,
+orch_tubasus_029_v1_cfcf17,F1,Brass,,900,upper_only,43.5102,2 3 4 5 6 7 8,2 3,
+orch_tubasus_034_v1_0a6738,A#1,Brass,,300,root,57.9438,1 2 3 4 5 6 7 8,2 3,-21.841
+orch_tubasus_034_v1_0a6738,A#1,Brass,,500,root,58.0663,1 2 3 4 5 6 7 8,2 3,-26.149
+orch_tubasus_034_v1_0a6738,A#1,Brass,,700,root,57.9656,1 2 3 4 5 6 7 8,2 3,-27.273
+orch_tubasus_034_v1_0a6738,A#1,Brass,,900,root,58.1172,1 2 3 4 5 6 7 8,2 3,-27.167
+orch_tubasus_034_v2_044f31,A#1,Brass,,300,root,58.5498,1 2 3 4 5 6 7 8,2 3,-21.925
+orch_tubasus_034_v2_044f31,A#1,Brass,,500,upper_only,58.3556,2 3 4 5 6 7 8,2 3,
+orch_tubasus_034_v2_044f31,A#1,Brass,,700,upper_only,58.1753,2 3 4 5 6 7 8,2 3,
+orch_tubasus_034_v2_044f31,A#1,Brass,,900,root,58.1958,1 2 3 4 5 6 7 8,2 3,-21.18
+orch_tubasus_034_v3_13617e,A#1,Brass,,300,upper_only,58.5365,2 3 4 5 6 7 8,2 3,
+orch_tubasus_034_v3_13617e,A#1,Brass,,500,root,58.1473,1 3 4 5 6 7,3 4,-20.504
+orch_tubasus_034_v3_13617e,A#1,Brass,,700,root,58.3061,1 2 3 4 5 6 7 8,2 3,-21.16
+orch_tubasus_034_v3_13617e,A#1,Brass,,900,root,57.9485,1 2 3 4 5 6 7 8,2 3,-25.105
+ext_harpsichord_034_b6f158a7,A#1,Plucked,,300,upper_only,58.0346,2 3 4 5 6 7 8,2 3,
+ext_harpsichord_034_b6f158a7,A#1,Plucked,,500,upper_only,58.0145,2 3 4 5 6 7 8,2 3,
+ext_harpsichord_034_b6f158a7,A#1,Plucked,,700,upper_only,57.9871,2 3 4 5 6 7 8,2 3,
+ext_harpsichord_034_b6f158a7,A#1,Plucked,,900,upper_only,57.9828,2 3 4 5 6 7 8,2 3,

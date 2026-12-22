@@ -1,0 +1,14 @@
+group,profile,window,conditions,n
+external,auto,all,spread+direction+delta,549
+external,auto,all,spread+delta,535
+external,auto,all,spread,442
+external,auto,all,spread+direction,178
+external,auto,all,spread+small,46
+external,auto,all,spread+direction+small,30
+external,auto,all,delta,13
+external,auto,all,direction+delta,10
+external,auto,all,direction,10
+external,auto,all,small,8
+external,auto,all,spread+direction+delta+small,5
+external,auto,all,direction+small,2
+external,auto,all,spread+delta+small,1

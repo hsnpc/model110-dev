@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instrument Tuner 110 · MONO baseline</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:30px 22px;max-width:1360px;background:#f4f5f1;color:#163837;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0 0 12px}h1{font-size:clamp(28px,5vw,44px);letter-spacing:-.05em;line-height:1.15}h2{font-size:20px;letter-spacing:-.025em}b{font-weight:640}
+small,header{letter-spacing:.09em;color:#366666;font-weight:650;font-size:12px;text-transform:uppercase}
+header,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+a{color:#0d635d}nav{display:flex;gap:14px;flex-wrap:wrap}
+.filters,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:18px 0}
+label{font-size:13px;font-weight:600}select,input,button{padding:9px 10px;border:1px solid #c0d2cf;font:inherit;background:#fff;border-radius:6px;color:inherit}select,input{width:100%;display:block;margin-top:5px}button{cursor:pointer}button:hover{background:#dbefec}
+section{border:1px solid #dce4e0;border-radius:12px;background:#fff;padding:20px;margin-top:18px}.cards div{color:#e6f2ed;background:#104642;border-radius:10px;padding:16px}.cards b{display:block;font-size:29px;color:white}.cards span{font-size:12px;color:#cce2dc}
+.scroll{overflow:auto}table{border-collapse:collapse;text-align:right;width:100%;white-space:nowrap}td,th{padding:9px 12px;border-bottom:1px solid #e0e9e5}th{font-size:13px;color:#42645e}td:first-child,th:first-child{text-align:left;padding-left:1px}
+td button{padding:0;border:0;color:#0e675f;text-decoration:underline}
+.track{display:flex;gap:1px;min-width:270px}.track i,em{display:inline-block;height:15px;width:7px;background:#dfe4e7;border-radius:1px}.track .ok,.ok{background:#128478}.track .oct,.oct{background:#b23847}.track .other,.other{background:#d88a17}
+em{width:12px;height:12px;margin:0 4px 0 12px}summary{cursor:pointer}#details{background:#eff7f4;padding:12px;margin:12px 0;border-radius:8px;overflow-wrap:anywhere}
+.note{font-size:13px;color:#516764}#rows{min-width:850px}#pages{margin:16px 0 0}button:disabled{opacity:.5;cursor:default}input:focus,button:focus,select:focus{outline:2px solid #157c8d}
+</style></head><body>
+<header><span>Instrument Tuner 110 &nbsp; / &nbsp; 0.1.1-dev1</span><nav><a href="README.md">Report</a><a href="bank/summary.csv">Bank CSV</a><a href="travel/summary.csv">Movement CSV</a></nav></header>
+<h1>MONO detection at note onset</h1>
+<p>0.1.0 engine · 3,247 recorded excerpts · Ten input conditions per excerpt</p>
+<div class="filters"><label>Family<select id="family"></select></label><label>Register<select id="band"></select></label><label>Input chain<select id="chain"></select></label><label>Catalog review<select id="review"><option>All</option><option>Unflagged</option><option>Flagged</option></select></label><label>Instrument or clip<input id="search" type="search" placeholder="e.g. Kawai"></label></div>
+<div class="cards" id="cards" aria-live="polite"></div>
+<section><div class="row"><h2>Detection by family</h2><button id="reset">Reset filters</button></div>
+<div class="scroll"><table><thead><tr><th>Family</th><th>Clips</th><th>Runs</th><th>Lock rate</th><th>Lock by 500 ms</th><th>No output</th><th>Wrong run</th><th>Octave run</th><th>Median ms</th></tr></thead><tbody id="stats"></tbody></table></div>
+<p class="note">Select a family to narrow the list. A lock needs three consecutive readings within 50 cents of the catalog note. Wrong and octave runs also require three readings. These events can coexist. Latency covers locks only. Repeats share source recordings.</p></section>
+<section><div class="row"><h2>Individual recordings</h2><label>Show<select id="view"><option>All clips</option><option>Some chains failed</option><option>No chain locked</option><option>Any octave run</option><option>Any silent run</option></select></label></div>
+<p class="note">Sorted by number of failed runs, then sustained errors. Select an instrument for its time series. The filter above only changes this list.</p>
+<div id="details" hidden></div><div class="scroll"><table id="rows"><thead><tr><th>Instrument</th><th>Note</th><th>Collection</th><th>Runs</th><th>Locks</th><th>No output</th><th>Wrong run</th><th>Octave run</th><th>Median ms</th></tr></thead><tbody id="clips"></tbody></table></div>
+<div id="pages" class="row"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></div></section>
+<p class="note">Direct bypasses simulated gain. MIC includes gain processing. All chains here use the microphone profile. The separate movement tests include pickup. Unvoiced ticks can occur before onset settles or after sound has faded.</p>
+<script>
+const [chains,data]=/*INPUT*/;
+const el=id=>document.getElementById(id), fmt=x=>x.toLocaleString('en-US'),esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function fill(key,opts){for(const x of ['All',...opts])el(key).add(new Option(x,x))}
+const options=k=>[...new Set(data.map(d=>d[k]))].sort();
+fill('family',options(1));fill('band',options(4));
+const names=chains.map(([r,i,m])=>r/1000+'k '+i+' '+({standard:'Pro standard',strong:'Basic strong',prostrong:'Pro strong'})[m]);fill('chain',names);
+const pct=(n,d)=>d?(100*n/d).toFixed(2)+'%':'—';
+const median=xs=>{if(!xs.length)return '—';const a=xs.sort((x,y)=>x-y),i=a.length>>1;return ((a[i]+a[(a.length-1)>>1])/2).toFixed(1)};
+function totals(g){const x=g.flatMap(d=>d.obs), hits=x.filter(y=>y[3]!==null), n=x.length;
+return {n,h:hits.length,p:pct(hits.length,n),m:median(hits.map(y=>y[3])),a:x.filter(y=>y[0].includes('+++')).length,e:x.filter(y=>/^-+$/.test(y[4])).length,b:x.filter(y=>/[uUdDx]{3}/.test(y[4])).length,o:x.filter(y=>/[uUdD]{3}/.test(y[4])).length}}
+let page=0,selected=[],keys=[];
+function render(){page=0;el('details').hidden=true;
+const f=el('family').value,b=el('band').value,r=el('review').selectedIndex,q=el('search').value.toLowerCase(),c=el('chain').selectedIndex-1;
+keys=chains.map((x,i)=>i).filter(i=>c<0||c===i);
+let list=data.filter(d=>(f==='All'||d[1]===f)&&(b==='All'||d[4]===b)&&(!r||!!d[6]===(r===2))&&(d[0]+' '+d[2]).toLowerCase().includes(q)).map(d=>({d,obs:keys.map(k=>{const y=d[7][k];return [...y,y.slice(0,3).join('')]})}));
+let z=totals(list);
+el('cards').innerHTML=[['Selected runs',fmt(z.n),fmt(list.length)+' clips'],['Lock rate',z.p,fmt(z.h)+' locks'],['No output',fmt(z.e),pct(z.e,z.n)+' of runs'],['Sustained errors',fmt(z.b),fmt(z.o)+' octave runs'],['First lock',z.m+' ms','Median of locked runs']].map(([title,n,sub])=>'<div>'+title+'<b>'+n+'</b><span>'+sub+'</span></div>').join('');
+el('stats').innerHTML=options(1).map(f=>{let g=list.filter(x=>x.d[1]===f);if(!g.length)return '';let t=totals(g);return '<tr><td><button>'+esc(f)+'</button></td>'+[g.length,t.n,t.p,t.a,t.e,t.b,t.o,t.m].map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>'}).join('');
+let mode=el('view').selectedIndex;selected=list.map(d=>({...d,...totals([d])})).filter(t=>[true,t.h<t.n,!t.h,t.o>0,t.e>0][mode]).sort((x,y)=>x.h-y.h||y.b-x.b||y.o-x.o);show()}
+function show(){let n=selected.length,k=page*25;el('details').hidden=true;el('clips').innerHTML=selected.slice(k,k+25).map(({d,n,h,e,b,o,m},i)=>'<tr><td><button data-i="'+(k+i)+'">'+esc(d[2])+(d[6]?' *':'')+'</button></td>'+[d[3],d[5],n,h,e,b,o,m].map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('');
+el('page').textContent=n?(k+1)+'–'+Math.min(k+25,n)+' of '+fmt(n)+' clips · * flagged':'No matching clips';el('prev').disabled=!k;el('next').disabled=k+25>=n}
+el('stats').onclick=e=>{if(e.target.tagName==='BUTTON'){el('family').value=e.target.textContent;render()}};
+el('clips').onclick=e=>{if(!e.target.dataset.i)return;const x=selected[+e.target.dataset.i],d=x.d;
+let node=el('details');node.hidden=false;node.innerHTML='<b>'+esc(d[0])+' · '+esc(d[3])+'</b> '+esc(d[6])+'<p><em class="ok"></em>Near <em></em>Blank <em class="oct"></em>Octave <em class="other"></em>Other error</p><div class="scroll"><table><thead><tr><th>Chain</th><th>First lock</th><th>From onset to clip end · one tile per observation</th></tr></thead><tbody>'+x.obs.map((y,i)=>'<tr><td>'+names[keys[i]]+'</td><td>'+(y[3]===null?'—':y[3]+' ms')+'</td><td><div class="track">'+[...y[4]].map((v,j)=>'<i title="Tick '+(j+1)+' · '+v+'" class="'+(v==='+'?'ok':v==='-'?'':v==='x'?'other':'oct')+'"></i>').join('')+'</div></td></tr>').join('')+'</tbody></table></div>';node.scrollIntoView({block:'nearest'})};
+el('reset').onclick=()=>{document.querySelectorAll('select').forEach(x=>x.selectedIndex=0);el('search').value='';render()};
+el('prev').onclick=()=>{page--;show()};el('next').onclick=()=>{page++;show()};
+for(const x of document.querySelectorAll('input,select'))x.addEventListener('input',render);render();
+</script></body></html>

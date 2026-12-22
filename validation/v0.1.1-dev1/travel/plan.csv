@@ -1,0 +1,193 @@
+id,upstream,family,instrument,midi,band,split,ref,off,mode,other,rate,align,amount
+orch_celloensspic_053_v2_840ea9,840ea94753ece4334d62da823cd74a83c3fc8ff28166ff8a71f589d75fc6e591,Bowed,CelloArco,53,C2-B5,dev,390.0,-50.3,standard,pickup,48000,0,0.5
+orch_violinenssusvib_086_v2_0c2ca9,0c2ca9de723bed0a0968e32126b934f778cd678b367a29e7fde91004daf84daf,Bowed,ViolinArco,86,C6-B6,dev,415.0,34.5,basic,lock,44100,5,-1
+orch_contrabasssusnv_028_v3_a40e0e,a40e0ee5f4bd31ed6c097b382ce916140e2175b34969f32b0f3162051bdc268f,Bowed,DoubleBassArco,28,A0-B1,dev,432.0,-23.1,prostrong,preset,48000,1,2
+orch_sviolintrem_096_v2_53faf1,53faf1a9b503ce710f977175eecbd15abb06d8a1ba32ca9e83eb3abc87861d16,Bowed,ViolinArco,96,C7-C8,dev,437.6,50.3,standard,pickup,44100,6,-3
+orch_violaenssusvib_072_v1_144ec7,144ec7666be1b3b4da50937db4b1fc3675ca34bc2e871264707d83b8a0d526e6,Bowed,ViolaArco,72,C2-B5,dev,440.0,11.6,basic,lock,48000,2,5
+ext_psalteryarco_086_b61cd591,3eeb910716fdfe81cc6b44d2ebbe77dd4bc33ff16397b7b51058d3f811f84d65,Bowed,PsalteryArco,86,C6-B6,dev,442.0,-49.7,prostrong,preset,44100,7,-10
+orch_contrabasssusnv_034_v3_3a8ba2,3a8ba2d2cf631a9b4732a1ca717a7059d20b71a9db576ae4fa5346d024cd17e8,Bowed,DoubleBassArco,34,A0-B1,dev,463.3,49.7,standard,pickup,48000,3,20
+orch_sviolinspic_096_v1_5322bc,5322bc5235a2c1433a2fb00e0dea8f33620bfa37ebad3198398f119eaa8c0fbf,Bowed,ViolinArco,96,C7-C8,dev,490.0,-8.7,basic,lock,44100,8,-35
+orch_celloenstrem_053_v2_7f003a,7f003ade4d525102da2a4ce2969dd28b61aaee22b4d877d125f410de1c9f9f25,Bowed,CelloArco,53,C2-B5,dev,390.0,-50.3,prostrong,preset,48000,4,50
+orch_violaenssusvib_086_v1_801bce,801bcea9c53c2521900cbbbe70ff2fe4f66a1c182f26744f608144905ec5f880,Bowed,ViolaArco,86,C6-B6,dev,415.0,34.5,standard,pickup,44100,0,-75
+orch_contrabasstrem_028_v2_2c89e6,2c89e6dbfdbff999c3062f1cef172946ed2a65385aa3755b92fd3967349a193a,Bowed,DoubleBassArco,28,A0-B1,dev,432.0,-23.1,basic,lock,48000,5,100
+ext_psalteryarco_074_95e43366,4c64bc3bddc10651c780eddc0e8438d76c4e93128158ed345daeacb7702244b4,Bowed,PsalteryArco,74,C2-B5,dev,437.6,50.3,prostrong,preset,44100,1,-118.7
+orch_sviolinspic_064_v2_b4a9d9,b4a9d9a85016a0ee4db54256d3a7384288823821b866df4bd1cd226a05cf2396,Bowed,ViolinArco,64,C2-B5,reserved,437.6,-49.7,prostrong,lock,44100,6,-0.5
+orch_contrabassspic_028_v1_5a3e8c,5a3e8c3d036507382040514d7f577ff40f37cdbc9b1b69e10c8673066a20d2ca,Bowed,DoubleBassArco,28,A0-B1,reserved,440.0,49.7,standard,preset,48000,2,1
+orch_violaenssusvib_086_v2_d3c5d0,d3c5d05da8f90533aa7587649f18f4e68147aa7abc7a5559d8741089bea32239,Bowed,ViolaArco,86,C6-B6,reserved,442.0,-8.7,basic,pickup,44100,7,-2
+orch_celloenssusvib_040_v1_3f8c25,3f8c250028d5364fc9c5584ad204d7a1d4c8c02ae41e90ad482e7b0d7d1bc674,Bowed,CelloArco,40,C2-B5,reserved,463.3,-50.3,prostrong,lock,48000,3,3
+orch_sviolintrem_091_v1_f3299b,f3299b48f8c082c2c0d2bf7fcb8e84f69df44e7de55a713b897f2365b911f372,Bowed,ViolinArco,91,C6-B6,reserved,490.0,34.5,standard,preset,44100,8,-5
+orch_contrabasssusvb_031_v3_6d841b,6d841bd02829835078fc968ffd30ad2c01e458390e2723dac916b1a1115bd666,Bowed,DoubleBassArco,31,A0-B1,reserved,390.0,-23.1,basic,pickup,48000,4,10
+ext_psalteryarco_078_819feef9,267f96c92e22650c10823d2f7ed7566271a49d42e8cab0fcf8c959056e2f50cb,Bowed,PsalteryArco,78,C2-B5,reserved,415.0,50.3,prostrong,lock,44100,0,-20
+orch_sviolintrem_084_v2_cad953,cad9537e5a89258546021e75e3907e9359c34696b7afc4c4845e83268718f76f,Bowed,ViolinArco,84,C6-B6,reserved,432.0,11.6,standard,preset,48000,5,35
+orch_contrabasssusnv_030_v1_416f46,416f46ccdf1c27cc15767c1f1053a2246a690e8e1b150fc8f08da4548e7f2ca4,Bowed,DoubleBassArco,30,A0-B1,reserved,437.6,-49.7,basic,pickup,44100,1,-50
+orch_celloensspic_071_v1_0d2f98,0d2f987a793e93bd956d9dffce46ef557a6f6de1d82f699fe8b1f0697b4116f1,Bowed,CelloArco,71,C2-B5,reserved,440.0,49.7,prostrong,lock,48000,6,75
+orch_sviolinvib_084_f_7ec8e0,7ec8e0c2dde75282a4aaacccc713c84faa3e84daa9cf43df45ffc0e209964d46,Bowed,ViolinArco,84,C6-B6,reserved,442.0,-8.7,standard,preset,44100,2,-100
+orch_contrabasssusvb_031_v1_b73fed,b73fed4cfd524f10eb2879032a44e079346d3b88ed6e5a7f776bc2a11103daab,Bowed,DoubleBassArco,31,A0-B1,reserved,463.3,-50.3,basic,pickup,48000,7,118.7
+orch_fhornmute_046_v2_9ae0d7,9ae0d7e6eb40b8711a3ea1bc4c190203edd729ec249e9cae51fb95e1e827eb37,Brass,Horn,46,C2-B5,dev,415.0,-8.7,prostrong,preset,44100,1,-0.5
+orch_trumpetstac_084_v1_591c81,591c8153a0db640ddb647871fed7ef3a4f62a5b09c6e78e6e4c810927c60ae8d,Brass,Trumpet,84,C6-B6,dev,432.0,-50.3,standard,pickup,48000,6,1
+iowa_tuba_ff_bb1,c991f463cb98b04c18c48b07e4a326b740369f9a5e5804b26540134f5522e3fc,Brass,Tuba,34,A0-B1,dev,437.6,34.5,basic,lock,44100,2,-2
+orch_trombonesus_065_v2_3ef29a,3ef29a754b2cfcaa8c27b5a8a3c807247d606c8cf95650941cee295e8011cfeb,Brass,Trombone,65,C2-B5,dev,440.0,-23.1,prostrong,preset,48000,7,3
+orch_fhornsus_033_v1_cf7121,cf71214116045722b401d12867c1c4ea0c52314834e5fc0538eeae8b7da6acad,Brass,Horn,33,A0-B1,dev,442.0,50.3,standard,pickup,44100,3,-5
+orch_trumpetstac_084_v3_9a66e3,9a66e31c9417825230870e5de2668363a374d0780a06d23b388f096273ee237b,Brass,Trumpet,84,C6-B6,dev,463.3,11.6,basic,lock,48000,8,10
+iop_trumpet_novib_ff_c4b4_062,6e2a59bde62d8dfe64983d0386d5767bff3eedf0cecdfb2141407ed7a5e69103,Brass,BbTrumpetNonVibrato,62,C2-B5,dev,490.0,-49.7,prostrong,preset,44100,4,-20
+orch_tubasus_034_v1_0a6738,0a6738c9e6e1b0500b228baa6adbad9c1c77081eff020c9185bdade25928d0a2,Brass,Tuba,34,A0-B1,dev,390.0,49.7,standard,pickup,48000,0,35
+orch_trumpetsus_084_v1_8112b0,8112b044343d65e2c368ef740fd36935ceaa1865dcbcceb9ee409544ef805bd8,Brass,Trumpet,84,C6-B6,dev,415.0,-8.7,basic,lock,44100,5,-50
+iop_tenortrombone_mf_c3b3_053,d6953bb0ba45a3f6e5df33084acf1bfa86638e50250f357ab7b8643f9f6da790,Brass,TenorTrombone,53,C2-B5,dev,432.0,-50.3,prostrong,preset,48000,1,75
+iop_basstrombone_ff_c2b2_039,cda768aa391084d063f8ee809ffc54b5f5a80c088281895eaa6e3cd406becd94,Brass,BassTrombone,39,C2-B5,dev,437.6,34.5,standard,pickup,44100,6,-100
+orch_trombonesus_060_v1_a77fcd,a77fcd4bcdd66ae6a8c94045de492553b725a8b9b3489c9e817afb2ba08d1dc9,Brass,Trombone,60,C2-B5,dev,440.0,-23.1,basic,lock,48000,2,118.7
+orch_fhornsus_060_v4_e86684,e8668437838648d4cb6a0fd9e7b207de399bfb87ab1e0e025b5d14e3175aff7d,Brass,Horn,60,C2-B5,reserved,440.0,11.6,basic,pickup,48000,7,0.5
+orch_tubasus_046_v3_b69c98,b69c9899debceb9f37ada54bc85f5fba9df5e7c8dc85356e5c01091383b77a0a,Brass,Tuba,46,C2-B5,reserved,442.0,-49.7,prostrong,lock,44100,3,-1
+orch_trumpetsus_063_v1_360a5b,360a5b80fcb79e0ebe95b993eaaf031a47c1a5fbf9a235eb2c359ceb9796765d,Brass,Trumpet,63,C2-B5,reserved,463.3,49.7,standard,preset,48000,8,2
+orch_trombonesus_061_v2_2fbbd4,2fbbd439a89cde570a6848c41b220d333a95995d0b935fd3973a197beb0f0674,Brass,Trombone,61,C2-B5,reserved,490.0,-8.7,basic,pickup,44100,4,-3
+iop_trumpet_novib_pp_c4b4_060,2047c04d92df0e8b27a3728307481d060e6a20ede6e0c7635571918238098a06,Brass,BbTrumpetNonVibrato,60,C2-B5,reserved,390.0,-50.3,prostrong,lock,48000,0,5
+iop_tenortrombone_ff_c3b3_059,183c3f143674efe236df512d8b4c4676254b9bb82f4328fc66f498e76b36c6b8,Brass,TenorTrombone,59,C2-B5,reserved,415.0,34.5,standard,preset,44100,5,-10
+iop_basstrombone_pp_c2b2_044,0648ef93d14a8f6a9eb4169ae3bce7bf0de1e9864ce440fe25ab6c45d53dcfef,Brass,BassTrombone,44,C2-B5,reserved,432.0,-23.1,basic,pickup,48000,1,20
+orch_tubasus_058_v2_882181,8821818170c62d1f084104311ff0832e082a66c3899c3af5da1e8fc7a1f6815f,Brass,Tuba,58,C2-B5,reserved,437.6,50.3,prostrong,lock,44100,6,-35
+orch_trumpetsus_057_v3_6c331f,6c331fb59ab6668e4f77ce59c19445fc52d1082f376df853c9282ed518205a5f,Brass,Trumpet,57,C2-B5,reserved,440.0,11.6,standard,preset,48000,2,50
+orch_fhornmute_070_v1_fcc4d7,fcc4d772d5f3f5675d372f580b7f68dc34dbc1d88d5879e47b4a7ed8ff2a492a,Brass,Horn,70,C2-B5,reserved,442.0,-49.7,basic,pickup,44100,7,-75
+orch_trombonesus_063_v3_289630,289630ed8e777ff4f2542b010654e2aad372b8f4addb4635ef21ee1536eec615,Brass,Trombone,63,C2-B5,reserved,463.3,49.7,prostrong,lock,48000,3,100
+iop_trumpet_novib_mf_c4b4_069,16e6a4941548ab716e7499cb7264df9fc04fa2c41a84077eab457115df74d972,Brass,BbTrumpetNonVibrato,69,C2-B5,reserved,490.0,-8.7,standard,preset,44100,8,-118.7
+plk_acc_060_007,24f31789d716aac1a77d2e496989497510b0a7be9fcc234a83b1f62740c8e60d,Free reed,ButtonAccordion,60,C2-B5,dev,432.0,49.7,basic,lock,44100,2,0.5
+ext_diatonicharmonica_091_e039c35a,2f976f008761ee9416013af94e67257b3d3d2d67f9fd4a817487173cf5e5bcce,Free reed,DiatonicHarmonica,91,C6-B6,dev,437.6,-8.7,prostrong,preset,48000,7,-1
+ext_chromaticharmonica_096_cb23d534,da43c435e09da654ebbaefc500a4eeca59af1676bb5247f3add0a8d9879a2b60,Free reed,ChromaticHarmonica,96,C7-C8,dev,440.0,-50.3,standard,pickup,44100,3,2
+ext_chromaticharmonica_055_948d5705,3c85660014d0067a542780c61070a4277a11dad4f0894185ff5cbb2f8228b25f,Free reed,ChromaticHarmonica,55,C2-B5,dev,442.0,34.5,basic,lock,48000,8,-3
+ext_diatonicharmonica_088_2f02f113,ddd259e24c519086823e8608ad7f64e102a95cbf0f57bb5aacdba9f487f31f98,Free reed,DiatonicHarmonica,88,C6-B6,dev,463.3,-23.1,prostrong,preset,44100,4,5
+ext_diatonicharmonica_096_c5b9ed3f,c78ac714f64549b4132e570d0b05f774e7ce6e7723eb8089934c609c296a5ef7,Free reed,DiatonicHarmonica,96,C7-C8,dev,490.0,50.3,standard,pickup,48000,0,-10
+plk_acc_074_015,20f3c0f9266f0ee7deb7e77f840557c659b7e764b0ca1523b0f0c4a7ecd6dfa7,Free reed,ButtonAccordion,74,C2-B5,dev,390.0,11.6,basic,lock,44100,5,20
+ext_chromaticharmonica_084_705f8bf4,01224b9d6f43603a4ef62ea7065fc2e50328d248c4368770840629c8c20071b1,Free reed,ChromaticHarmonica,84,C6-B6,dev,415.0,-49.7,prostrong,preset,48000,1,-35
+plk_acc_079_017,2e5875bf952fdacea75f6e62401c3968badd67bd3cc72903dfc9a401a32f015a,Free reed,ButtonAccordion,79,C2-B5,dev,432.0,49.7,standard,pickup,44100,6,50
+ext_chromaticharmonica_084_198e6c53,0df6318453ede1c7a25234ed91b9e4f0f283c31733aabb24787de2c1fcd17f82,Free reed,ChromaticHarmonica,84,C6-B6,dev,437.6,-8.7,basic,lock,48000,2,-75
+ext_diatonicharmonica_072_e6b2f8a8,ffb181bf9db1e30eb1b4824a9e923c6c81bd0c411143996639fe829131a47744,Free reed,DiatonicHarmonica,72,C2-B5,dev,440.0,-50.3,prostrong,preset,44100,7,100
+ext_diatonicharmonica_088_8be7063b,0df0233b0815bc13628af6d884a67f228fd2e80f7a187108958a05e789c866f4,Free reed,DiatonicHarmonica,88,C6-B6,dev,442.0,34.5,standard,pickup,48000,3,-118.7
+ext_chromaticharmonica_076_9b46488e,5e70884398859dc3b0fd730afbb8caf7e641b05833e9ffe4bda9907419ff35bf,Free reed,ChromaticHarmonica,76,C2-B5,reserved,442.0,50.3,standard,preset,48000,8,-0.5
+ext_diatonicharmonica_084_f853e42f,e113245e658514940c83bac446c029ee018ed25a386f69205a0de9d53f7f97a0,Free reed,DiatonicHarmonica,84,C6-B6,reserved,463.3,11.6,basic,pickup,44100,4,1
+plk_acc_067_011,5bd803db3e141a53b306490692981070681bc47c05db9e95aca411d7a320118e,Free reed,ButtonAccordion,67,C2-B5,reserved,490.0,-49.7,prostrong,lock,48000,0,-2
+ext_diatonicharmonica_084_2a411eda,3d1074fcd16cfb3fae2607643f35489697830216adfc3f2a87bb13ab997f664d,Free reed,DiatonicHarmonica,84,C6-B6,reserved,390.0,49.7,standard,preset,44100,5,3
+ext_chromaticharmonica_060_535427ff,7167088fa849bfa52928232373cbb7b0b600e11ac76d7ea92f7071fd0c1e0840,Free reed,ChromaticHarmonica,60,C2-B5,reserved,415.0,-8.7,basic,pickup,48000,1,-5
+ext_chromaticharmonica_088_7b215f3f,87d6a785915a20b046fd15a828e59a45a49c9ead8455ca5e94acda61ed98342b,Free reed,ChromaticHarmonica,88,C6-B6,reserved,432.0,-50.3,prostrong,lock,44100,6,10
+plk_acc_054_003,c0579dc3b83a6045a4d7b7c20f5a0800cddcd3b0c8161922f7073379b03c6d0a,Free reed,ButtonAccordion,54,C2-B5,reserved,437.6,34.5,standard,preset,48000,2,-20
+ext_diatonicharmonica_079_87d27e0b,cddb79bbd4194a5dfceaf79c0317191d96ddaf47c06da0b14dd13b7bdf2e8363,Free reed,DiatonicHarmonica,79,C2-B5,reserved,440.0,-23.1,basic,pickup,44100,7,35
+plk_acc_055_004,836629ef91002eda695060221d4401fa1da6038d7c60a649ccfd1d4a44cba2e9,Free reed,ButtonAccordion,55,C2-B5,reserved,442.0,50.3,prostrong,lock,48000,3,-50
+ext_chromaticharmonica_048_f16582f8,4c38e2be809e5fb32c0aa237d2863434be822deacc5f29bc808eac4e20d325ad,Free reed,ChromaticHarmonica,48,C2-B5,reserved,463.3,11.6,standard,preset,44100,8,75
+ext_diatonicharmonica_067_837e1d25,7d8801948991f054e6e3c6d779c356eccc2569d35182bd4bf113aff4bebc67f4,Free reed,DiatonicHarmonica,67,C2-B5,reserved,490.0,-49.7,basic,pickup,48000,4,-100
+plk_acc_076_016,b437ed39c9f7d7b485360b29df6c19dd5c664be77ceaba2733114677689903f4,Free reed,ButtonAccordion,76,C2-B5,reserved,390.0,49.7,prostrong,lock,44100,0,118.7
+ext_renaissanceorgan_076_7faa3520,c1b86855ff9d4efd410443cd3ea6629de1456e65871704c3365dba245ebb114f,Organ,RenaissanceOrgan,76,C2-B5,dev,437.6,-49.7,standard,preset,48000,3,-0.5
+orch_organloud_093_loud_637790,6377903ce83e54cd8032308bc8fc1a3d7351af807b720b0c74fa97076b2eeb91,Organ,PipeOrgan,93,C6-B6,dev,440.0,49.7,basic,pickup,44100,8,1
+ext_renaissanceorgan_062_b495fcdc,cc56e4ebb6dbd15ff774b049d277b1537a832dc54bbff818dd1508c792189f95,Organ,RenaissanceOrgan,62,C2-B5,dev,442.0,-8.7,prostrong,lock,48000,4,-2
+orch_organloud_090_loud_02ad4c,02ad4cf4038e4934a6de35ce9e9a6928bb2191e2e23a7ceddce0a2e0f83be532,Organ,PipeOrgan,90,C6-B6,dev,463.3,-50.3,standard,preset,44100,0,3
+orch_organquiet_066_quiet_7ad420,7ad4206bebfaffe36d3c506e55670abf4a5bed9c72d52a8eea44fe5a20c62b9a,Organ,PipeOrgan,66,C2-B5,dev,490.0,34.5,basic,pickup,48000,5,-5
+ext_renaissanceorgan_088_e3d2729f,21bb6dd3186cbe3e634a9f72527f8f939760c74800d708236c21b57d727df5c4,Organ,RenaissanceOrgan,88,C6-B6,dev,390.0,-23.1,prostrong,lock,44100,1,10
+orch_organloud_081_loud_5ac10b,5ac10b40fb5cb026e3e487e05e24a1b0aeda35fa8df956d48f8c9d9fd18bff38,Organ,PipeOrgan,81,C2-B5,dev,415.0,50.3,standard,preset,48000,6,-20
+orch_organloud_087_loud_92185a,92185a77cd3f976715bc0dcd88719b7369235d2bab082441ad3d66176a0ba01d,Organ,PipeOrgan,87,C6-B6,dev,432.0,11.6,basic,pickup,44100,2,35
+ext_renaissanceorgan_058_dfbd97b8,20375eaac927ca11437b921f68f81981c016d62b23041b7da3efe5d7fe44f415,Organ,RenaissanceOrgan,58,C2-B5,dev,437.6,-49.7,prostrong,lock,48000,7,-50
+orch_organquiet_087_quiet_ce6f6f,ce6f6f9e7bfde82ce2feaa5fc3f76137b917934f54835fb43e2ca4fd62bde9c9,Organ,PipeOrgan,87,C6-B6,dev,440.0,49.7,standard,preset,44100,3,75
+ext_renaissanceorgan_070_061f3d50,5f61197bd5faabc93a1bc1b980d68831e7fbf556c1383b102a19d5c4c3070ac4,Organ,RenaissanceOrgan,70,C2-B5,dev,442.0,-8.7,basic,pickup,48000,8,-100
+orch_organquiet_093_quiet_105b97,105b97482af93c91e29cef8e1816091b0542ffa52997327f47c8097a05fa5a2b,Organ,PipeOrgan,93,C6-B6,dev,463.3,-50.3,prostrong,lock,44100,4,118.7
+orch_organquiet_069_quiet_97df35,97df359ea6827d9b751cf85de91fb460d8c95871cb98dff0441494bc35ca1cb1,Organ,PipeOrgan,69,C2-B5,reserved,463.3,-23.1,prostrong,pickup,44100,0,0.5
+orch_organloud_084_loud_abcfa8,abcfa8821cd0ff1279f427b71cfad6467d39b0a56481fda4f164880df8f6ddcc,Organ,PipeOrgan,84,C6-B6,reserved,490.0,50.3,standard,lock,48000,5,-1
+ext_renaissanceorgan_066_f31b400a,8ccd5c0dedd57cea3487c260062faf835512f5f1bb7c09040444bbd9a8931c94,Organ,RenaissanceOrgan,66,C2-B5,reserved,390.0,11.6,basic,preset,44100,1,2
+orch_organquiet_090_quiet_7dc91d,7dc91dd5dfec81db6e17bea27ef6da160fe46b250353e96754157fcb7bc805b0,Organ,PipeOrgan,90,C6-B6,reserved,415.0,-49.7,prostrong,pickup,48000,6,-3
+ext_renaissanceorgan_046_cc2e8993,68b69d60a27bd22e2e923e6fe30a9c3b802577c4210ba7a3edca910827d8dbbd,Organ,RenaissanceOrgan,46,C2-B5,reserved,432.0,49.7,standard,lock,44100,2,5
+ext_renaissanceorgan_060_db8c40cf,90e36226d3448f39800afd68aad68f1902cb280899430789cb77d1ab93bdbb34,Organ,RenaissanceOrgan,60,C2-B5,reserved,437.6,-8.7,basic,preset,48000,7,-10
+orch_organquiet_048_quiet_590634,5906348057006cfa5451a2cb3f02b8cd639d89f9ddf3cc98df3102f5c942cd5a,Organ,PipeOrgan,48,C2-B5,reserved,440.0,-50.3,prostrong,pickup,44100,3,20
+ext_renaissanceorgan_048_7088535a,c70dd11e9ad2a61868fa456c9ddc0795ac82ebb83a851ef2730e99f8eb0b0b1f,Organ,RenaissanceOrgan,48,C2-B5,reserved,442.0,34.5,standard,lock,48000,8,-35
+orch_organloud_078_loud_bc9f4e,bc9f4e8f0f20484a7b8eb1e35c2800c3658b59a1d8d28a8fc2f88b0ab788e28d,Organ,PipeOrgan,78,C2-B5,reserved,463.3,-23.1,basic,preset,44100,4,50
+ext_renaissanceorgan_056_938a8c3d,ebf0190603ab851c7dacb3d017351f15eb78ff8cb6d76be59d0b401414be7caa,Organ,RenaissanceOrgan,56,C2-B5,reserved,490.0,50.3,prostrong,pickup,48000,0,-75
+orch_organloud_060_loud_1524a5,1524a5631561e898617154a2f1b6bdc6fbdacb383549255d78d14eb53b588f8b,Organ,PipeOrgan,60,C2-B5,reserved,390.0,11.6,standard,lock,44100,5,100
+ext_renaissanceorgan_074_6b406fc1,564d80b824a680e8378826f1f4f892c8e7361fd2cf58fc0180402466e364e49b,Organ,RenaissanceOrgan,74,C2-B5,reserved,415.0,-49.7,basic,preset,48000,1,-118.7
+meta_072_1,50df66a45042feb6161f4f855c80df805059c45d8833e0051227a68707a132db,Piano,FeltUpright,72,C2-B5,dev,440.0,11.6,prostrong,lock,48000,4,0.5
+iowa_piano_mf_e1,4ba594120b76b6efdaaae622186cbf4ca345ade6c5e45079cd8b4570029cc8b4,Piano,Piano,28,A0-B1,dev,442.0,-49.7,standard,preset,44100,0,-1
+kw_090_H,22aace81e2fa976f42b8fcf1ad1a1e900baca0edf8c99eee2e84fd6d68e785b9,Piano,KawaiUpright,90,C6-B6,dev,463.3,49.7,basic,pickup,48000,5,2
+meta_096_3,59c32c9c3f577f714568c948c033b6fad87c6b338ea521f100f4e4cb6d759cf5,Piano,FeltUpright,96,C7-C8,dev,490.0,-8.7,prostrong,lock,44100,1,-3
+kw_075_L,6730be1a4ccc3747d46535fc64b6bfccd725a433ef10c122a688cf643ef0eb17,Piano,KawaiUpright,75,C2-B5,dev,390.0,-50.3,standard,preset,48000,6,5
+iowa_piano_mf_g1,e796e52a0bf278751cc109bb0bbe24dd1e11fb12be326d4008d9b43d7b95e6c9,Piano,Piano,31,A0-B1,dev,415.0,34.5,basic,pickup,44100,2,-10
+meta_086_1,8888d3bea21ac90bbac7e4800a8e4c146609dcf3f5b0f0aa01355633ff92d8dd,Piano,FeltUpright,86,C6-B6,dev,432.0,-23.1,prostrong,lock,48000,7,20
+iowa_piano_ff_db7,916530d834dfce50fdafbe2eac30d64f257b82259a9cf460b730352c886dcfe9,Piano,Piano,97,C7-C8,dev,437.6,50.3,standard,preset,44100,3,-35
+kw_081_H,849570ec5bda68318cf1598230d6f3d922cfa8673fa199aa64d41ce2349e9bff,Piano,KawaiUpright,81,C2-B5,dev,440.0,11.6,basic,pickup,48000,8,50
+meta_021_4,effc8f49c0e789f2f30caa2aad5a1679344119468e9cb70cbd1fec82d551daae,Piano,FeltUpright,21,A0-B1,dev,442.0,-49.7,prostrong,lock,44100,4,-75
+iowa_piano_pp_c7,53a7246c3afcd5e22c3e747f603b74bf9f1bc83dbf811c5f82cffca2c488e328,Piano,Piano,96,C7-C8,dev,463.3,49.7,standard,preset,48000,0,100
+kw_084_H,1dbdb14f7d81b1b6ad78820ad6bd70b6c20e052ce25a801de3386daf6277e7fb,Piano,KawaiUpright,84,C6-B6,dev,490.0,-8.7,basic,pickup,44100,5,-118.7
+meta_039_2,a792d1b1c64d619b7904bdf8bb3f4b502c2778ab561db1a448296e9555bed9b0,Piano,FeltUpright,39,C2-B5,reserved,490.0,34.5,basic,preset,44100,1,-0.5
+iowa_piano_mf_db7,00884d7ff5e7e4ea1bc49270b4d0f3579a4d0580f25858e16c5228f2c3c59980,Piano,Piano,97,C7-C8,reserved,390.0,-23.1,prostrong,pickup,48000,6,1
+kw_033_H,92dd7c7af24bb5789aadadcfb9baa99627c341eaae808849cce0ac72f0ee23b7,Piano,KawaiUpright,33,A0-B1,reserved,415.0,50.3,standard,lock,44100,2,-2
+meta_092_4,b3bc7bb77702453c0eadbba9b1fcdae456909438f75e4657769e8c37c1dc7292,Piano,FeltUpright,92,C6-B6,reserved,432.0,11.6,basic,preset,48000,7,3
+kw_036_L,992dc386e8687e1d2e58b44e523d0961d80a98dcd113432c761c636cf9db02dd,Piano,KawaiUpright,36,C2-B5,reserved,437.6,-49.7,prostrong,pickup,44100,3,-5
+iowa_piano_ff_d7,73463c009fc4a2b6e56bcbeff3968eb2cc4893b179261b4e32c1b32e0d7c1182,Piano,Piano,98,C7-C8,reserved,440.0,49.7,standard,lock,48000,8,10
+meta_028_3,9cee0c47d063289ef36bb1b36232aa37adcae06d104042423147e500844a45c6,Piano,FeltUpright,28,A0-B1,reserved,442.0,-8.7,basic,preset,44100,4,-20
+iowa_piano_mf_c6,897480810c72f06e4fc89cfe555925a344a7413230bd374d374a1796ae88acee,Piano,Piano,84,C6-B6,reserved,463.3,-50.3,prostrong,pickup,48000,0,35
+kw_083_H,2300c08469c598ceb7f4d591d449640d95feedfa647df22e14912657776331dc,Piano,KawaiUpright,83,C2-B5,reserved,490.0,34.5,standard,lock,44100,5,-50
+meta_097_1,64c3d2b86f80e681140edec1ae2bc516a040f61fb7ce0afa45ccef7a975e2a8c,Piano,FeltUpright,97,C7-C8,reserved,390.0,-23.1,basic,preset,48000,1,75
+iowa_piano_mf_eb6,f1a171425a185b02759bbe5eddeb720c89b40bb1e81924f37ca51d7366542f1c,Piano,Piano,87,C6-B6,reserved,415.0,50.3,prostrong,pickup,44100,6,-100
+kw_024_H,35de21fbffc810347b2749172dd61c017aa615cdb6d218388aab4f589a6e8a5b,Piano,KawaiUpright,24,A0-B1,reserved,432.0,11.6,standard,lock,48000,2,118.7
+iop_xylophone_rosewood_pp_c6b6_084,fdcc7eb14da84e49864d6f2ad40d766ad1a6d0dd25f646f6e66346eb82d28e05,Pitched percussion,XylophoneRosewood,84,C6-B6,dev,442.0,50.3,basic,pickup,44100,5,-0.5
+orch_xylophone_103_ff_8d46e7,8d46e7cb1d2f61f466458f042bd20ce6086802a2396cfc1dab13a5d72232d8bf,Pitched percussion,Xylophone,103,C7-C8,dev,463.3,11.6,prostrong,lock,48000,1,1
+plk_han_064_014,2684f0fd702534d5026b0065770c9f38a52eeaa567c7afd65c43624285c3d351,Pitched percussion,Hang,64,C2-B5,dev,490.0,-49.7,standard,preset,44100,6,-2
+ext_handchimes_086_bbc151dd,d3c2f3b6bd954993f6a45db8860c4a37d0c3468770d775c743bd10842191e486,Pitched percussion,HandChimes,86,C6-B6,dev,390.0,49.7,basic,pickup,48000,2,3
+iop_bells_plastic_ff_c7b7_099,2abacdfb19216c3fd2439a88b2178533c84252689d93084ede44158b03d22be3,Pitched percussion,BellsPlastic,99,C7-C8,dev,415.0,-8.7,prostrong,lock,44100,7,-5
+orch_marimba_055_loud_3bd173,3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d,Pitched percussion,Marimba,55,C2-B5,dev,432.0,-50.3,standard,preset,48000,3,10
+iop_vibraphone_sustain_ff_c4b4_060,7ac70e55507372026eea85b5d40240c12b3225a76b9bcba914c17d8fc8aed521,Pitched percussion,VibraphoneSustain,60,C2-B5,dev,437.6,34.5,basic,pickup,44100,8,-20
+plk_gla_084_045,20f0e86e033b20515b81ca1068b5d57643476260bbe549209d7985c7f67b7f04,Pitched percussion,WaterGlass,84,C6-B6,dev,440.0,-23.1,prostrong,lock,48000,4,35
+orch_glockenspiel_103_single_a2ba94,a2ba94e59119cd5272c1161fc8b8fbfb94c7b44de45a9a6cc5973b1c332103af,Pitched percussion,Glockenspiel,103,C7-C8,dev,442.0,50.3,standard,preset,44100,0,-50
+iop_marimba_yarn_mf_c3b3_053,9c721a1cfea0dd3db82cca962efe050bbfa1b0bc217032db4922ea9a155dde5e,Pitched percussion,MarimbaYarn,53,C2-B5,dev,463.3,11.6,basic,pickup,48000,5,75
+ext_tubularbells_088_6bae0890,c4da2e348ffce8859213013ad839b5710300141368749cf380e1ecb76c2212d9,Pitched percussion,TubularBells,88,C6-B6,dev,490.0,-49.7,prostrong,lock,44100,1,-100
+orch_xylophone_096_ff_183d04,183d04381c44705f65c3750383f28695f4b2576311ace8fdbe567134f416ff27,Pitched percussion,Xylophone,96,C7-C8,dev,390.0,49.7,standard,preset,48000,6,118.7
+plk_han_072_045,1d325876a5c20d1dc693f3a14e1eca43ca2797d436f315e8274bf28dc82d4edb,Pitched percussion,Hang,72,C2-B5,reserved,390.0,-50.3,standard,lock,48000,2,0.5
+orch_marimba_089_loud_a434c1,a434c15978b2ea4b8921feeb3fd1f177447324d06c177801e0e46c12a97abc86,Pitched percussion,Marimba,89,C6-B6,reserved,415.0,34.5,basic,preset,44100,7,-1
+iop_bells_plastic_mf_c7b7_102,c8e8c5f61648ffe3e4f674a4ded5e346c7568fc0fc3836f7f75dcca2fefa6dbd,Pitched percussion,BellsPlastic,102,C7-C8,reserved,432.0,-23.1,prostrong,pickup,48000,3,2
+iop_xylophone_rosewood_ff_c6b6_085,8d22478477f05dc4e96782a5c53d91d45d6eafcf9e15f8d729f981417fc1dbfa,Pitched percussion,XylophoneRosewood,85,C6-B6,reserved,437.6,50.3,standard,lock,44100,8,-3
+ext_handchimes_066_cb0bdf23,729347d799fd5e4d09d83033719caa4c24e5ebdfa8a74fd6983e20aa62941de0,Pitched percussion,HandChimes,66,C2-B5,reserved,440.0,11.6,basic,preset,48000,4,5
+orch_glockenspiel_096_single_e942cb,e942cbf502cf6731df2925945fe3234c876cb63f047d91007b6929887f9e4904,Pitched percussion,Glockenspiel,96,C7-C8,reserved,442.0,-49.7,prostrong,pickup,44100,0,-10
+ext_mbira_062_f59d1eb1,cde513f94a0846f8610ced2e76a94180a7100138cb3e917961c832a1680a1a98,Pitched percussion,Mbira,62,C2-B5,reserved,463.3,49.7,standard,lock,48000,5,20
+plk_gla_084_044,d25a525245c8832efca58bf41875bee579e2fc0fc4009af74cad1fc4e706aa00,Pitched percussion,WaterGlass,84,C6-B6,reserved,490.0,-8.7,basic,preset,44100,1,-35
+ext_tubularbells_074_0d3f7a26,b1cfe7ba1e981f1d39487d4be03876c7ed932dd0e299444b1550279ef9f08d05,Pitched percussion,TubularBells,74,C2-B5,reserved,390.0,-50.3,prostrong,pickup,48000,6,50
+ext_kalimba_088_b5b3de9a,becb36f0ad9f00ffab16f70bed644e40eada202dc839eee29bc7012953ab5bb9,Pitched percussion,Kalimba,88,C6-B6,reserved,415.0,34.5,standard,lock,44100,2,-75
+iop_vibraphone_sustain_pp_c4b4_063,eca8e7391ac5e9f016baf95810f83d8e3684ba01a8c3c8bd235ff1cacda042b9,Pitched percussion,VibraphoneSustain,63,C2-B5,reserved,432.0,-23.1,basic,preset,48000,7,100
+orch_xylophone_084_ff_b2ceeb,b2ceeb64877d9975afbdf2fafb8892c416ac760c63bb2bc544007ef2331d35fd,Pitched percussion,Xylophone,84,C6-B6,reserved,437.6,50.3,prostrong,pickup,44100,3,-118.7
+plk_cg_063_019,7df36cee17712043580d868ec292076321e586fac46799c15bc147d9a3f6f0a8,Plucked,ClassicalGuitar,63,C2-B5,dev,463.3,-23.1,standard,lock,44100,6,0.5
+plk_eg_085_112,172188c1304f313a5096e9e97701f351eaf1f65dd8720b50529923feb464b2d7,Plucked,ElectricGuitar,85,C6-B6,dev,490.0,50.3,basic,preset,48000,2,-1
+plk_bas_035_020,921526901e3a377ce20e05b391995788a09ea97100d00bbc79ed4626a0b4d31d,Plucked,ElectricBass,35,A0-B1,dev,390.0,11.6,prostrong,pickup,44100,7,2
+orch_celloenspizz_067_v1_e97f81,e97f815fbeea50ad5dab06ac6f6f435e7df8981556a38a9a69194900ff2c2b5b,Plucked,CelloPizz,67,C2-B5,dev,415.0,-49.7,standard,lock,48000,3,-3
+orch_contrabasspizz_034_v1_c17238,c172382a1c8db63d1893e909da3c0f7f96a60371dce0cfe712e64fd622066fbe,Plucked,DoubleBassPizz,34,A0-B1,dev,432.0,49.7,basic,preset,44100,8,5
+orch_harp_086_mf_b040b6,b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2,Plucked,Harp,86,C6-B6,dev,437.6,-8.7,prostrong,pickup,48000,4,-10
+orch_violaenspizz_059_v2_5d4d54,5d4d547b983ddef69962a6b26e7d99fdc6850335b32ecac110a2af5ca74afd47,Plucked,ViolaPizz,59,C2-B5,dev,440.0,-50.3,standard,lock,44100,0,20
+ext_harpsichord_088_5edcdd29,281f70c8c8092645813b2edff717d4fbe704425df9424fd2f376375212b7c038,Plucked,Harpsichord,88,C6-B6,dev,442.0,34.5,basic,preset,48000,5,-35
+plk_bas_033_006,c7efb91b6f7a668939b3237e8ca82955697cc7c6c59736768d02c535169dd7e2,Plucked,ElectricBass,33,A0-B1,dev,463.3,-23.1,prostrong,pickup,44100,1,50
+ext_psalterypluck_070_b4988594,7787947ce936636260ad05ed55465e8299359b7f5c376769a93607d161274eb6,Plucked,PsalteryPluck,70,C2-B5,dev,490.0,50.3,standard,lock,48000,6,-75
+orch_harp_093_mf_460535,4605355d22fae6f58190bf0d033d2ebdd745d63e2e43204d6f41ad27e4f09af0,Plucked,Harp,93,C6-B6,dev,390.0,11.6,basic,preset,44100,2,100
+iowa_bass_pizz_ff_sule_e1,e74ee4be31d4afa9b41ce0222af477cc320bede4373a269bc649009555ac6f7a,Plucked,DoubleBassPizz,28,A0-B1,dev,415.0,-49.7,prostrong,pickup,48000,7,-118.7
+plk_eg_064_077,113204726cc74223356e9d6773204a687e9ba57288057aa741f40ab719f54a86,Plucked,ElectricGuitar,64,C2-B5,reserved,415.0,-8.7,prostrong,preset,48000,3,-0.5
+plk_bas_030_015,cbf8ed46549ab215c3348d9ada87405df8b343b20973b04bf93e801bd31e518e,Plucked,ElectricBass,30,A0-B1,reserved,432.0,-50.3,standard,pickup,44100,8,1
+ext_psalterypluck_088_e3a85da6,18443cd4031d1ddaf9c7f69c8aa821f931daeb675e1b7a59432cab349b594511,Plucked,PsalteryPluck,88,C6-B6,reserved,437.6,34.5,basic,lock,48000,4,-2
+iop_cello_pizz_mf_suld_d3b3_057,5c4a954d4dbdbe18c6fc3b820e4ef8de5570151971e3af60a21b4163ad1c67b0,Plucked,CelloPizz,57,C2-B5,reserved,440.0,-23.1,prostrong,preset,44100,0,3
+orch_contrabasspizz_031_v3_9dc3c0,9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136,Plucked,DoubleBassPizz,31,A0-B1,reserved,442.0,50.3,standard,pickup,48000,5,-5
+orch_harp_095_mf_720e56,720e56b99f84d4ef1b9bc8cd3c217170320f523edb68488af3da76d2217e16f7,Plucked,Harp,95,C6-B6,reserved,463.3,11.6,basic,lock,44100,1,10
+ext_strumstick_062_8a57e6a3,0cf1b2e22ca33297cb6c898de2fb6c1231c1be6c03f39f02028ac5925c80d07f,Plucked,Strumstick,62,C2-B5,reserved,490.0,-49.7,prostrong,preset,48000,6,-20
+plk_bas_035_008,a06bf84c78e0e001280c540561ff973756753eed2fc82edb8cf2f29efc69f286,Plucked,ElectricBass,35,A0-B1,reserved,390.0,49.7,standard,pickup,44100,2,35
+ext_psalterypluck_086_4bd80c63,7ff1e40a19ad16a5a23ada877af8113aeaf7939e25d5bcae7e801b69ad47bf9f,Plucked,PsalteryPluck,86,C6-B6,reserved,415.0,-8.7,basic,lock,48000,7,-50
+orch_violaenspizz_048_v1_7c1486,7c1486574972c944e0fd795869eb3dc5cc2678abc260a40fbeaa62a6759b07ba,Plucked,ViolaPizz,48,C2-B5,reserved,432.0,-50.3,prostrong,preset,44100,3,75
+iowa_bass_pizz_ff_sule_a1,7d225cbeaa62dba86ef1927dfd6f26e640c79fe1ffd10d442429a2dc51825f87,Plucked,DoubleBassPizz,33,A0-B1,reserved,437.6,34.5,standard,pickup,48000,8,-100
+iop_guitar_ff_sulg_g3b3_stereo_057,45316394e28aa99091eb4ce512af3a02362e7bdb766cee7f84a36d8fa7bf431f,Plucked,Guitar,57,C2-B5,reserved,440.0,-23.1,basic,lock,44100,4,118.7
+ext_bassrecorder_059_ad864b4d,3a791edc2cdc7b8c86e88d01c3afbec55b614467b49a49ed0110837052c59791,Woodwind,BassRecorder,59,C2-B5,dev,490.0,34.5,prostrong,pickup,48000,7,-0.5
+orch_flutesusnv_084_v1_46a335,46a335b804c9b2f081efa8e6c695f155d05b3700c69bf73950cc9cb40ed53d41,Woodwind,Flute,84,C6-B6,dev,390.0,-23.1,standard,lock,44100,3,1
+orch_piccolosus_103_single_a17900,a17900c99093951d62a1179f4cafbc14b19b8a8e9ff4375ff0b83e8f0cbebbf6,Woodwind,Piccolo,103,C7-C8,dev,415.0,50.3,basic,preset,48000,8,-2
+orch_bassoonsus_068_v2_0fdc30,0fdc30b08b1836e444c0f6f6bc2bec485973c28d4bfeb110572038777558984a,Woodwind,Bassoon,68,C2-B5,dev,432.0,11.6,prostrong,pickup,44100,4,3
+ext_altorecorder_084_5c23910e,cfc9e251d2ad1f2febf20f7d08e732a8ffa596122840f172f5ffd1fc72b4c81b,Woodwind,AltoRecorder,84,C6-B6,dev,437.6,-49.7,standard,lock,48000,0,-5
+orch_flutesusnv_096_v1_0d1c90,0d1c902873564fac780ded78ce54788745bc81b0b3113b311169cfee9fdf9357,Woodwind,Flute,96,C7-C8,dev,440.0,49.7,basic,preset,44100,5,10
+iop_altoflute_mf_c4b4_069,d767164a55ce7cb333004dddb414325e00473724e9229520631bc82373ffeb68,Woodwind,AltoFlute,69,C2-B5,dev,442.0,-8.7,prostrong,pickup,48000,1,-20
+iowa_flute_nonvib_ff_ab6,0ed6fbd607f26af72a79010271778156517672c8626e925347872ce9452de418,Woodwind,FluteNonVibrato,92,C6-B6,dev,463.3,-50.3,standard,lock,44100,6,35
+orch_flutesusvib_096_v1_0ead17,0ead172a529daad09ecbab66027027b92189afe79f50f71dc20ee58ca66c9135,Woodwind,Flute,96,C7-C8,dev,490.0,34.5,basic,preset,48000,2,-50
+iop_flute_vib_pp_c5b5_078,3e74ab860764d8bb7115b1b64c660be47dfe4a6d75d7b121c5c6962fb1847031,Woodwind,FluteVibrato,78,C2-B5,dev,390.0,-23.1,prostrong,pickup,44100,7,75
+ext_sopranorecorder_084_6efca97e,64cc9153c32277171b0a699cc7376c7220b8744b6d18a149e250af767b6b7866,Woodwind,SopranoRecorder,84,C6-B6,dev,415.0,50.3,standard,lock,48000,3,-100
+orch_fluteexpvib_096_v1_fdf1ca,fdf1cab7e2e6cc7fc088fdbc77d735638fc3a314f4fcb9ccd1bfb7bcf064040c,Woodwind,Flute,96,C7-C8,dev,432.0,11.6,basic,preset,44100,8,118.7
+orch_bassoonvib_055_v1_acd5d0,acd5d034c8fdb1f8fb45253666dcc8dc8b1c2fcf1bba967f14667abb2cc0c803,Woodwind,Bassoon,55,C2-B5,reserved,432.0,49.7,basic,lock,44100,4,0.5
+orch_flutesusnv_093_v1_d35c9b,d35c9b6cc3fa887cb93042b901ddaa6a05c72eb9040bd125d82a0940366f9022,Woodwind,Flute,93,C6-B6,reserved,437.6,-8.7,prostrong,preset,48000,0,-1
+iop_ebclar_pp_c4b4_069,77f468823b5400c00218dc711f243c226f318bc76fc9ce1b0d1fdf18c62c28ee,Woodwind,EbClarinet,69,C2-B5,reserved,440.0,-50.3,standard,pickup,44100,5,2
+orch_oboesusvib_089_v1_5af24b,5af24b863b821e84551a04c4ae584f8bf1cf7e892e7c07221cca69b6ccf49afc,Woodwind,Oboe,89,C6-B6,reserved,442.0,34.5,basic,lock,48000,1,-3
+ext_altorecorder_065_f4b1b909,9cbe89054b204a78d353b3c05495d79ab5e0273a023abe005aad49b38133b085,Woodwind,AltoRecorder,65,C2-B5,reserved,463.3,-23.1,prostrong,preset,44100,6,5
+ext_sopranorecorder_094_a7fe52a6,bac76e5a1971f1acd773a5b82936fb9e073eb1a795c381ee61dad25fff71b13b,Woodwind,SopranoRecorder,94,C6-B6,reserved,490.0,50.3,standard,pickup,48000,2,-10
+ext_bassrecorder_069_62747f5e,33ad35e006e01ed20ff3dbc1ef962416fbe54dedb92f3511854c6730da1b7339,Woodwind,BassRecorder,69,C2-B5,reserved,390.0,11.6,basic,lock,44100,7,20
+orch_clarinetsus_089_v1_26fcfd,26fcfdba581d7251cf96007650890bbb3f8c61d020278b45441113d47ce1c05e,Woodwind,Clarinet,89,C6-B6,reserved,415.0,-49.7,prostrong,preset,48000,3,-35
+iop_flute_vib_mf_c5b5_082,8eab8bebf49e1a23614097df78a08b6cc8990e8af32cd1c734349ddf6e2909e7,Woodwind,FluteVibrato,82,C2-B5,reserved,432.0,49.7,standard,pickup,44100,8,50
+ext_tenorsaxophone_086_59f2410b,ebc4c7f5ad3ab71ea6e5fa9d0934f46d005ae4f69a1a20cbd19f03a87a73e5ea,Woodwind,TenorSaxophone,86,C6-B6,reserved,437.6,-8.7,basic,lock,48000,4,-75
+iop_bassflute_ff_c4b4_069,8654fbfb23b17dfa970afcbf84a0587e9fb610c9085367f4983d890515f485fd,Woodwind,BassFlute,69,C2-B5,reserved,440.0,-50.3,prostrong,preset,44100,0,100
+orch_piccolosus_091_single_1d1202,1d12025a1985e51c4223b21b03baa9dc3c4f6a344f0358bcdcfdecce41158cd5,Woodwind,Piccolo,91,C6-B6,reserved,442.0,34.5,standard,pickup,48000,5,-118.7

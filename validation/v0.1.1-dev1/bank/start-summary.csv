@@ -1,0 +1,27 @@
+panel,axis,value,chains,clips,always,sometimes,never,attack_varies,bad_varies,blank_varies,always_spread_p90
+offset,total,all,1520,152,1110,287,123,303,310,180,116.425
+offset,family,Bowed,390,39,309,69,12,72,145,35,132.919
+offset,family,Brass,70,7,66,4,0,5,1,4,45.021
+offset,family,Free reed,30,3,30,0,0,0,0,0,69.65
+offset,family,Organ,30,3,17,2,11,2,8,0,239.267
+offset,family,Piano,160,16,146,14,0,22,11,10,138.956
+offset,family,Pitched percussion,260,26,151,57,52,57,55,36,129.771
+offset,family,Plucked,360,36,184,129,47,133,70,86,108.583
+offset,family,Woodwind,220,22,207,12,1,12,20,9,63.52
+offset,band,A0-B1,40,4,32,2,6,10,0,2,224.34
+offset,band,C2-B5,1260,126,881,268,111,276,298,169,116.394
+offset,band,C6-B6,110,11,93,17,0,17,12,9,52.921
+offset,band,C7-C8,110,11,104,0,6,0,0,0,135.042
+balanced,total,all,3095,3095,2545,292,258,319,305,200,87.396
+balanced,family,Bowed,461,461,380,51,30,60,98,25,179.906
+balanced,family,Brass,429,429,369,27,33,32,34,21,69.9
+balanced,family,Free reed,58,58,57,0,1,0,1,0,82.057
+balanced,family,Organ,66,66,54,5,7,8,5,0,156.932
+balanced,family,Piano,558,558,464,51,43,54,19,40,60.855
+balanced,family,Pitched percussion,337,337,205,51,81,53,50,35,65.667
+balanced,family,Plucked,457,457,328,81,48,82,51,68,103.997
+balanced,family,Woodwind,729,729,688,26,15,30,47,11,68.798
+balanced,band,A0-B1,171,171,133,27,11,27,17,24,77.305
+balanced,band,C2-B5,2426,2426,2038,214,174,239,255,144,92.585
+balanced,band,C6-B6,332,332,273,29,30,31,29,17,78.85
+balanced,band,C7-C8,166,166,101,22,43,22,4,15,60.839

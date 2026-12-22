@@ -1,0 +1,9 @@
+group,profile,window,frames,tracked,rearm,refresh,clamped,common_null,carrier_calls,stage_1,stage_2,stage_3,stage_4,stage_5,stage_6,stage_7,stage_8,spread_any,spread_only,against_motion,landing,motion,postdip
+short,auto,all,49446,28565,2934,2251,2937,60,11149,2715,6329,1054,636,97,7,170,141,4991,2859,0,131,112,0
+short,auto,before_endpoint,37966,18609,1788,1320,1869,50,6531,1424,3948,666,211,72,1,117,92,3295,1887,0,87,34,0
+short,auto,endpoint,11480,9956,1146,931,1068,10,4618,1291,2381,388,425,25,6,53,49,1696,972,0,44,78,0
+synth,auto,all,2484,1895,78,66,35,12,497,177,230,42,24,15,0,0,9,120,66,0,9,0,30
+synth,lock,all,2484,2092,114,99,111,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+synth,pickup,all,2484,2154,144,123,87,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+synth,preset,all,2484,1996,64,51,63,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+tail,auto,all,4260,2077,152,127,76,0,451,0,370,54,27,0,0,0,0,272,125,0,0,0,0
