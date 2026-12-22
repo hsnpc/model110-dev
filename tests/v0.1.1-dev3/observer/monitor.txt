@@ -1,0 +1,20 @@
+    int action=0,cause=0;
+    unsigned partials=0,discord=0;
+    const auto previous=turn_;
+    const double initial=pitch.hz;
+    auto report=[&]() {
+        if (end<5*n || !(hop.turnCandidateHz>0.0)) return;
+        const auto slope=localSlope(input_, end, hop.turnCandidateHz);
+        const auto older=localSlope(input_, end-n, hop.turnCandidateHz);
+        double power=0;
+        for (unsigned i=0; i<n; ++i) {
+            const auto v=input_.ring_[(end-n+i)&(ringSize-1)];
+            power+=v*v/n;
+        }
+        std::fprintf(stderr,"%llu,%.14g,%.14g,%.14g,%.14g,%d,%d,%d,%.14g,%d,%d,%.9g,%.9g,%.9g,%.9g,%.9g,%.9g,%u,%u,%u\n",
+            (unsigned long long)(end/n-1),hop.turnCandidateHz,pitch.targetHz,initial,pitch.hz,
+            continuing,action,cause,postDipHz_,hop.turnSupported,hop.hardPluckOnset,slope.level,power,
+            slope.offset-.5*slope.change,slope.offset+.5*slope.change,older.offset,older.level,
+            partials,discord,previous.bridges);
+    };
+    struct Scope {decltype(report)& fn; ~Scope(){fn();}} observed{report};

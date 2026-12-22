@@ -1,0 +1,32 @@
+--- a/app/src/main/cpp/mono/strobe.cpp
++++ b/app/src/main/cpp/mono/strobe.cpp
+@@ -59,7 +59,6 @@
+     double peak[3]{};
+     unsigned peakAge[3]{};
+     unsigned highAt = 0, lowAt = 0;
+-    double recentTravel = 0.0;
+     unsigned count = 0;
+     int dir = 0;
+     for (unsigned j = 1; j <= 40; ++j) {
+@@ -67,7 +66,6 @@
+         const auto old = localSlope(input, input.end_ - j * n, center);
+         if (old.level < 0.44 * now.level || old.level > 1.9 * now.level ||
+             old.spread > 4.75 || std::abs(old.offset) > 9.5) return 0.0;
+-        if (j <= 2) recentTravel = std::max(recentTravel, std::abs(old.offset));
+         last += old.offset;
+         // Stop early on a settled pitch.
+         if (j == 5 && hi - lo < 1.0 && std::abs(last - now.offset) < 1.0) return 0.0;
+@@ -115,12 +113,7 @@
+     }
+     // Blend the observed line with the measured center of this cycle.
+     // No equal-tempered grid or stored pitch is used for this estimate.
+-    // A completed cycle can stay in the window after the player stops.
+-    // As both short phase slopes settle, follow the measured line fully.
+-    const double speed = std::max(now.spread, 2.0 * fresh.spread);
+-    const double fade = std::max(3.0 * speed, recentTravel);
+-    const double weight = 0.60 + 0.40 * std::clamp(2.0 - fade, 0.0, 1.0);
+-    const double shift = center + weight * (now.offset + fresh.offset - center);
++    const double shift = center + 0.6 * (now.offset + fresh.offset - center);
+     return guide * std::exp2(shift / 1200.0);
+ }
+ 

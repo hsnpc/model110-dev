@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MONO pitch traces · 110</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#162d33;background:#f1f4f2;--teal:#006f68;--orange:#ac4d16}
+*{box-sizing:border-box}body{max-width:1100px;margin:0 auto;padding:32px 20px}header,nav,.bar,aside{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #bfcfca;padding-bottom:14px;letter-spacing:1px;font-size:13px}header a{color:var(--teal);letter-spacing:0}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1.6px;line-height:1.16;margin:28px 0 8px}
+nav{margin:23px 0 19px}select,button{font:inherit;background:white;border:1px solid #b5c8c5;border-radius:6px;padding:9px;color:inherit;min-width:0}select{max-width:100%}#pick{flex:1}button{cursor:pointer;width:45px}button:hover{background:#d6e9e3}
+article{background:#fff;border:1px solid #d1ddda;padding:clamp(13px,3vw,28px);border-radius:10px}h2{font-size:20px;margin:0 0 4px;overflow-wrap:anywhere}p{color:#465e62;margin:4px 0 10px}.bar{margin:20px 0;gap:34px;font-variant-numeric:tabular-nums}.bar b{display:block;font-size:24px}small{display:block;color:#42575c}svg{width:100%;display:block;touch-action:pan-y}aside{justify-content:space-between;gap:5px;font-variant-numeric:tabular-nums;font-size:14px}
+#scrub{width:100%;accent-color:var(--teal)}.two{color:var(--orange)}.three{color:var(--teal)}footer{font-size:14px;padding:16px 0;color:#4b6066}
+@media(max-width:680px){#pick{order:3;flex:1 1 100%}#type{flex:1}.bar{gap:15px}.bar b{font-size:18px}body{padding:16px 10px}article{padding:12px}svg{min-height:160px}}
+</style>
+<header><strong>INSTRUMENT TUNER 110</strong><a href="README.md">Validation report ↗</a></header>
+<h1>Following a pitch reversal</h1>
+<p>Compare dev2 and dev3 at the same MONO callback. All values are in cents.</p>
+<nav><select id="type" aria-label="Signal type"><option>Oscillator</option><option>Recording</option><option>Stop</option><option>After vibrato</option></select><select id="pick" aria-label="Trace"></select><button id="prev" aria-label="Previous trace">←</button><button id="next" aria-label="Next trace">→</button></nav>
+<article><h2 id="label"></h2><small id="description"></small>
+<div class="bar"><div><small>Dev2 mean error</small><b class="two" id="before"></b></div><div><small>Dev3 mean error</small><b class="three" id="after"></b></div><div><small>Paired readings</small><b id="pairs"></b></div></div>
+<svg id="plot" role="img" aria-label="Pitch observations by time"></svg>
+<input id="scrub" type="range" min="0" value="0" aria-label="Callback">
+<aside><span id="time"></span><b id="guide"></b><b class="two" id="old"></b><b class="three" id="latest"></b></aside></article>
+<footer>Black dashes show the guide. Orange shows dev2 and green shows dev3. Use the slider or arrow keys to inspect each observation. The oscillator panel includes every original seed and profile. After vibrato shows all 243 randomized signals in Pro Standard. Zero milliseconds marks the end of modulation. Recorded examples are selected for changed output. Estimates from dry audio or individual partials can disagree. Gaps indicate unsupported pairs. The chart shows engine output before display smoothing.</footer>
+<script>
+const data=/*PAYLOAD*/[],get=id=>document.getElementById(id),type=get('type'),pick=get('pick'),plot=get('plot'),scrub=get('scrub');
+const mode={basic:'Basic Strong',standard:'Pro Standard',prostrong:'Pro Strong'};
+let rows,trace;
+function show(){
+ const k=+scrub.value, [, , , ,time,ref,a,b]=trace;
+ const cent=v=>v==null?'—':v.toFixed(2)+' c';
+ for (const [id,t] of [['time',time[k].toFixed(1)+' ms'],['guide','Guide '+cent(ref[k])],['old','Dev2 '+cent(a[k])],['latest','Dev3 '+cent(b[k])]]) get(id).textContent=t;
+ get('cursor').setAttribute('x1',x(k));get('cursor').setAttribute('x2',x(k));
+}
+let x;
+function draw(){
+ trace=rows[pick.selectedIndex];const [kind,clip,m,guide,t,r,a,b]=trace;
+ get('label').textContent=clip;
+ get('description').textContent=[mode[m],guide,kind==='After vibrato'?'Time from start of turn':kind==='Stop'?'Time since stop':kind==='Oscillator'?'Time since input start':'Time from the aligned onset'].join('  ·  ');
+ const valid=t.map((_,i)=>i).filter(i=>[r,a,b].every(v=>v[i]!=null));
+ const avg=q=>valid.reduce((s,i)=>s+Math.abs(q[i]-r[i]),0)/valid.length;
+ get('before').textContent=avg(a).toFixed(2)+' c';get('after').textContent=avg(b).toFixed(2)+' c';get('pairs').textContent=valid.length+' / '+t.length;
+ const vals=[...a,...b,...r].filter(v=>v!=null);
+ const low=Math.floor((Math.min(...vals)-1)/5)*5,hi=Math.ceil((Math.max(...vals)+1)/5)*5;
+ const w=Math.max(320,plot.clientWidth),h=w<520?230:304,n=t.length;
+ plot.setAttribute('viewBox','0 0 '+w+' '+h);
+ x=i=>36+(w-51)*i/(n-1);const y=v=>12+(hi-v)*(h-46)/(hi-low);
+ let s='';
+ for(let i=0;i<=4;i++){
+ const v=low+(hi-low)*i/4,j=Math.round((n-1)*i/4);
+ s+='<path stroke="#dce6e3" d="M36 '+y(v)+'H'+x(n-1)+'"/><g font-size="11" fill="#465e62"><text x="1" y="'+(y(v)+4)+'">'+(+v.toFixed(1))+'</text><text text-anchor="middle" x="'+x(j)+'" y="'+(h-10)+'">'+Math.round(t[j])+'</text></g>';}
+ for(const [v,c,dash] of [[r,'#172732','5 4'],[a,'#c5662d',''],[b,'#00776d','']]){
+ let path='';v.forEach((q,i)=>{if(q!=null)path+=(i&&v[i-1]!=null?'L':'M')+x(i)+' '+y(q)});
+ s+='<path d="'+path+'" fill="none" stroke="'+c+'" stroke-width="2.2" stroke-dasharray="'+dash+'"/>';}
+ plot.innerHTML=s+'<line id="cursor" stroke="#52626b" y1="5" y2="'+(h-28)+'"/>';
+ scrub.max=n-1;scrub.value=valid.reduce((p,i)=>Math.abs(a[i]-b[i])>Math.abs(a[p]-b[p])?i:p,valid[0]);show();
+}
+function list(){rows=data.filter(s=>s[0]===type.value);pick.replaceChildren(...rows.map((r,i)=>new Option((i+1)+' · '+r[1]+' · '+mode[r[2]]+(r[0]==='Recording'?' · '+r[3]:''),i)));draw();}
+if(!data.some(r=>r[0]==='After vibrato'))type.remove(3);
+if(!data.some(r=>r[0]==='Stop'))type.remove(2);
+type.onchange=list;pick.onchange=draw;scrub.oninput=show;
+for(const [key,sign] of [['prev',-1],['next',1]])get(key).onclick=()=>{pick.selectedIndex=(pick.selectedIndex+sign+rows.length)%rows.length;draw()};
+plot.onpointermove=e=>{const f=(e.clientX-plot.getBoundingClientRect().left-x(0))/(x(1)-x(0));scrub.value=Math.round(f);show()};
+window.onresize=draw;list();pick.selectedIndex=15;draw();
+</script></html>

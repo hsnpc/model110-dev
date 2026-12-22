@@ -1,0 +1,233 @@
+engine,scene,seed,mode,route,start,end,length,first_action,last_action,branch,release_line,next_pending,target_change,next_postdip,next_attack
+dev2,waver,0,standard,mic,57,58,2,1,2,1 2,272,1,0,0,0
+dev2,waver,0,prostrong,mic,57,58,2,1,2,1 2,272,1,0,0,0
+dev2,waver,0,basic,mic,57,58,2,1,2,1 2,272,1,0,0,0
+dev2,beat_after,1,standard,mic,52,53,2,1,2,1 2,272,1,0,0,0
+dev2,waver,1,standard,mic,42,43,2,1,2,1 2,272,1,0,0,0
+dev2,waver,2,standard,mic,37,38,2,1,2,1 2,272,1,0,0,0
+dev2,waver,2,prostrong,mic,45,45,1,1,1,1,270,1,0,0,0
+dev2,waver,2,basic,mic,45,45,1,1,1,1,270,1,0,0,0
+dev2,after_turn,4,prostrong,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,after_turn,4,basic,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,same_again,4,prostrong,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,same_again,4,basic,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,up_octave,4,prostrong,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,up_octave,4,basic,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,new_step,4,prostrong,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,new_step,4,basic,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,fall_silent,4,prostrong,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,fall_silent,4,basic,mic,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,waver,4,standard,mic,34,37,4,1,2,1 2 2 2,272,1,0,0,0
+dev2,waver,4,standard,mic,45,47,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,4,standard,mic,67,69,3,1,2,1 3 2,272,1,0,0,0
+dev2,waver,4,prostrong,mic,34,37,4,1,2,1 2 2 2,272,1,0,0,0
+dev2,waver,4,prostrong,mic,45,47,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,4,prostrong,mic,67,69,3,1,2,1 3 2,272,1,0,0,0
+dev2,waver,4,basic,mic,34,37,4,1,2,1 2 2 2,272,1,0,0,0
+dev2,waver,4,basic,mic,45,47,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,4,basic,mic,67,69,3,1,2,1 3 2,272,1,0,0,0
+dev2,waver,5,standard,mic,31,36,6,1,2,1 2 2 2 2 2,270,1,0,0,0
+dev2,waver,5,standard,mic,41,43,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,5,standard,mic,50,55,6,1,2,1 2 2 2 2 2,272,1,0,0,0
+dev2,waver,5,standard,mic,60,61,2,1,2,1 2,270,1,0,0,0
+dev2,waver,5,standard,mic,70,72,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,5,prostrong,mic,31,36,6,1,2,1 2 2 2 2 2,270,1,0,0,0
+dev2,waver,5,prostrong,mic,41,43,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,5,prostrong,mic,50,55,6,1,2,1 2 2 2 2 2,272,1,0,0,0
+dev2,waver,5,prostrong,mic,60,61,2,1,2,1 2,270,1,0,0,0
+dev2,waver,5,prostrong,mic,70,72,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,5,basic,mic,31,36,6,1,2,1 2 2 2 2 2,270,1,0,0,0
+dev2,waver,5,basic,mic,41,43,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,5,basic,mic,50,55,6,1,2,1 2 2 2 2 2,272,1,0,0,0
+dev2,waver,5,basic,mic,60,61,2,1,2,1 2,270,1,0,0,0
+dev2,waver,5,basic,mic,70,72,3,1,2,1 2 2,270,1,0,0,0
+dev2,after_turn,6,standard,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,prostrong,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,basic,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,same_again,6,standard,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,same_again,6,prostrong,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,same_again,6,basic,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,up_octave,6,standard,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,up_octave,6,prostrong,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,up_octave,6,basic,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,new_step,6,standard,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,new_step,6,prostrong,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,new_step,6,basic,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,fall_silent,6,standard,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,fall_silent,6,prostrong,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,fall_silent,6,basic,mic,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,waver,6,standard,mic,29,32,4,1,3,1 3 2 3,270,1,0,0,0
+dev2,waver,6,standard,mic,37,37,1,1,1,1,270,1,0,0,0
+dev2,waver,6,standard,mic,45,47,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,6,standard,mic,52,55,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,waver,6,standard,mic,60,62,3,1,2,1 3 2,270,1,0,0,0
+dev2,waver,6,standard,mic,68,70,3,1,2,1 3 2,270,1,0,0,0
+dev2,waver,6,prostrong,mic,29,32,4,1,3,1 3 2 3,270,1,0,0,0
+dev2,waver,6,prostrong,mic,37,37,1,1,1,1,270,1,0,0,0
+dev2,waver,6,prostrong,mic,45,47,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,6,prostrong,mic,52,55,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,waver,6,prostrong,mic,60,63,4,1,3,1 3 2 3,270,1,0,0,0
+dev2,waver,6,prostrong,mic,68,69,2,1,3,1 3,270,1,0,0,0
+dev2,waver,6,basic,mic,29,32,4,1,3,1 3 2 3,270,1,0,0,0
+dev2,waver,6,basic,mic,37,37,1,1,1,1,270,1,0,0,0
+dev2,waver,6,basic,mic,45,47,3,1,2,1 2 2,270,1,0,0,0
+dev2,waver,6,basic,mic,52,55,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,waver,6,basic,mic,60,63,4,1,3,1 3 2 3,270,1,0,0,0
+dev2,waver,6,basic,mic,68,69,2,1,3,1 3,270,1,0,0,0
+dev2,beat_after,8,prostrong,mic,50,54,5,1,2,1 2 2 2 2,272,1,0,0,0
+dev2,beat_after,8,basic,mic,50,54,5,1,2,1 2 2 2 2,272,1,0,0,0
+dev2,waver,8,prostrong,mic,57,58,2,1,2,1 2,270,1,0,0,0
+dev2,waver,8,prostrong,mic,67,69,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,8,basic,mic,57,58,2,1,2,1 2,270,1,0,0,0
+dev2,waver,8,basic,mic,67,69,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,9,standard,mic,61,62,2,1,2,1 2,272,1,0,0,0
+dev2,waver,9,prostrong,mic,61,62,2,1,2,1 2,272,1,0,0,0
+dev2,waver,9,basic,mic,61,62,2,1,2,1 2,272,1,0,0,0
+dev2,waver,10,standard,mic,45,47,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,10,prostrong,mic,45,47,3,1,2,1 2 2,272,1,0,0,0
+dev2,waver,10,basic,mic,45,47,3,1,2,1 2 2,272,1,0,0,0
+dev2,after_turn,4,prostrong,split,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,after_turn,4,prostrong,reset,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,after_turn,4,basic,split,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,after_turn,4,basic,reset,49,50,2,1,2,1 2,270,1,0,0,0
+dev2,after_turn,6,standard,split,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,standard,reset,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,prostrong,split,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,prostrong,reset,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,basic,split,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev2,after_turn,6,basic,reset,33,36,4,1,2,1 2 2 2,270,1,0,0,0
+dev3,waver,0,standard,mic,57,58,2,1,2,1 2,390,1,0,0,0
+dev3,waver,0,prostrong,mic,57,58,2,1,2,1 2,390,1,0,0,0
+dev3,waver,0,basic,mic,57,58,2,1,2,1 2,390,1,0,0,0
+dev3,beat_after,1,standard,mic,52,53,2,1,2,1 2,390,1,0,0,0
+dev3,waver,1,standard,mic,42,46,5,1,5,1 5 5 5 5,390,0,0,0,0
+dev3,waver,1,standard,mic,49,56,8,5,5,5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,1,standard,mic,59,64,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,1,standard,mic,66,75,10,5,5,5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,1,prostrong,mic,43,45,3,5,5,5 5 5,390,0,0,0,0
+dev3,waver,1,prostrong,mic,47,56,10,5,5,5 5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,1,prostrong,mic,59,64,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,1,prostrong,mic,66,75,10,5,5,5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,1,basic,mic,43,45,3,5,5,5 5 5,390,0,0,0,0
+dev3,waver,1,basic,mic,47,56,10,5,5,5 5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,1,basic,mic,59,64,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,1,basic,mic,66,75,10,5,5,5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,2,standard,mic,37,38,2,1,2,1 2,390,1,0,0,0
+dev3,waver,2,standard,mic,43,48,6,5,5,5 5 5 5 5 5,317,0,0,0,0
+dev3,waver,2,standard,mic,50,55,6,5,5,5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,2,standard,mic,58,75,18,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,2,prostrong,mic,43,48,6,5,5,5 5 5 5 5 5,317,0,0,0,0
+dev3,waver,2,prostrong,mic,50,57,8,5,5,5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,2,prostrong,mic,59,67,9,5,5,5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,2,prostrong,mic,69,74,6,5,5,5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,2,basic,mic,43,48,6,5,5,5 5 5 5 5 5,317,0,0,0,0
+dev3,waver,2,basic,mic,50,57,8,5,5,5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,2,basic,mic,59,67,9,5,5,5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,2,basic,mic,69,74,6,5,5,5 5 5 5 5 5,388,0,0,0,0
+dev3,after_turn,4,prostrong,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,after_turn,4,basic,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,same_again,4,prostrong,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,same_again,4,basic,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,up_octave,4,prostrong,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,up_octave,4,basic,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,new_step,4,prostrong,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,new_step,4,basic,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,fall_silent,4,prostrong,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,fall_silent,4,basic,mic,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,waver,4,standard,mic,34,37,4,1,2,1 2 2 2,390,1,0,0,0
+dev3,waver,4,standard,mic,45,50,6,1,5,1 2 5 5 5 5,390,0,0,0,0
+dev3,waver,4,standard,mic,52,60,9,5,5,5 5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,4,standard,mic,62,74,13,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,4,prostrong,mic,34,37,4,1,2,1 2 2 2,390,1,0,0,0
+dev3,waver,4,prostrong,mic,45,50,6,1,5,1 2 5 5 5 5,390,0,0,0,0
+dev3,waver,4,prostrong,mic,52,60,9,5,5,5 5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,4,prostrong,mic,62,74,13,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,4,basic,mic,34,37,4,1,2,1 2 2 2,390,1,0,0,0
+dev3,waver,4,basic,mic,45,50,6,1,5,1 2 5 5 5 5,390,0,0,0,0
+dev3,waver,4,basic,mic,52,60,9,5,5,5 5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,4,basic,mic,62,74,13,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,5,standard,mic,31,36,6,1,2,1 2 2 2 2 2,388,1,0,0,0
+dev3,waver,5,standard,mic,41,75,35,1,5,1 2 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,5,prostrong,mic,31,36,6,1,2,1 2 2 2 2 2,388,1,0,0,0
+dev3,waver,5,prostrong,mic,41,75,35,1,5,1 2 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,5,basic,mic,31,36,6,1,2,1 2 2 2 2 2,388,1,0,0,0
+dev3,waver,5,basic,mic,41,75,35,1,5,1 2 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,after_turn,6,standard,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,prostrong,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,basic,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,same_again,6,standard,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,same_again,6,prostrong,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,same_again,6,basic,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,up_octave,6,standard,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,up_octave,6,prostrong,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,up_octave,6,basic,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,new_step,6,standard,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,new_step,6,prostrong,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,new_step,6,basic,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,fall_silent,6,standard,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,fall_silent,6,prostrong,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,fall_silent,6,basic,mic,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,waver,6,standard,mic,29,32,4,1,3,1 3 2 3,388,1,0,0,0
+dev3,waver,6,standard,mic,37,37,1,1,1,1,388,1,0,0,0
+dev3,waver,6,standard,mic,43,43,1,5,5,5,318,0,0,0,0
+dev3,waver,6,standard,mic,45,58,14,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,standard,mic,60,66,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,standard,mic,68,74,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,prostrong,mic,29,32,4,1,3,1 3 2 3,388,1,0,0,0
+dev3,waver,6,prostrong,mic,37,37,1,1,1,1,388,1,0,0,0
+dev3,waver,6,prostrong,mic,43,43,1,5,5,5,318,0,0,0,0
+dev3,waver,6,prostrong,mic,45,58,14,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,prostrong,mic,60,66,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,prostrong,mic,68,74,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,basic,mic,29,32,4,1,3,1 3 2 3,388,1,0,0,0
+dev3,waver,6,basic,mic,37,37,1,1,1,1,388,1,0,0,0
+dev3,waver,6,basic,mic,43,43,1,5,5,5,318,0,0,0,0
+dev3,waver,6,basic,mic,45,58,14,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,basic,mic,60,66,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,6,basic,mic,68,74,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,beat_after,8,prostrong,mic,50,54,5,1,2,1 2 2 2 2,390,1,0,0,0
+dev3,beat_after,8,basic,mic,50,54,5,1,2,1 2 2 2 2,390,1,0,0,0
+dev3,waver,8,standard,mic,47,50,4,5,5,5 5 5 5,390,0,0,0,0
+dev3,waver,8,standard,mic,56,63,8,5,5,5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,8,standard,mic,66,74,9,5,5,5 5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,8,prostrong,mic,47,61,15,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,8,prostrong,mic,63,75,13,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,8,basic,mic,47,61,15,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,8,basic,mic,63,75,13,5,5,5 5 5 5 5 5 5 5 5 5 5 5 5,,,,,
+dev3,waver,9,standard,mic,43,45,3,5,5,5 5 5,390,0,0,0,0
+dev3,waver,9,standard,mic,52,58,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,9,standard,mic,60,65,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,9,standard,mic,68,75,8,5,5,5 5 5 5 5 5 5 5,,,,,
+dev3,waver,9,prostrong,mic,43,45,3,5,5,5 5 5,390,0,0,0,0
+dev3,waver,9,prostrong,mic,52,58,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,9,prostrong,mic,60,65,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,9,prostrong,mic,68,74,7,5,5,5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,9,basic,mic,43,45,3,5,5,5 5 5,390,0,0,0,0
+dev3,waver,9,basic,mic,52,58,7,5,5,5 5 5 5 5 5 5,318,0,0,0,0
+dev3,waver,9,basic,mic,60,65,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,9,basic,mic,68,74,7,5,5,5 5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,10,standard,mic,43,48,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,10,standard,mic,50,57,8,5,5,5 5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,10,standard,mic,59,64,6,5,5,5 5 5 5 5 5,317,0,0,0,0
+dev3,waver,10,standard,mic,66,71,6,5,5,5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,10,standard,mic,74,75,2,5,5,5 5,,,,,
+dev3,waver,10,prostrong,mic,43,48,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,10,prostrong,mic,50,56,7,5,5,5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,10,prostrong,mic,59,63,5,5,5,5 5 5 5 5,317,0,0,0,0
+dev3,waver,10,prostrong,mic,66,71,6,5,5,5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,10,prostrong,mic,73,75,3,5,5,5 5 5,,,,,
+dev3,waver,10,basic,mic,43,48,6,5,5,5 5 5 5 5 5,390,0,0,0,0
+dev3,waver,10,basic,mic,50,56,7,5,5,5 5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,10,basic,mic,59,63,5,5,5,5 5 5 5 5,317,0,0,0,0
+dev3,waver,10,basic,mic,66,71,6,5,5,5 5 5 5 5 5,388,0,0,0,0
+dev3,waver,10,basic,mic,73,75,3,5,5,5 5 5,,,,,
+dev3,after_turn,4,prostrong,split,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,after_turn,4,prostrong,reset,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,after_turn,4,basic,split,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,after_turn,4,basic,reset,49,50,2,1,2,1 2,388,1,0,0,0
+dev3,after_turn,6,standard,split,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,standard,reset,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,prostrong,split,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,prostrong,reset,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,basic,split,33,36,4,1,2,1 2 2 2,388,1,0,0,0
+dev3,after_turn,6,basic,reset,33,36,4,1,2,1 2 2 2,388,1,0,0,0

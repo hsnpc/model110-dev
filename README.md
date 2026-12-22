@@ -1,10 +1,10 @@
-# Instrument Tuner 110 · 0.1.1-dev2 development kit
+# Instrument Tuner 110 · 0.1.1-dev3 development kit
 
-[MONO tuning response](docs/v0.1.1-dev2/DEVELOPMENT.md) · [Validation](validation/v0.1.1-dev2/README.md) · [Open the local viewer](validation/v0.1.1-dev2/index.html) · [Replay](tests/v0.1.1-dev2/README.md) · [Previous releases](docs/README.md)
+[MONO modulation and settling](docs/v0.1.1-dev3/DEVELOPMENT.md) · [Validation](validation/v0.1.1-dev3/README.md) · [Open the local viewer](validation/v0.1.1-dev3/index.html) · [Replay](tests/v0.1.1-dev3/README.md) · [Previous releases](docs/README.md)
 
 This kit contains the host tests, engineering records and measured results for [Instrument Tuner 110](https://github.com/hsnpc/model110). Extract the Android source and Dev archives side by side. Keep the instrument bank and private recordings outside both folders.
 
-The current build keeps version code 19 and the existing closed-test history. MONO can use a more recent phase observation after a confirmed pitch turn. Use the [offline explorer](validation/v0.1.1-dev2/index.html) to compare individual callbacks, including missed trials and remaining regressions. The [dev1 onset explorer](validation/v0.1.1-dev1/index.html) is still available. All tests, traces and reports stay outside the Android project.
+The current build keeps version code 19 and the existing closed-test history. MONO checks for verified slow cycles and attenuates isolated fundamental drift during decay. The [offline explorer](validation/v0.1.1-dev3/index.html) shows the paired callback traces, including examples of transition errors. See the [previous dev2 study](validation/v0.1.1-dev2/README.md) for the original reversal correction. All tests, traces and reports stay outside the Android project.
 
 [Closed-test release](docs/v0.1.0/RELEASE.md) · [Replay the v0.0.18 comparisons](tests/release18/README.md) · [Explore the matched readings](validation/v018/index.html)
 
@@ -19,7 +19,7 @@ python3 tests/verify.py
 
 The first command checks MONO, transitions and range limits. The second includes the extended Gemini suites. The default project path is `../InstrumentTuner110_Android`. To use a different checkout, pass `--app-root ../model110`. Generated results go to `build/host/` unless you specify `--out`.
 
-For recorded comparisons, extract `InstrumentTuner110_RealAudio_v0.0.6_Expanded.zip` alongside the Dev folder. The [validation report](validation/v0.1.1-dev2/README.md) identifies the panels and external inputs used for this release.
+For recorded comparisons, extract `InstrumentTuner110_RealAudio_v0.0.6_Expanded.zip` alongside the Dev folder. The [validation report](validation/v0.1.1-dev3/README.md) identifies the panels and external inputs used for this release.
 
 ## Where to look
 

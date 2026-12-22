@@ -1,0 +1,4 @@
+tolerance_c,steps,supported,dev2_over5,dev2_opposing,dev2_step_error_over5,dev3_over5,dev3_opposing,dev3_step_error_over5
+0,19,4,1,1,4,8,0,4
+0.5,19,4,1,1,4,8,0,4
+1.0,19,4,1,1,4,8,0,4

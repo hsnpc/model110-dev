@@ -1,0 +1,13 @@
+version,id,group,trials,stop_500ms,inactive,post_release_500ms,censored,recoil1,recoil5
+dev2,ext_bassrecorder_069_62747f5e,all,54,54,48,6,0,4,2
+dev2,ext_bassrecorder_069_62747f5e,original-mode-align,2,2,2,0,0,,
+dev2,ext_renaissanceorgan_056_938a8c3d,all,54,27,24,0,30,,
+dev2,ext_renaissanceorgan_056_938a8c3d,original-mode-align,2,1,2,0,0,,
+dev2,orch_clarinetsus_089_v1_26fcfd,all,54,54,54,0,0,,
+dev2,orch_clarinetsus_089_v1_26fcfd,original-mode-align,2,2,2,0,0,,
+dev3,ext_bassrecorder_069_62747f5e,all,54,54,48,6,0,4,2
+dev3,ext_bassrecorder_069_62747f5e,original-mode-align,2,2,2,0,0,,
+dev3,ext_renaissanceorgan_056_938a8c3d,all,54,27,24,0,30,,
+dev3,ext_renaissanceorgan_056_938a8c3d,original-mode-align,2,1,2,0,0,,
+dev3,orch_clarinetsus_089_v1_26fcfd,all,54,54,54,0,0,,
+dev3,orch_clarinetsus_089_v1_26fcfd,original-mode-align,2,2,2,0,0,,

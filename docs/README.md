@@ -6,6 +6,7 @@ Each report describes the tested release, including its limitations. The plan re
 
 | Release | Engineering record | Results | Replay guide | Offline viewer |
 |---|---|---|---|---|
+| 0.1.1-dev3 | [MONO modulation and settling](v0.1.1-dev3/DEVELOPMENT.md) · [Plan](v0.1.1-dev3/PLAN.md) | [Report](../validation/v0.1.1-dev3/README.md) | [Replay](../tests/v0.1.1-dev3/README.md) | [Callback explorer](../validation/v0.1.1-dev3/index.html) |
 | 0.1.1-dev2 | [MONO tuning response](v0.1.1-dev2/DEVELOPMENT.md) | [Report](../validation/v0.1.1-dev2/README.md) | [Replay](../tests/v0.1.1-dev2/README.md) | [Turn explorer](../validation/v0.1.1-dev2/index.html) |
 | 0.1.1-dev1 | [Baseline](v0.1.1-dev1/BASELINE.md) | [Report](../validation/v0.1.1-dev1/README.md) | [Replay](../tests/v0.1.1-dev1/README.md) | [Onset explorer](../validation/v0.1.1-dev1/index.html) |
 | 0.1.0 | [Release](v0.1.0/RELEASE.md) | [Report](../validation/v0.1.0/README.md) | [Replay guide](../tests/release19/README.md) | [Motion](../validation/v0.1.0/motion/README.md) |

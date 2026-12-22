@@ -1,0 +1,1 @@
+panel,id,rate,route,mode,pad,family,band,note,sample,dev1_hz,dev2_hz,dev3_hz,ms,guide_hz,e1_c,e2_c,e3_c,window_ms,window_guide_hz,window_e1_c,window_e2_c,window_e3_c,target_hz,dev2_nearest_midi,dev3_nearest_midi,delta_cents,position,length

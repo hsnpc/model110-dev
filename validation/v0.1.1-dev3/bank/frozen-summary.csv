@@ -1,0 +1,7 @@
+group,guide,total,supported,clips,changed,dev1_mae_c,dev2_mae_c,dev3_mae_c,closer,farther
+all,callback,229,205,21,0,5.438881,2.947749,2.947749,0,0
+all,window,229,205,21,0,4.839844,0.646852,0.646852,0,0
+first,callback,55,55,19,0,5.899616,2.758922,2.758922,0,0
+first,window,55,55,19,0,6.830092,0.560058,0.560058,0,0
+last,callback,55,55,19,0,3.785045,4.389143,4.389143,0,0
+last,window,55,55,19,0,2.40695,0.884263,0.884263,0,0

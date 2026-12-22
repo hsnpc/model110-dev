@@ -1,0 +1,3 @@
+Verified 9 dev2 bank tables and 16 auxiliary tables against archived hashes.
+All 25 original host result tables match archived dev2 digests.
+Verified all 69,390 dev2 stream hashes against the original host cache.

@@ -1,0 +1,21 @@
+# Build and identity checks
+
+[App file hashes](dev3.sha256) · [Dev2 source hashes](../../v0.1.1-dev2/build/dev2.sha256) · [Input hashes](inputs.sha256) · [Host identities](native.sha256) · [Android source archive](package.sha256)
+
+Version code 19 and version name 0.1.1-dev3. The Android source ZIP contains 93 files, including the local SDK path for the requested Windows setup. Git ignores local.properties and app/release. The only differences from the prior package are the new version in app/build.gradle and app/src/main/assets/index.html and the MONO implementation in app/src/main/cpp/mono/strobe.cpp. The project language, public settings, build configuration, closed-test history, permissions and polyphonic engine are unchanged.
+
+The [source and history check](app.log) exercises English, Korean and unknown-locale fallback. The [offline viewer check](viewer.log) drives the chart controls in Node with simulated page elements at two widths. The Chromium launcher was present without a usable browser binary. Visual rendering remains unchecked. The app's strobe logic is exercised in its own [display replay](../continuity/README.md).
+
+The [build record](build.json) uses the portable host compiler. The legacy builder checks its source flag against the original early-release validation/results.json. A false reference_sources_match on this revision is expected. The actual comparison is against the separately verified dev2 inventory and the archived input hashes. Host binaries are excluded from the archives. The final build uses all 29 portable core translation units. The additional [debug trace build](debug.log) includes device_trace.cpp. Both portable executables run the transition plan. The [sanitizer run](sanitize.log) covers 36 scenarios with address and undefined behavior sanitizers on 2,736 published frames. The optional native observer in the Dev kit is compiled separately from both.
+
+The [Android assembleDebug attempt](gradle.log) stopped at the Gradle wrapper download. The distribution was absent from the local cache and the network route to services.gradle.org was unavailable. No APK or AAB was built, installed or published. Android NDK compilation, microphone capture, device heat, audio latency and real rendering remain unverified.
+
+## Historical controls
+
+The [host log](host.log) covers 36 treble transitions, range and mode isolation, the guide tone, 315 daily trials (259 guarded and 56 diagnostic), the portable JNI pre-gain and frame encoder, and the [20 historical suites](suites.json). There were 250 passed checks, 19 skipped optional legacy fixtures and zero failures. The nineteen unavailable audio checks were not counted as passes. The separate three-performance study uses other recordings. Diagnostic cases retain existing errors. Every row of transitions.csv, limits.csv, trials.csv and frames.csv matches dev2. The 36 trace-build transitions match the ordinary executable. The [48 kHz sidecar checks](sidecar.log) retain their original limits.
+
+## Thread timing
+
+The [benchmark](benchmark.csv) reports thread CPU seconds divided by the duration of the mono stream, multiplied by 100. The main comparison uses 48 kHz in 480-sample chunks, six measured five-second streams per scene and build and one unmeasured warmup per three measured repetitions. Builds run serially in forward and reverse order. Each trial resets the engine. Creating the input is excluded. Every scene produced 209 callbacks per run. The sum of published frequencies is a coarse workload check.
+
+In the [first pass](initial-timing.csv) all six workloads shared the same frequency sums between engines. Those scenarios did not demonstrate a changed output. The second pass repeated all six and added a 440 Hz carrier with a delayed 2.2 Hz modulation that demonstrably changes output. On this case, the [median](timing.csv) changed from 4.006% to 4.333% of one host core, an increase of 0.327 percentage points. Steady input increased from 5.937% to 6.919%, while the same pair in the first pass was 6.363% and 6.254%. The spread is substantial. No speedup or phone power conclusion follows from these measurements. The [raw first pass](initial-benchmark.csv) is included for transparency.

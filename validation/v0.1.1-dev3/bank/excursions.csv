@@ -1,0 +1,11 @@
+panel,id,rate,route,mode,pad,family,band,note,begin,hops,eligible,peak_dev2,peak_dev3,end_sample,end_ms,remaining_ms,callbacks_left,next_voiced,next_target_same,final_guide_hz,peak_change_c
+native,iowa_flute_nonvib_ff_a4,44100,direct,standard,0,Woodwind,C2-B5,A4,73500,2,0,,,74550,1190.4762,9.5238,0,,,,7.552077168705066
+native,iowa_flute_nonvib_ff_a4,44100,direct,strong,0,Woodwind,C2-B5,A4,73500,2,0,,,74550,1190.4762,9.5238,0,,,,7.553312004126052
+native,iowa_flute_nonvib_ff_a4,44100,mic,prostrong,0,Woodwind,C2-B5,A4,73500,2,0,,,74550,1190.4762,9.5238,0,,,,7.560055215351359
+native,iowa_flute_nonvib_ff_a4,44100,mic,standard,0,Woodwind,C2-B5,A4,73500,2,0,,,74550,1190.4762,9.5238,0,,,,7.5528120423504514
+native,iowa_flute_nonvib_ff_a4,44100,mic,strong,0,Woodwind,C2-B5,A4,73500,2,0,,,74550,1190.4762,9.5238,0,,,,7.560055215351359
+balanced,iop_altoflute_ff_c4b4_069,44100,direct,standard,583,Woodwind,C2-B5,A4,55650,1,1,0.508403022303303,0.0,55650,748.6848,451.3152,18,1,1,443.1680084015235,2.4772756590059344
+balanced,iop_altoflute_ff_c4b4_069,44100,direct,standard,700,Woodwind,C2-B5,A4,55650,1,1,0.0,2.478288911108181,55650,746.0317,453.9683,19,1,1,442.9017159715074,3.5199369505404974
+balanced,iowa_flute_nonvib_ff_a4,44100,mic,standard,117,Woodwind,C2-B5,A4,73500,2,0,,,74550,1187.8231,12.1769,0,,,,7.581471951460865
+balanced,iowa_flute_nonvib_ff_a4,44100,mic,standard,233,Woodwind,C2-B5,A4,73500,2,0,,,74550,1185.1927,14.8073,0,,,,4.873970836985916
+balanced,iowa_flute_nonvib_ff_a4,44100,mic,standard,350,Woodwind,C2-B5,A4,74550,1,0,,,74550,1182.5397,17.4603,0,,,,5.127523521707926
