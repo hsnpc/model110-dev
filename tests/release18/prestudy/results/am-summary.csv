@@ -1,0 +1,7 @@
+group,name,n,first3_16,observed_after_16,no_more_samples_16,no_more_valid_16,later_outside_16,later_behind_16,out3_16,late3_16,tail3_available_16,large_reverse_16,first3_17,observed_after_17,no_more_samples_17,no_more_valid_17,later_outside_17,later_behind_17,out3_17,late3_17,tail3_available_17,large_reverse_17,gained
+path,fast,144,36,36,0,0,15,10,7,7,43,16,36,36,0,0,15,10,7,7,43,19,0
+path,late,144,8,0,2,6,0,0,0,2,44,7,18,4,2,12,3,3,0,3,44,7,10
+path,slow,144,8,6,2,0,0,0,0,2,44,21,8,6,2,0,0,0,0,2,44,24,0
+path,trough,144,44,42,0,2,20,12,5,6,45,16,44,42,0,2,23,12,5,6,45,16,0
+gained,0,566,96,84,4,8,35,22,12,17,172,60,96,84,4,8,38,22,12,17,172,66,0
+gained,1,10,0,0,0,0,0,0,0,0,4,0,10,4,0,6,3,3,0,1,4,0,10

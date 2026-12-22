@@ -1,0 +1,6 @@
+OK en entries 60 Basic and Pro, open, history, back, close
+OK ko entries 60 Basic and Pro, open, history, back, close
+OK unknown entries 60 Basic and Pro, open, history, back, close
+History height cap and scrolling declarations present
+Release and history OK, 18 versions, 29 translation units
+Debug observer and silent host input OK, 41 hops

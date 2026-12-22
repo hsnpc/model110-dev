@@ -1,0 +1,6 @@
+path,n,post_n,post_blank,post_wrong,settled,settled5,end1,over5,invalid_grid,margin,backward,stationary_over5,jumps5,targets
+fixed,72,1512,0,0,72,72,72,0,0,0,0,0,0,0
+fixed_ref,72,1512,0,0,52,66,72,41,0,0,0,41,5,72
+dry,72,1512,0,0,65,72,72,14,0,0,48,0,152,18
+turn,72,1512,0,0,19,39,72,234,0,0,6,0,72,18
+turn_ref,72,1512,0,0,7,23,72,294,0,0,0,0,50,96

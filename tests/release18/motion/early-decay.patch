@@ -1,0 +1,14 @@
+--- v018/decay.cpp
++++ early/decay.cpp
+@@ -82,10 +82,7 @@
+         if (std::max(root, sibling) < 0.03 * level) continue;
+         const double priorRoot = lineLevel(input, low, 2);
+         const double priorSibling = lineLevel(input, other, 2);
+-        // A third-subharmonic claim needs a stronger root. At that frequency the
+-        // same window contains fewer cycles and can pick up residual low lines.
+-        const double rootFloor = order == 3 ? 0.10 : 0.065;
+-        if (root > rootFloor * level && sibling > 0.065 * level &&
++        if (root > 0.065 * level && sibling > 0.065 * level &&
+             priorRoot > 0.05 * old && priorSibling > 0.025 * old) return true;
+         // A bowed string can lose almost all of 1f before the last odd
+         // partial fades. Check a longer history for its earlier strength.

@@ -1,0 +1,13 @@
+group,kind,runs,clips,orders_2,orders_3,orders_4,decay_any,selection,series,decay
+all,any,1070,252,209,68,25,0,18556,2,0
+all,upper,346,132,209,68,25,0,5607,0,0
+all,upper_supported,60,24,33,19,7,0,776,0,0
+label_ok,any,893,228,209,68,25,0,14351,2,0
+label_ok,upper,346,132,209,68,25,0,5607,0,0
+label_ok,upper_supported,60,24,33,19,7,0,776,0,0
+postlock,any,432,125,105,23,12,0,5203,2,0
+postlock,upper,148,68,105,23,12,0,1707,0,0
+postlock,upper_supported,35,11,31,3,0,0,422,0,0
+first_lock_missing,any,461,127,104,45,13,0,9148,0,0
+first_lock_missing,upper,198,73,104,45,13,0,3900,0,0
+first_lock_missing,upper_supported,25,13,2,16,7,0,354,0,0

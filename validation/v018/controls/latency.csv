@@ -1,0 +1,135 @@
+panel,metric,trials,common,new,lost,earlier,later,v017,v018,median_delta,min_delta,max_delta
+daily,first_correct_ms,259,259,0,0,0,0,61.0,61.0,0.0,0.0,0.0
+daily,settled_after_turn_ms,259,2,0,0,0,0,99.667,99.667,0.0,0.0,0.0
+daily/diagnostic,first_correct_ms,56,42,0,0,0,0,119.667,119.667,0.0,0.0,0.0
+daily/diagnostic,settled_after_turn_ms,56,2,0,0,0,0,314.167,314.167,0.0,0.0,0.0
+host/transitions,firstMs,36,36,0,0,0,0,71.965,71.965,0.0,0.0,0.0
+dynamic/all,settled_ms,288,214,0,0,4,0,88.5,88.5,0.0,-214.5,0.0
+dynamic/all,midpoint_delay_ms,288,224,0,0,0,0,79.833,79.833,0.0,0.0,0.0
+dynamic/boundary,settled_ms,40,38,0,0,0,0,83.333,83.333,0.0,0.0,0.0
+dynamic/boundary,midpoint_delay_ms,40,40,0,0,0,0,54.333,54.333,0.0,0.0,0.0
+dynamic/fast,settled_ms,40,40,0,0,4,0,316.5,316.5,0.0,-214.5,0.0
+dynamic/fast,midpoint_delay_ms,40,40,0,0,0,0,119.75,119.75,0.0,0.0,0.0
+dynamic/fine,settled_ms,64,62,0,0,0,0,67.0,67.0,0.0,0.0,0.0
+dynamic/fine,midpoint_delay_ms,64,64,0,0,0,0,118.833,118.833,0.0,0.0,0.0
+dynamic/return,settled_ms,40,38,0,0,0,0,69.333,69.333,0.0,0.0,0.0
+dynamic/return,midpoint_delay_ms,40,40,0,0,0,0,67.917,67.917,0.0,0.0,0.0
+dynamic/slow,settled_ms,40,36,0,0,0,0,88.5,88.5,0.0,0.0,0.0
+dynamic/slow,midpoint_delay_ms,40,40,0,0,0,0,73.5,73.5,0.0,0.0,0.0
+dynamics/recorded,midpoint_delay_ms,56,51,0,0,0,0,91.667,91.667,0.0,0.0,0.0
+balanced,stable_ms,960,604,0,0,0,0,167.167,167.167,0.0,0.0,0.0
+balanced/basic,stable_ms,320,200,0,0,0,0,167.167,167.167,0.0,0.0,0.0
+balanced/prostrong,stable_ms,320,200,0,0,0,0,167.167,167.167,0.0,0.0,0.0
+balanced/standard,stable_ms,320,204,0,0,0,0,166.19,166.19,0.0,0.0,0.0
+balanced/Bowed,stable_ms,120,56,0,0,0,0,146.667,146.667,0.0,0.0,0.0
+balanced/Brass,stable_ms,120,40,0,0,0,0,190.0,190.0,0.0,0.0,0.0
+balanced/Free reed,stable_ms,120,94,0,0,0,0,174.762,174.762,0.0,0.0,0.0
+balanced/Organ,stable_ms,120,68,0,0,0,0,124.0,124.0,0.0,0.0,0.0
+balanced/Piano,stable_ms,120,94,0,0,0,0,166.19,166.19,0.0,0.0,0.0
+balanced/Pitched percussion,stable_ms,120,108,0,0,0,0,161.905,161.905,0.0,0.0,0.0
+balanced/Plucked,stable_ms,120,76,0,0,0,0,167.167,167.167,0.0,0.0,0.0
+balanced/Woodwind,stable_ms,120,68,0,0,0,0,190.0,190.0,0.0,0.0,0.0
+neighbors,stable_ms,1062,856,0,0,0,0,121.572,121.572,0.0,0.0,0.0
+neighbors/basic,stable_ms,354,282,0,0,0,0,122.667,122.667,0.0,0.0,0.0
+neighbors/prostrong,stable_ms,354,283,0,0,0,0,122.667,122.667,0.0,0.0,0.0
+neighbors/standard,stable_ms,354,291,0,0,0,0,119.5,119.5,0.0,0.0,0.0
+descending,stable_ms,108,108,0,0,0,0,146.0,146.0,0.0,0.0,0.0
+descending/basic,stable_ms,36,36,0,0,0,0,146.0,146.0,0.0,0.0,0.0
+descending/prostrong,stable_ms,36,36,0,0,0,0,146.0,146.0,0.0,0.0,0.0
+descending/standard,stable_ms,36,36,0,0,0,0,146.0,146.0,0.0,0.0,0.0
+pairs,stable_ms,80,50,0,0,1,1,139.773,139.773,0.0,-23.81,23.81
+range/guards,third_ms,400,365,0,0,0,0,172.381,172.381,0.0,0.0,0.0
+range/partners,third_ms,500,406,0,0,0,0,197.167,197.167,0.0,0.0,0.0
+range/recorded,third_ms,252,176,0,0,0,0,241.833,241.833,0.0,0.0,0.0
+range/shifted,third_ms,252,155,0,0,0,0,259.333,259.333,0.0,0.0,0.0
+range/acoustic,third_ms,2280,1559,0,0,0,0,298.167,298.167,0.0,0.0,0.0
+retention/main,stable_ms,640,535,0,0,0,0,131.042,131.042,0.0,0.0,0.0
+retention/extra,stable_ms,56,44,0,0,0,0,183.428,183.428,0.0,0.0,0.0
+sparse/fixed,hit_ms,12,12,0,0,0,0,63.167,63.167,0.0,0.0,0.0
+sparse/moving,hit_ms,72,33,2,1,0,3,281.333,281.333,0.0,0.0,23.834
+sparse/1.5,hit_ms,24,8,0,0,0,0,186.0,186.0,0.0,0.0,0.0
+sparse/3.0,hit_ms,24,14,0,0,0,0,272.695,272.695,0.0,0.0,0.0
+sparse/6.0,hit_ms,24,11,2,1,0,3,281.333,302.0,0.0,0.0,23.834
+probes/all,third_ms,10504,9210,0,0,1,0,167.333,167.333,0.0,-23.809,0.0
+probes/detune,third_ms,6004,5431,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/locked,third_ms,948,633,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/random,third_ms,768,650,0,0,1,0,150.594,150.594,0.0,-23.809,0.0
+probes/rate,third_ms,474,425,0,0,0,0,142.857,142.857,0.0,0.0,0.0
+probes/reference,third_ms,2054,1845,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/tail,third_ms,256,226,0,0,0,0,166.621,166.621,0.0,0.0,0.0
+probes/standard,third_ms,5252,4738,0,0,1,0,167.333,167.333,0.0,-23.809,0.0
+probes/strong,third_ms,5252,4472,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/A0-B1,third_ms,278,263,0,0,0,0,193.673,193.673,0.0,0.0,0.0
+probes/C2-B5,third_ms,8254,7156,0,0,1,0,167.333,167.333,0.0,-23.809,0.0
+probes/C6-B6,third_ms,1088,1040,0,0,0,0,119.667,119.667,0.0,0.0,0.0
+probes/C7-C8,third_ms,884,751,0,0,0,0,119.667,119.667,0.0,0.0,0.0
+probes/Bowed,third_ms,728,698,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/Brass,third_ms,968,952,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/Free reed,third_ms,488,473,0,0,0,0,119.667,119.667,0.0,0.0,0.0
+probes/Organ,third_ms,368,249,0,0,1,0,186.0,186.0,0.0,-23.809,0.0
+probes/Piano,third_ms,1448,1315,0,0,0,0,119.667,119.667,0.0,0.0,0.0
+probes/Pitched percussion,third_ms,1928,1335,0,0,0,0,167.333,167.333,0.0,0.0,0.0
+probes/Plucked,third_ms,1808,1537,0,0,0,0,191.167,191.167,0.0,0.0,0.0
+probes/Woodwind,third_ms,2768,2651,0,0,0,0,143.5,143.5,0.0,0.0,0.0
+fades/all,early_ms,1872,1518,0,0,0,0,138.729,138.729,0.0,0.0,0.0
+fades/all,late_ms,1872,1131,0,0,0,0,62.417,62.417,0.0,0.0,0.0
+fades/C0,early_ms,192,3,0,0,0,0,490.333,490.333,0.0,0.0,0.0
+fades/C0,late_ms,192,20,0,0,0,0,61.392,61.392,0.0,0.0,0.0
+fades/C8,early_ms,192,75,0,0,0,0,180.5,180.5,0.0,0.0,0.0
+fades/C8,late_ms,192,63,0,0,0,0,61.833,61.833,0.0,0.0,0.0
+fades/damp,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/dry,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/dry,late_ms,144,132,0,0,0,0,58.889,58.889,0.0,0.0,0.0
+fades/fade12,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/fade12,late_ms,144,132,0,0,0,0,58.889,58.889,0.0,0.0,0.0
+fades/fade24,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/fade24,late_ms,144,132,0,0,0,0,58.889,58.889,0.0,0.0,0.0
+fades/fade6,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/fade6,late_ms,144,132,0,0,0,0,58.889,58.889,0.0,0.0,0.0
+fades/handoff,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/handoff,late_ms,144,104,0,0,0,0,163.062,163.062,0.0,0.0,0.0
+fades/live,early_ms,48,48,0,0,0,0,122.833,122.833,0.0,0.0,0.0
+fades/live,late_ms,48,45,0,0,0,0,63.0,63.0,0.0,0.0,0.0
+fades/mute,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/reference,early_ms,288,288,0,0,0,0,122.833,122.833,0.0,0.0,0.0
+fades/reference,late_ms,288,270,0,0,0,0,61.542,61.542,0.0,0.0,0.0
+fades/restart,early_ms,144,138,0,0,0,0,143.537,143.537,0.0,0.0,0.0
+fades/restart,late_ms,144,101,0,0,0,0,154.875,154.875,0.0,0.0,0.0
+original motion/all,midpoint_delay_ms,416,366,0,0,2,0,91.0,91.0,0.0,-143.0,0.0
+original motion/all,settle_ms,416,338,2,0,7,0,93.167,93.167,0.0,-143.0,0.0
+original motion/all,settle1c_ms,416,365,1,0,8,0,69.333,69.333,0.0,-286.0,0.0
+original motion/single,midpoint_delay_ms,312,284,0,0,2,0,91.0,91.0,0.0,-143.0,0.0
+original motion/single,settle_ms,312,276,0,0,2,0,83.333,83.333,0.0,-143.0,0.0
+original motion/single,settle1c_ms,312,290,0,0,2,0,69.333,69.333,0.0,-143.0,0.0
+overlap,first_new_ms,32,28,0,0,0,0,113.667,113.667,0.0,0.0,0.0
+recorded,three_frame_midpoint_delay_ms,738,499,11,0,14,5,162.62,162.62,0.0,-357.14,190.48
+recorded,scaled_settle_delay_ms,738,383,11,1,17,11,223.81,233.81,0.0,-238.1,333.67
+recorded/Bowed,three_frame_midpoint_delay_ms,108,84,2,0,0,2,162.38,162.62,0.0,0.0,166.67
+recorded/Bowed,scaled_settle_delay_ms,108,73,2,0,4,2,241.9,241.9,0.0,-238.1,238.1
+recorded/Brass,three_frame_midpoint_delay_ms,82,64,2,0,0,0,158.81,158.81,0.0,0.0,0.0
+recorded/Brass,scaled_settle_delay_ms,82,42,0,1,2,0,241.9,241.9,0.0,-23.81,0.0
+recorded/Free reed,three_frame_midpoint_delay_ms,80,67,2,0,4,0,162.14,162.14,0.0,-47.62,0.0
+recorded/Free reed,scaled_settle_delay_ms,80,58,0,0,2,3,188.1,188.1,0.0,-47.62,23.81
+recorded/Organ,three_frame_midpoint_delay_ms,72,62,2,0,0,0,166.43,166.43,0.0,0.0,0.0
+recorded/Organ,scaled_settle_delay_ms,72,59,0,0,0,2,233.81,233.81,0.0,0.0,47.62
+recorded/Piano,three_frame_midpoint_delay_ms,108,49,1,0,3,0,186.43,186.43,0.0,-285.71,0.0
+recorded/Piano,scaled_settle_delay_ms,108,25,3,0,1,1,265.71,259.17,0.0,-71.42,71.43
+recorded/Pitched percussion,three_frame_midpoint_delay_ms,82,40,0,0,1,0,182.38,178.69,0.0,-23.81,0.0
+recorded/Pitched percussion,scaled_settle_delay_ms,82,31,0,0,3,1,188.1,188.1,0.0,-47.62,47.62
+recorded/Plucked,three_frame_midpoint_delay_ms,98,39,2,0,0,0,209.76,209.76,0.0,0.0,0.0
+recorded/Plucked,scaled_settle_delay_ms,98,22,2,0,0,0,286.425,286.425,0.0,0.0,0.0
+recorded/Woodwind,three_frame_midpoint_delay_ms,108,94,0,0,6,3,162.62,162.62,0.0,-357.14,190.48
+recorded/Woodwind,scaled_settle_delay_ms,108,73,4,0,5,2,213.17,219.33,0.0,-214.29,333.67
+shapes,cross_ms,300,300,0,0,3,0,198.452,198.452,0.0,-23.8095,0.0
+shapes/vib=0,cross_ms,150,150,0,0,3,0,172.536,172.536,0.0,-23.8095,0.0
+shapes/vib=10,cross_ms,150,150,0,0,0,0,275.952,275.952,0.0,0.0,0.0
+shapes/path=overshoot,cross_ms,60,60,0,0,3,0,267.369,267.369,0.0,-23.8095,0.0
+shapes/path=pause,cross_ms,60,60,0,0,0,0,173.167,173.167,0.0,0.0,0.0
+shapes/path=reverse,cross_ms,60,60,0,0,0,0,182.0,182.0,0.0,0.0,0.0
+shapes/path=start,cross_ms,60,60,0,0,0,0,186.976,186.976,0.0,0.0,0.0
+shapes/path=switch_speed,cross_ms,60,60,0,0,0,0,183.333,183.333,0.0,0.0,0.0
+duets/open,cross_ms,108,2,0,2,0,0,176.75,176.75,0.0,0.0,0.0
+sweep/am,cross_ms,108,99,0,0,0,3,216.167,216.167,0.0,0.0,47.619
+sweep/am,hit3_ms,108,87,0,0,0,0,101.429,101.429,0.0,0.0,0.0
+sweep/dry,cross_ms,108,103,0,0,3,0,73.81,73.81,0.0,-23.809,0.0
+sweep/dry,hit3_ms,108,96,0,0,6,0,78.667,78.667,0.0,-23.81,0.0

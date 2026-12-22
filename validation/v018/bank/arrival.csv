@@ -1,0 +1,16 @@
+id,family,instrument,note,rate,route,mode,timing,ms17,ms18,before,after
+plk_han_062_011,Pitched percussion,Hang,D4,44100,direct,standard,gained,,380.9524,----xxxxxxxxxxxxxxxxx,----xxxxxxxxxx+++++++
+plk_han_067_028,Pitched percussion,Hang,G4,44100,direct,standard,gained,,333.3333,---xxxxxxxxxxxxxxxxxx,---xxxxxx++x+++++++++
+plk_han_062_011,Pitched percussion,Hang,D4,44100,mic,standard,gained,,380.9524,----xxxxxxxxxxxxxxxxx,----xxxxxxxxxx+++++++
+plk_han_067_028,Pitched percussion,Hang,G4,44100,mic,standard,gained,,333.3333,---xxxxxxxxxxxxxxxxxx,---xxxxxx++x+++++++++
+ext_strumstick_078_aa85a5e3,Plucked,Strumstick,F#5,44100,mic,standard,gained,,214.2857,---xxxxxxxxxxxxxxxxxx,---xxxx+++++xxxxxxxxx
+ext_dantranh_080_72c54bc7,Plucked,DanTranh,G#5,48000,direct,standard,gained,,334.1667,----------xxxxxxxxxxx,----------xx+++++++++
+ext_dantranh_080_72c54bc7,Plucked,DanTranh,G#5,48000,direct,strong,gained,,310.3333,---------xxxxxxxxxxx-,---------xx++++xxxxx-
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,48000,mic,prostrong,gained,,215.0,--xxxxxxxxxxxxxxxxxx-,--xxxxx+++++xxxxxxxx-
+ext_dantranh_080_72c54bc7,Plucked,DanTranh,G#5,48000,mic,prostrong,gained,,334.1667,---------xxxxxxxxxxxx,---------xxx++++xxxxx
+ext_renaissanceorgan_064_b9f3cd67,Organ,RenaissanceOrgan,E4,48000,mic,prostrong,gained,,310.3333,---------xxxxxxxxxxxx,---------xx++++++++++
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,48000,mic,standard,gained,,215.0,--xxxxxxxxxxxxxxxxxxx,--xxxxx+++++xxxxxxxxx
+ext_dantranh_080_72c54bc7,Plucked,DanTranh,G#5,48000,mic,standard,gained,,334.1667,----------xxxxxxxxxxx,----------xx+++++xxxx
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,48000,mic,strong,gained,,215.0,--xxxxxxxxxxxxxxxxxx-,--xxxxx+++++xxxxxxxx-
+ext_dantranh_080_72c54bc7,Plucked,DanTranh,G#5,48000,mic,strong,gained,,310.3333,---------xxxxxxxxxxx-,---------xx++++xxxxx-
+ext_renaissanceorgan_064_b9f3cd67,Organ,RenaissanceOrgan,E4,48000,mic,strong,gained,,310.3333,--------xxxxxxxxxxxxx,--------xxx++++++++++

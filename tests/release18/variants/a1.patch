@@ -1,0 +1,80 @@
+--- v017/strobe.cpp
++++ a1/strobe.cpp
+@@ -105,6 +105,45 @@
+     return base * std::exp2(sum / (1200.0 * agree));
+ }
+ 
++// Compare the same carrier before and after a possible small turn. Its
++// static stretch cancels. A shared amplitude null cannot supply a slope.
++double settledCarrier(const FrontEnd& in, double base, double gate) noexcept {
++    const auto n = in.hop_;
++    if (base * n < 3.0 * in.rate_ || in.end_ < 9 * n || base >= in.rate_ * 0.39)
++        return 0.0;
++    double low = 1e99, high = 0.0;
++    for (unsigned j = 0; j < 9; ++j) {
++        double sum = 0.0;
++        for (unsigned i = 0; i < n; ++i) {
++            const double x = in.ring_[(in.end_ - (j + 1) * n + i) & (ringSize - 1)];
++            sum += x * x;
++        }
++        low = std::min(low, sum);
++        high = std::max(high, sum);
++    }
++    if (low < 0.10 * high || low < n * gate * gate) return 0.0;
++    double offset = 0.0, travel = 0.0;
++    unsigned votes = 0;
++    for (unsigned k = 1; k <= 5 && k * base < in.rate_ * 0.42; ++k) {
++        const double guide = base * k;
++        const auto latest = localSlope(in, in.end_, guide);
++        if (latest.level * latest.level * n < high * 0.012) continue;
++        const auto old = localSlope(in, in.end_ - 6 * n, guide);
++        if (old.level * old.level * n < high * 0.012) continue;
++        if (latest.spread > 0.65 || old.spread > 1.8 ||
++            std::abs(latest.offset) > 24.0 || std::abs(old.offset) > 32.0) return 0.0;
++        const double change = latest.offset - old.offset;
++        if (std::abs(change) < 1.1 || change * latest.offset <= 0.0) return 0.0;
++        if (votes && (std::abs(change - travel / votes) > 1.5 ||
++                      std::abs(latest.offset - offset / votes) > 2.4)) return 0.0;
++        offset += latest.offset;
++        travel += change;
++        ++votes;
++    }
++    if (votes < 2 || std::abs(offset / votes) < 0.8) return 0.0;
++    return offset / votes;
++}
++
+ }  // namespace
+ 
+ bool MonoEngine::trebleCarrier(double guide, double gate, double& hz) const noexcept {
+@@ -799,6 +838,23 @@
+         slowPegVotes_ = 0u;
+         lastSlowPegDelta_ = 0.0;
+     }
++    // Re-open the existing tracker only on an independently measured
++    // continuing voice. Never convert a missing observation into a pitch.
++    double landing = 0.0;
++    if (isMic && sameNoteTrack && !onsetActive && !commonNull &&
++        noteTrackHops_ >= 12 && semitoneOverlapHops_ == 0 && !lockIn_.hasPartialSurge() &&
++        ctx_.config_.stringCount == 0 && ctx_.config_.lockedTargetHz <= 0.0 &&
++        cand.clarity > 0.75 && cand.snrProm > 0.50 && spectralRms >= baseGate * 2.0) {
++        const double base = prelimTarget * std::exp2(monoKalman_.x / 1200.0);
++        const double delta = cents(cand.hz, base);
++        if (std::abs(delta) > 0.5 && std::abs(delta) < 26.0) {
++            const double shift = settledCarrier(input_, base, baseGate);
++            if (shift * delta > 0.0 && std::abs(shift - delta) < 3.5) {
++                landing = shift;
++                pegCatchupHops_ = std::max(pegCatchupHops_, 4u);
++            }
++        }
++    }
+     const bool pegActiveOrCatchingUp = (semitoneOverlapHops_ == 0) && ((pllPegSlew >= 0.35) || (pegCatchupHops_ > 0));
+ 
+     double detCents = cents(rawHz, prelimTarget);
+@@ -956,6 +1012,7 @@
+         : baseFcMin;
+     const double betaSpeed = isMic ? 0.165 : 0.185;
+ 
++    if (landing != 0.0) fusedCents = monoKalman_.x + landing;
+     const double prevKalX = monoKalman_.x;
+     double outCents = monoKalman_.step(fusedCents, kalmanCarrierAmp, gammaSnr, dt,
+                                        ctx_.config_.inputProfile, fcMin, betaSpeed, verifiedPegFollow01);

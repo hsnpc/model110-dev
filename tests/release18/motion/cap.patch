@@ -1,0 +1,80 @@
+--- v018/strobe.cpp
++++ e080/strobe.cpp
+@@ -46,7 +46,7 @@
+ // Look back at most 13 hops (~310 ms). This is a corroboration path for
+ // automatic MIC output. It never writes the tracker, capture or pitch state.
+ double recoverTurn(const FrontEnd& input, double base, double gate,
+-                   std::array<double, harmonicCount>& carrierHz, double& priorOffset) noexcept {
++                   std::array<double, harmonicCount>& carrierHz) noexcept {
+     constexpr std::size_t depth = 13;
+     const auto n = input.hop_;
+     // Three cycles per hop keep adjacent harmonics outside the main lobe.
+@@ -76,7 +76,7 @@
+     bool clearFundamental = false;
+     std::array<double, harmonicCount> measured{};
+     unsigned agree = 0;
+-    double sum = 0.0, priorSum = 0.0;
++    double sum = 0.0;
+     for (unsigned order = 1; order <= 5 && order * base < input.rate_ * 0.41; ++order) {
+         const double guide = base * order;
+         const auto after = localSlope(input, input.end_, guide);
+@@ -92,7 +92,6 @@
+         if (order <= measured.size())
+             measured[order - 1] = guide * std::exp2(after.offset / 1200.0);
+         sum += after.offset;
+-        priorSum += before.offset;
+         ++agree;
+         if (order == 1 && before.spread < 0.48 && after.spread < 0.48 &&
+             after.level * after.level * n >= 1.68 * energy[1] &&
+@@ -102,7 +101,6 @@
+         }
+     }
+     if ((!clearFundamental && agree < 2) || std::abs(sum / agree) < 2.6) return 0.0;
+-    priorOffset = priorSum / agree;
+     carrierHz = measured;
+     return base * std::exp2(sum / (1200.0 * agree));
+ }
+@@ -123,7 +121,7 @@
+         recent.level < gate) return 0.0;
+     const auto early = localSlope(in, in.end_ - 7 * n, base);
+     const double move = root.offset - early.offset;
+-    if (early.spread > 4.0 || move * root.offset <= 0.0 || std::abs(move) < 3.5 ||
++    if (early.spread > 4.0 || move * root.offset <= 0.0 || std::abs(move) < 2.0 ||
+         std::abs(move) > 38.0 || early.level < gate) return 0.0;
+ 
+     double low = 1e99, high = 0.0, latest = 0.0;
+@@ -390,10 +388,9 @@
+     // A fresh pair of consistent post-dip observations
+     // may catch up the displayed pitch only, with a short expiry.
+     std::array<double, harmonicCount> carrierHz{};
+-    double priorOffset = 0.0;
+     if (automaticMic && noteTrackHops_ >= 14 && motionOutputHz_ <= 0.0 && cand.clarity >= 0.65 &&
+         std::abs(delta) < 30.0) {
+-        const double recovered = recoverTurn(input_, base, baseGate, carrierHz, priorOffset);
++        const double recovered = recoverTurn(input_, base, baseGate, carrierHz);
+         if (recovered > 0.0) {
+             if (postDipHz_ > 0.0 && std::abs(cents(recovered, postDipHz_)) < 1.4) {
+                 postDipHz_ = std::sqrt(recovered * postDipHz_);
+@@ -417,15 +414,15 @@
+         insideChromaticRange(postDipHz_, ctx_.config_.referenceHz)) {
+         // Accept the full proposal before tapering it. A correction outside
+         // this target must never enter solely through the final half step.
+-        // If the filter already lagged before the dip, that offset is
+-        // not part of the new turn. Use the observed change between
+-        // matching carriers until the spectral estimate catches up.
++        // Limit the step when the independent spectral estimate
++        // still lags. A single post-null reading can otherwise kick the
++        // displayed pitch back against the direction of the turn.
+         const double jump = cents(postDipHz_, base);
+         const bool disputed = std::abs(cents(postDipHz_, cand.hz)) > 4.0;
+-        const bool lagging = priorOffset * jump > 0.0 && std::abs(priorOffset) > 2.0;
+-        const double step = disputed && lagging ? jump - priorOffset : jump;
+-        const double factor = std::min(1.0, postDipAge_ / 2.0);
+-        const double corrected = base * std::exp2(factor * step / 1200.0);
++        const double factor = disputed && std::abs(jump) > 5.0
++            ? std::min(4.5 / std::abs(jump), postDipAge_ / 2.0)
++            : std::min(1.0, postDipAge_ / 2.0);
++        const double corrected = base * std::exp2(factor * jump / 1200.0);
+         if (std::abs(cents(postDipHz_, target)) <= chromaticMarginCents &&
+             std::abs(cents(corrected, target)) <= chromaticMarginCents) {
+             frame.mono = tracked(corrected, target);

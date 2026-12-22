@@ -1,0 +1,9 @@
+metric,count
+frames,23616
+missing_changed,2
+wrong_changed,0
+octave_changed,0
+double_octave_changed,0
+pair_validity_changed,2
+control_pitch_changed,1564
+warped_pitch_changed,1752

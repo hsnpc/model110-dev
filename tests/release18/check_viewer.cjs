@@ -1,0 +1,31 @@
+// Exercise the offline comparison without a browser or network.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const html = fs.readFileSync(process.argv[2], 'utf8');
+const code = html.split('<script>')[1].split('</script>')[0];
+const nodes = new Map();
+const document = {getElementById(id) {
+  assert(html.includes('id="'+id+'"'));
+  if (!nodes.has(id)) nodes.set(id,{value:'',setAttribute(k,v){this[k]=v}});
+  return nodes.get(id);
+}};
+const ctx=vm.createContext({document});
+const run=source=>vm.runInContext(source,ctx);
+run(code);
+assert.equal(run('selected().length'),60);
+assert.equal(run('el("list").innerHTML.split("<article>").length-1'),12);
+assert.equal(run('el("more").onclick();el("list").innerHTML.split("<article>").length-1'),24);
+assert.equal(run('el("result").value="prior";el("result").oninput();selected().length'),35);
+assert.equal(run('el("result").value="initial";el("result").oninput();selected().length'),25);
+assert.equal(run('el("turns").onclick();selected().length'),31);
+assert.equal(run('el("result").value="loss";el("result").oninput();selected().length'),1);
+assert(run('el("list").innerHTML.includes("Trumpet")'));
+assert.equal(run('el("result").value="tones";el("result").oninput();selected().length'),20);
+assert.equal(run('el("result").value="heldout";el("result").oninput();selected().length'),6);
+assert(run('el("query").value="no such trial";el("query").oninput();el("more").hidden'));
+assert(run('data.turns.every(r=>card(r).includes("<circle")&&!/NaN|undefined|Infinity/.test(card(r)))'));
+run('choose("late")');
+assert(run('data.late.every(r=>!/(NaN|undefined|Infinity)/.test(card(r)))'));
+assert.equal(run('data.late.reduce((s,r)=>s+r.after.split("+").length-1,0)'),335);
+console.log('Viewer data, 91 cards, filters, pagination and plots OK.');

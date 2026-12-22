@@ -1,8 +1,10 @@
-# MODEL 110 · v0.0.17 development kit
+# MODEL 110 · v0.0.18 development kit
 
-[Release notes](docs/v017/RELEASE.md) · [Validation results](validation/v017/README.md) · [Development plan](docs/v017/PLAN.md) · [Previous releases](docs/README.md)
+[Release notes](docs/v018/RELEASE.md) · [Validation results](validation/v018/README.md) · [Development plan](docs/v018/PLAN.md) · [Previous releases](docs/README.md)
 
 This kit contains the host tests, engineering records and measured results for [MODEL 110](https://github.com/hsnpc/model110). Extract the Android source and Dev archives side by side. Keep the instrument bank and private recordings outside both folders.
+
+[Replay the v0.0.18 comparisons](tests/release18/README.md) · [Explore the matched readings](validation/v018/index.html)
 
 ## Run the host checks
 
@@ -15,7 +17,7 @@ python3 tests/verify.py
 
 The first command checks MONO, transitions and range limits. The second includes the extended Gemini suites. The default project path is `../InstrumentTuner110_Android`. To use a different checkout, pass `--app-root ../model110`. Generated results go to `build/host/` unless you specify `--out`.
 
-For recorded comparisons, extract `InstrumentTuner110_RealAudio_v0.0.6_Expanded.zip` alongside the Dev folder. The [validation report](validation/v017/README.md) identifies the panels and external inputs used for this release.
+For recorded comparisons, extract `InstrumentTuner110_RealAudio_v0.0.6_Expanded.zip` alongside the Dev folder. The [validation report](validation/v018/README.md) identifies the panels and external inputs used for this release.
 
 ## Where to look
 

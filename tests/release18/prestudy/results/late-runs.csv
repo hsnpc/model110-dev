@@ -1,0 +1,1071 @@
+id,family,note,instrument,route,mode,rate,review,available_ms,i,j,late_start,start,stop,late_count,stage,delay,octave,track
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,direct,standard,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,direct,standard,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,direct,standard,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,direct,standard,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+dddd++++++++++++++++++++++xxx+++++xx++++++++++++
+iowa_flute_vib_ff_a6,Woodwind,A6,FluteVibrato,direct,standard,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--+++++++++++++++++++++++++++++++++++++++++++++xxx+
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,standard,44100,spectral offset at least 50c,1200.0,34,38,34,809.5238,904.7619,4,following,0,0,--++++++++xxxxxxxxxxxx++++xx++++++xxxx+++++xxxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,standard,44100,spectral offset at least 50c,1200.0,43,47,43,1023.8095,1119.0476,4,following,0,0,--++++++++xxxxxxxxxxxx++++xx++++++xxxx+++++xxxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,44100,,1200.0,29,33,29,690.4762,785.7143,4,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,44100,,1200.0,37,42,37,880.9524,1000.0,5,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,direct,standard,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,following,0,0,---++++++++++++++++++++++++++++++++++xx++++++xxx+++
+iowa_flute_vib_ff_e6,Woodwind,E6,FluteVibrato,direct,standard,44100,,1200.0,44,49,44,1047.619,1166.6667,5,following,0,0,---+++++++++++++++++++++++++++++++++++++++++xxxxx++
+iowa_piano_ff_a0,Piano,A0,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_ff_bb7,Piano,A#7,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,4,45,21,95.2381,1071.4286,24,unestablished,-1,0,---+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------
+iowa_piano_mf_a7,Piano,A7,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,2,50,21,47.619,1190.4762,29,unestablished,-1,0,--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-
+iowa_piano_mf_bb7,Piano,A#7,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,3,35,21,71.4286,833.3333,14,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----------------
+iowa_piano_mf_c8,Piano,C8,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,5,37,21,119.0476,880.9524,16,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--------------
+iowa_piano_mf_g7,Piano,G7,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,3,39,21,71.4286,928.5714,18,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------------
+iowa_piano_pp_c1,Piano,C1,Piano,direct,standard,44100,spectral offset at least 50c,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_021_H,Piano,A0,KawaiUpright,direct,standard,44100,,1200.0,23,32,23,547.619,761.9048,9,unestablished,-1,0,-----------------------xxxxxxxxx-------------------
+kw_023_H,Piano,B0,KawaiUpright,direct,standard,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+meta_046_3,Piano,A#2,FeltUpright,direct,standard,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,1,----++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_bag_075_018,Woodwind,D#5,Bagpipe,direct,standard,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,direct,standard,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,direct,standard,44100,spectral offset at least 50c,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,direct,standard,44100,spectral offset at least 50c,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,direct,standard,44100,spectral offset at least 50c,1200.0,13,33,21,309.5238,785.7143,12,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxx++++++++++++++++++
+plk_cg_077_032,Plucked,F5,ClassicalGuitar,direct,standard,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,1,--uuu+++++++++++++u+++uuu+++-----------------------
+plk_eg_061_069,Plucked,C#4,ElectricGuitar,direct,standard,44100,,1200.0,25,28,25,595.2381,666.6667,3,following,0,1,--------+++++++++++++++++UUU+++++++++++++++++++++++
+plk_eg_067_082,Plucked,G4,ElectricGuitar,direct,standard,44100,,1200.0,16,34,21,380.9524,809.5238,13,following,0,1,--xxxx++++++++++UUUUUUUUUUUxxxxxxx++++++++++-------
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,direct,standard,44100,,1200.0,24,35,24,571.4286,833.3333,11,following,0,1,--++++++++++++++++++++++uuuuuuuuuuu++++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,direct,standard,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,------++++++++++++++++++++++++++++uuu++++++++++++++
+plk_eg_085_112,Plucked,C#6,ElectricGuitar,direct,standard,44100,,1200.0,18,51,21,428.5714,1200.0,30,following,0,1,--+uuuuuuuuu++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_han_062_011,Pitched percussion,D4,Hang,direct,standard,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_han_064_018,Pitched percussion,E4,Hang,direct,standard,44100,,1200.0,17,30,21,404.7619,714.2857,9,following,0,0,----------+++++++xxxxxxxxxxxxx---------------------
+plk_han_067_028,Pitched percussion,G4,Hang,direct,standard,44100,,1200.0,3,32,21,71.4286,761.9048,11,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxx-------------------
+plk_han_069_031,Pitched percussion,A4,Hang,direct,standard,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------dddddddddddddddddddddddddddddddddddddd
+plk_han_069_032,Pitched percussion,A4,Hang,direct,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,------+ddddddddddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_han_070_038,Pitched percussion,A#4,Hang,direct,standard,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,1,--uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_bassoonstac_052_v1_83716f,Woodwind,E3,Bassoon,direct,standard,44100,,723.95,25,29,25,595.2381,690.4762,4,following,0,0,----+++++++++++++++++++++xxxx--
+orch_celloenspizz_053_v1_ff44e1,Plucked,F3,CelloPizz,direct,standard,44100,,1200.0,10,35,21,238.0952,833.3333,14,unestablished,-1,0,----------ddddddddddddddddddddddddd----------------
+orch_celloenspizz_077_v2_a0d172,Plucked,F5,CelloPizz,direct,standard,44100,,1006.3,15,33,21,357.1429,785.7143,12,unestablished,-1,0,---------------xxxxxxxxxxxxxxxxxx----------
+orch_celloenstrem_036_v2_c62cd4,Bowed,C2,CelloArco,direct,standard,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,0,------++++++++++++++++xxx++++------------+---+----+
+orch_celloenstrem_047_v1_1265ed,Bowed,B2,CelloArco,direct,standard,44100,,1200.0,42,47,42,1000.0,1119.0476,5,prior,23,0,--xxxx---++++++++++-----------------------xxxxx----
+orch_celloenstrem_050_v1_eedd9f,Bowed,D3,CelloArco,direct,standard,44100,,1200.0,12,35,21,285.7143,833.3333,14,following,0,1,---+++++++++uuuuuuuuuuuuuuuuuuuuuxx--++++++++++++++
+orch_celloenstrem_050_v2_1bd5cb,Bowed,D3,CelloArco,direct,standard,44100,,1200.0,48,51,48,1142.8571,1200.0,3,prior,31,0,--------+++++++++xxxx---------------------------xxx
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,direct,standard,44100,,1200.0,21,25,21,500.0,595.2381,4,following,0,0,----+++++++++++++++++xxxx-------------------------x
+orch_celloenstrem_057_v1_30824d,Bowed,A3,CelloArco,direct,standard,44100,,1200.0,23,29,23,547.619,690.4762,6,following,0,0,------+++++++++++++++++xxxxxx++++++++++++++++++++++
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,CelloArco,direct,standard,44100,,1200.0,25,35,25,595.2381,833.3333,10,following,0,0,--------x+++++++++++x++++xxxxxxxxxx----------------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,direct,standard,44100,,1200.0,7,38,21,166.6667,904.7619,17,unestablished,-1,0,-------ddddddddddddddddddddddddddddddd-dddddddddx--
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,direct,standard,44100,,1200.0,39,49,39,928.5714,1166.6667,10,unestablished,-1,0,-------ddddddddddddddddddddddddddddddd-dddddddddx--
+orch_celloenstrem_064_v1_4cb619,Bowed,E4,CelloArco,direct,standard,44100,,1200.0,40,47,40,952.381,1119.0476,7,prior,11,0,---++++++++++++++x+++++++++++xx---------xxxxxxx-+++
+orch_contrabasspizz_056_v1_f5d495,Plucked,G#3,DoubleBassPizz,direct,standard,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------ddddd-dddddddddddddddddddddddddddddddddddddd
+orch_contrabasspizz_059_v1_58d703,Plucked,B3,DoubleBassPizz,direct,standard,44100,,1200.0,27,43,27,642.8571,1023.8095,16,unestablished,-1,0,---------------------------xxxxxxxxxxxxxxxx--------
+orch_contrabassspic_028_v1_5a3e8c,Bowed,E1,DoubleBassArco,direct,standard,44100,,1200.0,11,51,21,261.9048,1200.0,30,unestablished,-1,1,-----------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,direct,standard,44100,,1200.0,22,51,22,523.8095,1200.0,29,following,1,0,-----++++++++++++++++-ddddddddddddddddddddddddddddd
+orch_contrabasssusvb_030_v1_b96555,Bowed,F#1,DoubleBassArco,direct,standard,44100,,1200.0,24,27,24,571.4286,642.8571,3,following,0,0,--------++++++++++++++++xxx------------------------
+orch_contrabasssusvb_049_v3_7be4df,Bowed,C#3,DoubleBassArco,direct,standard,44100,,1200.0,11,34,21,261.9048,809.5238,13,following,0,1,----+++++++uuuuuuuuuuuuuuuuuuuuuuu+++++++++++++++++
+orch_contrabasstrem_031_v1_1cae60,Bowed,G1,DoubleBassArco,direct,standard,44100,,1200.0,47,51,47,1119.0476,1200.0,4,prior,10,0,---------uuuu-----xu---++++++++++++++xx----xx++xxxu
+orch_contrabasstrem_040_v2_000032,Bowed,E2,DoubleBassArco,direct,standard,44100,,1200.0,44,47,44,1047.619,1119.0476,3,prior,3,0,-------+++++++++++++++++++++-----++x+++++--+xxx+---
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,direct,standard,44100,,1200.0,25,48,25,595.2381,1142.8571,23,following,0,0,----++++++++++++++x++++++xxxxxxxxxxxxxxxxxxxxxxx+--
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,direct,standard,44100,,1200.0,26,50,26,619.0476,1190.4762,24,prior,5,0,-----dd++++++++++++++xx+x+xxxxxxxxdddddddddddxxxxx+
+orch_fhornstac_039_v2_53db1a,Brass,D#2,Horn,direct,standard,44100,,1200.0,16,51,21,380.9524,1200.0,30,following,0,1,----++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_fhornstac_050_v1_a253fa,Brass,D3,Horn,direct,standard,44100,,1076.21,13,26,21,309.5238,619.0476,5,following,0,1,----++xxx++++uuuuuuuuuuuuu--------------------
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,direct,standard,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,standard,44100,,1200.0,5,29,21,119.0476,690.4762,8,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,standard,44100,,1200.0,33,51,33,785.7143,1200.0,18,following,0,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,direct,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,direct,standard,44100,,1200.0,18,51,21,428.5714,1200.0,30,following,0,0,------++++++++++++ddddddddddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,direct,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-----++dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,direct,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,direct,standard,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xUUuxxdddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,direct,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,direct,standard,44100,,1200.0,24,51,24,571.4286,1200.0,27,following,0,0,-----+++++++++++++++++++ddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,direct,standard,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxuuddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,direct,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----ddddddddxxxddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,direct,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,following,0,0,--+++++dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,direct,standard,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,x---ddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,direct,standard,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-uUdddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_087_loud_92185a,Organ,D#6,PipeOrgan,direct,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,---++dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,direct,standard,44100,,1200.0,30,51,30,714.2857,1200.0,21,following,0,0,--+++dddddddddddddddd+++++++++ddddddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,direct,standard,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,direct,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolinpizz_081_p_cd13bd,Plucked,A5,ViolinPizz,direct,standard,44100,,1200.0,10,32,21,238.0952,761.9048,11,following,0,0,------++++xxxxxxxxxxxxxxxxxxxxxx-------------------
+orch_sviolinspic_055_v1_0826f0,Bowed,G3,ViolinArco,direct,standard,44100,,904.51,4,30,21,95.2381,714.2857,9,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxx--------
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,ViolinArco,direct,standard,44100,,1200.0,44,51,44,1047.619,1200.0,7,following,0,1,-----++++++++++++++++++++++++++++++-++++++++uuuuuuu
+orch_timpani_042_v3_8b39a7,Pitched percussion,F#2,Timpani,direct,standard,44100,,1200.0,23,39,23,547.619,928.5714,16,unestablished,-1,0,--------------d--------xxxxxxxxxxxxxxxx+-----------
+orch_timpani_046_v1_19b6e3,Pitched percussion,A#2,Timpani,direct,standard,44100,spectral offset at least 50c,1200.0,14,51,21,333.3333,1200.0,30,following,0,0,-----------+++ddddddddddddddddddddddddddddddddddddd
+orch_timpani_046_v3_69e5d6,Pitched percussion,A#2,Timpani,direct,standard,44100,,1200.0,24,51,24,571.4286,1200.0,27,unestablished,-1,0,------------------------ddddddddddddddddddddddddddd
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,direct,standard,44100,spectral offset at least 50c,1200.0,10,51,21,238.0952,1200.0,30,unestablished,-1,0,------d---ddddddddddddddddddddddddddddddddddddddddd
+orch_timpani_052_v1_0c2929,Pitched percussion,E3,Timpani,direct,standard,44100,,1200.0,20,29,21,476.1905,690.4762,8,following,0,0,-------+++++++++++++xxxxxxxxx----------------------
+orch_timpani_052_v3_051707,Pitched percussion,E3,Timpani,direct,standard,44100,,1200.0,9,51,21,214.2857,1200.0,30,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddddddddd
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,direct,standard,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------dddddddddddddddddddddddddddddddddddddd
+orch_trumpetharmonmutesus_081_v1_d005e7,Brass,A5,Trumpet,direct,standard,44100,,1200.0,32,42,32,761.9048,1000.0,10,following,0,0,--++++++++++++++++++++++++++++++xxxxxxxxxx---------
+orch_trumpetharmonmutesus_081_v3_74e915,Brass,A5,Trumpet,direct,standard,44100,,1200.0,18,32,21,428.5714,761.9048,11,following,0,0,---+++++++++++++++xxxxxxxxxxxxxx-------------------
+orch_tubastac_046_v1_77947f,Brass,A#2,Tuba,direct,standard,44100,spectral offset at least 50c,616.03,19,24,21,452.381,571.4286,3,prior,4,0,-----++++xxx+++xxx+xxxxx--
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,direct,standard,44100,ambiguous strike octave,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenssusvib_048_v1_8b4e0e,Bowed,C3,ViolaArco,direct,standard,44100,,1200.0,0,25,21,0.0,595.2381,4,unestablished,-1,0,uuuuuuuuuuuuuuuuuuuuxxxxx++++++++++++++++++++++++++
+orch_violaenssusvib_065_v2_d28117,Bowed,F4,ViolaArco,direct,standard,44100,,1200.0,43,49,43,1023.8095,1166.6667,6,following,0,1,-----++++++++++++++++++++++++++++++++++++++uuuuuu++
+orch_violaenstrem_048_v1_46480e,Bowed,C3,ViolaArco,direct,standard,44100,,1200.0,34,40,34,809.5238,952.381,6,prior,16,1,--------+++++x++++----------------UUUUUU-------++++
+orch_violaenstrem_055_v2_f46b50,Bowed,G3,ViolaArco,direct,standard,44100,,1200.0,22,29,22,523.8095,690.4762,7,following,0,1,------++++++++++++++++uuuuuuu----+------+++++++++++
+orch_violaenstrem_062_v1_a53189,Bowed,D4,ViolaArco,direct,standard,44100,,1200.0,11,26,21,261.9048,619.0476,5,unestablished,-1,0,-----------xxxxxxxxxxxxxxx-+xxxx++++++uu---++++++++
+orch_violaenstrem_062_v1_a53189,Bowed,D4,ViolaArco,direct,standard,44100,,1200.0,28,32,28,666.6667,761.9048,4,unestablished,-1,0,-----------xxxxxxxxxxxxxxx-+xxxx++++++uu---++++++++
+orch_violaenstrem_086_v1_731570,Bowed,D6,ViolaArco,direct,standard,44100,,1200.0,16,27,21,380.9524,642.8571,6,following,0,0,---+xxxxx+++++++xxxxxxxxxxx++++++++++++++++++++++++
+orch_violinenssusvib_059_v2_a822fd,Bowed,B3,ViolinArco,direct,standard,44100,,1200.0,33,37,33,785.7143,880.9524,4,following,0,1,---++++++++++++++++++++++++++++++uuuu++++++++++++++
+orch_violinenstrem_076_v1_9cccda,Bowed,E5,ViolinArco,direct,standard,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+++++++++++++++++++++++++++UUx+++++++++++++++++++
+iop_bass_arco_pp_suld_c3b3_058,Bowed,A#3,DoubleBassArco,direct,standard,44100,,1200.0,48,51,48,1142.8571,1200.0,3,unestablished,-1,0,------d-----------------------------------------xxx
+iop_bass_pizz_mf_suld_c3b3_048,Plucked,C3,DoubleBassPizz,direct,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,direct,standard,44100,,1200.0,16,51,21,380.9524,1200.0,30,unestablished,-1,0,-----dddddd--xx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,direct,standard,44100,,1200.0,17,26,21,404.7619,619.0476,5,following,0,0,-----dddd-+++++++ddddddddd-------------------dddddd
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,direct,standard,44100,,1200.0,45,51,45,1071.4286,1200.0,6,prior,28,0,-----dddd-+++++++ddddddddd-------------------dddddd
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,direct,standard,44100,,1200.0,24,27,24,571.4286,642.8571,3,unestablished,-1,0,----ddddddd-------------ddd-+++++++++++++++++++++++
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,direct,standard,44100,,1200.0,29,41,29,690.4762,976.1905,12,unestablished,-1,0,-----ddddd-------------------dddddddddddd----------
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,standard,44100,,1200.0,21,24,21,500.0,571.4286,3,unestablished,-1,0,------dddddddddddddd-ddd-ddd-dddddddddddddddddddddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,standard,44100,,1200.0,25,28,25,595.2381,666.6667,3,unestablished,-1,0,------dddddddddddddd-ddd-ddd-dddddddddddddddddddddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,standard,44100,,1200.0,29,51,29,690.4762,1200.0,22,unestablished,-1,0,------dddddddddddddd-ddd-ddd-dddddddddddddddddddddd
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,direct,standard,44100,,1200.0,39,51,39,928.5714,1200.0,12,following,0,0,-----++++++++++++++++++++++++++++++++++xxxxxxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,direct,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_pizz_sulc_mf_c3b3_049,Plucked,C#3,ViolaPizz,direct,standard,44100,,1200.0,40,48,40,952.381,1142.8571,8,prior,25,0,-----uu++++++++-------------------------xxxxxxxx---
+ext_dantranh_056_db1f04a3,Plucked,G#3,DanTranh,direct,standard,44100,,1200.0,31,43,31,738.0952,1023.8095,12,unestablished,-1,1,-------------------------------UUUUUUUUUUUU--------
+ext_dantranh_075_840dbb50,Plucked,D#5,DanTranh,direct,standard,44100,,1200.0,43,51,43,1023.8095,1200.0,8,following,0,1,---------++++++++++++++++++++++++++++++++++uuuuuuuu
+ext_harpsichord_072_4627a801,Plucked,C5,Harpsichord,direct,standard,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,0,--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,direct,standard,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,0,---xx+++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_kalimba_077_fa697b0e,Pitched percussion,F5,Kalimba,direct,standard,44100,,1200.0,14,51,21,333.3333,1200.0,30,unestablished,-1,0,--------x-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_mbira_050_b14412e4,Pitched percussion,D3,Mbira,direct,standard,44100,,1200.0,3,41,21,71.4286,976.1905,20,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----------
+ext_mbira_053_323cb8cb,Pitched percussion,F3,Mbira,direct,standard,44100,,1200.0,28,37,28,666.6667,880.9524,9,unestablished,-1,0,----------------------------xxxxxxxxx--------------
+ext_mbira_060_f3aa7cb4,Pitched percussion,C4,Mbira,direct,standard,44100,,1200.0,12,28,21,285.7143,666.6667,7,unestablished,-1,0,------------xxxxxxxxxxxxxxxx-----------------------
+ext_mbira_062_f59d1eb1,Pitched percussion,D4,Mbira,direct,standard,44100,,1200.0,3,36,21,71.4286,857.1429,15,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---------------
+ext_psalterypluck_070_b4988594,Plucked,A#4,PsalteryPluck,direct,standard,44100,,1200.0,28,34,28,666.6667,809.5238,6,unestablished,-1,0,----------------------------xxxxxx-----------------
+ext_psalterypluck_072_9dda5780,Plucked,C5,PsalteryPluck,direct,standard,44100,,1200.0,32,37,32,761.9048,880.9524,5,unestablished,-1,0,-----------------------------x--xxxxx-----x--------
+ext_strumstick_052_4fa3b4bb,Plucked,E3,Strumstick,direct,standard,44100,,1200.0,46,51,46,1095.2381,1200.0,5,following,0,1,--------++++++++++++++++++uu++++++++++++++++++uuuuu
+ext_strumstick_054_6e78fc72,Plucked,F#3,Strumstick,direct,standard,44100,,1200.0,15,51,21,357.1429,1200.0,30,following,0,1,----+++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_strumstick_057_0cff6f79,Plucked,A3,Strumstick,direct,standard,44100,,1200.0,20,28,21,476.1905,666.6667,7,unestablished,-1,0,-----------xxxxxxx--xxxxxxxx-----------------------
+ext_strumstick_057_a53a7632,Plucked,A3,Strumstick,direct,standard,44100,,1200.0,28,40,28,666.6667,952.381,12,unestablished,-1,1,-----xxxxxxxxx--------------uuuuuuuuuuuu-----------
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,direct,standard,44100,,1200.0,10,27,21,238.0952,642.8571,6,unestablished,-1,0,----------xxxxxxxxxxxxxxxxx----------------x-------
+ext_tubularbells_076_33164047,Pitched percussion,E5,TubularBells,direct,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_tubularbells_076_b03894bf,Pitched percussion,E5,TubularBells,direct,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuxxxxxxxxxxx
+ext_tubularbells_077_07bb8546,Pitched percussion,F5,TubularBells,direct,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,direct,strong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,direct,strong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,direct,strong,44100,spectral offset at least 50c,1200.0,21,51,21,500.0,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxx+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,direct,strong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+dddd++++++++++++++++++++++xxx+++++xx++++++++++++
+iowa_flute_vib_ff_a6,Woodwind,A6,FluteVibrato,direct,strong,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,---++++++++++++++++++++++++++++++++++++++++++++xxx+
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,strong,44100,spectral offset at least 50c,1200.0,34,38,34,809.5238,904.7619,4,following,0,0,---+++++++xxxxxxxxxxx+++++xx++++++xxxx+++++xxx+++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,strong,44100,spectral offset at least 50c,1200.0,43,46,43,1023.8095,1095.2381,3,following,0,0,---+++++++xxxxxxxxxxx+++++xx++++++xxxx+++++xxx+++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,44100,,1200.0,29,33,29,690.4762,785.7143,4,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,44100,,1200.0,37,42,37,880.9524,1000.0,5,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--++++++++++++xx++++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,direct,strong,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,following,0,0,---++++++++++++++++++++++++++++++++++xx++++++xxx+++
+iowa_flute_vib_ff_e6,Woodwind,E6,FluteVibrato,direct,strong,44100,,1200.0,44,49,44,1047.619,1166.6667,5,following,0,0,---+++++++++++++++++++++++++++++++++++++++++xxxxx++
+iowa_piano_ff_a0,Piano,A0,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_ff_bb7,Piano,A#7,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,4,42,21,95.2381,1000.0,21,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---------
+iowa_piano_mf_a7,Piano,A7,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,3,48,21,71.4286,1142.8571,27,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---
+iowa_piano_mf_bb7,Piano,A#7,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,5,38,21,119.0476,904.7619,17,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-------------
+iowa_piano_mf_c8,Piano,C8,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,5,36,21,119.0476,857.1429,15,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---------------
+iowa_piano_mf_g7,Piano,G7,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_pp_c1,Piano,C1,Piano,direct,strong,44100,spectral offset at least 50c,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_023_H,Piano,B0,KawaiUpright,direct,strong,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_045_L,Piano,A2,KawaiUpright,direct,strong,44100,,1200.0,16,51,21,380.9524,1200.0,30,following,0,0,-----+++++++++++ddddddddddddddddddddddddddddddddddd
+plk_bag_075_018,Woodwind,D#5,Bagpipe,direct,strong,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,direct,strong,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,direct,strong,44100,spectral offset at least 50c,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,direct,strong,44100,spectral offset at least 50c,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,direct,strong,44100,spectral offset at least 50c,1200.0,13,33,21,309.5238,785.7143,12,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxx++++++++++++++++++
+plk_eg_067_082,Plucked,G4,ElectricGuitar,direct,strong,44100,,1200.0,45,49,45,1071.4286,1166.6667,4,unestablished,-1,1,---------------------------------------------UUUU--
+plk_eg_071_085,Plucked,B4,ElectricGuitar,direct,strong,44100,,1200.0,40,50,40,952.381,1190.4762,10,unestablished,-1,1,-------------------------x-----x--------xxUUUUUUUU-
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,direct,strong,44100,,1200.0,24,29,24,571.4286,690.4762,5,following,0,1,-----+---+++++++++++++++uuuuu----u-------uuuuuuuuuu
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,direct,strong,44100,,1200.0,41,51,41,976.1905,1200.0,10,prior,17,1,-----+---+++++++++++++++uuuuu----u-------uuuuuuuuuu
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,direct,strong,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,------++++++++++++++++++++++++++++uuu++++++++++++++
+plk_eg_085_111,Plucked,C#6,ElectricGuitar,direct,strong,44100,,1200.0,16,51,21,380.9524,1200.0,30,following,0,1,-----+++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_eg_085_112,Plucked,C#6,ElectricGuitar,direct,strong,44100,,1200.0,18,51,21,428.5714,1200.0,30,following,0,1,--+uuuuuuuuu++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_han_069_032,Pitched percussion,A4,Hang,direct,strong,44100,,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,------++ddddddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_celloenspizz_053_v1_ff44e1,Plucked,F3,CelloPizz,direct,strong,44100,,1200.0,10,38,21,238.0952,904.7619,17,unestablished,-1,0,----------dddddddddddddddddddddddddddd-------------
+orch_celloenspizz_053_v2_eb5b95,Plucked,F3,CelloPizz,direct,strong,44100,,1200.0,9,51,21,214.2857,1200.0,30,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddddddddd
+orch_celloenspizz_060_v1_633538,Plucked,C4,CelloPizz,direct,strong,44100,,1200.0,16,40,21,380.9524,952.381,19,unestablished,-1,0,----------------xxxxxxxxxxxxxxxxxxxxxxxx-----------
+orch_celloenspizz_077_v2_a0d172,Plucked,F5,CelloPizz,direct,strong,44100,,1006.3,16,30,21,380.9524,714.2857,9,unestablished,-1,0,----------------xxxxxxxxxxxxxx-------------
+orch_celloenstrem_036_v2_c62cd4,Bowed,C2,CelloArco,direct,strong,44100,,1200.0,23,28,23,547.619,666.6667,5,following,0,0,-------++++++++++++++++xxxxx-----------------------
+orch_celloenstrem_047_v1_1265ed,Bowed,B2,CelloArco,direct,strong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,----------+++++++----+++xx+++xxx-uuuuuuuuxxxxxxxxxx
+orch_celloenstrem_047_v1_1265ed,Bowed,B2,CelloArco,direct,strong,44100,,1200.0,33,51,33,785.7143,1200.0,18,prior,4,1,----------+++++++----+++xx+++xxx-uuuuuuuuxxxxxxxxxx
+orch_celloenstrem_050_v1_eedd9f,Bowed,D3,CelloArco,direct,strong,44100,,1200.0,12,37,21,285.7143,880.9524,16,following,0,1,---+++++++++uuuuuuuuuuuuuuuuuuuuuuuuu++++++++++uuuu
+orch_celloenstrem_050_v1_eedd9f,Bowed,D3,CelloArco,direct,strong,44100,,1200.0,47,51,47,1119.0476,1200.0,4,following,0,1,---+++++++++uuuuuuuuuuuuuuuuuuuuuuuuu++++++++++uuuu
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,direct,strong,44100,,1200.0,21,25,21,500.0,595.2381,4,following,0,0,----+++++++++++++++++xxxx--------------------------
+orch_celloenstrem_057_v1_30824d,Bowed,A3,CelloArco,direct,strong,44100,,1200.0,24,27,24,571.4286,642.8571,3,following,0,0,------++++++++++++++++++xxx------------------------
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,CelloArco,direct,strong,44100,,1200.0,33,38,33,785.7143,904.7619,5,following,0,0,----------++++++++++x++++++++x+++xxxxx-------------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,direct,strong,44100,,1200.0,8,29,21,190.4762,690.4762,8,unestablished,-1,0,--------ddddddddddddddddddddd-dddddddddd-d-dd------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,direct,strong,44100,,1200.0,30,40,30,714.2857,952.381,10,unestablished,-1,0,--------ddddddddddddddddddddd-dddddddddd-d-dd------
+orch_celloenstrem_064_v1_4cb619,Bowed,E4,CelloArco,direct,strong,44100,,1200.0,40,44,40,952.381,1047.619,4,prior,11,0,---++++++++++++++x+++++++++++-----------xxxx------+
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,CelloArco,direct,strong,44100,,1200.0,23,51,23,547.619,1200.0,28,following,0,0,----+++++++++++++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_celloenstrem_067_v2_a3212b,Bowed,G4,CelloArco,direct,strong,44100,,1200.0,21,29,21,500.0,690.4762,8,following,0,1,-------++++++++++++++uuuuuuuu----------------------
+orch_celloenstrem_074_v1_273f0d,Bowed,D5,CelloArco,direct,strong,44100,,1200.0,33,45,33,785.7143,1071.4286,12,unestablished,-1,1,-----------------------xx--------uuuuuuuuuuuu++++xx
+orch_contrabasspizz_030_v1_8d1337,Plucked,F#1,DoubleBassPizz,direct,strong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,1,-------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabasspizz_056_v1_f5d495,Plucked,G#3,DoubleBassPizz,direct,strong,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------ddddd-dddddddddddddddddddddddddddddddddddddd
+orch_contrabasspizz_059_v1_58d703,Plucked,B3,DoubleBassPizz,direct,strong,44100,,1200.0,27,42,27,642.8571,1000.0,15,unestablished,-1,0,---------------------------xxxxxxxxxxxxxxx---------
+orch_contrabassspic_028_v1_5a3e8c,Bowed,E1,DoubleBassArco,direct,strong,44100,,1200.0,11,51,21,261.9048,1200.0,30,unestablished,-1,1,-----------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,direct,strong,44100,,1200.0,22,51,22,523.8095,1200.0,29,following,0,0,-----+++++++++++++++++ddddddddddddddddddddddddddddd
+orch_contrabasssusnv_030_v1_416f46,Bowed,F#1,DoubleBassArco,direct,strong,44100,,1200.0,27,30,27,642.8571,714.2857,3,following,0,0,----------+++++++xxx---++++xxx---------------------
+orch_contrabasssusvb_030_v1_b96555,Bowed,F#1,DoubleBassArco,direct,strong,44100,,1200.0,24,27,24,571.4286,642.8571,3,following,0,0,--------++++++++++++++++xxx------------------------
+orch_contrabasstrem_031_v1_1cae60,Bowed,G1,DoubleBassArco,direct,strong,44100,,1200.0,44,51,44,1047.619,1200.0,7,prior,8,1,---------uuuxx----xx--------++uu++++--------xuuuuuu
+orch_contrabasstrem_040_v2_000032,Bowed,E2,DoubleBassArco,direct,strong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,-------++++++++++++++++++++++xxx-++++++++-++++x----
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,direct,strong,44100,,1200.0,29,35,29,690.4762,833.3333,6,following,0,0,----+++++++++uu--+++++xx+++++xxxxxx++++++++++++++++
+orch_contrabasstrem_052_v1_85ed0b,Bowed,E3,DoubleBassArco,direct,strong,44100,,1200.0,19,26,21,452.381,619.0476,5,unestablished,-1,0,-------------------xxxxxxx-------------------------
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,direct,strong,44100,,1200.0,25,48,25,595.2381,1142.8571,23,following,0,0,----++++++++++++++x++++++xxxxxxxxxxxxxxxxxxxxxxx+--
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,direct,strong,44100,,1200.0,26,40,26,619.0476,952.381,14,following,2,0,-----ddxx-++++++++++++++x+xxxxxxxddddddd+xxxxxxxxx+
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,direct,strong,44100,,1200.0,41,50,41,976.1905,1190.4762,9,prior,17,0,-----ddxx-++++++++++++++x+xxxxxxxddddddd+xxxxxxxxx+
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,direct,strong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,strong,44100,,1200.0,5,29,21,119.0476,690.4762,8,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,strong,44100,,1200.0,33,51,33,785.7143,1200.0,18,following,0,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,direct,strong,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,direct,strong,44100,,1200.0,22,51,22,523.8095,1200.0,29,following,0,0,------++++++++++++++++ddddddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,direct,strong,44100,,1200.0,9,51,21,214.2857,1200.0,30,following,0,0,------+++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,direct,strong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,direct,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,direct,strong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,direct,strong,44100,,1200.0,23,51,23,547.619,1200.0,28,following,0,0,-----++++++++++++++++++dddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,direct,strong,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxudddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,direct,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,direct,strong,44100,,1200.0,7,51,21,166.6667,1200.0,30,following,0,0,--+++++dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,direct,strong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,x---ddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,direct,strong,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-uUdddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_087_loud_92185a,Organ,D#6,PipeOrgan,direct,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,following,0,0,--+++dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,direct,strong,44100,,1200.0,30,51,30,714.2857,1200.0,21,following,0,0,--+++ddddddddddddddddd++++++++ddddddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,direct,strong,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,direct,strong,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolinspic_055_v1_0826f0,Bowed,G3,ViolinArco,direct,strong,44100,,904.51,4,31,21,95.2381,738.0952,10,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxx-------
+orch_sviolintrem_069_v1_1ec858,Bowed,A4,ViolinArco,direct,strong,44100,,1200.0,21,32,21,500.0,761.9048,11,following,0,0,----+++++++++++++++++xxxxxxxxxxx+++++++++++++++++++
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,ViolinArco,direct,strong,44100,,1200.0,46,51,46,1095.2381,1200.0,5,prior,23,1,-----++++++++++++++++++-----------------------uuuuu
+orch_timpani_046_v3_69e5d6,Pitched percussion,A#2,Timpani,direct,strong,44100,,1200.0,24,51,24,571.4286,1200.0,27,unestablished,-1,0,------------------------ddddddddddddddddddddddddddd
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,direct,strong,44100,spectral offset at least 50c,1200.0,10,51,21,238.0952,1200.0,30,unestablished,-1,0,----------ddddddddddddddddddddddddddddddddddddddddd
+orch_timpani_049_v4_59a58e,Pitched percussion,C#3,Timpani,direct,strong,44100,spectral offset at least 50c,1200.0,16,51,21,380.9524,1200.0,30,unestablished,-1,0,----------------ddddddddddddddddddddddddddddddddddd
+orch_timpani_052_v3_051707,Pitched percussion,E3,Timpani,direct,strong,44100,,1200.0,9,51,21,214.2857,1200.0,30,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddddddddd
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,direct,strong,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------dddddddddddddddddddddddddddddddddddddd
+orch_trumpetharmonmutesus_081_v3_74e915,Brass,A5,Trumpet,direct,strong,44100,,1200.0,18,32,21,428.5714,761.9048,11,following,0,0,---+++++++++++++++xxxxxxxxxxxxxx-------------------
+orch_trumpetstac_057_v2_541fc8,Brass,A3,Trumpet,direct,strong,44100,,939.55,33,40,33,785.7143,939.55,7,following,0,0,-----++++++++++++++++++++++++++++xxxxxxx
+orch_trumpetstac_070_v2_d8cbce,Brass,A#4,Trumpet,direct,strong,44100,,1200.0,19,51,21,452.381,1200.0,30,following,0,0,----+++++++++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_trumpetsusvib_067_v1_726f8e,Brass,G4,Trumpet,direct,strong,44100,,1200.0,12,51,21,285.7143,1200.0,30,following,0,1,-------+++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_tubasus_039_v1_04bc8b,Brass,D#2,Tuba,direct,strong,44100,,1200.0,25,35,25,595.2381,833.3333,10,following,0,0,--------+++++++++++++++++xxxxxxxxxx----------------
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,direct,strong,44100,ambiguous strike octave,1200.0,19,51,21,452.381,1200.0,30,unestablished,-1,0,-------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenssusvib_048_v1_8b4e0e,Bowed,C3,ViolaArco,direct,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenssusvib_065_v2_d28117,Bowed,F4,ViolaArco,direct,strong,44100,,1200.0,43,49,43,1023.8095,1166.6667,6,following,0,1,------+++++++++++++++++++++++++++++++++++++uuuuuu++
+orch_violaenstrem_052_v1_800c98,Bowed,E3,ViolaArco,direct,strong,44100,,1200.0,24,29,24,571.4286,690.4762,5,following,0,0,-----+++u++++++xxxx+++++xxxxx++++++++++++++++++++++
+orch_violaenstrem_055_v1_4089cd,Bowed,G3,ViolaArco,direct,strong,44100,,1200.0,34,40,34,809.5238,952.381,6,following,0,1,--UUUU++++++++uuu+++++++++++++++++uuuuuu+++++++++++
+orch_violaenstrem_055_v2_f46b50,Bowed,G3,ViolaArco,direct,strong,44100,,1200.0,33,45,33,785.7143,1071.4286,12,following,0,1,-------++++++++++++++++++++++++++uuuuuuuuuuuu++++++
+orch_violaenstrem_072_v1_f39ead,Bowed,C5,ViolaArco,direct,strong,44100,,1200.0,36,51,36,857.1429,1200.0,15,following,0,1,uuuuuuuuuuuu++++++++++++++++++++++++uuuuuuuuuuuuuuu
+orch_violinenssusvib_059_v2_a822fd,Bowed,B3,ViolinArco,direct,strong,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,---+++++++++++++++++++++++++++++++uuu++++++++++++++
+orch_violinenstrem_076_v1_9cccda,Bowed,E5,ViolinArco,direct,strong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+++++++++++++++++++++++++++UUx+++++++++++++++++++
+iop_altoflute_mf_c4b4_071,Woodwind,B4,AltoFlute,direct,strong,44100,,1200.0,29,34,29,690.4762,809.5238,5,unestablished,-1,0,-----dddddddddd--------------ddddd-----------------
+iop_bass_arco_pp_suld_c3b3_058,Bowed,A#3,DoubleBassArco,direct,strong,44100,,1200.0,42,45,42,1000.0,1071.4286,3,unestablished,-1,0,------d-----------------------------------xxx-+++++
+iop_bass_pizz_mf_suld_c3b3_048,Plucked,C3,DoubleBassPizz,direct,strong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,direct,strong,44100,,1200.0,16,46,21,380.9524,1095.2381,25,unestablished,-1,0,-----ddddd---xx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-----
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,direct,strong,44100,,1200.0,24,39,24,571.4286,928.5714,15,prior,7,0,-----ddddddd-++++---ddd-ddddddddddddduu++++++++++++
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,direct,strong,44100,,1200.0,24,27,24,571.4286,642.8571,3,unestablished,-1,0,----ddddddd-------------ddd-+++++++++++++++++++++++
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,direct,strong,44100,,1200.0,29,42,29,690.4762,1000.0,13,unestablished,-1,0,-----dddddd------------------ddddddddddddd-xx+x+++x
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,strong,44100,,1200.0,31,43,31,738.0952,1023.8095,12,unestablished,-1,0,------dddddddddddddd---------d-dddddddddddd---d-ddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,strong,44100,,1200.0,48,51,48,1142.8571,1200.0,3,unestablished,-1,0,------dddddddddddddd---------d-dddddddddddd---d-ddd
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,direct,strong,44100,,1200.0,40,51,40,952.381,1200.0,11,following,0,0,----++++++++++++++++++++++++++++++++++++xxxxxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,direct,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_pizz_sulc_mf_c3b3_049,Plucked,C#3,ViolaPizz,direct,strong,44100,,1200.0,40,48,40,952.381,1142.8571,8,prior,25,0,-----uu++++++++-------------------------xxxxxxxx---
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,direct,strong,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,0,---xx+++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_kalimba_077_fa697b0e,Pitched percussion,F5,Kalimba,direct,strong,44100,,1200.0,16,51,21,380.9524,1200.0,30,unestablished,-1,0,----------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_mbira_050_b14412e4,Pitched percussion,D3,Mbira,direct,strong,44100,,1200.0,13,24,21,309.5238,571.4286,3,unestablished,-1,0,-------------xxxxxxxxxxx---------------------------
+ext_strumstick_052_4fa3b4bb,Plucked,E3,Strumstick,direct,strong,44100,,1200.0,8,25,21,190.4762,595.2381,4,unestablished,-1,0,--------xxxxxxxxxxxxxxxxx--------------------------
+ext_strumstick_057_0cff6f79,Plucked,A3,Strumstick,direct,strong,44100,,1200.0,23,28,23,547.619,666.6667,5,unestablished,-1,0,-------------xxxxx-----xxxxx-----------------------
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,direct,strong,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_076_33164047,Pitched percussion,E5,TubularBells,direct,strong,44100,,1200.0,6,24,21,142.8571,571.4286,3,unestablished,-1,1,------uuuuuuuuuuuuuuuuuu-------------------u----u--
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,mic,prostrong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,mic,prostrong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,mic,prostrong,44100,spectral offset at least 50c,1200.0,21,51,21,500.0,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxx+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,prostrong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+dddd++++++++++++++++++++++xxx+++++xx++++++++++++
+iowa_flute_vib_ff_a6,Woodwind,A6,FluteVibrato,mic,prostrong,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,---++++++++++++++++++++++++++++++++++++++++++++xxx+
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,prostrong,44100,spectral offset at least 50c,1200.0,42,47,42,1000.0,1119.0476,5,following,0,0,----++++++xxxxxxxxx+++++++++++++++++++++++xxxxx+++x
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,44100,,1200.0,29,33,29,690.4762,785.7143,4,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,44100,,1200.0,37,42,37,880.9524,1000.0,5,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,mic,prostrong,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,following,0,0,---++++++++++++++++++++++++++++++++++xx++++++xxx+++
+iowa_flute_vib_ff_e6,Woodwind,E6,FluteVibrato,mic,prostrong,44100,,1200.0,44,49,44,1047.619,1166.6667,5,following,0,0,---+++++++++++++++++++++++++++++++++++++++++xxxxx++
+iowa_piano_ff_a0,Piano,A0,Piano,mic,prostrong,44100,spectral offset at least 50c,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_pp_c1,Piano,C1,Piano,mic,prostrong,44100,spectral offset at least 50c,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_023_H,Piano,B0,KawaiUpright,mic,prostrong,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_045_L,Piano,A2,KawaiUpright,mic,prostrong,44100,,1200.0,17,51,21,404.7619,1200.0,30,following,0,0,-----++++++++++++dddddddddddddddddddddddddddddddddd
+plk_bag_075_018,Woodwind,D#5,Bagpipe,mic,prostrong,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,mic,prostrong,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,mic,prostrong,44100,spectral offset at least 50c,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,mic,prostrong,44100,spectral offset at least 50c,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,mic,prostrong,44100,spectral offset at least 50c,1200.0,13,33,21,309.5238,785.7143,12,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxx++++++++++++++++++
+plk_eg_080_101,Plucked,G#5,ElectricGuitar,mic,prostrong,44100,,1200.0,18,30,21,428.5714,714.2857,9,unestablished,-1,1,------+-----------uuuuuuuuuuuu-----u----u----------
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,mic,prostrong,44100,,1200.0,24,35,24,571.4286,833.3333,11,following,0,1,--++++++++++++++++++++++uuuuuuuuuuu++++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,mic,prostrong,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_eg_085_112,Plucked,C#6,ElectricGuitar,mic,prostrong,44100,,1200.0,18,51,21,428.5714,1200.0,30,following,0,1,---u++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_han_069_031,Pitched percussion,A4,Hang,mic,prostrong,44100,,1200.0,11,51,21,261.9048,1200.0,30,unestablished,-1,0,-----------dddddddddddddddddddddddddddddddddddddddd
+plk_han_069_032,Pitched percussion,A4,Hang,mic,prostrong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------ddddddddddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_bassoonvib_072_v2_8fce1c,Woodwind,C5,Bassoon,mic,prostrong,44100,,1200.0,19,51,21,452.381,1200.0,30,following,0,1,+++++++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_celloenspizz_053_v1_ff44e1,Plucked,F3,CelloPizz,mic,prostrong,44100,,1200.0,10,28,21,238.0952,666.6667,7,unestablished,-1,0,----------dddddddddddddddddd-----------------------
+orch_celloenspizz_053_v2_eb5b95,Plucked,F3,CelloPizz,mic,prostrong,44100,,1200.0,9,45,21,214.2857,1071.4286,24,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddd------
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,mic,prostrong,44100,,1200.0,21,24,21,500.0,571.4286,3,following,0,0,-----++++++++++++++++xxx---------------------------
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,CelloArco,mic,prostrong,44100,,1200.0,25,29,25,595.2381,690.4762,4,prior,4,0,-------++++++++++++++xx++xxxx++++++++++++++++++++++
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,prostrong,44100,,1200.0,9,36,21,214.2857,857.1429,15,unestablished,-1,0,---------ddddddddddddddddddddddddddd--ddddddddddddd
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,prostrong,44100,,1200.0,38,51,38,904.7619,1200.0,13,unestablished,-1,0,---------ddddddddddddddddddddddddddd--ddddddddddddd
+orch_celloenstrem_077_v2_96d8c3,Bowed,F5,CelloArco,mic,prostrong,44100,,1200.0,24,30,24,571.4286,714.2857,6,following,0,0,------++++++++++++++++++xxxxxx+++++++++++++++++++++
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,DoubleBassPizz,mic,prostrong,44100,,1200.0,46,51,46,1095.2381,1200.0,5,unestablished,-1,0,----------------------------------------------xxxxx
+orch_contrabassspic_028_v1_5a3e8c,Bowed,E1,DoubleBassArco,mic,prostrong,44100,,1200.0,10,51,21,238.0952,1200.0,30,unestablished,-1,1,----------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabasssusvb_030_v1_b96555,Bowed,F#1,DoubleBassArco,mic,prostrong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,1,-------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabasstrem_028_v1_963b8d,Bowed,E1,DoubleBassArco,mic,prostrong,44100,spectral offset at least 50c,1200.0,39,47,39,928.5714,1119.0476,8,unestablished,-1,0,---------------------------------------xxxxxxxx---x
+orch_contrabasstrem_036_v2_767ffc,Bowed,C2,DoubleBassArco,mic,prostrong,44100,,1200.0,35,38,35,833.3333,904.7619,3,following,0,0,------+++++++++++++++++++++++++++++xxx+++++++++++++
+orch_contrabasstrem_040_v2_000032,Bowed,E2,DoubleBassArco,mic,prostrong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,-------++++++++++++++++++++++xxx-------------------
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,mic,prostrong,44100,,1200.0,21,36,21,500.0,857.1429,15,following,0,0,----------+++++++++++xxxxxxxxxxxxxxx+++++++++++++++
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,prostrong,44100,,1200.0,26,51,26,619.0476,1200.0,25,following,2,0,-----ddxx-++++++++++++++x+xxxxxxxdddddddddddddddddd
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,mic,prostrong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,prostrong,44100,,1200.0,5,30,21,119.0476,714.2857,9,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuu++++++++++++uuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,prostrong,44100,,1200.0,42,51,42,1000.0,1200.0,9,following,0,1,-----uuuuuuuuuuuuuuuuuuuuuuuuu++++++++++++uuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,mic,prostrong,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,mic,prostrong,44100,,1200.0,25,51,25,595.2381,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,mic,prostrong,44100,,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,------++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,mic,prostrong,44100,,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,--------ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,mic,prostrong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,mic,prostrong,44100,,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,mic,prostrong,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,0,--uuddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,mic,prostrong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,mic,prostrong,44100,,1200.0,9,51,21,214.2857,1200.0,30,following,0,0,--+++++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,mic,prostrong,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,0,--ddddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,mic,prostrong,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---dddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_087_loud_92185a,Organ,D#6,PipeOrgan,mic,prostrong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,---++dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,mic,prostrong,44100,,1200.0,30,51,30,714.2857,1200.0,21,following,0,0,----dddddddddddddddddd++++++++ddddddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,mic,prostrong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,prostrong,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,---+++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,mic,prostrong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolintrem_072_v1_0f54c1,Bowed,C5,ViolinArco,mic,prostrong,44100,,1200.0,37,51,37,880.9524,1200.0,14,prior,19,0,----++++++++++++++xxx----------------xxxxxxxxxxxxxx
+orch_sviolinvib_057_f_76934f,Bowed,A3,ViolinArco,mic,prostrong,44100,,1200.0,35,51,35,833.3333,1200.0,16,following,0,0,-------------------------++++++++++xxxxxxxxxxxxxxxx
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,mic,prostrong,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,----------d-ddddddddddddddddddddddddddddddddddddddd
+orch_timpani_052_v3_051707,Pitched percussion,E3,Timpani,mic,prostrong,44100,,1200.0,11,51,21,261.9048,1200.0,30,unestablished,-1,0,---------d-dddddddddddddddddddddddddddddddddddddddd
+orch_trombonevib_053_v1_d2c0cc,Brass,F3,Trombone,mic,prostrong,44100,,1200.0,12,28,21,285.7143,666.6667,7,unestablished,-1,1,------------UUUUUUUUUUUUUUUU-----------------------
+orch_trombonevib_056_v1_970032,Brass,G#3,Trombone,mic,prostrong,44100,,1200.0,6,44,21,142.8571,1047.619,23,unestablished,-1,1,------Uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu+++++++
+orch_trumpetharmonmutesus_070_v1_50451b,Brass,A#4,Trumpet,mic,prostrong,44100,,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,mic,prostrong,44100,ambiguous strike octave,1200.0,19,51,21,452.381,1200.0,30,unestablished,-1,0,------------xxxxx--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenspizz_048_v2_429885,Plucked,C3,ViolaPizz,mic,prostrong,44100,,1200.0,6,45,21,142.8571,1071.4286,24,unestablished,-1,1,-----+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu------
+orch_violaenssusvib_052_v1_5c4c63,Bowed,E3,ViolaArco,mic,prostrong,44100,,1200.0,24,51,24,571.4286,1200.0,27,unestablished,-1,1,------------------------uuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_violaenstrem_055_v2_f46b50,Bowed,G3,ViolaArco,mic,prostrong,44100,,1200.0,48,51,48,1142.8571,1200.0,3,following,0,0,-------++++++++++++++++++++++++++uu+++++uu++++++xxx
+orch_violinenssusvib_057_v1_5b3ff9,Bowed,A3,ViolinArco,mic,prostrong,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violinenssusvib_059_v1_1a8739,Bowed,B3,ViolinArco,mic,prostrong,44100,,1200.0,28,51,28,666.6667,1200.0,23,unestablished,-1,1,----------------------------Uxxxxxxxxxxxxxuuuuuuuuu
+orch_violinenssusvib_059_v2_a822fd,Bowed,B3,ViolinArco,mic,prostrong,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,--++++++++++++++++++++++++++++++++uuu++++++++++++++
+iop_bass_arco_pp_suld_c3b3_057,Bowed,A3,DoubleBassArco,mic,prostrong,44100,,1200.0,34,51,34,809.5238,1200.0,17,unestablished,-1,1,----------------------------------uuuuuuuuuuuuuuuuu
+iop_bass_pizz_mf_suld_c3b3_048,Plucked,C3,DoubleBassPizz,mic,prostrong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,mic,prostrong,44100,,1200.0,16,40,21,380.9524,952.381,19,unestablished,-1,0,-----ddddd---xx-xxxxxxxxxxxxxxxxxxxxxxxx-----------
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,mic,prostrong,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,unestablished,-1,0,-----ddddddd---------------------dd----------ddd-++
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,prostrong,44100,,1200.0,24,27,24,571.4286,642.8571,3,unestablished,-1,0,----ddddddd-------------ddd-+++++++++-+++++++-+++++
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,prostrong,44100,,1200.0,29,41,29,690.4762,976.1905,12,unestablished,-1,0,-----dddddd------------------dddddddddddd-+xxx++++x
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,prostrong,44100,,1200.0,43,46,43,1023.8095,1095.2381,3,unestablished,-1,0,-----dddddd------------------dddddddddddd-+xxx++++x
+iop_bassflute_mf_c4b4_064,Woodwind,E4,BassFlute,mic,prostrong,44100,,1200.0,21,30,21,500.0,714.2857,9,unestablished,-1,0,----ddddddddddddddd--ddddddddd---------------------
+iop_bassflute_mf_c4b4_071,Woodwind,B4,BassFlute,mic,prostrong,44100,,1200.0,29,35,29,690.4762,833.3333,6,unestablished,-1,0,--ddd--ddddd-----------------dddddd----------------
+iop_bassoon_pp_c3b3_057,Woodwind,A3,Bassoon,mic,prostrong,44100,,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,1,------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,mic,prostrong,44100,,1200.0,40,51,40,952.381,1200.0,11,following,0,0,----++++++++++++++++++++++++++++++++++++xxxxxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,mic,prostrong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_arco_sulc_mf_c3b3_051,Bowed,D#3,ViolaArco,mic,prostrong,44100,,1200.0,23,51,23,547.619,1200.0,28,unestablished,-1,0,-----------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iop_viola_arco_sulc_pp_c3b3_049,Bowed,C#3,ViolaArco,mic,prostrong,44100,,1200.0,28,51,28,666.6667,1200.0,23,unestablished,-1,0,------------------------x---xxxxxxxxxxxxxxxxxxxxxxx
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,mic,prostrong,44100,,1200.0,18,38,21,428.5714,904.7619,17,following,0,0,------------++++++xxxxxxxxxxxxxxxxxxxx+++++++++++++
+ext_dantranh_063_c2f30a2c,Plucked,D#4,DanTranh,mic,prostrong,44100,,1200.0,13,40,21,309.5238,952.381,19,unestablished,-1,1,-------------UUUUUUUUUUUUUUUUUUUUUUUUUUU-----------
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,mic,prostrong,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,0,---xx+++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_strumstick_078_aa85a5e3,Plucked,F#5,Strumstick,mic,prostrong,44100,,1200.0,3,41,21,71.4286,976.1905,20,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----------
+ext_tenorrecorder_060_ef2cdabf,Woodwind,C4,TenorRecorder,mic,prostrong,44100,,1200.0,20,29,21,476.1905,690.4762,8,unestablished,-1,0,--------------------xxxxxxxxx++++++++++++++++++++++
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,prostrong,44100,,1200.0,8,43,21,190.4762,1023.8095,22,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---xxxxx
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,prostrong,44100,,1200.0,46,51,46,1095.2381,1200.0,5,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---xxxxx
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,mic,standard,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,mic,standard,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,mic,standard,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,standard,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+dddd++++++++++++++++++++++xxx+++++xx++++++++++++
+iowa_flute_vib_ff_a6,Woodwind,A6,FluteVibrato,mic,standard,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--+++++++++++++++++++++++++++++++++++++++++++++xxx+
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,standard,44100,spectral offset at least 50c,1200.0,34,38,34,809.5238,904.7619,4,following,0,0,--++++++++xxxxxxxxxxxx++++xx++++++xxxx+++++xxxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,standard,44100,spectral offset at least 50c,1200.0,43,47,43,1023.8095,1119.0476,4,following,0,0,--++++++++xxxxxxxxxxxx++++xx++++++xxxx+++++xxxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,0,--++++++++++++xxxx++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,44100,,1200.0,29,33,29,690.4762,785.7143,4,following,0,0,--++++++++++++xxxx++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,44100,,1200.0,37,42,37,880.9524,1000.0,5,following,0,0,--++++++++++++xxxx++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--++++++++++++xxxx++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,mic,standard,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,following,0,0,---++++++++++++++++++++++++++++++++++xx++++++xxx+++
+iowa_flute_vib_ff_e6,Woodwind,E6,FluteVibrato,mic,standard,44100,,1200.0,44,49,44,1047.619,1166.6667,5,following,0,0,---+++++++++++++++++++++++++++++++++++++++++xxxxx++
+iowa_piano_ff_a0,Piano,A0,Piano,mic,standard,44100,spectral offset at least 50c,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_pp_c1,Piano,C1,Piano,mic,standard,44100,spectral offset at least 50c,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_021_H,Piano,A0,KawaiUpright,mic,standard,44100,,1200.0,23,34,23,547.619,809.5238,11,unestablished,-1,0,-----------------------xxxxxxxxxxx-----------------
+kw_023_H,Piano,B0,KawaiUpright,mic,standard,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+meta_046_3,Piano,A#2,FeltUpright,mic,standard,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,1,----++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_bag_075_018,Woodwind,D#5,Bagpipe,mic,standard,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,mic,standard,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,mic,standard,44100,spectral offset at least 50c,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,mic,standard,44100,spectral offset at least 50c,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,mic,standard,44100,spectral offset at least 50c,1200.0,13,33,21,309.5238,785.7143,12,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxx++++++++++++++++++
+plk_eg_055_055,Plucked,G3,ElectricGuitar,mic,standard,44100,,1200.0,21,26,21,500.0,619.0476,5,following,0,1,------+++++++++++++++UUUUU+++++++++++++++++++++++++
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,mic,standard,44100,,1200.0,24,35,24,571.4286,833.3333,11,following,0,1,--++++++++++++++++++++++uuuuuuuuuuu++++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,mic,standard,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_eg_085_112,Plucked,C#6,ElectricGuitar,mic,standard,44100,,1200.0,18,51,21,428.5714,1200.0,30,following,0,1,---u++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_han_062_011,Pitched percussion,D4,Hang,mic,standard,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_han_064_018,Pitched percussion,E4,Hang,mic,standard,44100,,1200.0,17,30,21,404.7619,714.2857,9,following,0,0,----------+++++++xxxxxxxxxxxxx---------------------
+plk_han_067_028,Pitched percussion,G4,Hang,mic,standard,44100,,1200.0,3,32,21,71.4286,761.9048,11,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxx-------------------
+plk_han_069_031,Pitched percussion,A4,Hang,mic,standard,44100,,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------dddddddddddddddddddddddddddddddddddddd
+plk_han_069_032,Pitched percussion,A4,Hang,mic,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,------+ddddddddddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_han_070_038,Pitched percussion,A#4,Hang,mic,standard,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,1,--uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_bassoonvib_072_v2_8fce1c,Woodwind,C5,Bassoon,mic,standard,44100,,1200.0,19,51,21,452.381,1200.0,30,following,0,1,+++++++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_celloenspizz_053_v1_ff44e1,Plucked,F3,CelloPizz,mic,standard,44100,,1200.0,10,27,21,238.0952,642.8571,6,unestablished,-1,0,----------ddddddddddddddddd------------------------
+orch_celloenssusvib_060_v3_51e884,Bowed,C4,CelloArco,mic,standard,44100,,1200.0,30,46,30,714.2857,1095.2381,16,following,2,1,----------+-+++++----+++++++U+xxxUUUUUUUxxxxxx+++++
+orch_celloenstrem_043_v1_e92088,Bowed,G2,CelloArco,mic,standard,44100,,1200.0,25,37,25,595.2381,880.9524,12,following,0,0,----+++++++xx-+++++++++++xxxxxxxxxxxx++++++++++++++
+orch_celloenstrem_050_v2_1bd5cb,Bowed,D3,CelloArco,mic,standard,44100,,1200.0,48,51,48,1142.8571,1200.0,3,prior,31,0,--------+++++++++xxxx---------------------------xxx
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,mic,standard,44100,,1200.0,21,24,21,500.0,571.4286,3,following,0,0,----+++++++++++++++++xxx---------------------------
+orch_celloenstrem_057_v1_30824d,Bowed,A3,CelloArco,mic,standard,44100,,1200.0,22,31,22,523.8095,738.0952,9,following,0,0,---------------++xx+++xxxxxxxxx--------------------
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,CelloArco,mic,standard,44100,,1200.0,28,35,28,666.6667,833.3333,7,prior,3,0,-------++++++++++++++x+++xx+xxxxxxx----------------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,standard,44100,,1200.0,7,36,21,166.6667,857.1429,15,unestablished,-1,0,-------ddddddddddddddddddddddddddddd-------dddddddd
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,standard,44100,,1200.0,43,51,43,1023.8095,1200.0,8,unestablished,-1,0,-------ddddddddddddddddddddddddddddd-------dddddddd
+orch_celloenstrem_071_v1_0d7ba0,Bowed,B4,CelloArco,mic,standard,44100,,1200.0,28,36,28,666.6667,857.1429,8,following,0,1,----------++++++++++++++++++xxxxuuuu---------------
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,DoubleBassPizz,mic,standard,44100,,1200.0,46,51,46,1095.2381,1200.0,5,prior,22,0,-----------------+++++++----------------------xxxxx
+orch_contrabassspic_028_v1_5a3e8c,Bowed,E1,DoubleBassArco,mic,standard,44100,,1200.0,10,51,21,238.0952,1200.0,30,unestablished,-1,1,----------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabassspic_045_v1_32111c,Bowed,A2,DoubleBassArco,mic,standard,44100,,1200.0,21,24,21,500.0,571.4286,3,following,0,0,------xx+++++++++++++xxx+++++++++++++++++++++++++++
+orch_contrabasssusvb_031_v1_b73fed,Bowed,G1,DoubleBassArco,mic,standard,44100,,1200.0,31,38,31,738.0952,904.7619,7,unestablished,-1,1,--------------------------u----uuuuuuu-------------
+orch_contrabasstrem_031_v1_1cae60,Bowed,G1,DoubleBassArco,mic,standard,44100,,1200.0,46,51,46,1095.2381,1200.0,5,unestablished,-1,1,------------------uu-----------+--------------uuuuu
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,mic,standard,44100,,1200.0,23,51,23,547.619,1200.0,28,following,0,0,-----+++++++++++++x++++xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,standard,44100,,1200.0,26,40,26,619.0476,952.381,14,prior,7,0,-----dd++++++++++++x+xx+x+xxxxxxxddddddd+xxxxxxxxx+
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,standard,44100,,1200.0,41,50,41,976.1905,1190.4762,9,prior,22,0,-----dd++++++++++++x+xx+x+xxxxxxxddddddd+xxxxxxxxx+
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,mic,standard,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,standard,44100,,1200.0,5,29,21,119.0476,690.4762,8,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,standard,44100,,1200.0,33,51,33,785.7143,1200.0,18,following,0,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,mic,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,mic,standard,44100,,1200.0,25,51,25,595.2381,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,mic,standard,44100,,1200.0,9,51,21,214.2857,1200.0,30,following,0,0,-----++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,mic,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,mic,standard,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xUUuxxdddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,mic,standard,44100,,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,------++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,mic,standard,44100,,1200.0,24,51,24,571.4286,1200.0,27,following,0,0,-----+++++++++++++++++++ddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,mic,standard,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,0,--uuddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,mic,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,mic,standard,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,mic,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---dddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,mic,standard,44100,,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-UUUddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_087_loud_92185a,Organ,D#6,PipeOrgan,mic,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,---++dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,mic,standard,44100,,1200.0,30,51,30,714.2857,1200.0,21,following,0,0,--++ddddddddddddddddd+++++++++ddddddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,mic,standard,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,standard,44100,,1200.0,8,26,21,190.4762,619.0476,5,following,0,0,--++++++dddddddddddddddddd+++++++++++++++++++++++++
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,mic,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,mic,standard,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------d---d-ddddddddddddddddddddddddddddddddddddddd
+orch_timpani_052_v3_051707,Pitched percussion,E3,Timpani,mic,standard,44100,,1200.0,9,51,21,214.2857,1200.0,30,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddddddddd
+orch_trumpetharmonmutesus_070_v1_50451b,Brass,A#4,Trumpet,mic,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_trumpetharmonmutesus_081_v3_74e915,Brass,A5,Trumpet,mic,standard,44100,,1200.0,19,26,21,452.381,619.0476,5,following,0,0,---+++++++xxx++++++xxxxxxx------------------+++++++
+orch_trumpetsusvib_067_v1_726f8e,Brass,G4,Trumpet,mic,standard,44100,,1200.0,25,34,25,595.2381,809.5238,9,unestablished,-1,0,-------------UU----------xxxxxxxxx-----------------
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,mic,standard,44100,ambiguous strike octave,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenspizz_048_v2_429885,Plucked,C3,ViolaPizz,mic,standard,44100,,1200.0,6,45,21,142.8571,1071.4286,24,unestablished,-1,1,-----+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu------
+orch_violinenssusvib_059_v2_a822fd,Bowed,B3,ViolinArco,mic,standard,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,---+++++++++++++++++++++++++++++++uuu++++++++++++++
+orch_violinenstrem_059_v1_9d3520,Bowed,B3,ViolinArco,mic,standard,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,----+++++++++++++++++++++++++xxx-++++++++++++++++++
+iop_altoflute_pp_c4b4_070,Woodwind,A#4,AltoFlute,mic,standard,44100,,1200.0,22,31,22,523.8095,738.0952,9,unestablished,-1,0,----------------------xxxxxxxxx-+++++++++++++++++++
+iop_bass_pizz_mf_suld_c3b3_048,Plucked,C3,DoubleBassPizz,mic,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,mic,standard,44100,,1200.0,16,40,21,380.9524,952.381,19,unestablished,-1,0,-----dddddd--xx-xxxxxxxxxxxxxxxxxxxxxxxx-----------
+iop_bass_pizz_pp_suld_c3b3_048,Plucked,C3,DoubleBassPizz,mic,standard,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,standard,44100,,1200.0,24,27,24,571.4286,642.8571,3,unestablished,-1,0,----ddddddd-------------ddd-+++++++++++++++++-+++++
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,standard,44100,,1200.0,29,41,29,690.4762,976.1905,12,unestablished,-1,0,-----ddddd-------------------dddddddddddd----------
+iop_bassoon_pp_c3b3_057,Woodwind,A3,Bassoon,mic,standard,44100,,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,1,------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,mic,standard,44100,,1200.0,40,51,40,952.381,1200.0,11,following,0,0,-----+++++++++++++++++++++++++++++++++++xxxxxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,mic,standard,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,mic,standard,44100,,1200.0,26,33,26,619.0476,785.7143,7,following,0,0,------------++++++++++++++xxxxxxx++++++++++++++++++
+ext_dantranh_047_2cb14306,Plucked,B2,DanTranh,mic,standard,44100,,1200.0,3,25,21,71.4286,595.2381,4,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxx--------------------------
+ext_harpsichord_072_4627a801,Plucked,C5,Harpsichord,mic,standard,44100,,1200.0,2,51,21,47.619,1200.0,30,unestablished,-1,0,--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,mic,standard,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,0,---xx+++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_kalimba_077_fa697b0e,Pitched percussion,F5,Kalimba,mic,standard,44100,,1200.0,14,47,21,333.3333,1119.0476,26,unestablished,-1,0,--------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----
+ext_mbira_050_b14412e4,Pitched percussion,D3,Mbira,mic,standard,44100,,1200.0,3,40,21,71.4286,952.381,19,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-----------
+ext_mbira_060_f3aa7cb4,Pitched percussion,C4,Mbira,mic,standard,44100,,1200.0,12,27,21,285.7143,642.8571,6,unestablished,-1,0,------------xxxxxxxxxxxxxxx------------------------
+ext_mbira_062_f59d1eb1,Pitched percussion,D4,Mbira,mic,standard,44100,,1200.0,3,36,21,71.4286,857.1429,15,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---------------
+ext_strumstick_054_6e78fc72,Plucked,F#3,Strumstick,mic,standard,44100,,1200.0,16,51,21,380.9524,1200.0,30,following,0,1,----++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_strumstick_078_aa85a5e3,Plucked,F#5,Strumstick,mic,standard,44100,,1200.0,3,39,21,71.4286,928.5714,18,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------------
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,standard,44100,,1200.0,8,50,21,190.4762,1190.4762,29,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-
+ext_tubularbells_076_33164047,Pitched percussion,E5,TubularBells,mic,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_tubularbells_076_b03894bf,Pitched percussion,E5,TubularBells,mic,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuxxxxxxxxxxx
+ext_tubularbells_077_07bb8546,Pitched percussion,F5,TubularBells,mic,standard,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,mic,strong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,mic,strong,44100,spectral offset at least 50c,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,mic,strong,44100,spectral offset at least 50c,1200.0,21,51,21,500.0,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxx+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,strong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,--+dddd++++++++++++++++++++++xxx+++++xx++++++++++++
+iowa_flute_vib_ff_a6,Woodwind,A6,FluteVibrato,mic,strong,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,---++++++++++++++++++++++++++++++++++++++++++++xxx+
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,strong,44100,spectral offset at least 50c,1200.0,42,47,42,1000.0,1119.0476,5,following,0,0,----++++++xxxxxxxxx+++++++++++++++++++++++xxxxx+++x
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,44100,,1200.0,22,25,22,523.8095,595.2381,3,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,44100,,1200.0,29,33,29,690.4762,785.7143,4,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,44100,,1200.0,37,42,37,880.9524,1000.0,5,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,44100,,1200.0,47,50,47,1119.0476,1190.4762,3,following,0,0,--++++++++++++xxx+++++xxx++++xxxx++++xxxxx+++++xxx+
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,mic,strong,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,following,0,0,---++++++++++++++++++++++++++++++++++xx++++++xxx+++
+iowa_flute_vib_ff_e6,Woodwind,E6,FluteVibrato,mic,strong,44100,,1200.0,44,49,44,1047.619,1166.6667,5,following,0,0,---+++++++++++++++++++++++++++++++++++++++++xxxxx++
+iowa_piano_ff_a0,Piano,A0,Piano,mic,strong,44100,spectral offset at least 50c,1200.0,13,51,21,309.5238,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_pp_c1,Piano,C1,Piano,mic,strong,44100,spectral offset at least 50c,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_023_H,Piano,B0,KawaiUpright,mic,strong,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_045_L,Piano,A2,KawaiUpright,mic,strong,44100,,1200.0,17,51,21,404.7619,1200.0,30,following,0,0,-----++++++++++++dddddddddddddddddddddddddddddddddd
+plk_bag_075_018,Woodwind,D#5,Bagpipe,mic,strong,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,mic,strong,44100,spectral offset at least 50c,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---uxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,mic,strong,44100,spectral offset at least 50c,1200.0,1,51,21,23.8095,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,mic,strong,44100,spectral offset at least 50c,1200.0,6,51,21,142.8571,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,mic,strong,44100,spectral offset at least 50c,1200.0,13,33,21,309.5238,785.7143,12,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxx++++++++++++++++++
+plk_eg_080_101,Plucked,G#5,ElectricGuitar,mic,strong,44100,,1200.0,18,30,21,428.5714,714.2857,9,unestablished,-1,1,------+-----------uuuuuuuuuuuu-----u----u----------
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,mic,strong,44100,,1200.0,24,35,24,571.4286,833.3333,11,following,0,1,--++++++++++++++++++++++uuuuuuuuuuu++++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,mic,strong,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_eg_085_112,Plucked,C#6,ElectricGuitar,mic,strong,44100,,1200.0,18,51,21,428.5714,1200.0,30,following,0,1,---u++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_han_069_031,Pitched percussion,A4,Hang,mic,strong,44100,,1200.0,16,51,21,380.9524,1200.0,30,unestablished,-1,0,----------------ddddddddddddddddddddddddddddddddddd
+orch_bassoonvib_072_v2_8fce1c,Woodwind,C5,Bassoon,mic,strong,44100,,1200.0,19,51,21,452.381,1200.0,30,following,0,1,+++++++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_celloenspizz_053_v1_ff44e1,Plucked,F3,CelloPizz,mic,strong,44100,,1200.0,10,28,21,238.0952,666.6667,7,unestablished,-1,0,----------dddddddddddddddddd-----------------------
+orch_celloenspizz_053_v2_eb5b95,Plucked,F3,CelloPizz,mic,strong,44100,,1200.0,9,46,21,214.2857,1095.2381,25,unestablished,-1,0,---------ddddddddddddddddddddddddddddddddddddd-----
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,mic,strong,44100,,1200.0,21,24,21,500.0,571.4286,3,following,0,0,-----++++++++++++++++xxx---------------------------
+orch_celloenstrem_057_v1_30824d,Bowed,A3,CelloArco,mic,strong,44100,,1200.0,21,24,21,500.0,571.4286,3,unestablished,-1,0,-------------------++xxx---------------------------
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,CelloArco,mic,strong,44100,,1200.0,25,29,25,595.2381,690.4762,4,prior,4,0,-------++++++++++++++xx++xxxx++++++++++++++++++++++
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,strong,44100,,1200.0,9,36,21,214.2857,857.1429,15,unestablished,-1,0,---------ddddddddddddddddddddddddddd--ddddddddddddd
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,strong,44100,,1200.0,38,51,38,904.7619,1200.0,13,unestablished,-1,0,---------ddddddddddddddddddddddddddd--ddddddddddddd
+orch_celloenstrem_077_v2_96d8c3,Bowed,F5,CelloArco,mic,strong,44100,,1200.0,24,30,24,571.4286,714.2857,6,following,0,0,------++++++++++++++++++xxxxxx+++++++++++++++++++++
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,DoubleBassPizz,mic,strong,44100,,1200.0,46,51,46,1095.2381,1200.0,5,unestablished,-1,0,----------------------------------------------xxxxx
+orch_contrabassspic_028_v1_5a3e8c,Bowed,E1,DoubleBassArco,mic,strong,44100,,1200.0,10,51,21,238.0952,1200.0,30,unestablished,-1,1,----------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabasstrem_040_v2_000032,Bowed,E2,DoubleBassArco,mic,strong,44100,,1200.0,29,32,29,690.4762,761.9048,3,following,0,0,-------++++++++++++++++++++++xxx-------------------
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,mic,strong,44100,,1200.0,30,42,30,714.2857,1000.0,12,following,0,0,-----+++++++++++++++++++x+++++xxxxxxxxxxxx+++++++++
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,strong,44100,,1200.0,26,40,26,619.0476,952.381,14,following,2,0,-----ddxx-++++++++++++++x+xxxxxxxddddddd+xxxxxxxxx+
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,strong,44100,,1200.0,41,50,41,976.1905,1190.4762,9,prior,17,0,-----ddxx-++++++++++++++x+xxxxxxxddddddd+xxxxxxxxx+
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,mic,strong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,strong,44100,,1200.0,5,29,21,119.0476,690.4762,8,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,strong,44100,,1200.0,33,51,33,785.7143,1200.0,18,following,0,1,-----uuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,mic,strong,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,mic,strong,44100,,1200.0,25,51,25,595.2381,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,mic,strong,44100,,1200.0,9,51,21,214.2857,1200.0,30,following,0,0,------+++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,mic,strong,44100,,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,--------ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,mic,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,mic,strong,44100,,1200.0,8,51,21,190.4762,1200.0,30,unestablished,-1,0,------++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,mic,strong,44100,,1200.0,24,51,24,571.4286,1200.0,27,following,0,0,-----+++++++++++++++++++ddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,mic,strong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----ddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,mic,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,mic,strong,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,mic,strong,44100,,1200.0,3,51,21,71.4286,1200.0,30,unestablished,-1,0,---dddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,mic,strong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----ddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_087_loud_92185a,Organ,D#6,PipeOrgan,mic,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,0,---++dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,mic,strong,44100,,1200.0,30,51,30,714.2857,1200.0,21,following,0,0,----dddddddddddddddddd++++++++ddddddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,mic,strong,44100,,1200.0,8,51,21,190.4762,1200.0,30,following,0,0,---+++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,strong,44100,,1200.0,8,27,21,190.4762,642.8571,6,following,0,0,---+++++ddddddddddddddddddd++++++++++++++++++++++++
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,mic,strong,44100,,1200.0,4,51,21,95.2381,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolintrem_060_v2_517c2b,Bowed,C4,ViolinArco,mic,strong,44100,,1200.0,46,49,46,1095.2381,1166.6667,3,following,0,0,----++++++++++++++++++++++++++++++++++++++++++xxx--
+orch_sviolintrem_072_v1_0f54c1,Bowed,C5,ViolinArco,mic,strong,44100,,1200.0,37,51,37,880.9524,1200.0,14,prior,19,0,----++++++++++++++xxx----------------xxxxxxxxxxxxxx
+orch_sviolinvib_057_f_76934f,Bowed,A3,ViolinArco,mic,strong,44100,,1200.0,35,51,35,833.3333,1200.0,16,following,0,0,-------------------------++++++++++xxxxxxxxxxxxxxxx
+orch_timpani_042_v3_8b39a7,Pitched percussion,F#2,Timpani,mic,strong,44100,,1200.0,21,51,21,500.0,1200.0,30,following,0,0,-------dddddx+xxxx+++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,mic,strong,44100,spectral offset at least 50c,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,0,----------d-ddddddddddddddddddddddddddddddddddddddd
+orch_timpani_052_v3_051707,Pitched percussion,E3,Timpani,mic,strong,44100,,1200.0,11,51,21,261.9048,1200.0,30,unestablished,-1,0,---------d-dddddddddddddddddddddddddddddddddddddddd
+orch_trombonevib_056_v1_970032,Brass,G#3,Trombone,mic,strong,44100,,1200.0,6,44,21,142.8571,1047.619,23,unestablished,-1,1,------Uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu+++++++
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,mic,strong,44100,ambiguous strike octave,1200.0,19,51,21,452.381,1200.0,30,unestablished,-1,0,-------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenspizz_048_v2_429885,Plucked,C3,ViolaPizz,mic,strong,44100,,1200.0,6,45,21,142.8571,1071.4286,24,unestablished,-1,1,-----+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu------
+orch_violaenssusvib_052_v1_5c4c63,Bowed,E3,ViolaArco,mic,strong,44100,,1200.0,17,27,21,404.7619,642.8571,6,unestablished,-1,0,-----------------xxxxxxxxxx-+++++++++++++++++++++++
+orch_violaenstrem_055_v1_4089cd,Bowed,G3,ViolaArco,mic,strong,44100,,1200.0,34,45,34,809.5238,1071.4286,11,unestablished,-1,1,----------------------------------uuuuuuuuuuu------
+orch_violaenstrem_055_v2_f46b50,Bowed,G3,ViolaArco,mic,strong,44100,,1200.0,48,51,48,1142.8571,1200.0,3,following,0,0,-------++++++++++++++++++++++++++uu+++++uu++++++xxx
+orch_violinenssusvib_057_v1_5b3ff9,Bowed,A3,ViolinArco,mic,strong,44100,,1200.0,13,46,21,309.5238,1095.2381,25,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx+++++
+orch_violinenssusvib_059_v2_a822fd,Bowed,B3,ViolinArco,mic,strong,44100,,1200.0,34,37,34,809.5238,880.9524,3,following,0,1,--++++++++++++++++++++++++++++++++uuu++++++++++++++
+iop_bass_arco_mf_suld_c3b3_059,Bowed,B3,DoubleBassArco,mic,strong,44100,,1200.0,46,51,46,1095.2381,1200.0,5,unestablished,-1,0,----------------------x---------xx--x--x-x----xxxxx
+iop_bass_pizz_mf_suld_c3b3_048,Plucked,C3,DoubleBassPizz,mic,strong,44100,,1200.0,7,51,21,166.6667,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,mic,strong,44100,,1200.0,16,40,21,380.9524,952.381,19,unestablished,-1,0,-----ddddd---xx-xxxxxxxxxxxxxxxxxxxxxxxx-----------
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,mic,strong,44100,,1200.0,45,48,45,1071.4286,1142.8571,3,prior,28,0,-----ddddddd-++++----------------dd----------ddd-++
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,strong,44100,,1200.0,24,27,24,571.4286,642.8571,3,unestablished,-1,0,----ddddddd-------------ddd-+++++++++-+++++++-+++++
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,strong,44100,,1200.0,29,41,29,690.4762,976.1905,12,unestablished,-1,0,-----dddddd------------------dddddddddddd-+xxx++++x
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,strong,44100,,1200.0,43,46,43,1023.8095,1095.2381,3,unestablished,-1,0,-----dddddd------------------dddddddddddd-+xxx++++x
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,mic,strong,44100,,1200.0,41,44,41,976.1905,1047.619,3,unestablished,-1,0,----dddddddddddddddd---------------------ddd-++++++
+iop_bassflute_mf_c4b4_071,Woodwind,B4,BassFlute,mic,strong,44100,,1200.0,29,35,29,690.4762,833.3333,6,unestablished,-1,0,--dd-----ddd-----------------dddddd--ddd-----------
+iop_bassflute_mf_c4b4_071,Woodwind,B4,BassFlute,mic,strong,44100,,1200.0,37,40,37,880.9524,952.381,3,unestablished,-1,0,--dd-----ddd-----------------dddddd--ddd-----------
+iop_bassoon_pp_c3b3_057,Woodwind,A3,Bassoon,mic,strong,44100,,1200.0,12,51,21,285.7143,1200.0,30,unestablished,-1,1,------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,mic,strong,44100,,1200.0,40,51,40,952.381,1200.0,11,following,0,0,----++++++++++++++++++++++++++++++++++++xxxxxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,mic,strong,44100,,1200.0,5,51,21,119.0476,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_arco_sulc_mf_c3b3_051,Bowed,D#3,ViolaArco,mic,strong,44100,,1200.0,21,51,21,500.0,1200.0,30,unestablished,-1,0,---------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iop_viola_arco_sulc_mf_c3b3_055,Bowed,G3,ViolaArco,mic,strong,44100,,1200.0,39,51,39,928.5714,1200.0,12,unestablished,-1,0,---------------------------------------xxxxxxxxxxxx
+iop_viola_arco_sulc_mf_c3b3_056,Bowed,G#3,ViolaArco,mic,strong,44100,,1200.0,30,51,30,714.2857,1200.0,21,unestablished,-1,0,------------------------------xxxxxxxxxxxxxxxxxxxxx
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,mic,strong,44100,,1200.0,26,36,26,619.0476,857.1429,10,following,0,0,------------++++++xxxxx+++xxxxxxxxxx+++++++++++++++
+ext_dantranh_063_c2f30a2c,Plucked,D#4,DanTranh,mic,strong,44100,,1200.0,13,41,21,309.5238,976.1905,20,unestablished,-1,1,-------------UUUUUUUUUUUUUUUUUUUUUUUUUUUU----------
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,mic,strong,44100,,1200.0,14,51,21,333.3333,1200.0,30,following,0,0,---xx+++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_strumstick_078_aa85a5e3,Plucked,F#5,Strumstick,mic,strong,44100,,1200.0,3,43,21,71.4286,1023.8095,22,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--------
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,strong,44100,,1200.0,9,51,21,214.2857,1200.0,30,unestablished,-1,0,---------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,direct,standard,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,direct,standard,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,direct,standard,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,direct,standard,48000,,1200.0,29,32,29,691.6667,763.1667,3,following,0,0,--++++++++++++++++xxxx--+++++xxx++++xxxx+++++++++++
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,direct,standard,48000,,1200.0,36,40,36,858.5,953.8333,4,following,0,0,--++++++++++++++++xxxx--+++++xxx++++xxxx+++++++++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,standard,48000,spectral offset at least 50c,1200.0,25,29,25,596.3333,691.6667,4,prior,14,0,--+++++++++xxxxxxxxxxxx++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,standard,48000,spectral offset at least 50c,1200.0,34,39,34,810.8333,930.0,5,following,0,0,--+++++++++xxxxxxxxxxxx++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,standard,48000,spectral offset at least 50c,1200.0,44,47,44,1049.1667,1120.6667,3,following,0,0,--+++++++++xxxxxxxxxxxx++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,48000,,1200.0,21,25,21,501.0,596.3333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxxxxxxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,48000,,1200.0,30,34,30,715.5,810.8333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxxxxxxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,standard,48000,,1200.0,39,51,39,930.0,1200.0,12,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxxxxxxxxx
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,direct,standard,48000,,1200.0,45,48,45,1073.0,1144.5,3,following,0,0,---++++++++++++++++++++++++++++++++++x+++++++xxx+++
+iowa_piano_ff_a0,Piano,A0,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_ff_bb7,Piano,A#7,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,4,47,21,95.8333,1120.6667,26,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----
+iowa_piano_mf_a7,Piano,A7,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,3,50,21,72.0,1192.1667,29,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-
+iowa_piano_mf_bb7,Piano,A#7,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,4,35,21,95.8333,834.6667,14,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx----------------
+iowa_piano_mf_c8,Piano,C8,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,6,38,21,143.5,906.1667,17,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-------------
+iowa_piano_mf_g7,Piano,G7,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,5,39,21,119.6667,930.0,18,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------------
+iowa_piano_pp_c1,Piano,C1,Piano,direct,standard,48000,spectral offset at least 50c,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_023_H,Piano,B0,KawaiUpright,direct,standard,48000,spectral offset at least 50c,1200.0,26,51,26,620.1667,1200.0,25,unestablished,-1,0,--------------------------xxxxxxxxxxxxxxxxxxxxxxxxx
+kw_048_H,Piano,C3,KawaiUpright,direct,standard,48000,,1200.0,18,24,21,429.5,572.5,3,prior,4,0,---------+++++xxx+xxxxxx+++++++++++++++++++++++++++
+meta_022_4,Piano,A#0,FeltUpright,direct,standard,48000,,1200.0,43,46,43,1025.3333,1096.8333,3,following,0,0,-----------++++++++++++++++++++++++++++++++xxx-----
+plk_bag_075_018,Woodwind,D#5,Bagpipe,direct,standard,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,direct,standard,48000,spectral offset at least 50c,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,direct,standard,48000,spectral offset at least 50c,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,direct,standard,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,direct,standard,48000,spectral offset at least 50c,1200.0,13,35,21,310.3333,834.6667,14,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxxxx++++++++++++++++
+plk_cg_040_001,Plucked,E2,ClassicalGuitar,direct,standard,48000,,1200.0,12,51,21,286.5,1200.0,30,prior,4,0,----++++uuu+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_cg_074_029,Plucked,D5,ClassicalGuitar,direct,standard,48000,,1200.0,19,39,21,453.3333,930.0,18,following,0,0,---xx++++++++++++++xxxxxxxxxxxxxxxxxxxx------------
+plk_eg_055_055,Plucked,G3,ElectricGuitar,direct,standard,48000,,1200.0,22,28,22,524.8333,667.8333,6,following,0,1,-------+++++++++++++++UUUUUU+++++++++++++++++++++++
+plk_eg_059_061,Plucked,B3,ElectricGuitar,direct,standard,48000,,1200.0,24,32,24,572.5,763.1667,8,following,0,1,-------+++++++++++++++++uuuuuuuu+++++++++++++++++++
+plk_eg_061_069,Plucked,C#4,ElectricGuitar,direct,standard,48000,,1200.0,25,28,25,596.3333,667.8333,3,following,0,1,---------++++++++++++++++UUU+++++++++++++++++++++++
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,direct,standard,48000,,1200.0,25,36,25,596.3333,858.5,11,following,0,1,---++++++++++++++++++++++uuuuuuuuuuu+++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,direct,standard,48000,,1200.0,34,37,34,810.8333,882.3333,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_gla_083_040,Pitched percussion,B5,WaterGlass,direct,standard,48000,,1200.0,3,26,21,72.0,620.1667,5,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxx-------------------------
+plk_han_069_032,Pitched percussion,A4,Hang,direct,standard,48000,,1200.0,11,51,21,262.6667,1200.0,30,unestablished,-1,0,-----------dddddddddddddddddddddddddddddddddddddddd
+plk_han_070_038,Pitched percussion,A#4,Hang,direct,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_celloenstrem_047_v1_1265ed,Bowed,B2,CelloArco,direct,standard,48000,,1200.0,34,38,34,810.8333,906.1667,4,following,0,1,---------+++++++++++++++++++++++++uuuu---++++++++++
+orch_celloenstrem_050_v1_eedd9f,Bowed,D3,CelloArco,direct,standard,48000,,1200.0,46,51,46,1096.8333,1200.0,5,prior,20,1,---+++++++++++++++++++++++--------------------uuuuu
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,direct,standard,48000,,1200.0,21,26,21,501.0,620.1667,5,following,0,1,-----++++++++++++++++uuuuu-------------------------
+orch_celloenstrem_057_v1_30824d,Bowed,A3,CelloArco,direct,standard,48000,,1200.0,24,27,24,572.5,644.0,3,prior,3,0,-------++++++++++++++xx+xxx++++++++++++++x+++++++++
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,direct,standard,48000,,1200.0,21,25,21,501.0,596.3333,4,unestablished,-1,0,----------------dd---dddd--------------------------
+orch_contrabasspizz_059_v1_58d703,Plucked,B3,DoubleBassPizz,direct,standard,48000,,1200.0,28,45,28,667.8333,1073.0,17,unestablished,-1,0,----------------------------xxxxxxxxxxxxxxxxx------
+orch_contrabassspic_031_v1_eb98fd,Bowed,G1,DoubleBassArco,direct,standard,48000,,1195.4,22,44,22,524.8333,1049.1667,22,following,0,1,---------+++++++++++++uuuuuuuuuuuuuuuuuuuuuu-------
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,direct,standard,48000,,1200.0,22,51,22,524.8333,1200.0,29,prior,3,0,-----++++++++++++++dd-ddddddddddddddddddddddddddddd
+orch_contrabasstrem_031_v2_534b53,Bowed,G1,DoubleBassArco,direct,standard,48000,,1200.0,47,50,47,1120.6667,1192.1667,3,following,0,1,------+++++xx-++++++++++++++++xx++-------++++++uuu-
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,direct,standard,48000,,1200.0,38,47,38,906.1667,1120.6667,9,following,0,0,-------------+xxxx+++-+x--++++++++++++xxxxxxxxx++++
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,direct,standard,48000,,1200.0,22,47,22,524.8333,1120.6667,25,following,0,0,------++++++++++++x+++Dxxxxxxxxxxxxxxxxxxxxxxxx----
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,direct,standard,48000,,1200.0,46,50,46,1096.8333,1192.1667,4,following,0,0,------xxx+++++++++++++++++++++++x+++++++x+++++xxxx+
+orch_fhornstac_039_v2_53db1a,Brass,D#2,Horn,direct,standard,48000,,1200.0,18,35,21,429.5,834.6667,14,following,0,1,-----+++++++++++++UUUUUUUUUUUUUUUUU----------------
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,direct,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,standard,48000,,1200.0,3,30,21,72.0,715.5,9,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,standard,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,0,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,direct,standard,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,direct,standard,48000,,1200.0,25,51,25,596.3333,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_045_loud_d0c1af,Organ,A2,PipeOrgan,direct,standard,48000,,1200.0,13,51,21,310.3333,1200.0,30,following,0,0,------+++++++dddddddddddddddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,direct,standard,48000,,1200.0,10,51,21,238.8333,1200.0,30,following,0,0,------++++ddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,direct,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,direct,standard,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,direct,standard,48000,,1200.0,36,51,36,858.5,1200.0,15,following,0,0,---xxxxd++++++++++++++++++++++++++++ddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,direct,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,direct,standard,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,direct,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,direct,standard,48000,,1200.0,8,51,21,191.1667,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,direct,standard,48000,,1200.0,0,51,21,0.5,1200.0,30,unestablished,-1,0,uuUdddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,direct,standard,48000,,1200.0,2,51,21,48.1667,1200.0,30,unestablished,-1,0,--uUddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,direct,standard,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,1,0,-----ddddddddddddddddd+++++++++++-ddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,direct,standard,48000,,1200.0,9,51,21,215.0,1200.0,30,following,0,0,--+++++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,direct,standard,48000,,1200.0,8,51,21,191.1667,1200.0,30,following,0,0,-+++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,direct,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolinspic_055_v1_0826f0,Bowed,G3,ViolinArco,direct,standard,48000,,904.51,5,29,21,119.6667,691.6667,8,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxx---------
+orch_sviolintrem_055_v1_b924e2,Bowed,G3,ViolinArco,direct,standard,48000,,1200.0,7,31,21,167.3333,739.3333,10,unestablished,-1,1,-------uuuuuuuuuuuuuxxxxxxxuuuu++++++++++++++++++++
+orch_sviolintrem_057_v1_fe0107,Bowed,A3,ViolinArco,direct,standard,48000,,1200.0,19,28,21,453.3333,667.8333,7,following,0,1,-----++++++++++++++uuuuuuuuu--+++++++++++++++++++++
+orch_sviolintrem_069_v1_1ec858,Bowed,A4,ViolinArco,direct,standard,48000,,1200.0,10,33,21,238.8333,787.0,12,following,0,1,-----+++++uuuuuuuuuuuuuuuuuuuuuuu--++++++++++++++++
+orch_timpani_042_v3_8b39a7,Pitched percussion,F#2,Timpani,direct,standard,48000,,1200.0,13,29,21,310.3333,691.6667,8,unestablished,-1,0,---------ddd+xxxxxxxxxxxxxxxx+++++xxxxxxxxxxxxxxxxx
+orch_timpani_042_v3_8b39a7,Pitched percussion,F#2,Timpani,direct,standard,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,0,0,---------ddd+xxxxxxxxxxxxxxxx+++++xxxxxxxxxxxxxxxxx
+orch_timpani_046_v1_19b6e3,Pitched percussion,A#2,Timpani,direct,standard,48000,spectral offset at least 50c,1200.0,14,51,21,334.1667,1200.0,30,unestablished,-1,0,--------------ddddddddddddddddddddddddddddddddddddd
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,direct,standard,48000,spectral offset at least 50c,1200.0,11,51,21,262.6667,1200.0,30,unestablished,-1,0,---------d-dddddddddddddddddddddddddddddddddddddddd
+orch_timpani_049_v4_59a58e,Pitched percussion,C#3,Timpani,direct,standard,48000,spectral offset at least 50c,1200.0,23,51,23,548.6667,1200.0,28,unestablished,-1,0,-----------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,direct,standard,48000,,1200.0,11,25,21,262.6667,596.3333,4,unestablished,-1,0,-----------dddddddddddddd--------------------------
+orch_trumpetharmonmutesus_081_v1_d005e7,Brass,A5,Trumpet,direct,standard,48000,,1200.0,30,40,30,715.5,953.8333,10,following,0,0,--++++++++++++++++++++++++++++xxxxxxxxxx-----------
+orch_trumpetstraightmutesus_058_v1_fabf6a,Brass,A#3,Trumpet,direct,standard,48000,,1200.0,28,33,28,667.8333,787.0,5,following,0,0,---------+++++++++++++++x+++xxxxx++++++++++++++++++
+orch_tubastac_046_v1_77947f,Brass,A#2,Tuba,direct,standard,48000,spectral offset at least 50c,616.03,18,24,21,429.5,572.5,3,following,0,0,------+++++++x++++xxxxxx--
+orch_tubastac_058_v1_76db0d,Brass,A#3,Tuba,direct,standard,48000,,745.08,22,28,22,524.8333,667.8333,6,following,0,0,-----+++++++++++++++++xxxxxx----
+orch_tubasus_046_v2_64fba4,Brass,A#2,Tuba,direct,standard,48000,,1200.0,15,51,21,358.0,1200.0,30,following,0,1,-----++++x+++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,direct,standard,48000,ambiguous strike octave,1200.0,19,51,21,453.3333,1200.0,30,unestablished,-1,0,-------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenspizz_048_v2_429885,Plucked,C3,ViolaPizz,direct,standard,48000,,1200.0,8,51,21,191.1667,1200.0,30,unestablished,-1,1,--------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_violaenssusvib_048_v1_8b4e0e,Bowed,C3,ViolaArco,direct,standard,48000,,1200.0,1,34,21,24.3333,810.8333,13,unestablished,-1,1,-uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu+++++++++++++++++
+orch_violaenstrem_055_v2_f46b50,Bowed,G3,ViolaArco,direct,standard,48000,,1200.0,18,28,21,429.5,667.8333,7,following,0,1,--------++++++++++uuuuuuuuuu--+++++++++++++++++++++
+orch_violaenstrem_065_v1_4498a2,Bowed,F4,ViolaArco,direct,standard,48000,,1200.0,12,24,21,286.5,572.5,3,unestablished,-1,0,------------xxxxxxxxxxxx-U-+++++x+++++-++++++++++++
+orch_violaenstrem_086_v1_731570,Bowed,D6,ViolaArco,direct,standard,48000,,1200.0,21,28,21,501.0,667.8333,7,following,0,0,---++x+++++++++xxx+++xxxxxxx+++++++++++++++++++++++
+orch_violinenspizz_055_v1_7e424e,Plucked,G3,ViolinPizz,direct,standard,48000,,1200.0,25,51,25,596.3333,1200.0,26,following,0,1,---------------+++uu+++++uuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_violinensspic_057_v1_6f2e19,Bowed,A3,ViolinArco,direct,standard,48000,,1200.0,12,25,21,286.5,596.3333,4,following,0,1,--------++++uuuuuuuuuuuuu--------------------------
+orch_violinensspic_057_v2_e90695,Bowed,A3,ViolinArco,direct,standard,48000,,1200.0,24,30,24,572.5,715.5,6,following,0,1,---------+++++++++++++++uuuuuu---------------------
+orch_violinensspic_059_v2_ee4aa7,Bowed,B3,ViolinArco,direct,standard,48000,,856.58,9,25,21,215.0,596.3333,4,unestablished,-1,0,------+u+uuuuuuuxxxxxxxxx-----------
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,direct,standard,48000,,1200.0,7,45,21,167.3333,1073.0,24,unestablished,-1,0,-------ddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,direct,standard,48000,,1200.0,21,24,21,501.0,572.5,3,prior,4,0,-----dd-+++++++++----ddd-------------------------dd
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,direct,standard,48000,,1200.0,29,43,29,691.6667,1025.3333,14,unestablished,-1,0,------ddddd------------------dddddddddddddd------dd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,standard,48000,,1200.0,22,25,22,524.8333,596.3333,3,unestablished,-1,0,-------ddddddddddddd--ddd-----ddd------++++++--dddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,standard,48000,,1200.0,30,33,30,715.5,787.0,3,unestablished,-1,0,-------ddddddddddddd--ddd-----ddd------++++++--dddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,standard,48000,,1200.0,47,51,47,1120.6667,1200.0,4,following,2,0,-------ddddddddddddd--ddd-----ddd------++++++--dddd
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,direct,standard,48000,,1200.0,43,51,43,1025.3333,1200.0,8,following,0,0,-----++++++++++++++++++++++++++++++++++++++xxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,direct,standard,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_arco_sulc_ff_c3b3_053,Bowed,F3,ViolaArco,direct,standard,48000,,1200.0,28,31,28,667.8333,739.3333,3,following,0,0,-----+++++++++++++++++++++++xxx--------------------
+iop_viola_pizz_sulc_mf_c3b3_049,Plucked,C#3,ViolaPizz,direct,standard,48000,,1200.0,41,48,41,977.6667,1144.5,7,prior,26,0,------+++++++++--------------------------xxxxxxx---
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,direct,standard,48000,,1200.0,23,27,23,548.6667,644.0,4,following,0,0,---+++++++++++++++x++++xxxx++++++++++++++++++++++++
+ext_chromaticharmonica_096_cb23d534,Free reed,C7,ChromaticHarmonica,direct,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,---+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_dantranh_056_db1f04a3,Plucked,G#3,DanTranh,direct,standard,48000,,1200.0,31,51,31,739.3333,1200.0,20,unestablished,-1,1,-------------------------------UUUUUUUUUUUUUUUUUUUU
+ext_dantranh_080_72c54bc7,Plucked,G#5,DanTranh,direct,standard,48000,,1200.0,10,24,21,238.8333,572.5,3,unestablished,-1,0,----------xxxxxxxxxxxxxx---------------------------
+ext_handchimes_081_0a2176a9,Pitched percussion,A5,HandChimes,direct,standard,48000,,1200.0,9,51,21,215.0,1200.0,30,unestablished,-1,1,---------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,direct,standard,48000,,1200.0,14,51,21,334.1667,1200.0,30,following,0,0,---xxx++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_mbira_046_5d925b73,Pitched percussion,A#2,Mbira,direct,standard,48000,,1200.0,4,25,21,95.8333,596.3333,4,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxx--------------------------
+ext_mbira_050_b14412e4,Pitched percussion,D3,Mbira,direct,standard,48000,,1200.0,3,25,21,72.0,596.3333,4,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxx--------------------------
+ext_mbira_062_f59d1eb1,Pitched percussion,D4,Mbira,direct,standard,48000,,1200.0,3,37,21,72.0,882.3333,16,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--------------
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,direct,standard,48000,,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_076_33164047,Pitched percussion,E5,TubularBells,direct,standard,48000,,1200.0,3,27,21,72.0,644.0,6,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuu---xxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_076_33164047,Pitched percussion,E5,TubularBells,direct,standard,48000,,1200.0,30,51,30,715.5,1200.0,21,unestablished,-1,0,---uuuuuuuuuuuuuuuuuuuuuuuu---xxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_076_b03894bf,Pitched percussion,E5,TubularBells,direct,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----uuuuuuuuuuuuuuxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_077_07bb8546,Pitched percussion,F5,TubularBells,direct,standard,48000,,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,1,-------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,direct,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,direct,strong,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,direct,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,direct,strong,48000,,1200.0,29,32,29,691.6667,763.1667,3,following,0,0,--+++++++++++++++++xxxx-+++++xxx++++xxxx+++++++++++
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,direct,strong,48000,,1200.0,36,40,36,858.5,953.8333,4,following,0,0,--+++++++++++++++++xxxx-+++++xxx++++xxxx+++++++++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,strong,48000,spectral offset at least 50c,1200.0,25,29,25,596.3333,691.6667,4,following,0,0,---++++++xxxxxxxxxxxxx+++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,strong,48000,spectral offset at least 50c,1200.0,34,39,34,810.8333,930.0,5,following,0,0,---++++++xxxxxxxxxxxxx+++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,direct,strong,48000,spectral offset at least 50c,1200.0,44,47,44,1049.1667,1120.6667,3,following,0,0,---++++++xxxxxxxxxxxxx+++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,48000,,1200.0,21,25,21,501.0,596.3333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,48000,,1200.0,30,34,30,715.5,810.8333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,48000,,1200.0,39,44,39,930.0,1049.1667,5,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,direct,strong,48000,,1200.0,46,51,46,1096.8333,1200.0,5,prior,7,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,direct,strong,48000,,1200.0,45,48,45,1073.0,1144.5,3,following,0,0,---++++++++++++++++++++++++++++++++++x+++++++xxx+++
+iowa_piano_ff_bb7,Piano,A#7,Piano,direct,strong,48000,spectral offset at least 50c,1200.0,7,43,21,167.3333,1025.3333,22,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--------
+iowa_piano_mf_a7,Piano,A7,Piano,direct,strong,48000,spectral offset at least 50c,1200.0,3,48,21,72.0,1144.5,27,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx---
+iowa_piano_mf_bb7,Piano,A#7,Piano,direct,strong,48000,spectral offset at least 50c,1200.0,4,39,21,95.8333,930.0,18,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------------
+iowa_piano_mf_c8,Piano,C8,Piano,direct,strong,48000,spectral offset at least 50c,1200.0,6,37,21,143.5,882.3333,16,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--------------
+iowa_piano_mf_g7,Piano,G7,Piano,direct,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_pp_c1,Piano,C1,Piano,direct,strong,48000,spectral offset at least 50c,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+meta_022_2,Piano,A#0,FeltUpright,direct,strong,48000,,1200.0,43,46,43,1025.3333,1096.8333,3,following,0,0,-----------++++++++++++++++++++++++++++++++xxx-----
+meta_022_3,Piano,A#0,FeltUpright,direct,strong,48000,,1200.0,43,46,43,1025.3333,1096.8333,3,following,0,0,-------------++++++++++++++++++++++++++++++xxx-----
+meta_022_4,Piano,A#0,FeltUpright,direct,strong,48000,,1200.0,43,46,43,1025.3333,1096.8333,3,following,0,0,-----------++++++++++++++++++++++++++++++++xxx-----
+plk_bag_075_018,Woodwind,D#5,Bagpipe,direct,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,direct,strong,48000,spectral offset at least 50c,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,direct,strong,48000,spectral offset at least 50c,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,direct,strong,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,direct,strong,48000,spectral offset at least 50c,1200.0,13,35,21,310.3333,834.6667,14,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxxxx++++++++++++++++
+plk_eg_045_023,Plucked,A2,ElectricGuitar,direct,strong,48000,,1200.0,20,24,21,477.1667,572.5,3,following,0,0,-------++++++u++++++xxxx+++++++++++++++++++++++++++
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,direct,strong,48000,,1200.0,25,30,25,596.3333,715.5,5,following,0,1,------+++-+++++++++++++++uuuuu---------------------
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,direct,strong,48000,,1200.0,34,37,34,810.8333,882.3333,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_eg_085_111,Plucked,C#6,ElectricGuitar,direct,strong,48000,,1200.0,16,51,21,381.8333,1200.0,30,following,0,1,----u+++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+plk_gla_083_040,Pitched percussion,B5,WaterGlass,direct,strong,48000,,1200.0,3,25,21,72.0,596.3333,4,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxx--------------------------
+plk_han_065_023,Pitched percussion,F4,Hang,direct,strong,48000,,1200.0,13,26,21,310.3333,620.1667,5,unestablished,-1,0,-----------x-xxxxxxxxxxxxx-x-x-x-x--x--------------
+plk_han_069_032,Pitched percussion,A4,Hang,direct,strong,48000,,1200.0,12,51,21,286.5,1200.0,30,unestablished,-1,0,------------ddddddddddddddddddddddddddddddddddddddd
+orch_celloenstrem_047_v1_1265ed,Bowed,B2,CelloArco,direct,strong,48000,,1200.0,35,40,35,834.6667,953.8333,5,following,1,1,----------+++++------+++++++++++++-uuuuu+++++++++++
+orch_celloenstrem_050_v1_eedd9f,Bowed,D3,CelloArco,direct,strong,48000,,1200.0,48,51,48,1144.5,1200.0,3,following,0,1,----++++++++++++++++++++++++++++-----+++++++++++uuu
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,direct,strong,48000,,1200.0,21,26,21,501.0,620.1667,5,following,0,0,------+++++++++++++++ddddd-------------------------
+orch_celloenstrem_074_v1_273f0d,Bowed,D5,CelloArco,direct,strong,48000,,1200.0,41,46,41,977.6667,1096.8333,5,unestablished,-1,1,-----------------------------------------UUUUU--+++
+orch_contrabasspizz_059_v1_58d703,Plucked,B3,DoubleBassPizz,direct,strong,48000,,1200.0,28,45,28,667.8333,1073.0,17,unestablished,-1,0,----------------------------xxxxxxxxxxxxxxxxx------
+orch_contrabassspic_031_v1_eb98fd,Bowed,G1,DoubleBassArco,direct,strong,48000,,1195.4,22,44,22,524.8333,1049.1667,22,following,0,1,---------+++++++++++++uuuuuuuuuuuuuuuuuuuuuu-------
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,direct,strong,48000,,1200.0,22,51,22,524.8333,1200.0,29,prior,3,0,-----++++++++++++++dd-ddddddddddddddddddddddddddddd
+orch_contrabasstrem_031_v2_534b53,Bowed,G1,DoubleBassArco,direct,strong,48000,,1200.0,47,51,47,1120.6667,1200.0,4,following,0,1,--------+++xx-++++++++++++++++xx---------++++++uuuu
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,direct,strong,48000,,1200.0,37,47,37,882.3333,1120.6667,10,following,0,0,------------------+++++xx++++++++++++xxxxxxxxxx++++
+orch_contrabasstrem_052_v1_85ed0b,Bowed,E3,DoubleBassArco,direct,strong,48000,,1200.0,20,28,21,477.1667,667.8333,7,unestablished,-1,0,--------------------xxxxxxxx-----------------------
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,direct,strong,48000,,1200.0,22,47,22,524.8333,1120.6667,25,following,0,0,-------+++++++++++x+++xxxxxxxxxxxxxxxxxxxxxxxxx----
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,direct,strong,48000,,1200.0,39,43,39,930.0,1025.3333,4,following,0,0,------xxx+++++++++++++++++++++++x++++++xxxx+xxxxxxx
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,direct,strong,48000,,1200.0,44,51,44,1049.1667,1200.0,7,prior,5,0,------xxx+++++++++++++++++++++++x++++++xxxx+xxxxxxx
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,direct,strong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,strong,48000,,1200.0,3,30,21,72.0,715.5,9,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,direct,strong,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,0,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,direct,strong,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_039_loud_7ce6ac,Organ,D#2,PipeOrgan,direct,strong,48000,,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,0,------uu-----dddddddddddddddddddddddddddddddddddddd
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,direct,strong,48000,,1200.0,25,51,25,596.3333,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_045_loud_d0c1af,Organ,A2,PipeOrgan,direct,strong,48000,,1200.0,13,51,21,310.3333,1200.0,30,following,0,0,------+++++++dddddddddddddddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,direct,strong,48000,,1200.0,21,51,21,501.0,1200.0,30,following,0,0,-------+----+++++++++dddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,direct,strong,48000,,1200.0,8,51,21,191.1667,1200.0,30,unestablished,-1,0,--------ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,direct,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,direct,strong,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,0,---xxxxdddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,direct,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,direct,strong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,direct,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,direct,strong,48000,,1200.0,8,51,21,191.1667,1200.0,30,following,0,0,----++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,direct,strong,48000,,1200.0,0,51,21,0.5,1200.0,30,unestablished,-1,0,uuUdddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,direct,strong,48000,,1200.0,2,51,21,48.1667,1200.0,30,unestablished,-1,0,--uUddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,direct,strong,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,1,0,-----dddddddddddddddddd++++++++++-ddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,direct,strong,48000,,1200.0,9,51,21,215.0,1200.0,30,following,0,0,---++++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,direct,strong,48000,,1200.0,8,51,21,191.1667,1200.0,30,following,0,0,--++++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,direct,strong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolinspic_055_v1_0826f0,Bowed,G3,ViolinArco,direct,strong,48000,,904.51,5,28,21,119.6667,667.8333,7,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxx----------
+orch_sviolintrem_055_v1_b924e2,Bowed,G3,ViolinArco,direct,strong,48000,,1200.0,7,24,21,167.3333,572.5,3,unestablished,-1,0,-------uuuuuuuuuuuuuxxxx+++++++++++++++++++++++++++
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,ViolinArco,direct,strong,48000,,1200.0,40,51,40,953.8333,1200.0,11,following,2,1,-------+++++++++++++++++++++++++++++++--xxUUUUUUUUU
+orch_sviolintrem_079_v2_93990f,Bowed,G5,ViolinArco,direct,strong,48000,,1200.0,20,25,21,477.1667,596.3333,4,following,0,1,-----+++++++++++++++uuuuu++++++++++++++++++++++++++
+orch_sviolinvib_069_f_19e537,Bowed,A4,ViolinArco,direct,strong,48000,,1200.0,41,44,41,977.6667,1049.1667,3,following,0,1,------+++++++++++++++++++++++++++++++++++uuu+++++++
+orch_timpani_042_v3_8b39a7,Pitched percussion,F#2,Timpani,direct,strong,48000,,1200.0,13,29,21,310.3333,691.6667,8,unestablished,-1,0,---------ddd+xxxxxxxxxxxxxxxx++++++++++++++++++++++
+orch_timpani_046_v1_19b6e3,Pitched percussion,A#2,Timpani,direct,strong,48000,spectral offset at least 50c,1200.0,14,51,21,334.1667,1200.0,30,unestablished,-1,0,--------------ddddddddddddddddddddddddddddddddddddd
+orch_timpani_049_v3_46cd2b,Pitched percussion,C#3,Timpani,direct,strong,48000,spectral offset at least 50c,1200.0,23,51,23,548.6667,1200.0,28,unestablished,-1,0,---------d-d----dd-----dddddddddddddddddddddddddddd
+orch_timpani_049_v4_59a58e,Pitched percussion,C#3,Timpani,direct,strong,48000,spectral offset at least 50c,1200.0,30,51,30,715.5,1200.0,21,unestablished,-1,0,------------------xxx---------xxxxxxxxxxxxxxxxxxxxx
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,direct,strong,48000,,1200.0,11,27,21,262.6667,644.0,6,unestablished,-1,0,-----------dddddddddddddddd------------------------
+orch_trumpetharmonmutesus_081_v1_d005e7,Brass,A5,Trumpet,direct,strong,48000,,1200.0,30,51,30,715.5,1200.0,21,following,0,0,--++++++++++++++++++++++++++++xxxxxxxxxxxxxxxxxxxxx
+orch_trumpetstac_060_v3_6ee12d,Brass,C4,Trumpet,direct,strong,48000,,1200.0,22,28,22,524.8333,667.8333,6,following,0,0,----------++++++xxx+++xxxxxx-----------------------
+orch_trumpetstraightmutesus_058_v1_fabf6a,Brass,A#3,Trumpet,direct,strong,48000,,1200.0,29,36,29,691.6667,858.5,7,following,0,0,-----------+++++++x+++++U++++xxxxxxx+++++++++++++++
+orch_trumpetsusvib_067_v1_726f8e,Brass,G4,Trumpet,direct,strong,48000,,1200.0,13,51,21,310.3333,1200.0,30,following,0,1,-------++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_tubastac_046_v1_77947f,Brass,A#2,Tuba,direct,strong,48000,spectral offset at least 50c,616.03,13,24,21,310.3333,572.5,3,following,0,0,------+++++++xxxxxxxxxxx--
+orch_tubastac_058_v1_76db0d,Brass,A#3,Tuba,direct,strong,48000,,745.08,22,28,22,524.8333,667.8333,6,following,0,0,-----+++++++++++++++++xxxxxx----
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,direct,strong,48000,ambiguous strike octave,1200.0,20,51,21,477.1667,1200.0,30,unestablished,-1,0,--------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_violaenssusvib_048_v1_8b4e0e,Bowed,C3,ViolaArco,direct,strong,48000,,1200.0,1,40,21,24.3333,953.8333,19,unestablished,-1,1,-uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu+++++++++++
+orch_violaenssusvib_065_v2_d28117,Bowed,F4,ViolaArco,direct,strong,48000,,1200.0,43,51,43,1025.3333,1200.0,8,following,2,1,--------------+++++++++++++++++++++++++++u+uuuuuuuu
+orch_violaenstrem_048_v1_46480e,Bowed,C3,ViolaArco,direct,strong,48000,,1200.0,32,42,32,763.1667,1001.5,10,unestablished,-1,1,--------------------------------UUUUUUUUUU---------
+orch_violaenstrem_055_v2_f46b50,Bowed,G3,ViolaArco,direct,strong,48000,,1200.0,42,51,42,1001.5,1200.0,9,prior,15,0,---------+++++++++++++-++++---------------xxxxxxxxx
+orch_violinenspizz_055_v2_8de544,Plucked,G3,ViolinPizz,direct,strong,48000,,1200.0,17,26,21,405.6667,620.1667,5,prior,3,1,-----xxxxx++++uu+uuuuuuuuu+++++++++++++++----------
+orch_violinensspic_057_v1_6f2e19,Bowed,A3,ViolinArco,direct,strong,48000,,1200.0,14,24,21,334.1667,572.5,3,following,1,1,--------+++++-uuuuuuuuuu---------------------------
+orch_violinensspic_057_v2_e90695,Bowed,A3,ViolinArco,direct,strong,48000,,1200.0,25,30,25,596.3333,715.5,5,following,0,1,---------++++++++++++++++uuuuu---------------------
+iop_bass_pizz_mf_suld_c3b3_053,Plucked,F3,DoubleBassPizz,direct,strong,48000,,1200.0,18,51,21,429.5,1200.0,30,following,0,0,--------++++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,direct,strong,48000,,1200.0,7,45,21,167.3333,1073.0,24,unestablished,-1,0,-------dddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx------
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,direct,strong,48000,,1200.0,21,24,21,501.0,572.5,3,prior,4,0,-----dd-+++++++++----ddd---------------------------
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,direct,strong,48000,,1200.0,29,40,29,691.6667,953.8333,11,unestablished,-1,0,------dddddd-----------------ddddddddddd-----------
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,strong,48000,,1200.0,22,27,22,524.8333,644.0,5,unestablished,-1,0,-------dddddddddd-----ddddd------dddddddddddddddddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,direct,strong,48000,,1200.0,33,51,33,787.0,1200.0,18,unestablished,-1,0,-------dddddddddd-----ddddd------dddddddddddddddddd
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,direct,strong,48000,,1200.0,45,51,45,1073.0,1200.0,6,following,0,0,-----++++++++++++++++++++++++++++++++++++++++xxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,direct,strong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_pizz_sulc_mf_c3b3_049,Plucked,C#3,ViolaPizz,direct,strong,48000,,1200.0,41,48,41,977.6667,1144.5,7,prior,26,0,------+++++++++--------------------------xxxxxxx---
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,direct,strong,48000,,1200.0,23,27,23,548.6667,644.0,4,following,0,0,---+++++++++++++++x++++xxxx++++++++++++++++++++++++
+ext_chromaticharmonica_096_cb23d534,Free reed,C7,ChromaticHarmonica,direct,strong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,---+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_dantranh_056_db1f04a3,Plucked,G#3,DanTranh,direct,strong,48000,,1200.0,32,51,32,763.1667,1200.0,19,unestablished,-1,1,--------------------------------UUUUUUUUUUUUUUUUUUU
+ext_handchimes_081_0a2176a9,Pitched percussion,A5,HandChimes,direct,strong,48000,,1200.0,8,51,21,191.1667,1200.0,30,unestablished,-1,1,--------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,direct,strong,48000,,1200.0,14,51,21,334.1667,1200.0,30,following,0,0,---xxx++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_088_8a9d5600,Pitched percussion,E6,TubularBells,direct,strong,48000,,1200.0,13,26,21,310.3333,620.1667,5,following,0,0,-----xxxxx+++xxxxxxxxxxxxx+++++++++++++++++++++++++
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,mic,prostrong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,mic,prostrong,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,mic,prostrong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,prostrong,48000,,1200.0,19,24,21,453.3333,572.5,3,following,0,0,--+++++++++++++++++xxxxx+++++++x++++xxxx+++++++++++
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,prostrong,48000,,1200.0,36,40,36,858.5,953.8333,4,following,0,0,--+++++++++++++++++xxxxx+++++++x++++xxxx+++++++++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,prostrong,48000,spectral offset at least 50c,1200.0,34,40,34,810.8333,953.8333,6,following,0,0,----+++++xxxxxxxxxxxxx++++++++++++xxxxxx++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,prostrong,48000,spectral offset at least 50c,1200.0,44,47,44,1049.1667,1120.6667,3,following,0,0,----+++++xxxxxxxxxxxxx++++++++++++xxxxxx++++xxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,48000,,1200.0,21,25,21,501.0,596.3333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,48000,,1200.0,30,34,30,715.5,810.8333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,48000,,1200.0,39,44,39,930.0,1049.1667,5,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,prostrong,48000,,1200.0,46,51,46,1096.8333,1200.0,5,prior,7,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,mic,prostrong,48000,,1200.0,45,48,45,1073.0,1144.5,3,following,0,0,---++++++++++++++++++++++++++++++++++x+++++++xxx+++
+iowa_piano_ff_a0,Piano,A0,Piano,mic,prostrong,48000,spectral offset at least 50c,1200.0,35,47,35,834.6667,1120.6667,12,unestablished,-1,0,-----------------------------------xxxxxxxxxxxx----
+iowa_piano_pp_c1,Piano,C1,Piano,mic,prostrong,48000,spectral offset at least 50c,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_018,Woodwind,D#5,Bagpipe,mic,prostrong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,mic,prostrong,48000,spectral offset at least 50c,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,mic,prostrong,48000,spectral offset at least 50c,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,mic,prostrong,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,mic,prostrong,48000,spectral offset at least 50c,1200.0,13,35,21,310.3333,834.6667,14,following,0,0,---xxxxx+++++xxxxxxxxxxxxxxxxxxxxxx++++++++++++++++
+plk_eg_052_046,Plucked,E3,ElectricGuitar,mic,prostrong,48000,,1200.0,19,25,21,453.3333,596.3333,4,following,0,1,--------+++++++++++uuuuuu++++++++++++++++++++++++++
+plk_eg_055_055,Plucked,G3,ElectricGuitar,mic,prostrong,48000,,1200.0,22,27,22,524.8333,644.0,5,following,0,1,------++++++++++++++++UUUUU++++++++++++++++++++++++
+plk_eg_082_107,Plucked,A#5,ElectricGuitar,mic,prostrong,48000,,1200.0,26,31,26,620.1667,739.3333,5,unestablished,-1,1,--------------------------uuuuu--------------------
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,mic,prostrong,48000,,1200.0,25,35,25,596.3333,834.6667,10,following,0,1,---++++++++++++++++++++++uuuuuuuuuu++++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,mic,prostrong,48000,,1200.0,34,37,34,810.8333,882.3333,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_gla_083_040,Pitched percussion,B5,WaterGlass,mic,prostrong,48000,,1200.0,3,25,21,72.0,596.3333,4,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxx--------------------------
+plk_han_065_023,Pitched percussion,F4,Hang,mic,prostrong,48000,,1200.0,13,26,21,310.3333,620.1667,5,unestablished,-1,0,-----------x-xxxxxxxxxxxxx-x-x-x-x--x--------------
+orch_celloenstrem_043_v1_e92088,Bowed,G2,CelloArco,mic,prostrong,48000,,1200.0,16,28,21,381.8333,667.8333,7,unestablished,-1,0,----------------xxxxxxxxxxxx-----------------------
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,mic,prostrong,48000,,1200.0,21,26,21,501.0,620.1667,5,following,0,0,------+++++++++++++++ddddd-------------------------
+orch_celloenstrem_057_v1_30824d,Bowed,A3,CelloArco,mic,prostrong,48000,,1200.0,18,25,21,429.5,596.3333,4,unestablished,-1,0,----------------++xxxxxxx--------------------------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,prostrong,48000,,1200.0,9,39,21,215.0,930.0,18,unestablished,-1,0,---------dddddddddddddddddddddddddddddd------------
+orch_celloenstrem_071_v1_0d7ba0,Bowed,B4,CelloArco,mic,prostrong,48000,,1200.0,28,32,28,667.8333,763.1667,4,following,0,0,-----------+++++++++++++++++xxxx-------------------
+orch_celloenstrem_071_v2_8f85b4,Bowed,B4,CelloArco,mic,prostrong,48000,,1200.0,44,51,44,1049.1667,1200.0,7,following,0,1,-----+++++++++uuuuu+++++++++++++++++++++++++uuuuuuu
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,DoubleBassPizz,mic,prostrong,48000,,1200.0,47,51,47,1120.6667,1200.0,4,unestablished,-1,0,--------------------------------------------x--xxxx
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,mic,prostrong,48000,,1200.0,21,44,21,501.0,1049.1667,23,following,2,0,-----++++++++++++++--ddddddddddddddddddddddd-------
+orch_contrabasstrem_028_v1_963b8d,Bowed,E1,DoubleBassArco,mic,prostrong,48000,spectral offset at least 50c,1200.0,40,51,40,953.8333,1200.0,11,unestablished,-1,0,----------------------------------------xxxxxxxxxxx
+orch_contrabasstrem_031_v1_1cae60,Bowed,G1,DoubleBassArco,mic,prostrong,48000,,1200.0,34,49,34,810.8333,1168.3333,15,following,0,0,-----------u-----------------+++++xxxxxxxxxxxxxxx--
+orch_contrabasstrem_031_v2_534b53,Bowed,G1,DoubleBassArco,mic,prostrong,48000,,1200.0,15,29,21,358.0,691.6667,8,unestablished,-1,1,---------------uuuuuuuuuuuuuu----------------------
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,mic,prostrong,48000,,1200.0,14,25,21,334.1667,596.3333,4,unestablished,-1,0,------------++xxxxxxxxxxx------------xxxxx---------
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,mic,prostrong,48000,,1200.0,37,42,37,882.3333,1001.5,5,unestablished,-1,0,------------++xxxxxxxxxxx------------xxxxx---------
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,mic,prostrong,48000,,1200.0,29,43,29,691.6667,1025.3333,14,following,0,0,----------+++++++++++++x+++++xxxxxxxxxxxxxx--------
+orch_oboesusnv_077_v1_e4d1bf,Woodwind,F5,Oboe,mic,prostrong,48000,,1200.0,24,27,24,572.5,644.0,3,unestablished,-1,1,---------------------u--uuu------------------------
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,mic,prostrong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusnv_082_v1_b22a4f,Woodwind,A#5,Oboe,mic,prostrong,48000,,1200.0,22,51,22,524.8333,1200.0,29,unestablished,-1,1,----------------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,prostrong,48000,,1200.0,3,30,21,72.0,715.5,9,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,prostrong,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,0,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,mic,prostrong,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,mic,prostrong,48000,,1200.0,25,51,25,596.3333,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,mic,prostrong,48000,,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,1,-------++----dddddddddduuuuuuuuuuuddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,mic,prostrong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,mic,prostrong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,mic,prostrong,48000,,1200.0,37,51,37,882.3333,1200.0,14,following,0,0,---xxxxddd+++++++++++++++++++++++++++dddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,mic,prostrong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,mic,prostrong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,mic,prostrong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,mic,prostrong,48000,,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,mic,prostrong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,mic,prostrong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----ddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,mic,prostrong,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,1,0,-----dddddddddddddddddd++++++++++-ddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,mic,prostrong,48000,,1200.0,22,51,22,524.8333,1200.0,29,prior,11,0,----+++++++-----------ddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,prostrong,48000,,1200.0,8,51,21,191.1667,1200.0,30,following,0,0,---+++++ddddddddddddddddddddddddddddddddddddddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,mic,prostrong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolintrem_055_v1_b924e2,Bowed,G3,ViolinArco,mic,prostrong,48000,,1200.0,10,31,21,238.8333,739.3333,10,unestablished,-1,0,----------uuuuuuuuuuxxxxxxxxxxx--------------------
+orch_sviolinvib_067_p_ad1ba8,Bowed,G4,ViolinArco,mic,prostrong,48000,,1200.0,24,27,24,572.5,644.0,3,unestablished,-1,1,--------------------uu--uuu------------++++++++++++
+orch_sviolinvib_088_p_f1f0f8,Bowed,E6,ViolinArco,mic,prostrong,48000,,1200.0,46,50,46,1096.8333,1192.1667,4,unestablished,-1,1,---------------------------uu-----------------uuuu-
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,mic,prostrong,48000,,1200.0,11,51,21,262.6667,1200.0,30,unestablished,-1,0,-----------dddddddddddddddddddddddddddddddddddddddd
+orch_trumpetharmonmutesus_070_v1_50451b,Brass,A#4,Trumpet,mic,prostrong,48000,,1200.0,8,51,21,191.1667,1200.0,30,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_trumpetstraightmutesus_058_v1_fabf6a,Brass,A#3,Trumpet,mic,prostrong,48000,,1200.0,31,38,31,739.3333,906.1667,7,unestablished,-1,0,-------------------------------xxxxxxx-------------
+orch_tubularbells_089_v3_34736a,Pitched percussion,F6,TubularBells,mic,prostrong,48000,ambiguous strike octave,1200.0,21,45,21,501.0,1073.0,24,following,0,0,---++++++++++++++++++xxxxxxxxxxxxxxxxxxxxxxxx------
+orch_violaenssusvib_052_v1_5c4c63,Bowed,E3,ViolaArco,mic,prostrong,48000,,1200.0,26,51,26,620.1667,1200.0,25,unestablished,-1,1,--------------------------uuuuuuuuuuuuuuuuuuuuuuuuu
+orch_violinenssusvib_055_v1_feb96c,Bowed,G3,ViolinArco,mic,prostrong,48000,,1200.0,16,25,21,381.8333,596.3333,4,unestablished,-1,0,----------------xxxxxxxxx-+++++++++++++++++++++++++
+orch_violinenssusvib_059_v1_1a8739,Bowed,B3,ViolinArco,mic,prostrong,48000,,1200.0,27,51,27,644.0,1200.0,24,unestablished,-1,1,---------------------------UUUUUUUUUUUUUUUUUUUUUUUU
+orch_violinenstrem_059_v2_b3c06c,Bowed,B3,ViolinArco,mic,prostrong,48000,,1200.0,21,38,21,501.0,906.1667,17,following,0,1,------+++++xx++++++++uuuuuuuuuuuuuuuuu+++++++++++++
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,mic,prostrong,48000,,1200.0,7,40,21,167.3333,953.8333,19,unestablished,-1,0,-------dddddxxxxxxxxxxxxxxxxxxxxxxxxxxxx-----------
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,prostrong,48000,,1200.0,20,29,21,477.1667,691.6667,8,unestablished,-1,0,-----ddddd-ddd------ddddddddd------------ddd-++++++
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,prostrong,48000,,1200.0,41,44,41,977.6667,1049.1667,3,unestablished,-1,0,-----ddddd-ddd------ddddddddd------------ddd-++++++
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,prostrong,48000,,1200.0,29,40,29,691.6667,953.8333,11,unestablished,-1,0,------dddddd-----------------ddddddddddd-----------
+iop_bassflute_mf_c4b4_064,Woodwind,E4,BassFlute,mic,prostrong,48000,,1200.0,23,26,23,548.6667,620.1667,3,unestablished,-1,0,----dddddddddd---ddddd-ddd-dddddddddddddddddddddddd
+iop_bassflute_mf_c4b4_064,Woodwind,E4,BassFlute,mic,prostrong,48000,,1200.0,27,51,27,644.0,1200.0,24,unestablished,-1,0,----dddddddddd---ddddd-ddd-dddddddddddddddddddddddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,mic,prostrong,48000,,1200.0,24,27,24,572.5,644.0,3,unestablished,-1,0,-------dddddddddd-------ddd----xx---------xx------d
+iop_bassoon_pp_c3b3_057,Woodwind,A3,Bassoon,mic,prostrong,48000,,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,1,-------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,mic,prostrong,48000,,1200.0,44,51,44,1049.1667,1200.0,7,following,0,0,-----+++++++++++++++++++++++++++++++++++++++xxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,mic,prostrong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_tenortrombone_pp_c3b3_054,Brass,F#3,TenorTrombone,mic,prostrong,48000,,1200.0,37,51,37,882.3333,1200.0,14,unestablished,-1,0,-------------------------------------xxxxxxxxxxxxxx
+iop_viola_arco_sulc_mf_c3b3_051,Bowed,D#3,ViolaArco,mic,prostrong,48000,,1200.0,27,51,27,644.0,1200.0,24,unestablished,-1,0,-------------------------x-xxxxxxxxxxxxxxxxxxxxxxxx
+iop_viola_arco_sulc_pp_c3b3_049,Bowed,C#3,ViolaArco,mic,prostrong,48000,,1200.0,32,51,32,763.1667,1200.0,19,unestablished,-1,0,--------------------------------xxxxxxxxxxxxxxxxxxx
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,mic,prostrong,48000,,1200.0,28,40,28,667.8333,953.8333,12,following,0,0,--------------++++++++++++++xxxxxxxxxxxx+++++++++++
+ext_chromaticharmonica_096_cb23d534,Free reed,C7,ChromaticHarmonica,mic,prostrong,48000,,1200.0,2,51,21,48.1667,1200.0,30,unestablished,-1,1,--uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_dantranh_056_db1f04a3,Plucked,G#3,DanTranh,mic,prostrong,48000,,1200.0,32,51,32,763.1667,1200.0,19,unestablished,-1,1,--------------------------------UUUUUUUUUUUUUUUUUUU
+ext_dantranh_080_72c54bc7,Plucked,G#5,DanTranh,mic,prostrong,48000,,1200.0,9,24,21,215.0,572.5,3,unestablished,-1,0,---------xxxxxxxxxxxxxxx---------------------------
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,mic,prostrong,48000,,1200.0,14,51,21,334.1667,1200.0,30,following,0,0,---xxx++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_psalteryarco_070_ab51b088,Bowed,A#4,PsalteryArco,mic,prostrong,48000,,1200.0,43,51,43,1025.3333,1200.0,8,unestablished,-1,0,-------------------------------------------xxxxxxxx
+ext_renaissanceorgan_064_b9f3cd67,Organ,E4,RenaissanceOrgan,mic,prostrong,48000,,1200.0,9,51,21,215.0,1200.0,30,unestablished,-1,0,---------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tenorrecorder_064_37eb695d,Woodwind,E4,TenorRecorder,mic,prostrong,48000,,1200.0,21,32,21,501.0,763.1667,11,unestablished,-1,0,---------------------xxxxxxxxxxx-xxxxxxxxxxxxxxxxxx
+ext_tenorrecorder_064_37eb695d,Woodwind,E4,TenorRecorder,mic,prostrong,48000,,1200.0,33,51,33,787.0,1200.0,18,unestablished,-1,0,---------------------xxxxxxxxxxx-xxxxxxxxxxxxxxxxxx
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,prostrong,48000,,1200.0,8,49,21,191.1667,1168.3333,28,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--
+ext_tubularbells_088_8a9d5600,Pitched percussion,E6,TubularBells,mic,prostrong,48000,,1200.0,14,28,21,334.1667,667.8333,7,following,0,0,------xxxx++++xxxxxxxxxxxxxx+++++++++++++++++++++++
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,mic,standard,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,mic,standard,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,mic,standard,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,standard,48000,,1200.0,29,32,29,691.6667,763.1667,3,following,0,0,--++++++++++++++++xxxxx-+++++xxx++++xxxx+++++++++++
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,standard,48000,,1200.0,36,40,36,858.5,953.8333,4,following,0,0,--++++++++++++++++xxxxx-+++++xxx++++xxxx+++++++++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,standard,48000,spectral offset at least 50c,1200.0,25,29,25,596.3333,691.6667,4,prior,14,0,--+++++++++xxxxxxxxxxxx++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,standard,48000,spectral offset at least 50c,1200.0,34,39,34,810.8333,930.0,5,following,0,0,--+++++++++xxxxxxxxxxxx++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,standard,48000,spectral offset at least 50c,1200.0,44,47,44,1049.1667,1120.6667,3,following,0,0,--+++++++++xxxxxxxxxxxx++xxxx+++++xxxxx+++++xxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,48000,,1200.0,21,25,21,501.0,596.3333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxxxxxxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,48000,,1200.0,30,34,30,715.5,810.8333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxxxxxxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,standard,48000,,1200.0,39,51,39,930.0,1200.0,12,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxxxxxxxxx
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,mic,standard,48000,,1200.0,45,48,45,1073.0,1144.5,3,following,0,0,---++++++++++++++++++++++++++++++++++x+++++++xxx+++
+iowa_piano_ff_a0,Piano,A0,Piano,mic,standard,48000,spectral offset at least 50c,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,0,-------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_piano_pp_c1,Piano,C1,Piano,mic,standard,48000,spectral offset at least 50c,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+kw_023_H,Piano,B0,KawaiUpright,mic,standard,48000,spectral offset at least 50c,1200.0,26,51,26,620.1667,1200.0,25,unestablished,-1,0,--------------------------xxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_018,Woodwind,D#5,Bagpipe,mic,standard,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,mic,standard,48000,spectral offset at least 50c,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,mic,standard,48000,spectral offset at least 50c,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,mic,standard,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,mic,standard,48000,spectral offset at least 50c,1200.0,13,35,21,310.3333,834.6667,14,following,0,0,---xx++++++++xxxxxxxxxxxxxxxxxxxxxx++++++++++++++++
+plk_cg_074_029,Plucked,D5,ClassicalGuitar,mic,standard,48000,,1200.0,19,39,21,453.3333,930.0,18,following,0,0,---xx++++++++++++++xxxxxxxxxxxxxxxxxxxx------------
+plk_eg_052_046,Plucked,E3,ElectricGuitar,mic,standard,48000,,1200.0,19,28,21,453.3333,667.8333,7,following,0,1,-------++++++++++++uuuuuuuuu+++++++++++++++++++++++
+plk_eg_055_055,Plucked,G3,ElectricGuitar,mic,standard,48000,,1200.0,22,28,22,524.8333,667.8333,6,prior,6,1,--------++++++++xx++U+UUUUUU+++++++++++++++++++++++
+plk_eg_061_069,Plucked,C#4,ElectricGuitar,mic,standard,48000,,1200.0,25,28,25,596.3333,667.8333,3,following,0,1,----------+++++++++++++++UUU+++++++++++++++++++++++
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,mic,standard,48000,,1200.0,25,36,25,596.3333,858.5,11,following,0,1,---++++++++++++++++++++++uuuuuuuuuuu+++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,mic,standard,48000,,1200.0,34,37,34,810.8333,882.3333,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_gla_083_040,Pitched percussion,B5,WaterGlass,mic,standard,48000,,1200.0,3,26,21,72.0,620.1667,5,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxx-------------------------
+plk_han_069_032,Pitched percussion,A4,Hang,mic,standard,48000,,1200.0,33,51,33,787.0,1200.0,18,unestablished,-1,0,---------------dd----------------dddddddddddddddddd
+plk_han_070_038,Pitched percussion,A#4,Hang,mic,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,mic,standard,48000,,1200.0,21,25,21,501.0,596.3333,4,following,0,0,------+++++++++++++++dddd++++----------------------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,standard,48000,,1200.0,9,45,21,215.0,1073.0,24,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddd-ddddd
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,standard,48000,,1200.0,46,51,46,1096.8333,1200.0,5,unestablished,-1,0,---------dddddddddddddddddddddddddddddddddddd-ddddd
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,DoubleBassPizz,mic,standard,48000,,1200.0,47,51,47,1120.6667,1200.0,4,unestablished,-1,0,-----------------------------------------------xxxx
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,mic,standard,48000,,1200.0,20,45,21,477.1667,1073.0,24,following,1,0,-----++++++++++++++-ddddddddddddddddddddddddd------
+orch_contrabasssusnv_030_v1_416f46,Bowed,F#1,DoubleBassArco,mic,standard,48000,,1200.0,25,51,25,596.3333,1200.0,26,unestablished,-1,1,-------------------------uuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_contrabasssusnv_056_v3_7043a9,Bowed,G#3,DoubleBassArco,mic,standard,48000,,1200.0,20,28,21,477.1667,667.8333,7,unestablished,-1,0,------dd-ddddd------dddddddd-----------------------
+orch_contrabasstrem_028_v1_963b8d,Bowed,E1,DoubleBassArco,mic,standard,48000,spectral offset at least 50c,1200.0,40,49,40,953.8333,1168.3333,9,unestablished,-1,0,----------------------------------------xxxxxxxxx--
+orch_contrabasstrem_031_v2_534b53,Bowed,G1,DoubleBassArco,mic,standard,48000,,1200.0,15,29,21,358.0,691.6667,8,unestablished,-1,1,---------------uuuuuuuuuuuuuu----------------------
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,mic,standard,48000,,1200.0,20,27,21,477.1667,644.0,6,following,0,0,------------++xxx+++xxxxxxx++++++++++++++++++++++++
+orch_contrabasstrem_052_v1_85ed0b,Bowed,E3,DoubleBassArco,mic,standard,48000,,1200.0,40,46,40,953.8333,1096.8333,6,unestablished,-1,0,----------------------------------------xxxxxx-----
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,mic,standard,48000,,1200.0,23,46,23,548.6667,1096.8333,23,following,0,0,------++++++++++++x++++xxxxxxxxxxxxxxxxxxxxxxx+++++
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,standard,48000,,1200.0,28,32,28,667.8333,763.1667,4,following,0,0,------ddxxx-+++++++++xx+++++xxxx+++++++++++++++xxxd
+orch_contrabasstrem_056_v2_f7e966,Bowed,G#3,DoubleBassArco,mic,standard,48000,,1200.0,47,51,47,1120.6667,1200.0,4,following,0,0,------ddxxx-+++++++++xx+++++xxxx+++++++++++++++xxxd
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,mic,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,standard,48000,,1200.0,3,30,21,72.0,715.5,9,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,standard,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,0,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,mic,standard,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,mic,standard,48000,,1200.0,25,51,25,596.3333,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_045_loud_d0c1af,Organ,A2,PipeOrgan,mic,standard,48000,,1200.0,13,51,21,310.3333,1200.0,30,following,0,0,------+++++++dddddddddddddddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,mic,standard,48000,,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------dddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,mic,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,mic,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xdddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,mic,standard,48000,,1200.0,9,51,21,215.0,1200.0,30,unestablished,-1,0,---xxxxd+dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,mic,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,mic,standard,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,mic,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,mic,standard,48000,,1200.0,9,51,21,215.0,1200.0,30,following,0,0,---u+++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,mic,standard,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,mic,standard,48000,,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-UUUddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,mic,standard,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,1,0,-----ddddddddddddddddd+++++++++++-ddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,mic,standard,48000,,1200.0,9,51,21,215.0,1200.0,30,following,0,0,---++++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,standard,48000,,1200.0,43,51,43,1025.3333,1200.0,8,following,0,0,--++++++ddddddddddddd++++++++++++++++++++++dddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,mic,standard,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolintrem_055_v1_b924e2,Bowed,G3,ViolinArco,mic,standard,48000,,1200.0,9,51,21,215.0,1200.0,30,unestablished,-1,0,---------uuuuuuuuuuuxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolintrem_057_v1_fe0107,Bowed,A3,ViolinArco,mic,standard,48000,,1200.0,19,51,21,453.3333,1200.0,30,following,0,1,----+++++++++++++++uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_sviolintrem_060_v1_2eaac7,Bowed,C4,ViolinArco,mic,standard,48000,,1200.0,29,33,29,691.6667,787.0,4,following,0,0,--------+++++++++++++++++++++xxxx+++++++++x++++++++
+orch_sviolintrem_069_v1_1ec858,Bowed,A4,ViolinArco,mic,standard,48000,,1200.0,10,24,21,238.8333,572.5,3,following,0,1,-----+++++uuuuuuuuuuuuuu---------------------------
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,mic,standard,48000,,1200.0,11,51,21,262.6667,1200.0,30,unestablished,-1,0,-----------dddddddddddddddddddddddddddddddddddddddd
+orch_trumpetsusvib_067_v1_726f8e,Brass,G4,Trumpet,mic,standard,48000,,1200.0,29,51,29,691.6667,1200.0,22,unestablished,-1,0,---------xx----x-------------xxxxxxxxxxxxxxxxxxxxxx
+orch_tubularbells_072_v4_d11d52,Pitched percussion,C5,TubularBells,mic,standard,48000,ambiguous strike octave,1200.0,19,51,21,453.3333,1200.0,30,unestablished,-1,0,-------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_tubularbells_089_v3_34736a,Pitched percussion,F6,TubularBells,mic,standard,48000,ambiguous strike octave,1200.0,21,45,21,501.0,1073.0,24,following,0,0,---++++++++++++++++++xxxxxxxxxxxxxxxxxxxxxxxx------
+orch_violaenspizz_048_v2_429885,Plucked,C3,ViolaPizz,mic,standard,48000,,1200.0,8,45,21,191.1667,1073.0,24,unestablished,-1,1,--------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu------
+orch_violaenssusvib_055_v2_e3552e,Bowed,G3,ViolaArco,mic,standard,48000,,1200.0,25,31,25,596.3333,739.3333,6,prior,4,1,-----------+-++++++++xx++uuuuuu++++++++++++++++++++
+orch_violinensspic_057_v1_6f2e19,Bowed,A3,ViolinArco,mic,standard,48000,,1200.0,12,25,21,286.5,596.3333,4,following,0,1,--------++++uuuuuuuuuuuuu--------------------------
+orch_violinensspic_057_v2_e90695,Bowed,A3,ViolinArco,mic,standard,48000,,1200.0,24,30,24,572.5,715.5,6,following,0,1,---------+++++++++++++++uuuuuu---------------------
+orch_violinensspic_059_v2_ee4aa7,Bowed,B3,ViolinArco,mic,standard,48000,,856.58,9,25,21,215.0,596.3333,4,unestablished,-1,0,------+u+uuuuuuuxxxxxxxxx-----------
+orch_violinenstrem_057_v2_846f4b,Bowed,A3,ViolinArco,mic,standard,48000,,1200.0,30,38,30,715.5,906.1667,8,following,0,1,-------+++++++++++uuuuu+++++++uuuuuuuu-------------
+orch_violinenstrem_079_v2_e20f6d,Bowed,G5,ViolinArco,mic,standard,48000,,1200.0,25,33,25,596.3333,787.0,8,following,0,1,------+++++++++++++++++++uuuuuuuu++++++++++++++++++
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,mic,standard,48000,,1200.0,7,40,21,167.3333,953.8333,19,unestablished,-1,0,-------ddddxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-----------
+iop_bassflute_ff_c4b4_066,Woodwind,F#4,BassFlute,mic,standard,48000,,1200.0,48,51,48,1144.5,1200.0,3,prior,32,0,-----dd-d-++++++-----------------------dd-------ddd
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,standard,48000,,1200.0,20,49,21,477.1667,1168.3333,28,unestablished,-1,0,-----ddddddddd------ddddddddddddddddddddddddddddd--
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,standard,48000,,1200.0,25,36,25,596.3333,858.5,11,unestablished,-1,0,------ddddd--------------ddddddddddd++d+++++xx+++++
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,mic,standard,48000,,1200.0,46,51,46,1096.8333,1200.0,5,unestablished,-1,0,-------ddddddddddddd-------------------xx-----dddxx
+iop_bassflute_mf_c4b4_071,Woodwind,B4,BassFlute,mic,standard,48000,,1200.0,26,32,26,620.1667,763.1667,6,unestablished,-1,0,--d-------ddd-------------dddddd+++++++++++++++++++
+iop_bassflute_pp_c4b4_068,Woodwind,G#4,BassFlute,mic,standard,48000,,1200.0,32,41,32,763.1667,977.6667,9,unestablished,-1,0,---dd---------------------------ddddddddd-+++++++++
+iop_bassoon_pp_c3b3_057,Woodwind,A3,Bassoon,mic,standard,48000,,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,1,-------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,mic,standard,48000,,1200.0,43,51,43,1025.3333,1200.0,8,following,0,0,-----++++++++++++++++++++++++++++++++++++++xxxxxxxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,mic,standard,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,mic,standard,48000,,1200.0,28,34,28,667.8333,810.8333,6,following,0,0,--------------++++++++++++++xxxxxx+++++++++++++++++
+ext_chromaticharmonica_096_cb23d534,Free reed,C7,ChromaticHarmonica,mic,standard,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,mic,standard,48000,,1200.0,14,51,21,334.1667,1200.0,30,following,0,0,---xxx++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_mbira_046_5d925b73,Pitched percussion,A#2,Mbira,mic,standard,48000,,1200.0,4,25,21,95.8333,596.3333,4,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxx--------------------------
+ext_mbira_062_f59d1eb1,Pitched percussion,D4,Mbira,mic,standard,48000,,1200.0,3,37,21,72.0,882.3333,16,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx--------------
+ext_strumstick_052_4fa3b4bb,Plucked,E3,Strumstick,mic,standard,48000,,1200.0,7,27,21,167.3333,644.0,6,unestablished,-1,1,-------xxxxxxxxxxxxxxxuuuuu++++++++++++++++++++-+++
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,standard,48000,,1200.0,9,50,21,215.0,1192.1667,29,unestablished,-1,0,---------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-
+ext_tubularbells_076_33164047,Pitched percussion,E5,TubularBells,mic,standard,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_tubularbells_076_b03894bf,Pitched percussion,E5,TubularBells,mic,standard,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----uuuuuuuuuuuuuuxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_077_07bb8546,Pitched percussion,F5,TubularBells,mic,standard,48000,,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,1,-------uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iowa_bass_arco_ff_sule_c2,Bowed,C2,DoubleBassArco,mic,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_bass_arco_ff_sule_e2,Bowed,E2,DoubleBassArco,mic,strong,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_cello_arco_ff_sulc_c3,Bowed,C3,CelloArco,mic,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,strong,48000,,1200.0,19,24,21,453.3333,572.5,3,following,0,0,--+++++++++++++++++xxxxx+++++++x++++xxxx+++++++++++
+iowa_flute_vib_ff_a5,Woodwind,A5,FluteVibrato,mic,strong,48000,,1200.0,36,40,36,858.5,953.8333,4,following,0,0,--+++++++++++++++++xxxxx+++++++x++++xxxx+++++++++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,strong,48000,spectral offset at least 50c,1200.0,34,40,34,810.8333,953.8333,6,following,0,0,----+++++xxxxxxxxxxxxx++++++++++++xxxxxx++++xxx++++
+iowa_flute_vib_ff_ab6,Woodwind,G#6,FluteVibrato,mic,strong,48000,spectral offset at least 50c,1200.0,44,47,44,1049.1667,1120.6667,3,following,0,0,----+++++xxxxxxxxxxxxx++++++++++++xxxxxx++++xxx++++
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,48000,,1200.0,21,25,21,501.0,596.3333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,48000,,1200.0,30,34,30,715.5,810.8333,4,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,48000,,1200.0,39,44,39,930.0,1049.1667,5,following,0,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_b6,Woodwind,B6,FluteVibrato,mic,strong,48000,,1200.0,46,51,46,1096.8333,1200.0,5,prior,7,0,---++++++++++++++++++xxxx+++++xxxx+++++xxxxx++xxxxx
+iowa_flute_vib_ff_c6,Woodwind,C6,FluteVibrato,mic,strong,48000,,1200.0,45,48,45,1073.0,1144.5,3,following,0,0,---++++++++++++++++++++++++++++++++++x+++++++xxx+++
+iowa_piano_ff_a0,Piano,A0,Piano,mic,strong,48000,spectral offset at least 50c,1200.0,35,47,35,834.6667,1120.6667,12,unestablished,-1,0,-----------------------------------xxxxxxxxxxxx----
+iowa_piano_pp_c1,Piano,C1,Piano,mic,strong,48000,spectral offset at least 50c,1200.0,7,51,21,167.3333,1200.0,30,unestablished,-1,0,-------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+meta_022_4,Piano,A#0,FeltUpright,mic,strong,48000,,1200.0,43,46,43,1025.3333,1096.8333,3,following,0,0,-----------++++++++++++++++++++++++++++++++xxx-----
+plk_bag_075_018,Woodwind,D#5,Bagpipe,mic,strong,48000,spectral offset at least 50c,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_075_019,Woodwind,D#5,Bagpipe,mic,strong,48000,spectral offset at least 50c,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_020,Woodwind,E5,Bagpipe,mic,strong,48000,spectral offset at least 50c,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_076_021,Woodwind,E5,Bagpipe,mic,strong,48000,spectral offset at least 50c,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,----++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+plk_bag_077_023,Woodwind,F5,Bagpipe,mic,strong,48000,spectral offset at least 50c,1200.0,13,35,21,310.3333,834.6667,14,following,0,0,---xxxxx+++++xxxxxxxxxxxxxxxxxxxxxx++++++++++++++++
+plk_eg_052_046,Plucked,E3,ElectricGuitar,mic,strong,48000,,1200.0,19,25,21,453.3333,596.3333,4,following,0,1,--------+++++++++++uuuuuu++++++++++++++++++++++++++
+plk_eg_055_055,Plucked,G3,ElectricGuitar,mic,strong,48000,,1200.0,22,27,22,524.8333,644.0,5,following,0,1,------++++++++++++++++UUUUU++++++++++++++++++++++++
+plk_eg_085_109,Plucked,C#6,ElectricGuitar,mic,strong,48000,,1200.0,25,35,25,596.3333,834.6667,10,following,0,1,---++++++++++++++++++++++uuuuuuuuuu++++++++++++++++
+plk_eg_085_110,Plucked,C#6,ElectricGuitar,mic,strong,48000,,1200.0,34,37,34,810.8333,882.3333,3,following,0,1,----++++++++++++++++++++++++++++++uuu++++++++++++++
+plk_gla_083_040,Pitched percussion,B5,WaterGlass,mic,strong,48000,,1200.0,3,25,21,72.0,596.3333,4,unestablished,-1,0,---xxxxxxxxxxxxxxxxxxxxxx--------------------------
+plk_han_065_023,Pitched percussion,F4,Hang,mic,strong,48000,,1200.0,13,26,21,310.3333,620.1667,5,unestablished,-1,0,-----------x-xxxxxxxxxxxxx-x-x-x-x--x--------------
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,CelloArco,mic,strong,48000,,1200.0,21,26,21,501.0,620.1667,5,following,0,0,------+++++++++++++++ddddd-------------------------
+orch_celloenstrem_059_v2_2ce55b,Bowed,B3,CelloArco,mic,strong,48000,,1200.0,9,39,21,215.0,930.0,18,unestablished,-1,0,---------dddddddddddddddddddddddddddddd------------
+orch_celloenstrem_071_v1_0d7ba0,Bowed,B4,CelloArco,mic,strong,48000,,1200.0,28,32,28,667.8333,763.1667,4,following,0,0,----------++++++++++++++++++xxxx-------------------
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,DoubleBassPizz,mic,strong,48000,,1200.0,47,51,47,1120.6667,1200.0,4,unestablished,-1,0,-------------------------------------------x---xxxx
+orch_contrabassspic_036_v3_4bca4a,Bowed,C2,DoubleBassArco,mic,strong,48000,,1200.0,21,45,21,501.0,1073.0,24,following,2,0,-----++++++++++++++--dddddddddddddddddddddddd------
+orch_contrabasstrem_031_v2_534b53,Bowed,G1,DoubleBassArco,mic,strong,48000,,1200.0,15,29,21,358.0,691.6667,8,unestablished,-1,1,---------------uuuuuuuuuuuuuu----------------------
+orch_contrabasstrem_044_v1_692071,Bowed,G#2,DoubleBassArco,mic,strong,48000,,1200.0,14,24,21,334.1667,572.5,3,unestablished,-1,0,--------------xxxxxxxxxx---------------------------
+orch_contrabasstrem_052_v1_85ed0b,Bowed,E3,DoubleBassArco,mic,strong,48000,,1200.0,41,45,41,977.6667,1073.0,4,unestablished,-1,0,-----------------------------------------xxxx------
+orch_contrabasstrem_056_v1_fa3d5b,Bowed,G#3,DoubleBassArco,mic,strong,48000,,1200.0,23,46,23,548.6667,1096.8333,23,following,0,0,------++++++++++++x++++xxxxxxxxxxxxxxxxxxxxxxx+++++
+orch_oboesusnv_077_v1_e4d1bf,Woodwind,F5,Oboe,mic,strong,48000,,1200.0,24,27,24,572.5,644.0,3,unestablished,-1,1,---------------------u--uuu------------------------
+orch_oboesusnv_077_v3_ff2d3e,Woodwind,F5,Oboe,mic,strong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,1,----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusnv_082_v1_b22a4f,Woodwind,A#5,Oboe,mic,strong,48000,,1200.0,22,51,22,524.8333,1200.0,29,unestablished,-1,1,----------------------uuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_oboesusvib_074_v1_ef5a68,Woodwind,D5,Oboe,mic,strong,48000,,1200.0,41,51,41,977.6667,1200.0,10,unestablished,-1,1,-----------------------------------------uuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,strong,48000,,1200.0,3,30,21,72.0,715.5,9,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v1_370bb0,Woodwind,F5,Oboe,mic,strong,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,0,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuu++++uuuuuuuuuuuuuuuuu
+orch_oboesusvib_077_v3_ba2b45,Woodwind,F5,Oboe,mic,strong,48000,,1200.0,3,51,21,72.0,1200.0,30,unestablished,-1,1,---uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+orch_organloud_042_loud_03e8a7,Organ,F#2,PipeOrgan,mic,strong,48000,,1200.0,25,51,25,596.3333,1200.0,26,following,0,0,------+++++++++++++++++++dddddddddddddddddddddddddd
+orch_organloud_048_loud_6a45ea,Organ,C3,PipeOrgan,mic,strong,48000,,1200.0,13,51,21,310.3333,1200.0,30,unestablished,-1,1,-------++----dddddddddduuuuuuuuuuuddddddddddddddddd
+orch_organloud_051_loud_aeb0fb,Organ,D#3,PipeOrgan,mic,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_054_loud_0fccf2,Organ,F#3,PipeOrgan,mic,strong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_057_loud_4b58d8,Organ,A3,PipeOrgan,mic,strong,48000,,1200.0,9,51,21,215.0,1200.0,30,unestablished,-1,0,---xxxxd+dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_063_loud_c8eb1b,Organ,D#4,PipeOrgan,mic,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_072_loud_9f3b80,Organ,C5,PipeOrgan,mic,strong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,0,-----dddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_075_loud_cd5305,Organ,D#5,PipeOrgan,mic,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_078_loud_bc9f4e,Organ,F#5,PipeOrgan,mic,strong,48000,,1200.0,9,51,21,215.0,1200.0,30,following,0,0,---u+++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_081_loud_5ac10b,Organ,A5,PipeOrgan,mic,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------ddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_084_loud_abcfa8,Organ,C6,PipeOrgan,mic,strong,48000,,1200.0,1,51,21,24.3333,1200.0,30,unestablished,-1,0,-UUUddddddddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_090_loud_02ad4c,Organ,F#6,PipeOrgan,mic,strong,48000,,1200.0,34,51,34,810.8333,1200.0,17,following,1,0,-----dddddddddddddddddd++++++++++-ddddddddddddddddd
+orch_organloud_093_loud_637790,Organ,A6,PipeOrgan,mic,strong,48000,,1200.0,9,51,21,215.0,1200.0,30,following,0,0,----+++++dddddddddddddddddddddddddddddddddddddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,strong,48000,,1200.0,8,24,21,191.1667,572.5,3,following,0,0,---+++++dddddddddddddddd+++++++++++++++++++dddddddd
+orch_organloud_096_loud_fcb7ed,Organ,C7,PipeOrgan,mic,strong,48000,,1200.0,43,51,43,1025.3333,1200.0,8,following,0,0,---+++++dddddddddddddddd+++++++++++++++++++dddddddd
+orch_organquiet_039_quiet_f92037,Organ,D#2,PipeOrgan,mic,strong,48000,,1200.0,4,51,21,95.8333,1200.0,30,unestablished,-1,0,----xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_sviolintrem_055_v1_b924e2,Bowed,G3,ViolinArco,mic,strong,48000,,1200.0,10,31,21,238.8333,739.3333,10,unestablished,-1,0,----------uuuuuuuuuuxxxxxxxxxxx--------------------
+orch_timpani_054_v3_da8212,Pitched percussion,F#3,Timpani,mic,strong,48000,,1200.0,11,51,21,262.6667,1200.0,30,unestablished,-1,0,-----------dddddddddddddddddddddddddddddddddddddddd
+orch_trumpetharmonmutesus_070_v1_50451b,Brass,A#4,Trumpet,mic,strong,48000,,1200.0,6,51,21,143.5,1200.0,30,unestablished,-1,0,------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+orch_trumpetharmonmutesus_081_v3_74e915,Brass,A5,Trumpet,mic,strong,48000,,1200.0,11,24,21,262.6667,572.5,3,following,0,0,---++++++++xxxxxxxxxxxxx--------------------+++++++
+orch_trumpetstraightmutesus_060_v3_43d821,Brass,C4,Trumpet,mic,strong,48000,,1200.0,39,44,39,930.0,1049.1667,5,following,0,1,-----------------+----+++++++++++x+++++uuUUU+++++++
+orch_tubularbells_089_v3_34736a,Pitched percussion,F6,TubularBells,mic,strong,48000,ambiguous strike octave,1200.0,21,45,21,501.0,1073.0,24,following,0,0,---++++++++++++++++++xxxxxxxxxxxxxxxxxxxxxxxx------
+orch_violaenstrem_076_v1_3ecade,Bowed,E5,ViolaArco,mic,strong,48000,,1200.0,18,27,21,429.5,644.0,6,unestablished,-1,0,------------------xxxxxxxxx++++++++++++++++++++++++
+orch_violinenssusvib_055_v1_feb96c,Bowed,G3,ViolinArco,mic,strong,48000,,1200.0,15,24,21,358.0,572.5,3,unestablished,-1,0,---------------xxxxxxxxx-++++++++++++++++++++++++++
+orch_violinenssusvib_057_v1_5b3ff9,Bowed,A3,ViolinArco,mic,strong,48000,,1200.0,27,47,27,644.0,1120.6667,20,unestablished,-1,0,--------------xx-----------xxxxxxxxxxxxxxxxxxxx++++
+orch_violinenstrem_059_v2_b3c06c,Bowed,B3,ViolinArco,mic,strong,48000,,1200.0,21,38,21,501.0,906.1667,17,following,0,1,------+++++xx++++++++uuuuuuuuuuuuuuuuu+++++++++++++
+iop_bass_pizz_mf_suld_c3b3_056,Plucked,G#3,DoubleBassPizz,mic,strong,48000,,1200.0,7,40,21,167.3333,953.8333,19,unestablished,-1,0,-------dddddxxxxxxxxxxxxxxxxxxxxxxxxxxxx-----------
+iop_bassflute_ff_c4b4_070,Woodwind,A#4,BassFlute,mic,strong,48000,,1200.0,20,29,21,477.1667,691.6667,8,unestablished,-1,0,-----ddddd-ddd------ddddddddd------------dx--------
+iop_bassflute_ff_c4b4_071,Woodwind,B4,BassFlute,mic,strong,48000,,1200.0,29,40,29,691.6667,953.8333,11,unestablished,-1,0,------dddddd-----------------ddddddddddd-----------
+iop_bassflute_mf_c4b4_064,Woodwind,E4,BassFlute,mic,strong,48000,,1200.0,23,26,23,548.6667,620.1667,3,unestablished,-1,0,----dddddddddd---ddddd-ddd-dddddddddddddddddddddddd
+iop_bassflute_mf_c4b4_064,Woodwind,E4,BassFlute,mic,strong,48000,,1200.0,27,51,27,644.0,1200.0,24,unestablished,-1,0,----dddddddddd---ddddd-ddd-dddddddddddddddddddddddd
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,mic,strong,48000,,1200.0,24,27,24,572.5,644.0,3,unestablished,-1,0,-------dddddddddd-------ddd----xx---------xDD--++++
+iop_bassflute_mf_c4b4_065,Woodwind,F4,BassFlute,mic,strong,48000,,1200.0,42,45,42,1001.5,1073.0,3,unestablished,-1,0,-------dddddddddd-------ddd----xx---------xDD--++++
+iop_cello_pizz_mf_suld_d3b3_056,Plucked,G#3,CelloPizz,mic,strong,48000,,1200.0,48,51,48,1144.5,1200.0,3,following,0,0,-----+++++++++++++++++++++++++++++++++++++++++++xxx
+iop_guitar_ff_sule_e2b2_stereo_044,Plucked,G#2,Guitar,mic,strong,48000,,1200.0,5,51,21,119.6667,1200.0,30,unestablished,-1,1,-----uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+iop_viola_arco_sulc_mf_c3b3_051,Bowed,D#3,ViolaArco,mic,strong,48000,,1200.0,22,51,22,524.8333,1200.0,29,unestablished,-1,0,----------------------xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+iop_viola_arco_sulc_mf_c3b3_055,Bowed,G3,ViolaArco,mic,strong,48000,,1200.0,38,51,38,906.1667,1200.0,13,unestablished,-1,0,--------------------------------------xxxxxxxxxxxxx
+iop_viola_arco_sulc_mf_c3b3_056,Bowed,G#3,ViolaArco,mic,strong,48000,,1200.0,32,51,32,763.1667,1200.0,19,unestablished,-1,0,--------------------------------xxxxxxxxxxxxxxxxxxx
+iop_violin_arco_mf_sulg_g3b3_059,Bowed,B3,ViolinArco,mic,strong,48000,,1200.0,28,38,28,667.8333,906.1667,10,following,0,0,--------------++++++++++++++xxxxxxxxxx+++++++++++++
+ext_chromaticharmonica_096_cb23d534,Free reed,C7,ChromaticHarmonica,mic,strong,48000,,1200.0,2,51,21,48.1667,1200.0,30,unestablished,-1,1,--uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
+ext_dantranh_056_db1f04a3,Plucked,G#3,DanTranh,mic,strong,48000,,1200.0,32,51,32,763.1667,1200.0,19,unestablished,-1,1,--------------------------------UUUUUUUUUUUUUUUUUUU
+ext_handchimes_070_30f2180a,Pitched percussion,A#4,HandChimes,mic,strong,48000,,1200.0,22,51,22,524.8333,1200.0,29,prior,7,0,-------++++++++xxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_kalimba_063_ff507349,Pitched percussion,D#4,Kalimba,mic,strong,48000,,1200.0,14,51,21,334.1667,1200.0,30,following,0,0,---xxx++++++++xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_renaissanceorgan_064_b9f3cd67,Organ,E4,RenaissanceOrgan,mic,strong,48000,,1200.0,8,51,21,191.1667,1200.0,30,unestablished,-1,0,--------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+ext_tubularbells_072_cee3d46a,Pitched percussion,C5,TubularBells,mic,strong,48000,,1200.0,9,50,21,215.0,1192.1667,29,unestablished,-1,0,---------xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx-

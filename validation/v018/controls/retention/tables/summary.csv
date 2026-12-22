@@ -1,0 +1,5 @@
+profile,mode,trials,changed_trials,changed_frames,changed_classes,gain,loss,gained_end,lost_end,new_rival,new_wrong,new_blank,delta_correct,delta_rival_hops,delta_previous,delta_other,delta_blank,delta_late_correct,delta_late_rival
+mic,standard,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+mic,strong,122,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pickup,standard,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+pickup,strong,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

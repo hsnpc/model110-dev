@@ -6,6 +6,7 @@ Each report describes the tested release, including its limitations. The plan re
 
 | Release | Engineering record | Results | Replay guide | Offline viewer |
 |---|---|---|---|---|
+| 0.0.18 | [Release](v018/RELEASE.md) · [Plan](v018/PLAN.md) | [Report](../validation/v018/README.md) | [Replay guide](../tests/release18/README.md) | [Settlement and decay](../validation/v018/index.html) |
 | 0.0.17 | [Release](v017/RELEASE.md) · [Plan](v017/PLAN.md) | [Report](../validation/v017/README.md) | [Replay guide](../tests/release17/README.md) | [Decay](../validation/v017/decay/index.html) |
 | 0.0.16 | [Release](v016/RELEASE.md) | [Report](../validation/v016/README.md) | [Host and audio tests](../tests/release16/README.md) | [34-gate review](../validation/v016/gates/index.html) |
 | 0.0.15 | [Release](v015/RELEASE.md) · [Plan](v015/PLAN.md) | [Report](../validation/v015/README.md) | [Upper register](../tests/release15/README.md) | [Piano](../validation/v015/piano/index.html) |
@@ -26,18 +27,15 @@ Each report describes the tested release, including its limitations. The plan re
 - The [recorded motion](../tests/motion9/recorded/README.md), [synthetic movement](../tests/motion9/synthetic/README.md) and [field](../tests/motion9/field/README.md) guides document the v0.0.9 panels.
 - The [Android packaging checks](../tests/pre008/packaging/README.md) distinguish public source hashes from the owner's ignored SDK setting.
 
-## Integrity after the documentation move
+## Historical inventories
 
-The [original inventory copies](inventories/) retain the checksum lists from the v0.0.16 Dev archive as plain text, including the release-specific root README hashes. The active historical lists in this kit use the relocated document paths, corrected links and current root README hash. Only documentation entries and dependent inventory hashes changed. Source and numerical result hashes remain intact.
+The [original lists](inventories/) retain the inventories from the v0.0.16 documentation move. This kit preserves the development manifests as received in v0.0.17. The shared root and documentation indexes have since changed. Their previous text is kept under [inventories/v017](inventories/v017/) for digest verification. The historical check reads those copies at the two original paths and verifies all remaining files in place.
 
-To verify a historical development inventory, run the command for that release from the Dev folder. The first two releases use paths relative to their own result directories.
+Run these commands from the Dev folder to check all available development manifests.
 
-```sh
-(cd validation/v007 && sha256sum -c --quiet checksums.sha256)
-(cd validation/v008 && sha256sum -c --quiet checksums.sha256)
-for n in 012 013 014 015 016; do
-    sha256sum -c --quiet "validation/v$n/checksums.sha256" || exit 1
-done
-```
+~~~sh
+python3 tests/release18/historical.py
+sha256sum --quiet -c validation/v018/checksums.sha256
+~~~
 
-An app inventory such as `validation/v016/app-files.sha256` uses paths relative to the matching Android release. Use that version of the source with its original line endings. Version numbers on scripts and measurements identify the release they evaluated.
+App inventories use paths relative to the matching Android release with original line endings. Version numbers on scripts and measurements identify the release they evaluated.

@@ -1,0 +1,321 @@
+group,label,metric,trials,v017,v018,plus,minus
+all,all,samples,738,11480,11480,0,0
+all,all,valid,738,9011,9009,0,2
+all,all,near,738,4579,4696,158,41
+all,all,hit3,738,384,394,11,1
+all,all,occupied,738,231,236,7,2
+all,all,last3,738,167,165,1,3
+all,all,held,738,86,82,0,4
+all,all,held_1,738,105,101,0,4
+all,all,held_5,738,212,211,3,4
+all,all,later_loss,738,224,232,12,4
+all,all,late_over5,738,1829,1787,16,58
+all,all,spectral_n,738,7956,7956,0,0
+all,all,spectral_blank,738,601,602,1,0
+all,all,spectral_1,738,2689,2730,49,8
+all,all,spectral_5,738,5169,5215,56,10
+all,all,spectral_50,738,7020,7019,0,1
+band,A0-B1,samples,138,2124,2124,0,0
+band,A0-B1,valid,138,1794,1794,0,0
+band,A0-B1,near,138,1134,1134,0,0
+band,A0-B1,hit3,138,103,103,0,0
+band,A0-B1,occupied,138,56,56,0,0
+band,A0-B1,last3,138,46,46,0,0
+band,A0-B1,held,138,15,15,0,0
+band,A0-B1,held_1,138,18,18,0,0
+band,A0-B1,held_5,138,55,55,0,0
+band,A0-B1,later_loss,138,58,58,0,0
+band,A0-B1,late_over5,138,143,143,0,0
+band,A0-B1,spectral_n,138,1840,1840,0,0
+band,A0-B1,spectral_blank,138,154,154,0,0
+band,A0-B1,spectral_1,138,638,638,0,0
+band,A0-B1,spectral_5,138,1351,1351,0,0
+band,A0-B1,spectral_50,138,1642,1642,0,0
+band,C2-B5,samples,214,3344,3344,0,0
+band,C2-B5,valid,214,2922,2922,0,0
+band,C2-B5,near,214,1321,1373,63,11
+band,C2-B5,hit3,214,111,114,3,0
+band,C2-B5,occupied,214,67,70,3,0
+band,C2-B5,last3,214,43,44,1,0
+band,C2-B5,held,214,20,18,0,2
+band,C2-B5,held_1,214,34,32,0,2
+band,C2-B5,held_5,214,71,71,2,2
+band,C2-B5,later_loss,214,69,70,2,1
+band,C2-B5,late_over5,214,564,562,4,6
+band,C2-B5,spectral_n,214,2650,2650,0,0
+band,C2-B5,spectral_blank,214,124,124,0,0
+band,C2-B5,spectral_1,214,903,914,13,2
+band,C2-B5,spectral_5,214,1831,1840,13,4
+band,C2-B5,spectral_50,214,2450,2450,0,0
+band,C6-B6,samples,218,3376,3376,0,0
+band,C6-B6,valid,218,2832,2830,0,2
+band,C6-B6,near,218,1415,1466,74,23
+band,C6-B6,hit3,218,105,110,6,1
+band,C6-B6,occupied,218,79,80,2,1
+band,C6-B6,last3,218,55,53,0,2
+band,C6-B6,held,218,43,43,0,0
+band,C6-B6,held_1,218,45,45,0,0
+band,C6-B6,held_5,218,61,61,0,0
+band,C6-B6,later_loss,218,52,57,8,3
+band,C6-B6,late_over5,218,789,767,5,27
+band,C6-B6,spectral_n,218,2022,2022,0,0
+band,C6-B6,spectral_blank,218,98,99,1,0
+band,C6-B6,spectral_1,218,802,827,27,2
+band,C6-B6,spectral_5,218,1248,1274,26,0
+band,C6-B6,spectral_50,218,1872,1871,0,1
+band,C7-C8,samples,168,2636,2636,0,0
+band,C7-C8,valid,168,1463,1463,0,0
+band,C7-C8,near,168,709,723,21,7
+band,C7-C8,hit3,168,65,67,2,0
+band,C7-C8,occupied,168,29,30,2,1
+band,C7-C8,last3,168,23,22,0,1
+band,C7-C8,held,168,8,6,0,2
+band,C7-C8,held_1,168,8,6,0,2
+band,C7-C8,held_5,168,25,24,1,2
+band,C7-C8,later_loss,168,45,47,2,0
+band,C7-C8,late_over5,168,333,315,7,25
+band,C7-C8,spectral_n,168,1444,1444,0,0
+band,C7-C8,spectral_blank,168,225,225,0,0
+band,C7-C8,spectral_1,168,346,351,9,4
+band,C7-C8,spectral_5,168,739,750,17,6
+band,C7-C8,spectral_50,168,1056,1056,0,0
+family,Bowed,samples,108,1680,1680,0,0
+family,Bowed,valid,108,1557,1557,0,0
+family,Bowed,near,108,846,865,30,11
+family,Bowed,hit3,108,73,75,2,0
+family,Bowed,occupied,108,45,45,0,0
+family,Bowed,last3,108,30,28,0,2
+family,Bowed,held,108,11,11,0,0
+family,Bowed,held_1,108,16,16,0,0
+family,Bowed,held_5,108,36,36,0,0
+family,Bowed,later_loss,108,46,48,4,2
+family,Bowed,late_over5,108,280,281,1,0
+family,Bowed,spectral_n,108,1348,1348,0,0
+family,Bowed,spectral_blank,108,0,0,0,0
+family,Bowed,spectral_1,108,388,395,7,0
+family,Bowed,spectral_5,108,957,960,3,0
+family,Bowed,spectral_50,108,1339,1339,0,0
+family,Brass,samples,82,1268,1268,0,0
+family,Brass,valid,82,1104,1104,0,0
+family,Brass,near,82,474,467,2,9
+family,Brass,hit3,82,43,42,0,1
+family,Brass,occupied,82,17,17,0,0
+family,Brass,last3,82,10,10,0,0
+family,Brass,held,82,6,6,0,0
+family,Brass,held_1,82,8,8,0,0
+family,Brass,held_5,82,23,23,0,0
+family,Brass,later_loss,82,33,32,0,1
+family,Brass,late_over5,82,236,226,2,12
+family,Brass,spectral_n,82,1102,1102,0,0
+family,Brass,spectral_blank,82,95,95,0,0
+family,Brass,spectral_1,82,186,188,4,2
+family,Brass,spectral_5,82,664,670,6,0
+family,Brass,spectral_50,82,1007,1007,0,0
+family,Free reed,samples,80,1252,1252,0,0
+family,Free reed,valid,80,1137,1137,0,0
+family,Free reed,near,80,788,789,4,3
+family,Free reed,hit3,80,58,58,0,0
+family,Free reed,occupied,80,46,46,0,0
+family,Free reed,last3,80,28,28,0,0
+family,Free reed,held,80,25,22,0,3
+family,Free reed,held_1,80,25,22,0,3
+family,Free reed,held_5,80,32,32,0,0
+family,Free reed,later_loss,80,30,30,0,0
+family,Free reed,late_over5,80,184,169,0,15
+family,Free reed,spectral_n,80,1094,1094,0,0
+family,Free reed,spectral_blank,80,0,0,0,0
+family,Free reed,spectral_1,80,635,639,4,0
+family,Free reed,spectral_5,80,843,850,7,0
+family,Free reed,spectral_50,80,1030,1030,0,0
+family,Organ,samples,72,1120,1120,0,0
+family,Organ,valid,72,964,964,0,0
+family,Organ,near,72,716,715,0,1
+family,Organ,hit3,72,59,59,0,0
+family,Organ,occupied,72,41,40,0,1
+family,Organ,last3,72,30,30,0,0
+family,Organ,held,72,11,11,0,0
+family,Organ,held_1,72,13,13,0,0
+family,Organ,held_5,72,27,27,0,0
+family,Organ,later_loss,72,29,29,0,0
+family,Organ,late_over5,72,94,94,0,0
+family,Organ,spectral_n,72,850,850,0,0
+family,Organ,spectral_blank,72,1,1,0,0
+family,Organ,spectral_1,72,366,370,4,0
+family,Organ,spectral_5,72,627,629,2,0
+family,Organ,spectral_50,72,747,747,0,0
+family,Piano,samples,108,1680,1680,0,0
+family,Piano,valid,108,1109,1109,0,0
+family,Piano,near,108,285,337,55,3
+family,Piano,hit3,108,25,28,3,0
+family,Piano,occupied,108,9,12,3,0
+family,Piano,last3,108,8,9,1,0
+family,Piano,held,108,4,4,0,0
+family,Piano,held_1,108,8,8,0,0
+family,Piano,held_5,108,21,22,1,0
+family,Piano,later_loss,108,18,20,2,0
+family,Piano,late_over5,108,316,312,0,4
+family,Piano,spectral_n,108,904,904,0,0
+family,Piano,spectral_blank,108,153,153,0,0
+family,Piano,spectral_1,108,103,109,6,0
+family,Piano,spectral_5,108,527,537,10,0
+family,Piano,spectral_50,108,702,702,0,0
+family,Pitched percussion,samples,82,1268,1268,0,0
+family,Pitched percussion,valid,82,682,682,0,0
+family,Pitched percussion,near,82,399,401,4,2
+family,Pitched percussion,hit3,82,31,31,0,0
+family,Pitched percussion,occupied,82,21,21,0,0
+family,Pitched percussion,last3,82,16,16,0,0
+family,Pitched percussion,held,82,12,11,0,1
+family,Pitched percussion,held_1,82,13,12,0,1
+family,Pitched percussion,held_5,82,16,16,1,1
+family,Pitched percussion,later_loss,82,16,16,0,0
+family,Pitched percussion,late_over5,82,125,125,1,1
+family,Pitched percussion,spectral_n,82,234,234,0,0
+family,Pitched percussion,spectral_blank,82,28,28,0,0
+family,Pitched percussion,spectral_1,82,111,113,4,2
+family,Pitched percussion,spectral_5,82,126,126,1,1
+family,Pitched percussion,spectral_50,82,179,179,0,0
+family,Plucked,samples,98,1532,1532,0,0
+family,Plucked,valid,98,895,893,0,2
+family,Plucked,near,98,227,237,10,0
+family,Plucked,hit3,98,22,24,2,0
+family,Plucked,occupied,98,9,9,0,0
+family,Plucked,last3,98,12,12,0,0
+family,Plucked,held,98,2,2,0,0
+family,Plucked,held_1,98,4,4,0,0
+family,Plucked,held_5,98,16,16,0,0
+family,Plucked,later_loss,98,10,12,2,0
+family,Plucked,late_over5,98,299,285,0,14
+family,Plucked,spectral_n,98,998,998,0,0
+family,Plucked,spectral_blank,98,324,325,1,0
+family,Plucked,spectral_1,98,208,217,9,0
+family,Plucked,spectral_5,98,386,397,11,0
+family,Plucked,spectral_50,98,634,633,0,1
+family,Woodwind,samples,108,1680,1680,0,0
+family,Woodwind,valid,108,1563,1563,0,0
+family,Woodwind,near,108,844,885,53,12
+family,Woodwind,hit3,108,73,77,4,0
+family,Woodwind,occupied,108,43,46,4,1
+family,Woodwind,last3,108,33,32,0,1
+family,Woodwind,held,108,15,15,0,0
+family,Woodwind,held_1,108,18,18,0,0
+family,Woodwind,held_5,108,41,39,1,3
+family,Woodwind,later_loss,108,42,45,4,1
+family,Woodwind,late_over5,108,295,295,12,12
+family,Woodwind,spectral_n,108,1426,1426,0,0
+family,Woodwind,spectral_blank,108,0,0,0,0
+family,Woodwind,spectral_1,108,692,699,11,4
+family,Woodwind,spectral_5,108,1039,1046,16,9
+family,Woodwind,spectral_50,108,1382,1382,0,0
+mode,standard,samples,369,5740,5740,0,0
+mode,standard,valid,369,4516,4515,0,1
+mode,standard,near,369,2321,2386,88,23
+mode,standard,hit3,369,194,200,6,0
+mode,standard,occupied,369,118,121,4,1
+mode,standard,last3,369,84,83,1,2
+mode,standard,held,369,43,40,0,3
+mode,standard,held_1,369,54,51,0,3
+mode,standard,held_5,369,110,109,1,2
+mode,standard,later_loss,369,115,119,6,2
+mode,standard,late_over5,369,901,882,9,28
+mode,standard,spectral_n,369,3978,3978,0,0
+mode,standard,spectral_blank,369,303,304,1,0
+mode,standard,spectral_1,369,1350,1373,27,4
+mode,standard,spectral_5,369,2596,2621,29,4
+mode,standard,spectral_50,369,3524,3523,0,1
+mode,strong,samples,369,5740,5740,0,0
+mode,strong,valid,369,4495,4494,0,1
+mode,strong,near,369,2258,2310,70,18
+mode,strong,hit3,369,190,194,5,1
+mode,strong,occupied,369,113,115,3,1
+mode,strong,last3,369,83,82,0,1
+mode,strong,held,369,43,42,0,1
+mode,strong,held_1,369,51,50,0,1
+mode,strong,held_5,369,102,102,2,2
+mode,strong,later_loss,369,109,113,6,2
+mode,strong,late_over5,369,928,905,7,30
+mode,strong,spectral_n,369,3978,3978,0,0
+mode,strong,spectral_blank,369,298,298,0,0
+mode,strong,spectral_1,369,1339,1357,22,4
+mode,strong,spectral_5,369,2573,2594,27,6
+mode,strong,spectral_50,369,3496,3496,0,0
+path,fine,samples,164,2952,2952,0,0
+path,fine,valid,164,2466,2466,0,0
+path,fine,near,164,1404,1453,69,20
+path,fine,hit3,164,96,101,5,0
+path,fine,occupied,164,68,72,4,0
+path,fine,last3,164,35,34,0,1
+path,fine,held,164,26,26,0,0
+path,fine,held_1,164,42,42,0,0
+path,fine,held_5,164,63,63,1,1
+path,fine,later_loss,164,66,68,5,3
+path,fine,late_over5,164,55,49,2,8
+path,fine,spectral_n,164,2082,2082,0,0
+path,fine,spectral_blank,164,176,176,0,0
+path,fine,spectral_1,164,893,898,5,0
+path,fine,spectral_5,164,1596,1619,23,0
+path,fine,spectral_50,164,1906,1906,0,0
+path,late,samples,164,1312,1312,0,0
+path,late,valid,164,1029,1027,0,2
+path,late,near,164,531,547,19,3
+path,late,hit3,164,77,81,4,0
+path,late,occupied,164,60,59,0,1
+path,late,last3,164,35,35,0,0
+path,late,held,164,25,25,0,0
+path,late,held_1,164,28,28,0,0
+path,late,held_5,164,45,45,0,0
+path,late,later_loss,164,42,46,4,0
+path,late,late_over5,164,234,195,0,39
+path,late,spectral_n,164,780,780,0,0
+path,late,spectral_blank,164,74,75,1,0
+path,late,spectral_1,164,264,281,17,0
+path,late,spectral_5,164,512,537,25,0
+path,late,spectral_50,164,700,699,0,1
+path,medium,samples,164,3280,3280,0,0
+path,medium,valid,164,2746,2746,0,0
+path,medium,near,164,1364,1410,49,3
+path,medium,hit3,164,98,99,2,1
+path,medium,occupied,164,50,52,2,0
+path,medium,last3,164,35,36,1,0
+path,medium,held,164,13,13,0,0
+path,medium,held_1,164,13,13,0,0
+path,medium,held_5,164,35,36,1,0
+path,medium,later_loss,164,65,65,1,1
+path,medium,late_over5,164,804,804,6,6
+path,medium,spectral_n,164,2348,2348,0,0
+path,medium,spectral_blank,164,163,163,0,0
+path,medium,spectral_1,164,765,780,18,3
+path,medium,spectral_5,164,1486,1485,3,4
+path,medium,spectral_50,164,2160,2160,0,0
+path,reverse,samples,82,656,656,0,0
+path,reverse,valid,82,541,541,0,0
+path,reverse,near,82,204,202,3,5
+path,reverse,hit3,82,30,30,0,0
+path,reverse,occupied,82,24,23,0,1
+path,reverse,last3,82,30,30,0,0
+path,reverse,held,82,11,8,0,3
+path,reverse,held_1,82,11,8,0,3
+path,reverse,held_5,82,32,30,1,3
+path,reverse,later_loss,82,0,0,0,0
+path,reverse,late_over5,82,248,249,4,3
+path,reverse,spectral_n,82,380,380,0,0
+path,reverse,spectral_blank,82,32,32,0,0
+path,reverse,spectral_1,82,99,97,3,5
+path,reverse,spectral_5,82,190,189,3,4
+path,reverse,spectral_50,82,336,336,0,0
+path,wide,samples,164,3280,3280,0,0
+path,wide,valid,164,2229,2229,0,0
+path,wide,near,164,1076,1084,18,10
+path,wide,hit3,164,83,83,0,0
+path,wide,occupied,164,29,30,1,0
+path,wide,last3,164,32,30,0,2
+path,wide,held,164,11,10,0,1
+path,wide,held_1,164,11,10,0,1
+path,wide,held_5,164,37,37,0,0
+path,wide,later_loss,164,51,53,2,0
+path,wide,late_over5,164,488,490,4,2
+path,wide,spectral_n,164,2366,2366,0,0
+path,wide,spectral_blank,164,156,156,0,0
+path,wide,spectral_1,164,668,674,6,0
+path,wide,spectral_5,164,1385,1385,2,2
+path,wide,spectral_50,164,1918,1918,0,0

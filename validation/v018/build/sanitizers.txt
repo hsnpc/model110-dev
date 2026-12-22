@@ -1,0 +1,5 @@
+Compiled 29 units with address and undefined behavior sanitizers (leak check disabled)
+44100 standard direct 30 inputs 3216 hops OK
+44100 strong mic 30 inputs 3216 hops OK
+48000 standard direct 30 inputs 3210 hops OK
+48000 strong mic 30 inputs 3210 hops OK

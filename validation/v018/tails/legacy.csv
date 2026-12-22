@@ -1,0 +1,5 @@
+variant,corrected,persistent,upper,blank,blocked,kept,changed_streams,changed_extensions,core_sha256
+younger,0,60,774,0,0,10,0,0,b418a89059bf95a10c542aed180acf164de8676057374f1a291e0cd43f672b92
+impact,5,60,769,0,0,10,1,0,a13376c297d8dba31acf7a022c3b6fb55f03b632884d240de576f99e94958879
+fourth,0,60,774,0,0,10,0,0,cd8be8b7d4b104ff3e14b1d164f7966c281d7296f361d66f274cc40efad3ff19
+third,0,60,774,0,0,10,0,0,fce8683adfdb973d1df6fe1f64a105ef3745d9093f4284d08f032742cc65544d

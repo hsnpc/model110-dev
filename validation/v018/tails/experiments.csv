@@ -1,0 +1,10 @@
+variant,experiment,corrected,persistent,blocked,kept,retained_losses,synthetic_changed,synthetic_lost,synthetic_delayed,recorded_changed,recorded_lost,recorded_delayed,core_sha256
+d1,First extension veto,0,60,9,10,1,,,,,,,d363b53b6265df7d84ecd292eb5effff8587e406dcab66164e23604c06eb42d9
+d2,Extension veto alone,0,60,9,10,0,,,,,,,c26bc9e69c54fde3c31ac6e9044eadadf1d81a7c2d57ed88a200019fd6e1d9a0
+o1,First lower-series repair alone,199,53,6,10,,,,,,,,2c03a9adc9259ccb2d2c0ef12e0e543e77799ad87de1d82c47a21cbe6bad997d
+o2,Three divisors plus extension veto,217,52,9,10,,6,4,0,,,,8f579893a1b7036557caf0f94cc75c1b4f3a03e938d6886a226d637b4e8aeb07
+o3,Two divisors plus extension veto,353,32,9,10,0,0,0,0,4,0,2,03a53b24122f1178ebf81f0e0b6fe3e2c11c04f5001d5dfbfbc04ad0c764cd24
+o4alone,Final two divisors alone,335,42,0,10,,,,,,,,566eef4161dfa266a5a611a082e859dc3bc903f71106de5d2f07a41b6da4bc7f
+o4,Final two divisors plus earlier D2 veto,335,42,9,10,0,0,0,0,0,0,0,3926ee827abc1f554abf33f47b0a62648e58cc8da2ee42fbe195e3cfa5b97177
+d3,Final extension veto alone,0,60,9,10,,,,,,,,9e2f0aeb60ccf007df65cfd98ab98a3d16a34cb01d8007603f9d950a44128509
+o4d3,Final two divisors plus release D3 veto,335,42,9,10,,,,,,,,a74572550c42bbd728a1ca6d17e071b7583880f8307de5c89c8e22f984243f4f

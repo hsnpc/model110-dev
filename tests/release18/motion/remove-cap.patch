@@ -1,0 +1,14 @@
+--- e080/strobe.cpp
++++ taper/strobe.cpp
+@@ -418,10 +418,7 @@
+         // still lags. A single post-null reading can otherwise kick the
+         // displayed pitch back against the direction of the turn.
+         const double jump = cents(postDipHz_, base);
+-        const bool disputed = std::abs(cents(postDipHz_, cand.hz)) > 4.0;
+-        const double factor = disputed && std::abs(jump) > 5.0
+-            ? std::min(4.5 / std::abs(jump), postDipAge_ / 2.0)
+-            : std::min(1.0, postDipAge_ / 2.0);
++        const double factor = std::min(1.0, postDipAge_ / 2.0);
+         const double corrected = base * std::exp2(factor * jump / 1200.0);
+         if (std::abs(cents(postDipHz_, target)) <= chromaticMarginCents &&
+             std::abs(cents(corrected, target)) <= chromaticMarginCents) {

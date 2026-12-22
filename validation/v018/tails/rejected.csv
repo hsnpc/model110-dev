@@ -1,0 +1,11 @@
+variant,panel,index,order,mode,rate,source1,source2,goal,first17,first_prototype,v017,prototype,o4
+o2,overlap,750,4,standard,48000,668.8,early,2685.88354,3,3,lll++++++++++++++++++,lll+++++lllllllllllll,lll++++++++++++++++++
+o2,overlap,751,4,strong,48000,668.8,early,2685.88354,3,3,lll++++++++++++++++++,lll+++++lllllllllllll,lll++++++++++++++++++
+o2,overlap,856,4,standard,44100,880.0,early,3505.59362,6,-1,llllll+++++++++++++++,llllll++lllllllllllll,llllll+++++++++++++++
+o2,overlap,857,4,strong,44100,880.0,early,3505.59362,6,-1,llllll+++++++++++++++,llllll++lllllllllllll,llllll+++++++++++++++
+o2,overlap,858,4,standard,48000,880.0,early,3534.05729,7,-1,lllllll++++++++++++++,lllllll++llllllllllll,lllllll++++++++++++++
+o2,overlap,859,4,strong,48000,880.0,early,3534.05729,7,-1,lllllll++++++++++++++,lllllll++llllllllllll,lllllll++++++++++++++
+o3,duet,50,2,standard,44100,orch_sviolintrem_079_v2_93990f,orch_sviolintrem_091_v2_4bad7f,1558.466,2,5,ll++++++++++++++++++,ll++l+++++++++++++++,ll++++++++++++++++++
+o3,duet,121,3,strong,44100,orch_trumpetstac_074_v3_7dcf2a,orch_trumpetstac_084_v1_591c81,1771.443,5,5,lllll+++++++++++++++,lllll++++++++l++++++,lllll+++++++++++++++
+o3,duet,409,3,strong,44100,plk_eg_064_076,plk_eg_082_105,989.868,7,10,llxx++x+++++++llllll,llxx++x++l++++llllll,llxx++x+++++++llllll
+o3,duet,412,3,standard,44100,plk_eg_064_076,plk_eg_082_105,984.56479,5,5,lllll+++++++xlllllll,lllll++++lllxlllllll,lllll+++++++xlllllll

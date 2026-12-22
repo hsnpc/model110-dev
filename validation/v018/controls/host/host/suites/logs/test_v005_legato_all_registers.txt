@@ -1,0 +1,31 @@
+=== Suite 20: All-Register Semitone, Whole-Tone & Melodic Leap Legato ===
+  [PASS] G6 -> A6 (upward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] G#6 -> A6 (upward semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] C7 -> D7 (upward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] C#7 -> D7 (upward semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] D7 -> E7 (upward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] A7 -> B7 (top-octave whole) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] B7 -> C8 (top-octave semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] A6 -> G6 (downward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] A6 -> G#6 (downward semitone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] D7 -> C7 (downward whole-tone) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] D6 -> C6 (across 1145 Hz down) [48000Hz Std amp2=0.48] n1=11 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] G6 -> D7 (upward 5th leap) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] D7 -> G6 (downward 5th leap) [48000Hz Std amp2=0.48] n1=12 n2=37 delay=65.3ms bounce=0 wrong=0
+  [PASS] E2 -> F#2 (bass whole-tone) [48kHz Std amp2=0.52] n1=11 n2=31 delay=190.7ms bounce=0 wrong=0
+  [PASS] A2 -> B2 (bass whole-tone) [48kHz Std amp2=0.52] n1=11 n2=32 delay=169.3ms bounce=0 wrong=0
+  [PASS] C3 -> D3 (low-mid whole-tone) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0
+  [PASS] E3 -> G3 (low-mid minor 3rd) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0
+  [PASS] B3 -> C4 (midrange semitone) [48kHz Std amp2=0.52] n1=12 n2=33 delay=142.7ms bounce=0 wrong=0
+  [PASS] C4 -> D4 (midrange whole-tone) [48kHz Std amp2=0.52] n1=11 n2=33 delay=142.7ms bounce=0 wrong=0
+  [PASS] C4 -> E4 (midrange major 3rd) [48kHz Std amp2=0.52] n1=11 n2=34 delay=121.3ms bounce=0 wrong=0
+  [PASS] C4 -> G4 (midrange perfect 5th) [48kHz Std amp2=0.52] n1=11 n2=34 delay=121.3ms bounce=0 wrong=0
+  [PASS] G4 -> C4 (downward perfect 5th) [48kHz Std amp2=0.52] n1=11 n2=34 delay=121.3ms bounce=0 wrong=0
+  [PASS] G5 -> A5 (upper-mid whole-tone) [48kHz Std amp2=0.52] n1=13 n2=34 delay=121.3ms bounce=0 wrong=0
+  [PASS] A5 -> D6 (cross-1145Hz 4th leap) [48kHz Std amp2=0.52] n1=13 n2=36 delay=73.3ms bounce=0 wrong=0
+  [PASS] Return trill G6 -> A6 -> G6 hits=(12, 11, 33) returnDelay=76.0ms
+  [PASS] Return trill C7 -> D7 -> C7 hits=(12, 11, 33) returnDelay=76.0ms
+  [PASS] 4-note undamped run C7 -> C#7 -> D7 -> D#7 hits=(11, 11, 10, 36) lateBounce=0
+  [PASS] Beating G6 + -24 dB sympathetic A6 immunity mainHits=70 falseSwitch=0
+  [PASS] Continuous peg bend G3 -> G#3 -> G3 unblocked g3Early=15 gs3Mid=17 g3Return=14
+=== Suite 20 Summary: 153 passed, 0 failed ===

@@ -1,0 +1,10 @@
+clip,mode,hops,changed,harmonic_changed,hz_changed,unvoiced_to_voiced,voiced_to_unvoiced,both_voiced,target_change_common,max_delta_common_cents,common_gt1,common_gt5,common_gt10,common_gt50
+2594,standard,38720,0,0,0,0,0,28353,0,0.0,0,0,0,0
+2594,prostrong,38720,0,0,0,0,0,29540,0,0.0,0,0,0,0
+2594,basic,38720,0,0,0,0,0,29555,0,0.0,0,0,0,0
+2607,standard,22278,0,0,0,0,0,18035,0,0.0,0,0,0,0
+2607,prostrong,22278,0,0,0,0,0,18231,0,0.0,0,0,0,0
+2607,basic,22278,0,0,0,0,0,18225,0,0.0,0,0,0,0
+2608,standard,74304,142,142,20,0,0,54996,7,1905.2125,7,7,7,7
+2608,prostrong,74304,0,0,0,0,0,55628,0,0.0,0,0,0,0
+2608,basic,74304,0,0,0,0,0,55664,0,0.0,0,0,0,0

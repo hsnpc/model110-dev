@@ -1,0 +1,996 @@
+panel,id,rate,route,mode,pad,family,instrument,note,review,band,ms,before,after,hz,peak_hz,rel_db,diff_c
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,619.04762,u,+,1108.2186136,1106.8230769,-7.197,2.1814
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1108.2371733,1107.0156893,-7.422,1.9092
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.090519,1107.3538001,-8.709,1.1514
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1107.9714677,1108.0704718,-11.42,-0.1547
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1107.9227998,1109.9611552,-14.888,-3.1822
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1107.8579913,1111.1005247,-15.741,-5.0597
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1107.7257501,1109.0788942,-11.605,-2.1135
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1107.5224549,1106.8961982,-4.084,0.9792
+native,plk_eg_085_109,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1107.616395,1106.003086,-0.082,2.5235
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,547.61905,u,+,1108.2929798,1110.2151108,-12.914,-2.9999
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,571.42857,u,+,1108.2617864,1112.6723397,-17.099,-6.8761
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,595.2381,u,+,1108.2372711,1110.7804791,-14.417,-3.9683
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1109.0328977,1108.3285164,-2.656,1.0999
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.7056023,1108.6043529,-3.883,0.1581
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1109.935435,1108.7019255,-7.016,1.9251
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1110.0008225,1108.7396924,-8.527,1.9681
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1109.8588267,1108.9295778,-8.912,1.4501
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1109.5719332,1109.2079972,-8.45,0.5679
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1109.3722165,1109.5196617,-7.087,-0.2301
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1109.3368912,1109.819965,-4.365,-0.7537
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,833.33333,u,+,1109.2627536,1109.9175947,-2.927,-1.0217
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,857.14286,u,+,1109.2212706,1109.4208249,-7.407,-0.3114
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,880.95238,u,+,1109.3733753,1106.4109229,-16.141,4.6292
+native,plk_eg_085_112,44100,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,904.7619,u,+,1109.070531,1104.7796252,-19.454,6.711
+native,plk_han_062_009,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,214.28571,x,+,294.7892131,296.3571009,0.0,-9.1835
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,333.33333,x,+,296.6550246,296.0927839,0.0,3.2843
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,357.14286,x,+,296.4299853,295.9736084,0.0,2.6674
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,380.95238,x,+,294.7567653,296.0189423,0.0,-7.3975
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,404.7619,x,+,295.046227,296.2146418,0.0,-6.8423
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,428.57143,x,+,295.3091574,296.4282589,0.0,-6.5483
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,452.38095,x,+,295.6312903,296.4787782,0.0,-4.9558
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,476.19048,x,+,296.0431933,296.3126659,0.0,-1.5751
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,500.0,x,+,296.3024461,296.0523111,0.0,1.4621
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,547.61905,x,+,296.2637063,295.7788437,0.0,2.8356
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,571.42857,x,+,296.2376071,295.8207995,0.0,2.4376
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,595.2381,x,+,294.524156,295.9219452,0.0,-8.1969
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,619.04762,x,+,294.797081,296.0100663,0.0,-7.1088
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,642.85714,x,+,295.1050343,296.0307028,0.0,-5.4219
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,666.66667,x,+,295.3907191,295.9803537,0.0,-3.4523
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,690.47619,x,+,295.5584084,295.8962569,0.0,-1.9778
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,714.28571,x,+,295.5800141,295.8378076,0.0,-1.5093
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,738.09524,x,+,295.6670716,295.8410393,0.0,-1.0183
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,761.90476,x,+,295.7861975,295.8980196,0.0,-0.6544
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,785.71429,x,+,295.8558866,295.9881711,0.0,-0.7739
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,809.52381,x,+,295.855037,296.0573034,0.0,-1.1832
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,833.33333,x,+,295.8631014,296.0636176,0.0,-1.1729
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,857.14286,x,+,295.8843294,296.0284997,0.0,-0.8433
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,880.95238,x,+,295.9202017,295.9756519,0.0,-0.3244
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,904.7619,x,+,295.9621387,295.925751,0.0,0.2129
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,928.57143,x,+,295.9990528,295.9000144,0.0,0.5794
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,952.38095,x,+,296.0090657,295.9126848,0.0,0.5638
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,976.19048,x,+,295.9929172,295.9745256,0.0,0.1076
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1000.0,x,+,295.9575685,296.0333891,0.0,-0.4435
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1023.80952,x,+,295.9188304,296.0336949,0.0,-0.6719
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1047.61905,x,+,295.8907131,296.0177179,0.0,-0.7429
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1071.42857,x,+,295.8863058,295.9986267,0.0,-0.6571
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1095.2381,x,+,295.8919995,295.9352007,0.0,-0.2527
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1119.04762,x,+,295.9123697,295.9187955,0.0,-0.0376
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1142.85714,x,+,295.9417231,295.927947,0.0,0.0806
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1166.66667,x,+,295.9577294,295.9193859,0.0,0.2243
+native,plk_han_062_011,44100,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,1190.47619,x,+,295.9637347,295.8629133,0.0,0.5899
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,214.28571,x,+,397.3192399,396.8745552,0.0,1.9387
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,238.09524,x,+,397.2428091,396.5894688,0.0,2.8497
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,285.71429,x,+,396.8080831,396.1228354,0.0,2.9923
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,309.52381,x,+,396.6773302,396.1625843,0.0,2.248
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,333.33333,x,+,394.3210137,396.2916758,0.0,-8.6305
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,357.14286,x,+,395.0676855,396.345412,0.0,-5.5901
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,380.95238,x,+,395.6811188,396.2418878,0.0,-2.4518
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,404.7619,x,+,396.1777239,396.0593112,0.0,0.5175
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,428.57143,x,+,395.8471716,395.9251105,0.0,-0.3408
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,452.38095,x,+,395.9206998,395.9142752,0.0,0.0281
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,476.19048,x,+,396.0646917,396.002876,0.0,0.2702
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,500.0,x,+,396.081014,396.1054596,0.0,-0.1068
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,523.80952,x,+,395.9341773,396.1231606,0.0,-0.8261
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,547.61905,x,+,395.525504,396.0547672,0.0,-2.3151
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,571.42857,x,+,395.5418916,395.9650977,0.0,-1.8513
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,595.2381,x,+,395.9396927,395.919929,0.0,0.0864
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,619.04762,x,+,395.9953838,395.9361446,0.0,0.259
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,642.85714,x,+,395.8784877,395.9853064,0.0,-0.4671
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,666.66667,x,+,395.8043674,396.0373608,0.0,-1.0188
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,690.47619,x,+,395.8454846,396.0433719,0.0,-0.8652
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,714.28571,x,+,395.7160373,396.0043029,0.0,-1.2607
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,738.09524,x,+,395.2529153,395.9535047,0.0,-3.0659
+native,plk_han_067_028,44100,direct,standard,0,Pitched percussion,Hang,G4,,C2-B5,761.90476,-,+,395.9449344,395.9342433,0.0,0.0467
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,547.61905,x,+,523.6333812,523.5834025,0.0,0.1652
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,571.42857,x,+,523.4399761,523.5878844,0.0,-0.4891
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,595.2381,x,+,523.4600305,523.5326055,0.0,-0.24
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,619.04762,x,+,523.4902392,523.5147454,0.0,-0.081
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,690.47619,x,+,523.099557,523.5292844,0.0,-1.4216
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,714.28571,x,+,523.3211377,523.5531776,0.0,-0.7675
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,738.09524,x,+,523.4131177,523.4750851,0.0,-0.205
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,761.90476,x,+,523.4642311,523.4660975,0.0,-0.0062
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,785.71429,x,+,523.4824372,523.5091107,0.0,-0.0882
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,809.52381,x,+,523.5018703,523.4414577,0.0,0.1998
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,833.33333,x,+,523.5272102,523.4738745,0.0,0.1764
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,857.14286,x,+,523.5318451,523.5341274,0.0,-0.0075
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,880.95238,x,+,523.5202927,523.4685581,0.0,0.1711
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,904.7619,x,+,523.5164478,523.4803662,0.0,0.1193
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,928.57143,x,+,523.5164629,523.4993825,0.0,0.0565
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,952.38095,x,+,523.528678,523.4708682,0.0,0.1912
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,976.19048,x,+,523.55823,523.5587359,0.0,-0.0017
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1000.0,x,+,523.5824527,523.6489462,0.0,-0.2198
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1023.80952,x,+,523.5980859,523.6233,0.0,-0.0834
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1047.61905,x,+,523.601324,523.666911,0.0,-0.2168
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1071.42857,x,+,523.6095294,523.7093727,0.0,-0.3301
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1095.2381,x,+,523.6350557,523.6741898,0.0,-0.1294
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1119.04762,x,+,523.6745009,523.7317813,0.0,-0.1894
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1142.85714,x,+,523.7147247,523.7338345,0.0,-0.0632
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1166.66667,x,+,523.7306941,523.6706824,0.0,0.1984
+native,ext_harpsichord_072_4627a801,44100,direct,standard,0,Plucked,Harpsichord,C5,,C2-B5,1190.47619,x,+,523.6910187,523.5244672,0.0,0.5507
+native,ext_psalterypluck_070_b4988594,44100,direct,standard,0,Plucked,PsalteryPluck,A#4,,C2-B5,714.28571,x,+,465.9281674,465.8985174,-6.56,0.1102
+native,ext_psalterypluck_070_b4988594,44100,direct,standard,0,Plucked,PsalteryPluck,A#4,,C2-B5,738.09524,x,+,465.916117,465.9271962,-6.821,-0.0412
+native,ext_psalterypluck_070_b4988594,44100,direct,standard,0,Plucked,PsalteryPluck,A#4,,C2-B5,761.90476,x,+,465.90556,465.8526533,-7.114,0.1966
+native,ext_psalterypluck_070_b4988594,44100,direct,standard,0,Plucked,PsalteryPluck,A#4,,C2-B5,785.71429,x,+,465.9124941,465.8466063,-7.391,0.2448
+native,ext_psalterypluck_072_9dda5780,44100,direct,standard,0,Plucked,PsalteryPluck,C5,,C2-B5,809.52381,x,+,522.7974129,522.7629021,-4.59,0.1143
+native,ext_psalterypluck_072_9dda5780,44100,direct,standard,0,Plucked,PsalteryPluck,C5,,C2-B5,833.33333,x,+,522.9119811,522.7589437,-4.437,0.5067
+native,ext_psalterypluck_072_9dda5780,44100,direct,standard,0,Plucked,PsalteryPluck,C5,,C2-B5,857.14286,x,+,522.8870281,522.7786374,-4.398,0.3589
+native,plk_eg_085_111,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,1023.80952,u,+,1108.2238736,1104.2203852,-15.126,6.2655
+native,plk_eg_085_111,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,1119.04762,u,+,1106.0649622,1106.0573814,-19.416,0.0119
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,547.61905,u,+,1108.2929798,1110.2151108,-12.914,-2.9999
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,571.42857,u,+,1108.2617864,1112.6723397,-17.099,-6.8761
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,595.2381,u,+,1108.2372711,1110.7804791,-14.417,-3.9683
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1109.0328977,1108.3285164,-2.656,1.0999
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.7056023,1108.6043529,-3.883,0.1581
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1109.935435,1108.7019255,-7.016,1.9251
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1110.0008225,1108.7396924,-8.527,1.9681
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1109.8588267,1108.9295778,-8.912,1.4501
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1109.5719332,1109.2079972,-8.45,0.5679
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1109.3722165,1109.5196617,-7.087,-0.2301
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1109.3368912,1109.819965,-4.365,-0.7537
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,833.33333,u,+,1109.2627536,1109.9175947,-2.927,-1.0217
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,857.14286,u,+,1109.2212706,1109.4208249,-7.407,-0.3114
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,880.95238,u,+,1109.3733753,1106.4109229,-16.141,4.6292
+native,plk_eg_085_112,44100,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,904.7619,u,+,1109.070531,1104.7796252,-19.454,6.711
+native,plk_han_065_023,44100,direct,strong,0,Pitched percussion,Hang,F4,,C2-B5,428.57143,x,-,0.0,349.5538628,-8.736,
+native,plk_han_065_023,44100,direct,strong,0,Pitched percussion,Hang,F4,,C2-B5,452.38095,x,-,0.0,349.6385604,-9.178,
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,619.04762,u,+,1108.2186136,1106.8230769,-7.197,2.1814
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1108.2371734,1107.0156893,-7.422,1.9092
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.0905191,1107.3538001,-8.709,1.1514
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1107.9714678,1108.0704718,-11.42,-0.1547
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1107.9227999,1109.9611552,-14.888,-3.1822
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1107.8579913,1111.1005247,-15.741,-5.0597
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1107.7257502,1109.0788942,-11.605,-2.1135
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1107.522455,1106.8961982,-4.084,0.9792
+native,plk_eg_085_109,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1107.6163947,1106.003086,-0.082,2.5235
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,547.61905,u,+,1108.2929731,1110.2151108,-12.914,-2.9999
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,571.42857,u,+,1108.2617865,1112.6723397,-17.099,-6.8761
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,595.2381,u,+,1108.2372714,1110.7804791,-14.417,-3.9683
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1109.0328639,1108.3285164,-2.656,1.0999
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.7055897,1108.6043529,-3.883,0.1581
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1109.9354052,1108.7019255,-7.016,1.925
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1110.000806,1108.7396924,-8.527,1.968
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1109.8588179,1108.9295778,-8.912,1.4501
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1109.571928,1109.2079972,-8.45,0.5679
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1109.3722125,1109.5196617,-7.087,-0.2301
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1109.3368859,1109.819965,-4.365,-0.7537
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,833.33333,u,+,1109.2627457,1109.9175947,-2.927,-1.0217
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,857.14286,u,+,1109.221267,1109.4208249,-7.407,-0.3114
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,880.95238,u,+,1109.3733743,1106.4109229,-16.141,4.6292
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,904.7619,u,+,1109.070531,1104.7796252,-19.454,6.711
+native,plk_eg_085_112,44100,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,976.19048,u,+,1104.1647094,1111.7973516,-5.791,-11.9261
+native,plk_han_065_023,44100,mic,prostrong,0,Pitched percussion,Hang,F4,,C2-B5,428.57143,x,-,0.0,349.5538628,-8.736,
+native,plk_han_065_023,44100,mic,prostrong,0,Pitched percussion,Hang,F4,,C2-B5,452.38095,x,-,0.0,349.6385604,-9.178,
+native,ext_tenorrecorder_060_ef2cdabf,44100,mic,prostrong,0,Woodwind,TenorRecorder,C4,,C2-B5,595.2381,x,+,262.210979,262.4812188,-1.058,-1.7833
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,619.04762,u,+,1108.2186136,1106.8230769,-7.197,2.1814
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1108.2371734,1107.0156893,-7.422,1.9092
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.0905191,1107.3538001,-8.709,1.1514
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1107.9714678,1108.0704718,-11.42,-0.1547
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1107.9227999,1109.9611552,-14.888,-3.1822
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1107.8579913,1111.1005247,-15.741,-5.0597
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1107.7257502,1109.0788942,-11.605,-2.1135
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1107.522455,1106.8961982,-4.084,0.9792
+native,plk_eg_085_109,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1107.6163947,1106.003086,-0.082,2.5235
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,547.61905,u,+,1108.2929731,1110.2151108,-12.914,-2.9999
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,571.42857,u,+,1108.2617865,1112.6723397,-17.099,-6.8761
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,595.2381,u,+,1108.2372714,1110.7804791,-14.417,-3.9683
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1109.0328639,1108.3285164,-2.656,1.0999
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.7055897,1108.6043529,-3.883,0.1581
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1109.9354052,1108.7019255,-7.016,1.925
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1110.000806,1108.7396924,-8.527,1.968
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1109.8588179,1108.9295778,-8.912,1.4501
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1109.571928,1109.2079972,-8.45,0.5679
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1109.3722125,1109.5196617,-7.087,-0.2301
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1109.3368859,1109.819965,-4.365,-0.7537
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,833.33333,u,+,1109.2627457,1109.9175947,-2.927,-1.0217
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,857.14286,u,+,1109.221267,1109.4208249,-7.407,-0.3114
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,880.95238,u,+,1109.3733743,1106.4109229,-16.141,4.6292
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,904.7619,u,+,1109.070531,1104.7796252,-19.454,6.711
+native,plk_eg_085_112,44100,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,976.19048,u,+,1104.1647094,1111.7973516,-5.791,-11.9261
+native,plk_han_062_009,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,214.28571,x,+,294.789213,296.3571009,0.0,-9.1835
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,333.33333,x,+,296.6550246,296.0927839,0.0,3.2843
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,357.14286,x,+,296.4299853,295.9736084,0.0,2.6674
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,380.95238,x,+,294.7567654,296.0189423,0.0,-7.3975
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,404.7619,x,+,295.046227,296.2146418,0.0,-6.8423
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,428.57143,x,+,295.3091574,296.4282589,0.0,-6.5483
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,452.38095,x,+,295.6312902,296.4787782,0.0,-4.9558
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,476.19048,x,+,296.0431931,296.3126659,0.0,-1.5751
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,500.0,x,+,296.3024456,296.0523111,0.0,1.4621
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,547.61905,x,+,296.2637063,295.7788437,0.0,2.8356
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,571.42857,x,+,296.2376071,295.8207995,0.0,2.4376
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,595.2381,x,+,294.524156,295.9219452,0.0,-8.1969
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,619.04762,x,+,294.797081,296.0100663,0.0,-7.1088
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,642.85714,x,+,295.1050345,296.0307028,0.0,-5.4219
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,666.66667,x,+,295.3907194,295.9803537,0.0,-3.4523
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,690.47619,x,+,295.5584086,295.8962569,0.0,-1.9778
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,714.28571,x,+,295.5800145,295.8378076,0.0,-1.5093
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,738.09524,x,+,295.667072,295.8410393,0.0,-1.0183
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,761.90476,x,+,295.7861983,295.8980196,0.0,-0.6544
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,785.71429,x,+,295.8558881,295.9881711,0.0,-0.7739
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,809.52381,x,+,295.85504,296.0573034,0.0,-1.1832
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,833.33333,x,+,295.8631065,296.0636176,0.0,-1.1729
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,857.14286,x,+,295.8843381,296.0284997,0.0,-0.8433
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,880.95238,x,+,295.9202164,295.9756519,0.0,-0.3243
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,904.7619,x,+,295.9621593,295.925751,0.0,0.213
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,928.57143,x,+,295.9990718,295.9000144,0.0,0.5795
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,952.38095,x,+,296.0090647,295.9126848,0.0,0.5638
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,976.19048,x,+,295.9928776,295.9745256,0.0,0.1073
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1000.0,x,+,295.9574676,296.0333891,0.0,-0.4441
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1023.80952,x,+,295.9186604,296.0336949,0.0,-0.6729
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1047.61905,x,+,295.8904861,296.0177179,0.0,-0.7443
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1071.42857,x,+,295.8860324,295.9986267,0.0,-0.6587
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1095.2381,x,+,295.8916981,295.9352007,0.0,-0.2545
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1119.04762,x,+,295.9120567,295.9187955,0.0,-0.0394
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1142.85714,x,+,295.9414073,295.927947,0.0,0.0787
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1166.66667,x,+,295.9574163,295.9193859,0.0,0.2225
+native,plk_han_062_011,44100,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,1190.47619,x,+,295.9634264,295.8629133,0.0,0.588
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,214.28571,x,+,397.3192399,396.8745552,0.0,1.9387
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,238.09524,x,+,397.2428091,396.5894688,0.0,2.8497
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,285.71429,x,+,396.8080831,396.1228354,0.0,2.9923
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,309.52381,x,+,396.6773302,396.1625843,0.0,2.248
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,333.33333,x,+,394.3210136,396.2916758,0.0,-8.6305
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,357.14286,x,+,395.0676851,396.345412,0.0,-5.5901
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,380.95238,x,+,395.6811181,396.2418878,0.0,-2.4518
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,404.7619,x,+,396.1777191,396.0593112,0.0,0.5175
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,428.57143,x,+,395.8471638,395.9251105,0.0,-0.3409
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,452.38095,x,+,395.9206955,395.9142752,0.0,0.0281
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,476.19048,x,+,396.0646795,396.002876,0.0,0.2702
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,500.0,x,+,396.0809874,396.1054596,0.0,-0.107
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,523.80952,x,+,395.9341259,396.1231606,0.0,-0.8264
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,547.61905,x,+,395.5254179,396.0547672,0.0,-2.3154
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,571.42857,x,+,395.5417723,395.9650977,0.0,-1.8518
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,595.2381,x,+,395.9395358,395.919929,0.0,0.0857
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,619.04762,x,+,395.9951849,395.9361446,0.0,0.2581
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,642.85714,x,+,395.8782492,395.9853064,0.0,-0.4681
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,666.66667,x,+,395.8040858,396.0373608,0.0,-1.02
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,690.47619,x,+,395.8451601,396.0433719,0.0,-0.8667
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,714.28571,x,+,395.7156732,396.0043029,0.0,-1.2623
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,738.09524,x,+,395.2525033,395.9535047,0.0,-3.0677
+native,plk_han_067_028,44100,mic,standard,0,Pitched percussion,Hang,G4,,C2-B5,761.90476,-,+,395.9449347,395.9342433,0.0,0.0467
+native,orch_harp_055_mf_62600e,44100,mic,standard,0,Plucked,Harp,G3,,C2-B5,333.33333,x,+,194.7665706,194.6113414,0.0,1.3803
+native,orch_harp_055_mf_62600e,44100,mic,standard,0,Plucked,Harp,G3,,C2-B5,357.14286,x,+,194.7220097,194.6905882,0.0,0.2794
+native,orch_sviolinpizz_067_p_8117f0,44100,mic,standard,0,Plucked,ViolinPizz,G4,,C2-B5,166.66667,x,+,390.175475,387.838706,0.0,10.3996
+native,orch_sviolinpizz_067_p_8117f0,44100,mic,standard,0,Plucked,ViolinPizz,G4,,C2-B5,190.47619,x,+,387.443924,387.7010839,0.0,-1.1487
+native,orch_sviolinpizz_067_p_8117f0,44100,mic,standard,0,Plucked,ViolinPizz,G4,,C2-B5,238.09524,x,+,389.7996336,387.441319,0.0,10.5059
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,642.85714,x,+,392.1333906,391.6831291,-5.777,1.989
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,666.66667,x,+,391.9456013,391.3696178,-5.851,2.546
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,690.47619,x,+,391.927257,391.1891253,-5.506,3.2636
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,714.28571,x,+,391.8664972,391.4124316,-4.819,2.0072
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,738.09524,x,+,391.7238311,391.7698989,-4.311,-0.2036
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,761.90476,x,+,391.5433112,391.88715,-4.314,-1.5196
+native,orch_trumpetsusvib_067_v1_726f8e,44100,mic,standard,0,Brass,Trumpet,G4,,C2-B5,785.71429,x,+,391.5322386,391.7619602,-4.794,-1.0155
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,547.61905,x,+,523.6322521,523.5834025,0.0,0.1615
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,571.42857,x,+,523.4399761,523.5878844,0.0,-0.4891
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,595.2381,x,+,523.4600305,523.5326055,0.0,-0.24
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,619.04762,x,+,523.4902392,523.5147454,0.0,-0.081
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,690.47619,x,+,523.099557,523.5292844,0.0,-1.4216
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,714.28571,x,+,523.3211377,523.5531776,0.0,-0.7675
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,738.09524,x,+,523.4131177,523.4750851,0.0,-0.205
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,761.90476,x,+,523.4642311,523.4660975,0.0,-0.0062
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,785.71429,x,+,523.4824372,523.5091107,0.0,-0.0882
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,809.52381,x,+,523.5018702,523.4414577,0.0,0.1998
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,833.33333,x,+,523.5272101,523.4738745,0.0,0.1764
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,857.14286,x,+,523.531845,523.5341274,0.0,-0.0075
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,880.95238,x,+,523.5202927,523.4685581,0.0,0.1711
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,904.7619,x,+,523.5164478,523.4803662,0.0,0.1193
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,928.57143,x,+,523.5164627,523.4993825,0.0,0.0565
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,952.38095,x,+,523.5284468,523.4708682,0.0,0.1904
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,976.19048,x,+,523.5581702,523.5587359,0.0,-0.0019
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1000.0,x,+,523.5824523,523.6489462,0.0,-0.2198
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1023.80952,x,+,523.5980856,523.6233,0.0,-0.0834
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1047.61905,x,+,523.6013238,523.666911,0.0,-0.2168
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1071.42857,x,+,523.6095293,523.7093727,0.0,-0.3301
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1095.2381,x,+,523.6350556,523.6741898,0.0,-0.1294
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1119.04762,x,+,523.674501,523.7317813,0.0,-0.1894
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1142.85714,x,+,523.7147249,523.7338345,0.0,-0.0632
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1166.66667,x,+,523.7306942,523.6706824,0.0,0.1984
+native,ext_harpsichord_072_4627a801,44100,mic,standard,0,Plucked,Harpsichord,C5,,C2-B5,1190.47619,x,+,523.6910433,523.5244672,0.0,0.5508
+native,ext_strumstick_078_aa85a5e3,44100,mic,standard,0,Plucked,Strumstick,F#5,,C2-B5,166.66667,x,+,738.2758388,737.5937598,0.0,1.6002
+native,ext_strumstick_078_aa85a5e3,44100,mic,standard,0,Plucked,Strumstick,F#5,,C2-B5,190.47619,x,+,738.9050233,737.5979916,0.0,3.0651
+native,ext_strumstick_078_aa85a5e3,44100,mic,standard,0,Plucked,Strumstick,F#5,,C2-B5,214.28571,x,+,738.7618288,737.6227425,0.0,2.6714
+native,ext_strumstick_078_aa85a5e3,44100,mic,standard,0,Plucked,Strumstick,F#5,,C2-B5,238.09524,x,+,738.5437095,737.6456091,0.0,2.1065
+native,ext_strumstick_078_aa85a5e3,44100,mic,standard,0,Plucked,Strumstick,F#5,,C2-B5,261.90476,x,+,738.3482513,737.646434,0.0,1.6464
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,619.04762,u,+,1108.2186136,1106.8230769,-7.197,2.1814
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1108.2371734,1107.0156893,-7.422,1.9092
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.0905191,1107.3538001,-8.709,1.1514
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1107.9714678,1108.0704718,-11.42,-0.1547
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1107.9227999,1109.9611552,-14.888,-3.1822
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1107.8579913,1111.1005247,-15.741,-5.0597
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1107.7257502,1109.0788942,-11.605,-2.1135
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1107.522455,1106.8961982,-4.084,0.9792
+native,plk_eg_085_109,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1107.6163947,1106.003086,-0.082,2.5235
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,547.61905,u,+,1108.2929731,1110.2151108,-12.914,-2.9999
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,571.42857,u,+,1108.2617865,1112.6723397,-17.099,-6.8761
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,595.2381,u,+,1108.2372714,1110.7804791,-14.417,-3.9683
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,642.85714,u,+,1109.0328639,1108.3285164,-2.656,1.0999
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,666.66667,u,+,1108.7055897,1108.6043529,-3.883,0.1581
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,690.47619,u,+,1109.9354052,1108.7019255,-7.016,1.925
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,714.28571,u,+,1110.000806,1108.7396924,-8.527,1.968
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,738.09524,u,+,1109.8588179,1108.9295778,-8.912,1.4501
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,761.90476,u,+,1109.571928,1109.2079972,-8.45,0.5679
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,785.71429,u,+,1109.3722125,1109.5196617,-7.087,-0.2301
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,809.52381,u,+,1109.3368859,1109.819965,-4.365,-0.7537
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,833.33333,u,+,1109.2627457,1109.9175947,-2.927,-1.0217
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,857.14286,u,+,1109.221267,1109.4208249,-7.407,-0.3114
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,880.95238,u,+,1109.3733743,1106.4109229,-16.141,4.6292
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,904.7619,u,+,1109.070531,1104.7796252,-19.454,6.711
+native,plk_eg_085_112,44100,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,976.19048,u,+,1104.1647094,1111.7973516,-5.791,-11.9261
+native,plk_han_065_023,44100,mic,strong,0,Pitched percussion,Hang,F4,,C2-B5,428.57143,x,-,0.0,349.5538628,-8.736,
+native,plk_han_065_023,44100,mic,strong,0,Pitched percussion,Hang,F4,,C2-B5,452.38095,x,-,0.0,349.6385604,-9.178,
+native,ext_strumstick_078_aa85a5e3,44100,mic,strong,0,Plucked,Strumstick,F#5,,C2-B5,166.66667,x,+,738.2758388,737.5937598,0.0,1.6002
+native,ext_strumstick_078_aa85a5e3,44100,mic,strong,0,Plucked,Strumstick,F#5,,C2-B5,190.47619,x,+,738.9050233,737.5979916,0.0,3.0651
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,501.0,x,+,589.3265221,591.1341005,0.0,-5.3019
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,524.83333,x,+,588.9775239,591.0331718,0.0,-6.0318
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,548.66667,x,+,589.5064509,590.5947108,0.0,-3.193
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,572.5,x,+,590.1656131,590.4864448,0.0,-0.9409
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,596.33333,x,+,590.1588503,590.5409165,0.0,-1.1204
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,620.16667,x,+,590.2547967,590.3973011,0.0,-0.4179
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,644.0,x,+,590.3222003,590.6306607,0.0,-0.9044
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,667.83333,x,+,590.6995109,591.0302548,0.0,-0.9691
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,691.66667,x,+,590.6047593,590.9762924,0.0,-1.0887
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,715.5,x,+,590.6139927,591.0632863,0.0,-1.3165
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,739.33333,x,+,590.6776349,591.1389836,0.0,-1.3517
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,763.16667,x,+,590.773121,590.7035328,0.0,0.2039
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,787.0,x,+,590.8915594,590.6253064,0.0,0.7803
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,810.83333,x,+,590.9350776,590.7393379,0.0,0.5735
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,834.66667,x,+,590.933867,590.4440083,0.0,1.4357
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,858.5,x,+,590.8833618,590.5420398,0.0,1.0003
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,882.33333,x,+,590.7898204,590.8875816,0.0,-0.2865
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,906.16667,x,+,590.6971947,590.7181132,0.0,-0.0613
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,930.0,-,+,590.8734156,590.8710167,0.0,0.007
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,953.83333,-,+,590.4768086,591.2060489,0.0,-2.1368
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,977.66667,-,+,591.3045611,590.852351,0.0,1.3245
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,1001.5,-,+,591.1483413,590.8137569,0.0,0.9801
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,1025.33333,-,+,590.4976487,591.0659049,0.0,-1.6652
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,1049.16667,-,+,591.2093425,590.678136,0.0,1.5562
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,1073.0,-,+,590.9893942,590.5953915,0.0,1.1546
+native,plk_cg_074_029,48000,direct,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,1096.83333,-,+,590.2482646,590.9009154,0.0,-1.9132
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,644.0,u,+,1107.6450859,1107.0258051,-7.457,0.9682
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,667.83333,u,+,1108.0929544,1107.3775708,-8.807,1.118
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,691.66667,u,+,1108.0881673,1108.1298,-11.592,-0.065
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,715.5,u,+,1108.0420357,1110.0804217,-15.032,-3.1819
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,739.33333,u,+,1107.9530449,1111.0677148,-15.653,-4.86
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,763.16667,u,+,1107.7935913,1108.9244066,-11.25,-1.7663
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,787.0,u,+,1107.6541796,1106.8272454,-3.726,1.293
+native,plk_eg_085_109,48000,direct,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,810.83333,u,+,1107.7595128,1105.968816,-0.011,2.8008
+native,plk_han_062_009,48000,direct,standard,0,Pitched percussion,Hang,D4,,C2-B5,215.0,x,+,294.5826069,296.3697168,0.0,-10.4709
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,286.5,x,+,825.7165212,827.1676879,0.0,-3.0399
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,310.33333,x,+,826.5779499,827.2746454,0.0,-1.4586
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,334.16667,x,+,826.9502475,827.3177784,0.0,-0.7693
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,358.0,x,+,827.058717,827.422649,0.0,-0.7616
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,381.83333,x,+,827.171799,827.4596318,0.0,-0.6023
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,405.66667,x,+,827.1877933,827.4907633,0.0,-0.634
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,429.5,x,+,827.3160066,827.3971727,0.0,-0.1698
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,453.33333,x,+,827.3347573,827.3771867,0.0,-0.0888
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,477.16667,x,+,827.415867,827.2612786,0.0,0.3235
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,501.0,x,+,827.3998233,827.2815719,0.0,0.2474
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,524.83333,x,+,827.4109561,827.189212,0.0,0.464
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,548.66667,x,+,827.3790952,827.209515,0.0,0.3549
+native,ext_dantranh_080_72c54bc7,48000,direct,standard,0,Plucked,DanTranh,G#5,,C2-B5,572.5,-,+,827.164205,827.1748371,0.0,-0.0223
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,501.0,u,+,1105.8587801,1107.1039986,-14.319,-1.9483
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,548.66667,u,+,1108.9893746,1104.1095411,-19.095,7.6347
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,572.5,u,+,1109.1345281,1107.6549989,-12.758,2.3109
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,596.33333,u,+,1108.7217347,1108.1083263,-11.86,0.9581
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,691.66667,u,+,1101.1057927,1107.343221,-15.027,-9.7792
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,715.5,u,+,1107.1855814,1104.4020299,-23.645,4.3579
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,739.33333,u,+,1108.0996558,1101.8336877,-29.303,9.8174
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,1025.33333,u,+,1108.2107149,1104.2009907,-15.233,6.2753
+native,plk_eg_085_111,48000,direct,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,1120.66667,u,+,1105.9797748,1106.2657801,-19.851,-0.4476
+native,plk_han_062_009,48000,direct,strong,0,Pitched percussion,Hang,D4,,C2-B5,215.0,x,+,294.5826069,296.3697168,0.0,-10.4709
+native,plk_han_067_027,48000,direct,strong,0,Pitched percussion,Hang,G4,,C2-B5,310.33333,x,+,396.304451,396.0179407,0.0,1.2521
+native,orch_trumpetharmonmutesus_081_v1_d005e7,48000,direct,strong,0,Brass,Trumpet,A5,,C2-B5,1049.16667,x,+,879.368627,878.5627614,-12.723,1.5873
+native,orch_trumpetharmonmutesus_081_v1_d005e7,48000,direct,strong,0,Brass,Trumpet,A5,,C2-B5,1168.33333,x,+,881.0135355,880.8162842,-13.24,0.3877
+native,orch_trumpetharmonmutesus_081_v1_d005e7,48000,direct,strong,0,Brass,Trumpet,A5,,C2-B5,1192.16667,x,+,880.232637,879.7001986,-13.079,1.0475
+native,ext_dantranh_080_72c54bc7,48000,direct,strong,0,Plucked,DanTranh,G#5,,C2-B5,262.66667,x,+,826.1286522,827.0768976,0.0,-1.986
+native,ext_dantranh_080_72c54bc7,48000,direct,strong,0,Plucked,DanTranh,G#5,,C2-B5,286.5,x,+,825.7037044,827.1676879,0.0,-3.0668
+native,ext_dantranh_080_72c54bc7,48000,direct,strong,0,Plucked,DanTranh,G#5,,C2-B5,310.33333,x,+,826.583572,827.2746454,0.0,-1.4468
+native,ext_dantranh_080_72c54bc7,48000,direct,strong,0,Plucked,DanTranh,G#5,,C2-B5,334.16667,x,+,826.9571916,827.3177784,0.0,-0.7547
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,644.0,u,+,1107.6450856,1107.0258051,-7.457,0.9682
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,667.83333,u,+,1108.0929543,1107.3775708,-8.807,1.118
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,691.66667,u,+,1108.0881673,1108.1298,-11.592,-0.065
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,715.5,u,+,1108.0420357,1110.0804217,-15.032,-3.1819
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,739.33333,u,+,1107.953045,1111.0677148,-15.653,-4.86
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,763.16667,u,+,1107.7935914,1108.9244066,-11.25,-1.7663
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,787.0,u,+,1107.6541797,1106.8272454,-3.726,1.293
+native,plk_eg_085_109,48000,mic,prostrong,0,Plucked,ElectricGuitar,C#6,,C6-B6,810.83333,u,+,1107.7595129,1105.968816,-0.011,2.8008
+native,plk_han_062_009,48000,mic,prostrong,0,Pitched percussion,Hang,D4,,C2-B5,215.0,x,+,294.582607,296.3697168,0.0,-10.4709
+native,plk_han_067_027,48000,mic,prostrong,0,Pitched percussion,Hang,G4,,C2-B5,310.33333,x,+,396.304451,396.0179407,0.0,1.2521
+native,orch_harp_079_mf_f2004d,48000,mic,prostrong,0,Plucked,Harp,G5,,C2-B5,167.33333,x,+,782.5660221,781.5396089,0.0,2.2722
+native,orch_harp_079_mf_f2004d,48000,mic,prostrong,0,Plucked,Harp,G5,,C2-B5,191.16667,x,+,782.8232664,781.4665634,0.0,3.003
+native,orch_harp_079_mf_f2004d,48000,mic,prostrong,0,Plucked,Harp,G5,,C2-B5,215.0,x,+,782.6638844,781.4512983,0.0,2.6843
+native,orch_harp_079_mf_f2004d,48000,mic,prostrong,0,Plucked,Harp,G5,,C2-B5,238.83333,x,+,782.3533478,781.4582494,0.0,1.9819
+native,orch_harp_079_mf_f2004d,48000,mic,prostrong,0,Plucked,Harp,G5,,C2-B5,262.66667,x,+,782.1321549,781.4506639,0.0,1.5091
+native,ext_dantranh_080_72c54bc7,48000,mic,prostrong,0,Plucked,DanTranh,G#5,,C2-B5,286.5,x,+,825.6932396,827.1676879,0.0,-3.0887
+native,ext_dantranh_080_72c54bc7,48000,mic,prostrong,0,Plucked,DanTranh,G#5,,C2-B5,310.33333,x,+,826.5879647,827.2746454,0.0,-1.4376
+native,ext_dantranh_080_72c54bc7,48000,mic,prostrong,0,Plucked,DanTranh,G#5,,C2-B5,334.16667,x,+,826.9627127,827.3177784,0.0,-0.7432
+native,ext_dantranh_080_72c54bc7,48000,mic,prostrong,0,Plucked,DanTranh,G#5,,C2-B5,358.0,x,+,827.061538,827.422649,0.0,-0.7557
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,262.66667,x,+,329.647867,329.4848529,0.0,0.8563
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,286.5,x,+,329.5751528,329.5175329,0.0,0.3027
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,310.33333,x,+,329.5383058,329.502255,0.0,0.1894
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,334.16667,x,+,329.5382589,329.4063555,0.0,0.6931
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,358.0,x,+,329.5285445,329.3657718,0.0,0.8554
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,381.83333,x,+,329.5084559,329.3978584,0.0,0.5812
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,405.66667,x,+,329.4856729,329.4474334,0.0,0.2009
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,429.5,x,+,329.4652966,329.5561798,0.0,-0.4775
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,453.33333,x,+,329.4492321,329.6421042,0.0,-1.0132
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,477.16667,x,+,329.4423728,329.6013919,0.0,-0.8355
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,501.0,x,+,329.4575732,329.5699882,0.0,-0.5906
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,524.83333,x,+,329.4878056,329.5724887,0.0,-0.4449
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,548.66667,x,+,329.5190856,329.5610645,0.0,-0.2205
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,572.5,x,+,329.5460494,329.4606838,0.0,0.4485
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,596.33333,x,+,329.5635323,329.3838761,0.0,0.944
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,620.16667,x,+,329.5638479,329.3864876,0.0,0.9319
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,644.0,x,+,329.53936,329.4020497,0.0,0.7215
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,667.83333,x,+,329.508809,329.4450949,0.0,0.3348
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,691.66667,x,+,329.4743311,329.4696867,0.0,0.0244
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,715.5,x,+,329.4517771,329.4753275,0.0,-0.1238
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,739.33333,x,+,329.4366093,329.4367292,0.0,-0.0006
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,763.16667,x,+,329.4341857,329.4754744,0.0,-0.217
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,787.0,x,+,329.4388178,329.5765869,0.0,-0.7238
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,810.83333,x,+,329.4460984,329.5454873,0.0,-0.5222
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,834.66667,x,+,329.4627951,329.5986526,0.0,-0.7137
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,858.5,x,+,329.4795806,329.6796591,0.0,-1.051
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,882.33333,x,+,329.5013622,329.6112653,0.0,-0.5773
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,906.16667,x,+,329.5316662,329.5829539,0.0,-0.2694
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,930.0,x,+,329.5628724,329.6439726,0.0,-0.426
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,953.83333,x,+,329.5861024,329.6142842,0.0,-0.148
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,977.66667,x,+,329.6008947,329.5703142,0.0,0.1606
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1001.5,x,+,329.6102419,329.4752171,0.0,0.7093
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1025.33333,x,+,329.6093049,329.3788317,0.0,1.211
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1049.16667,x,+,329.590988,329.4638139,0.0,0.6681
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1073.0,x,+,329.5623708,329.5633698,0.0,-0.0052
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1096.83333,x,+,329.5319088,329.5438197,0.0,-0.0626
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1120.66667,x,+,329.5137286,329.3973809,0.0,0.6114
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1144.5,x,+,329.5012662,329.2948847,0.0,1.0847
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1168.33333,x,+,329.4884698,329.2788561,0.0,1.1017
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,prostrong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1192.16667,x,+,329.4642262,329.3940702,0.0,0.3687
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,501.0,x,+,589.326522,591.1341005,0.0,-5.3019
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,524.83333,x,+,588.9775237,591.0331718,0.0,-6.0318
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,548.66667,x,+,589.5064507,590.5947108,0.0,-3.193
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,572.5,x,+,590.165613,590.4864448,0.0,-0.9409
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,596.33333,x,+,590.1588501,590.5409165,0.0,-1.1204
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,620.16667,x,+,590.2547967,590.3973011,0.0,-0.4179
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,644.0,x,+,590.3222005,590.6306607,0.0,-0.9044
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,667.83333,x,+,590.6994882,591.0302548,0.0,-0.9691
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,691.66667,x,+,590.6047091,590.9762924,0.0,-1.0889
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,715.5,x,+,590.613959,591.0632863,0.0,-1.3166
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,739.33333,x,+,590.6776138,591.1389836,0.0,-1.3517
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,763.16667,x,+,590.7731146,590.7035328,0.0,0.2039
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,787.0,x,+,590.8915859,590.6253064,0.0,0.7803
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,810.83333,x,+,590.9351007,590.7393379,0.0,0.5736
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,834.66667,x,+,590.9338898,590.4440083,0.0,1.4358
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,858.5,x,+,590.8833759,590.5420398,0.0,1.0004
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,882.33333,x,+,590.7898153,590.8875816,0.0,-0.2865
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,906.16667,x,+,590.697165,590.7181132,0.0,-0.0614
+native,plk_cg_074_029,48000,mic,standard,0,Plucked,ClassicalGuitar,D5,,C2-B5,930.0,-,+,590.8734156,590.8710167,0.0,0.007
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,644.0,u,+,1107.6450856,1107.0258051,-7.457,0.9682
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,667.83333,u,+,1108.0929543,1107.3775708,-8.807,1.118
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,691.66667,u,+,1108.0881673,1108.1298,-11.592,-0.065
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,715.5,u,+,1108.0420357,1110.0804217,-15.032,-3.1819
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,739.33333,u,+,1107.953045,1111.0677148,-15.653,-4.86
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,763.16667,u,+,1107.7935914,1108.9244066,-11.25,-1.7663
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,787.0,u,+,1107.6541797,1106.8272454,-3.726,1.293
+native,plk_eg_085_109,48000,mic,standard,0,Plucked,ElectricGuitar,C#6,,C6-B6,810.83333,u,+,1107.7595129,1105.968816,-0.011,2.8008
+native,plk_han_062_009,48000,mic,standard,0,Pitched percussion,Hang,D4,,C2-B5,215.0,x,+,294.582607,296.3697168,0.0,-10.4709
+native,orch_harp_079_mf_f2004d,48000,mic,standard,0,Plucked,Harp,G5,,C2-B5,167.33333,x,+,782.5655876,781.5396089,0.0,2.2712
+native,orch_harp_079_mf_f2004d,48000,mic,standard,0,Plucked,Harp,G5,,C2-B5,191.16667,x,+,782.8232664,781.4665634,0.0,3.003
+native,orch_harp_079_mf_f2004d,48000,mic,standard,0,Plucked,Harp,G5,,C2-B5,215.0,x,+,782.6638844,781.4512983,0.0,2.6843
+native,orch_harp_079_mf_f2004d,48000,mic,standard,0,Plucked,Harp,G5,,C2-B5,238.83333,x,+,782.3533479,781.4582494,0.0,1.9819
+native,orch_harp_079_mf_f2004d,48000,mic,standard,0,Plucked,Harp,G5,,C2-B5,262.66667,x,+,782.1321549,781.4506639,0.0,1.5091
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,739.33333,x,+,391.5144031,391.7842427,-4.298,-1.1928
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,763.16667,x,+,391.7101429,391.8837876,-4.328,-0.7673
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,787.0,x,+,391.7331814,391.7565149,-4.83,-0.1031
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,810.83333,x,+,391.7217877,391.7910121,-5.635,-0.3059
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,834.66667,x,+,391.7064345,392.1027223,-6.389,-1.7506
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,858.5,x,+,391.7260136,392.4863972,-6.779,-3.3573
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,882.33333,x,+,391.768802,392.6588808,-6.857,-3.9288
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,906.16667,x,+,391.8644955,392.3263486,-6.785,-2.0392
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,930.0,x,+,391.9778306,391.7443986,-6.722,1.0313
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,953.83333,x,+,392.0569675,391.4927133,-6.805,2.4934
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,977.66667,x,+,392.0983237,391.3644166,-6.943,3.2435
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,1001.5,x,+,392.0719969,391.1220618,-6.895,4.1996
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,1025.33333,x,+,391.9933082,391.3435885,-6.724,2.8719
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,1049.16667,x,+,391.8018703,391.6268507,-6.576,0.7735
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,1144.5,x,+,390.9767724,390.952471,-4.654,0.1076
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,1168.33333,x,+,391.4295738,391.16024,-4.545,1.1916
+native,orch_trumpetsusvib_067_v1_726f8e,48000,mic,standard,0,Brass,Trumpet,G4,,C2-B5,1192.16667,x,+,391.387694,391.6902416,-4.588,-1.3377
+native,ext_dantranh_080_72c54bc7,48000,mic,standard,0,Plucked,DanTranh,G#5,,C2-B5,286.5,x,+,825.7156891,827.1676879,0.0,-3.0417
+native,ext_dantranh_080_72c54bc7,48000,mic,standard,0,Plucked,DanTranh,G#5,,C2-B5,310.33333,x,+,826.578302,827.2746454,0.0,-1.4578
+native,ext_dantranh_080_72c54bc7,48000,mic,standard,0,Plucked,DanTranh,G#5,,C2-B5,334.16667,x,+,826.9506752,827.3177784,0.0,-0.7684
+native,ext_dantranh_080_72c54bc7,48000,mic,standard,0,Plucked,DanTranh,G#5,,C2-B5,358.0,x,+,827.0588193,827.422649,0.0,-0.7614
+native,ext_dantranh_080_72c54bc7,48000,mic,standard,0,Plucked,DanTranh,G#5,,C2-B5,381.83333,x,+,827.1720069,827.4596318,0.0,-0.6019
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,644.0,u,+,1107.6450856,1107.0258051,-7.457,0.9682
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,667.83333,u,+,1108.0929543,1107.3775708,-8.807,1.118
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,691.66667,u,+,1108.0881673,1108.1298,-11.592,-0.065
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,715.5,u,+,1108.0420357,1110.0804217,-15.032,-3.1819
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,739.33333,u,+,1107.953045,1111.0677148,-15.653,-4.86
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,763.16667,u,+,1107.7935914,1108.9244066,-11.25,-1.7663
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,787.0,u,+,1107.6541797,1106.8272454,-3.726,1.293
+native,plk_eg_085_109,48000,mic,strong,0,Plucked,ElectricGuitar,C#6,,C6-B6,810.83333,u,+,1107.7595129,1105.968816,-0.011,2.8008
+native,plk_han_062_009,48000,mic,strong,0,Pitched percussion,Hang,D4,,C2-B5,215.0,x,+,294.582607,296.3697168,0.0,-10.4709
+native,plk_han_067_027,48000,mic,strong,0,Pitched percussion,Hang,G4,,C2-B5,310.33333,x,+,396.304451,396.0179407,0.0,1.2521
+native,orch_harp_079_mf_f2004d,48000,mic,strong,0,Plucked,Harp,G5,,C2-B5,167.33333,x,+,782.5655876,781.5396089,0.0,2.2712
+native,orch_harp_079_mf_f2004d,48000,mic,strong,0,Plucked,Harp,G5,,C2-B5,191.16667,x,+,782.8232664,781.4665634,0.0,3.003
+native,orch_harp_079_mf_f2004d,48000,mic,strong,0,Plucked,Harp,G5,,C2-B5,215.0,x,+,782.6638844,781.4512983,0.0,2.6843
+native,orch_harp_079_mf_f2004d,48000,mic,strong,0,Plucked,Harp,G5,,C2-B5,238.83333,x,+,782.3533478,781.4582494,0.0,1.9819
+native,orch_harp_079_mf_f2004d,48000,mic,strong,0,Plucked,Harp,G5,,C2-B5,262.66667,x,+,782.1321549,781.4506639,0.0,1.5091
+native,ext_dantranh_080_72c54bc7,48000,mic,strong,0,Plucked,DanTranh,G#5,,C2-B5,262.66667,x,+,826.1258009,827.0768976,0.0,-1.992
+native,ext_dantranh_080_72c54bc7,48000,mic,strong,0,Plucked,DanTranh,G#5,,C2-B5,286.5,x,+,825.6956062,827.1676879,0.0,-3.0838
+native,ext_dantranh_080_72c54bc7,48000,mic,strong,0,Plucked,DanTranh,G#5,,C2-B5,310.33333,x,+,826.5869944,827.2746454,0.0,-1.4396
+native,ext_dantranh_080_72c54bc7,48000,mic,strong,0,Plucked,DanTranh,G#5,,C2-B5,334.16667,x,+,826.961486,827.3177784,0.0,-0.7457
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,405.66667,x,+,466.42745,466.9836589,0.0,-2.0632
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,429.5,x,+,466.4994278,466.9937704,0.0,-1.8336
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,453.33333,x,+,466.6355322,466.9721912,0.0,-1.2486
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,477.16667,x,+,466.7468418,466.968027,0.0,-0.8202
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,572.5,x,+,466.4289707,466.9294031,0.0,-1.8564
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,596.33333,x,+,466.482778,466.8653741,0.0,-1.4193
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,620.16667,x,+,466.5878283,466.8186438,0.0,-0.8562
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,644.0,x,+,466.6743627,466.8726424,0.0,-0.7354
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,667.83333,x,+,466.7133623,466.8894075,0.0,-0.6529
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,691.66667,x,+,466.7560112,466.8194768,0.0,-0.2354
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,715.5,x,+,466.7864448,466.8459969,0.0,-0.2209
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,739.33333,x,+,466.8032304,466.8974951,0.0,-0.3496
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,763.16667,x,+,466.8268225,466.9050004,0.0,-0.2899
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,787.0,x,+,466.8468995,466.9347449,0.0,-0.3257
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,810.83333,x,+,466.8592316,466.9229327,0.0,-0.2362
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,834.66667,x,+,466.8755225,466.8737913,0.0,0.0064
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,858.5,x,+,466.887813,466.9053728,0.0,-0.0651
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,882.33333,x,+,466.8980636,466.9630545,0.0,-0.241
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,906.16667,x,+,466.904123,466.9046428,0.0,-0.0019
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,930.0,x,+,466.9122822,466.8704659,0.0,0.1551
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,953.83333,x,+,466.9142185,466.9066431,0.0,0.0281
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,977.66667,x,+,466.911157,466.8457093,0.0,0.2427
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1001.5,x,+,466.9091071,466.8258794,0.0,0.3086
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1025.33333,x,+,466.902486,466.8918162,0.0,0.0396
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1049.16667,x,+,466.8892636,466.8933902,0.0,-0.0153
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1073.0,x,+,466.8791226,466.8565467,0.0,0.0837
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1096.83333,x,+,466.8735538,466.9135928,0.0,-0.1485
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1120.66667,x,+,466.8715633,466.9613918,0.0,-0.3331
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1144.5,x,+,466.8729814,466.8992315,0.0,-0.0973
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1168.33333,x,+,466.8940938,466.8327828,0.0,0.2274
+native,ext_handchimes_070_30f2180a,48000,mic,strong,0,Pitched percussion,HandChimes,A#4,,C2-B5,1192.16667,x,+,466.9046237,466.8766214,0.0,0.1038
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,262.66667,x,+,329.6508011,329.4848529,0.0,0.8717
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,286.5,x,+,329.5762538,329.5175329,0.0,0.3085
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,310.33333,x,+,329.5384329,329.502255,0.0,0.1901
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,334.16667,x,+,329.5378149,329.4063555,0.0,0.6908
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,358.0,x,+,329.5279244,329.3657718,0.0,0.8521
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,381.83333,x,+,329.5078513,329.3978584,0.0,0.578
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,405.66667,x,+,329.4853967,329.4474334,0.0,0.1995
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,429.5,x,+,329.465401,329.5561798,0.0,-0.4769
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,453.33333,x,+,329.4494753,329.6421042,0.0,-1.012
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,477.16667,x,+,329.4426608,329.6013919,0.0,-0.8339
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,501.0,x,+,329.4578642,329.5699882,0.0,-0.5891
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,524.83333,x,+,329.488111,329.5724887,0.0,-0.4433
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,548.66667,x,+,329.5192081,329.5610645,0.0,-0.2199
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,572.5,x,+,329.546009,329.4606838,0.0,0.4483
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,596.33333,x,+,329.5635256,329.3838761,0.0,0.944
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,620.16667,x,+,329.563966,329.3864876,0.0,0.9326
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,644.0,x,+,329.5394089,329.4020497,0.0,0.7218
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,667.83333,x,+,329.5088904,329.4450949,0.0,0.3352
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,691.66667,x,+,329.4743611,329.4696867,0.0,0.0246
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,715.5,x,+,329.4517579,329.4753275,0.0,-0.1239
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,739.33333,x,+,329.4365339,329.4367292,0.0,-0.001
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,763.16667,x,+,329.4341065,329.4754744,0.0,-0.2174
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,787.0,x,+,329.4387276,329.5765869,0.0,-0.7243
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,810.83333,x,+,329.4459459,329.5454873,0.0,-0.523
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,834.66667,x,+,329.4626526,329.5986526,0.0,-0.7145
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,858.5,x,+,329.4794597,329.6796591,0.0,-1.0516
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,882.33333,x,+,329.5011322,329.6112653,0.0,-0.5786
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,906.16667,x,+,329.5313664,329.5829539,0.0,-0.271
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,930.0,x,+,329.5624645,329.6439726,0.0,-0.4281
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,953.83333,x,+,329.5857045,329.6142842,0.0,-0.1501
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,977.66667,x,+,329.6005961,329.5703142,0.0,0.1591
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1001.5,x,+,329.6101009,329.4752171,0.0,0.7086
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1025.33333,x,+,329.6097842,329.3788317,0.0,1.2135
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1049.16667,x,+,329.5922471,329.4638139,0.0,0.6747
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1073.0,x,+,329.5638405,329.5633698,0.0,0.0025
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1096.83333,x,+,329.5329346,329.5438197,0.0,-0.0572
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1120.66667,x,+,329.5141767,329.3973809,0.0,0.6137
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1144.5,x,+,329.5016742,329.2948847,0.0,1.0868
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1168.33333,x,+,329.4895047,329.2788561,0.0,1.1072
+native,ext_renaissanceorgan_064_b9f3cd67,48000,mic,strong,0,Organ,RenaissanceOrgan,E4,,C2-B5,1192.16667,x,+,329.4655482,329.3940702,0.0,0.3756
+native,ext_strumstick_078_aa85a5e3,48000,mic,strong,0,Plucked,Strumstick,F#5,,C2-B5,167.33333,x,+,738.2517475,737.5937394,0.0,1.5437
+offset,orch_sviolintrem_076_v1_20dca8,44100,direct,standard,350,Bowed,ViolinArco,E5,,C2-B5,873.01587,u,+,660.4866858,660.2984972,-0.535,0.4933
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,502.65306,x,+,146.3348874,146.5526778,-13.486,-2.5747
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,526.46259,x,+,146.5382429,146.238157,-13.509,3.5489
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,550.27211,x,+,146.5674612,146.3528984,-13.726,2.5362
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,574.08163,x,+,146.4059367,146.4146068,-13.786,-0.1025
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,597.89116,x,+,146.4401439,146.3854047,-13.67,0.6473
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,621.70068,x,+,146.4141621,146.4436306,-13.673,-0.3484
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,645.5102,x,+,146.4301238,146.4860053,-13.566,-0.6606
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,669.31973,x,+,146.4018279,146.5681908,-13.118,-1.9662
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,693.12925,x,+,146.3686202,146.5792609,-12.812,-2.4896
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,716.93878,x,+,146.4495766,146.4717069,-12.959,-0.2616
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,740.7483,x,+,146.482816,146.2273142,-13.299,3.0223
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,764.55782,x,+,146.4992893,146.3008657,-13.372,2.3464
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,788.36735,x,+,146.4595004,146.3231457,-13.239,1.6125
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,812.17687,x,+,146.4332634,146.4556506,-12.911,-0.2647
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,835.98639,x,+,146.4197485,146.4636035,-12.421,-0.5185
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,859.79592,x,+,146.3773303,146.3587014,-12.17,0.2203
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,883.60544,x,+,146.3950031,146.7181814,-12.203,-3.8176
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,907.41497,x,+,146.3034966,146.7801102,-12.283,-5.6307
+offset,ext_harpsichord_050_2987d89f,44100,direct,standard,933,Plucked,Harpsichord,D3,,C2-B5,931.22449,x,+,146.4623624,146.4864796,-12.229,-0.285
+offset,ext_psalterypluck_072_9dda5780,44100,direct,standard,933,Plucked,PsalteryPluck,C5,,C2-B5,764.55782,x,+,522.797285,522.7804226,-5.042,0.0558
+offset,ext_psalterypluck_072_9dda5780,44100,direct,standard,933,Plucked,PsalteryPluck,C5,,C2-B5,788.36735,x,+,522.7954448,522.7794506,-4.778,0.053
+offset,ext_psalterypluck_072_9dda5780,44100,direct,standard,933,Plucked,PsalteryPluck,C5,,C2-B5,812.17687,x,+,522.7979404,522.7628149,-4.568,0.1163
+offset,ext_psalterypluck_072_9dda5780,44100,direct,standard,933,Plucked,PsalteryPluck,C5,,C2-B5,835.98639,x,+,522.7951945,522.7590019,-4.428,0.1199
+offset,ext_psalterypluck_072_9dda5780,44100,direct,standard,933,Plucked,PsalteryPluck,C5,,C2-B5,859.79592,x,+,522.795586,522.7816792,-4.399,0.0461
+offset,orch_harp_079_mf_f2004d,44100,mic,prostrong,117,Plucked,Harp,G5,,C2-B5,187.82313,x,+,781.6809621,781.4737231,0.0,0.459
+offset,orch_harp_079_mf_f2004d,44100,mic,prostrong,117,Plucked,Harp,G5,,C2-B5,211.63265,x,+,782.7717912,781.4501968,0.0,2.9254
+offset,orch_harp_079_mf_f2004d,44100,mic,prostrong,117,Plucked,Harp,G5,,C2-B5,235.44218,x,+,782.5878189,781.4577934,0.0,2.5016
+offset,orch_harp_079_mf_f2004d,44100,mic,prostrong,117,Plucked,Harp,G5,,C2-B5,259.2517,x,+,782.3174053,781.4511724,0.0,1.918
+offset,orch_harp_079_mf_f2004d,44100,mic,strong,117,Plucked,Harp,G5,,C2-B5,187.82313,x,+,781.6809621,781.4737231,0.0,0.459
+offset,orch_harp_079_mf_f2004d,44100,mic,strong,117,Plucked,Harp,G5,,C2-B5,211.63265,x,+,782.7717912,781.4501968,0.0,2.9254
+offset,orch_harp_079_mf_f2004d,44100,mic,strong,117,Plucked,Harp,G5,,C2-B5,235.44218,x,+,782.5878189,781.4577934,0.0,2.5016
+offset,orch_harp_079_mf_f2004d,44100,mic,strong,117,Plucked,Harp,G5,,C2-B5,259.2517,x,+,782.3174053,781.4511724,0.0,1.918
+offset,orch_harp_079_mf_f2004d,48000,direct,standard,890,Plucked,Harp,G5,,C2-B5,506.29167,x,+,782.3562489,781.5549423,0.0,1.7741
+offset,orch_harp_079_mf_f2004d,48000,direct,standard,890,Plucked,Harp,G5,,C2-B5,530.125,x,+,782.9246975,781.5678349,0.0,3.003
+offset,orch_sviolintrem_076_v1_20dca8,48000,direct,standard,763,Bowed,ViolinArco,E5,,C2-B5,604.27083,x,+,653.8816031,666.815123,0.0,-33.9089
+offset,orch_sviolintrem_076_v1_20dca8,48000,direct,standard,890,Bowed,ViolinArco,E5,,C2-B5,601.625,x,+,653.8310861,666.2513494,0.0,-32.5783
+offset,orch_clarinetstac_077_v1_3847b0,48000,direct,strong,508,Woodwind,Clarinet,F5,,C2-B5,275.91667,x,+,700.8100562,687.8818212,0.0,32.2353
+offset,orch_clarinetstac_077_v1_3847b0,48000,direct,strong,636,Woodwind,Clarinet,F5,,C2-B5,273.25,x,+,700.6442652,688.235631,0.0,30.9355
+offset,orch_clarinetstac_077_v1_3847b0,48000,direct,strong,763,Woodwind,Clarinet,F5,,C2-B5,270.60417,x,+,700.2798191,688.6471446,0.0,28.9999
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,127,Plucked,Harp,G5,,C2-B5,188.52083,x,+,781.7575144,781.47201,0.0,0.6324
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,127,Plucked,Harp,G5,,C2-B5,212.35417,x,+,782.7964713,781.4504644,0.0,2.9794
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,127,Plucked,Harp,G5,,C2-B5,236.1875,x,+,782.6134396,781.4578785,0.0,2.5581
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,127,Plucked,Harp,G5,,C2-B5,260.02083,x,+,782.314887,781.4509987,0.0,1.9128
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,890,Plucked,Harp,G5,,C2-B5,172.625,x,+,781.9725044,781.5200456,0.0,1.002
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,890,Plucked,Harp,G5,,C2-B5,196.45833,x,+,782.809735,781.4584146,0.0,2.9911
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,890,Plucked,Harp,G5,,C2-B5,220.29167,x,+,782.6290564,781.4526278,0.0,2.6043
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,890,Plucked,Harp,G5,,C2-B5,244.125,x,+,782.3148253,781.4574858,0.0,1.8983
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,1017,Plucked,Harp,G5,,C2-B5,169.97917,x,+,782.3723509,781.5295525,0.0,1.8659
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,1017,Plucked,Harp,G5,,C2-B5,193.8125,x,+,782.82118,781.4623326,0.0,3.0077
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,1017,Plucked,Harp,G5,,C2-B5,217.64583,x,+,782.655639,781.4518947,0.0,2.6647
+offset,orch_harp_079_mf_f2004d,48000,mic,prostrong,1017,Plucked,Harp,G5,,C2-B5,241.47917,x,+,782.3418643,781.4582563,0.0,1.9564
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,127,Plucked,Harp,G5,,C2-B5,188.52083,x,+,781.757518,781.47201,0.0,0.6324
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,127,Plucked,Harp,G5,,C2-B5,212.35417,x,+,782.7964728,781.4504644,0.0,2.9794
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,127,Plucked,Harp,G5,,C2-B5,236.1875,x,+,782.6134399,781.4578785,0.0,2.5581
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,127,Plucked,Harp,G5,,C2-B5,260.02083,x,+,782.314887,781.4509987,0.0,1.9128
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,890,Plucked,Harp,G5,,C2-B5,172.625,x,+,781.9725044,781.5200456,0.0,1.002
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,890,Plucked,Harp,G5,,C2-B5,196.45833,x,+,782.809735,781.4584146,0.0,2.9911
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,890,Plucked,Harp,G5,,C2-B5,220.29167,x,+,782.6290578,781.4526278,0.0,2.6043
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,890,Plucked,Harp,G5,,C2-B5,244.125,x,+,782.3148253,781.4574858,0.0,1.8983
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,1017,Plucked,Harp,G5,,C2-B5,169.97917,x,+,782.3723509,781.5295525,0.0,1.8659
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,1017,Plucked,Harp,G5,,C2-B5,193.8125,x,+,782.82118,781.4623326,0.0,3.0077
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,1017,Plucked,Harp,G5,,C2-B5,217.64583,x,+,782.655639,781.4518947,0.0,2.6647
+offset,orch_harp_079_mf_f2004d,48000,mic,standard,1017,Plucked,Harp,G5,,C2-B5,241.47917,x,+,782.3418643,781.4582563,0.0,1.9564
+offset,orch_violaensspic_048_v1_cc3a55,48000,mic,standard,763,Bowed,ViolaArco,C3,,C2-B5,937.9375,u,-,0.0,119.8620791,-48.526,
+offset,orch_violaensspic_048_v1_cc3a55,48000,mic,standard,890,Bowed,ViolaArco,C3,,C2-B5,935.29167,u,-,0.0,121.3767699,-48.179,
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,127,Plucked,Harp,G5,,C2-B5,188.52083,x,+,781.7575144,781.47201,0.0,0.6324
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,127,Plucked,Harp,G5,,C2-B5,212.35417,x,+,782.7964713,781.4504644,0.0,2.9794
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,127,Plucked,Harp,G5,,C2-B5,236.1875,x,+,782.6134396,781.4578785,0.0,2.5581
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,127,Plucked,Harp,G5,,C2-B5,260.02083,x,+,782.314887,781.4509987,0.0,1.9128
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,890,Plucked,Harp,G5,,C2-B5,172.625,x,+,781.9725044,781.5200456,0.0,1.002
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,890,Plucked,Harp,G5,,C2-B5,196.45833,x,+,782.809735,781.4584146,0.0,2.9911
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,890,Plucked,Harp,G5,,C2-B5,220.29167,x,+,782.6290564,781.4526278,0.0,2.6043
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,890,Plucked,Harp,G5,,C2-B5,244.125,x,+,782.3148253,781.4574858,0.0,1.8983
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,1017,Plucked,Harp,G5,,C2-B5,169.97917,x,+,782.3723509,781.5295525,0.0,1.8659
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,1017,Plucked,Harp,G5,,C2-B5,193.8125,x,+,782.82118,781.4623326,0.0,3.0077
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,1017,Plucked,Harp,G5,,C2-B5,217.64583,x,+,782.655639,781.4518947,0.0,2.6647
+offset,orch_harp_079_mf_f2004d,48000,mic,strong,1017,Plucked,Harp,G5,,C2-B5,241.47917,x,+,782.3418643,781.4582563,0.0,1.9564
+balanced,ext_psalterypluck_070_b4988594,44100,direct,standard,933,Plucked,PsalteryPluck,A#4,,C2-B5,716.93878,x,+,465.92871,465.9047396,-6.588,0.0891
+balanced,ext_psalterypluck_070_b4988594,44100,direct,standard,933,Plucked,PsalteryPluck,A#4,,C2-B5,740.7483,x,+,465.9134162,465.9222805,-6.853,-0.0329
+balanced,ext_psalterypluck_070_b4988594,44100,direct,standard,933,Plucked,PsalteryPluck,A#4,,C2-B5,764.55782,x,+,465.9064549,465.8457027,-7.146,0.2258
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,544.96599,u,+,1108.6949014,1109.8161311,-12.061,-1.7499
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,568.77551,u,+,1108.3519651,1112.6000865,-16.977,-6.6228
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,592.58503,u,+,1108.2294241,1111.1998587,-15.039,-4.6341
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,640.20408,u,+,1108.8427403,1108.3027687,-2.863,0.8433
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,664.01361,u,+,1108.5389133,1108.5789466,-3.502,-0.0625
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,687.82313,u,+,1109.7514516,1108.7000157,-6.755,1.641
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,711.63265,u,+,1110.01986,1108.7291454,-8.423,2.0142
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,735.44218,u,+,1109.9370071,1108.9018036,-8.912,1.6154
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,759.2517,u,+,1109.6970096,1109.1754175,-8.542,0.8139
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,783.06122,u,+,1109.4157928,1109.4832067,-7.297,-0.1052
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,806.87075,u,+,1109.3409765,1109.7920529,-4.736,-0.7038
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,830.68027,u,+,1109.2718463,1109.9247947,-2.821,-1.0188
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,854.4898,u,+,1109.2123278,1109.5391244,-6.567,-0.51
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,878.29932,u,+,1109.3599383,1106.886594,-15.3,3.8641
+balanced,plk_eg_085_112,44100,direct,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,902.10884,u,+,1109.0765021,1104.685427,-19.489,6.8679
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,542.3356,u,+,1109.2535266,1109.4578996,-11.179,-0.3189
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,566.14512,u,+,1108.4781634,1112.4732301,-16.773,-6.2283
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,589.95465,u,+,1108.2383331,1111.5844621,-15.587,-5.2193
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,637.5737,u,+,1108.8592624,1108.2822428,-3.133,0.9011
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,661.38322,u,+,1108.5465594,1108.5511314,-3.167,-0.0071
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,685.19274,u,+,1109.064005,1108.696834,-6.473,0.5732
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,709.00227,u,+,1110.0414318,1108.7208386,-8.305,2.0608
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,732.81179,u,+,1109.9695062,1108.8752157,-8.902,1.7076
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,756.62132,u,+,1109.8260269,1109.1432014,-8.623,1.0655
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,780.43084,u,+,1109.4849905,1109.4475964,-7.488,0.0584
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,804.24036,u,+,1109.3471098,1109.7624591,-5.094,-0.6481
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,828.04989,u,+,1109.2807103,1109.9263827,-2.787,-1.0074
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,851.85941,u,+,1109.2065825,1109.6332758,-5.823,-0.6658
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,875.66893,u,+,1109.3410885,1107.3656931,-14.396,3.0855
+balanced,plk_eg_085_112,44100,direct,strong,233,Plucked,ElectricGuitar,C#6,,C6-B6,899.47846,u,+,1109.1107349,1104.6603326,-19.419,6.9607
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,539.68254,u,+,1109.9052833,1109.1450503,-10.284,1.1862
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,563.49206,u,+,1108.6498538,1112.29174,-16.482,-5.6777
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,587.30159,u,+,1108.2701364,1111.9182339,-16.054,-5.6894
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,634.92063,u,+,1108.8115951,1108.2677593,-3.473,0.8493
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,658.73016,u,+,1108.5966267,1108.5208315,-2.888,0.1184
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,682.53968,u,+,1108.6810195,1108.6917974,-6.16,-0.0168
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,730.15873,u,+,1109.1509065,1108.8500317,-8.884,0.4697
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,753.96825,u,+,1109.0030265,1109.1113537,-8.694,-0.1691
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,801.5873,u,+,1109.6490141,1109.730824,-5.44,-0.1276
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,825.39683,u,+,1109.3227557,1109.9229644,-2.83,-0.9364
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,849.20635,u,+,1109.2763103,1109.7099159,-5.157,-0.6766
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,873.01587,u,+,1109.2896,1107.8258274,-13.419,2.286
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,896.8254,u,+,1109.0293702,1104.7042449,-19.247,6.7649
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,992.06349,u,+,1110.7851188,1111.8843981,-7.714,-1.7125
+balanced,plk_eg_085_112,44100,direct,strong,350,Plucked,ElectricGuitar,C#6,,C6-B6,1182.53968,u,+,1108.4969622,1111.3023805,-10.576,-4.3759
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,537.02948,u,+,1110.4591923,1108.888459,-9.43,2.4505
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,560.839,u,+,1108.8677962,1112.0553539,-16.103,-4.9695
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,584.64853,u,+,1108.3368549,1112.1932575,-16.437,-6.0133
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,632.26757,u,+,1108.7338174,1108.2610725,-3.888,0.7383
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,656.0771,u,+,1108.6223062,1108.4885433,-2.673,0.2089
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,679.88662,u,+,1108.5275132,1108.6845172,-5.828,-0.2452
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,727.50567,u,+,1109.1599614,1108.8264922,-8.854,0.5206
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,751.31519,u,+,1108.9943195,1109.0798686,-8.755,-0.1335
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,798.93424,u,+,1109.7342348,1109.6973932,-5.767,0.0575
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,822.74376,u,+,1109.3262723,1109.9149119,-2.943,-0.9184
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,846.55329,u,+,1109.2757124,1109.7705455,-4.584,-0.7721
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,870.36281,u,+,1109.3216383,1108.2321511,-12.409,1.7011
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,894.17234,u,+,1108.5330587,1104.8173374,-18.972,5.8127
+balanced,plk_eg_085_112,44100,direct,strong,467,Plucked,ElectricGuitar,C#6,,C6-B6,989.41043,u,+,1110.6999838,1111.8862563,-7.384,-1.848
+balanced,orch_violinensspic_057_v1_6f2e19,44100,direct,strong,933,Bowed,ViolinArco,A3,,C2-B5,526.46259,u,-,0.0,220.6330364,-21.6,
+balanced,iowa_flute_vib_ff_e6,44100,mic,prostrong,350,Woodwind,FluteVibrato,E6,,C6-B6,968.25397,x,+,1357.1082571,1346.3174406,0.0,13.8206
+balanced,meta_071_2,44100,mic,standard,117,Piano,FeltUpright,B4,,C2-B5,187.82313,x,+,492.7230122,494.2427337,0.0,-5.3315
+balanced,plk_han_062_009,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,211.63265,x,+,294.6742373,296.3108532,0.0,-9.5886
+balanced,plk_han_062_009,44100,mic,standard,233,Pitched percussion,Hang,D4,,C2-B5,209.00227,x,+,294.6625924,296.2660512,0.0,-9.3953
+balanced,plk_han_062_009,44100,mic,standard,350,Pitched percussion,Hang,D4,,C2-B5,230.15873,x,+,294.8067457,296.6055503,0.0,-10.5313
+balanced,plk_han_062_009,44100,mic,standard,467,Pitched percussion,Hang,D4,,C2-B5,227.50567,x,+,295.0904903,296.570071,0.0,-8.6587
+balanced,plk_han_062_009,44100,mic,standard,583,Pitched percussion,Hang,D4,,C2-B5,224.87528,x,+,294.5798313,296.5319653,0.0,-11.4348
+balanced,plk_han_062_009,44100,mic,standard,700,Pitched percussion,Hang,D4,,C2-B5,222.22222,x,+,294.9179552,296.4908645,0.0,-9.2088
+balanced,plk_han_062_009,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,219.56916,x,+,296.2791848,296.4480769,0.0,-0.9866
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,259.2517,x,+,297.4097803,296.3839396,0.0,5.9818
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,330.68027,x,+,295.0508249,296.11362,0.0,-6.2248
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,354.4898,x,+,296.4504776,295.9804077,0.0,2.7473
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,378.29932,x,+,294.8088673,296.0061841,0.0,-7.0169
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,402.10884,x,+,295.06712,296.1878739,0.0,-6.5633
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,425.91837,x,+,295.3039896,296.4091488,0.0,-6.467
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,449.72789,x,+,295.5941501,296.4848373,0.0,-5.2087
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,473.53741,x,+,295.9858491,296.3388069,0.0,-2.0632
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,497.34694,x,+,296.2777016,296.080811,0.0,1.1509
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,521.15646,x,+,295.9069398,295.8679386,0.0,0.2282
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,544.96599,x,+,296.0640768,295.7809193,0.0,1.6566
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,568.77551,x,+,296.1472245,295.8106186,0.0,1.9689
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,592.58503,x,+,296.0970831,295.9090448,0.0,1.0998
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,616.39456,x,+,295.9376495,296.0036778,0.0,-0.3862
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,640.20408,x,+,295.7104448,296.0329259,0.0,-1.8869
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,664.01361,x,+,295.6797194,295.9881889,0.0,-1.8052
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,687.82313,x,+,295.63644,295.9061204,0.0,-1.5785
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,711.63265,x,+,295.6648185,295.841522,0.0,-1.0344
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,735.44218,x,+,295.7463481,295.8364143,0.0,-0.5271
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,759.2517,x,+,295.8213165,295.8888266,0.0,-0.395
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,783.06122,x,+,295.8898325,295.9795734,0.0,-0.525
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,806.87075,x,+,295.8874966,296.0532163,0.0,-0.9694
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,830.68027,x,+,295.8829314,296.0649961,0.0,-1.0649
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,854.4898,x,+,295.8951168,296.0333303,0.0,-0.8085
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,878.29932,x,+,295.9274565,295.982618,0.0,-0.3227
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,902.10884,x,+,295.9787329,295.9293244,0.0,0.289
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,925.91837,x,+,296.0050194,295.9007922,0.0,0.6097
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,949.72789,x,+,296.0117217,295.9107265,0.0,0.5908
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,973.53741,x,+,295.9965433,295.9663954,0.0,0.1763
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,997.34694,x,+,295.9687116,296.0282287,0.0,-0.3481
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1021.15646,x,+,295.9480478,296.0354637,0.0,-0.5113
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1044.96599,x,+,295.9513749,296.019517,0.0,-0.3986
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1068.77551,x,+,295.958976,296.0031183,0.0,-0.2582
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1092.58503,x,+,295.9764307,295.9402296,0.0,0.2118
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1116.39456,x,+,295.995787,295.9204333,0.0,0.4408
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1140.20408,x,+,296.0035243,295.9275586,0.0,0.4444
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1164.01361,x,+,295.9932352,295.9212101,0.0,0.4213
+balanced,plk_han_062_011,44100,mic,standard,117,Pitched percussion,Hang,D4,,C2-B5,1187.82313,x,+,295.9750541,295.8549174,0.0,0.7029
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,267.18821,x,+,297.3051848,296.4213931,0.0,5.1541
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,338.61678,x,+,296.5983739,296.0561287,0.0,3.168
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,362.4263,x,+,296.393154,295.9685679,0.0,2.4818
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,386.23583,x,+,294.7458952,296.0496729,0.0,-7.641
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,410.04535,x,+,295.0126568,296.2661458,0.0,-7.3403
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,433.85488,x,+,295.3088665,296.4605184,0.0,-6.7384
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,481.47392,x,+,294.5832563,296.2568011,0.0,-9.8074
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,505.28345,x,+,294.5256051,295.9982516,0.0,-8.6347
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,529.09297,x,+,294.8022742,295.8226957,0.0,-5.9821
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,552.90249,x,+,295.0671071,295.7781389,0.0,-4.1668
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,576.71202,x,+,295.2124686,295.8405254,0.0,-3.6792
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,600.52154,x,+,295.2869609,295.9477702,0.0,-3.8699
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,624.33107,x,+,295.3243986,296.0228923,0.0,-4.0898
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,648.14059,x,+,295.360435,296.0227282,0.0,-3.8776
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,671.95011,x,+,295.4257839,295.9617906,0.0,-3.1382
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,695.75964,x,+,295.5303242,295.8791333,0.0,-2.0421
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,719.56916,x,+,295.7336086,295.83257,0.0,-0.5792
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,743.37868,x,+,295.8399322,295.8496703,0.0,-0.057
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,767.18821,x,+,295.8720854,295.919253,0.0,-0.276
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,790.99773,x,+,295.850955,296.0077839,0.0,-0.9175
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,814.80726,x,+,295.8423966,296.0613437,0.0,-1.2808
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,838.61678,x,+,295.8657671,296.0569125,0.0,-1.1181
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,862.4263,x,+,295.8924316,296.0199516,0.0,-0.7459
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,886.23583,x,+,295.9351294,295.9633785,0.0,-0.1653
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,910.04535,x,+,295.9777477,295.9171359,0.0,0.3546
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,933.85488,x,+,296.0137071,295.9004548,0.0,0.6625
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,957.6644,x,+,296.0208486,295.9218711,0.0,0.579
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,981.47392,x,+,295.9880063,295.9884295,0.0,-0.0025
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1005.28345,x,+,295.9597443,296.0375267,0.0,-0.4549
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1029.09297,x,+,295.9465605,296.0316358,0.0,-0.4976
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1052.90249,x,+,295.953708,296.016739,0.0,-0.3687
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1076.71202,x,+,295.9635958,295.9841554,0.0,-0.1203
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1100.52154,x,+,295.9837566,295.9274426,0.0,0.3294
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1124.33107,x,+,296.0000271,295.9200917,0.0,0.4676
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1148.14059,x,+,296.0008482,295.9301389,0.0,0.4136
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1171.95011,x,+,295.989112,295.9040258,0.0,0.4977
+balanced,plk_han_062_011,44100,mic,standard,817,Pitched percussion,Hang,D4,,C2-B5,1195.75964,x,+,295.9663043,295.9056477,0.0,0.3548
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,264.55782,x,+,297.3385722,296.4101107,0.0,5.4144
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,335.98639,x,+,295.1896245,296.0737574,0.0,-5.1775
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,359.79592,x,+,296.4108142,295.9695774,0.0,2.579
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,383.60544,x,+,294.8081466,296.0332886,0.0,-7.1796
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,407.41497,x,+,295.0453209,296.2409249,0.0,-7.0013
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,431.22449,x,+,295.3109976,296.4457877,0.0,-6.6399
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,455.03401,x,+,295.6558411,296.4704495,0.0,-4.7634
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,478.84354,x,+,296.0787763,296.2850262,0.0,-1.2056
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,550.27211,x,+,296.2632573,295.7775941,0.0,2.8403
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,574.08163,x,+,296.2317341,295.8308321,0.0,2.3445
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,597.89116,x,+,294.5604083,295.9352951,0.0,-8.0619
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,621.70068,x,+,294.8254796,296.016427,0.0,-6.9792
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,645.5102,x,+,295.1245887,296.0270208,0.0,-5.2857
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,669.31973,x,+,295.3999327,295.971695,0.0,-3.3477
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,693.12925,x,+,295.5736504,295.8873728,0.0,-1.8366
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,716.93878,x,+,295.5854043,295.8344986,0.0,-1.4583
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,740.7483,x,+,295.7330191,295.8454144,0.0,-0.6578
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,764.55782,x,+,295.8365784,295.9085545,0.0,-0.4212
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,788.36735,x,+,295.8662678,295.9974626,0.0,-0.7675
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,812.17687,x,+,295.8642332,296.0594313,0.0,-1.1418
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,835.98639,x,+,295.8706715,296.0610885,0.0,-1.1138
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,859.79592,x,+,295.8920792,296.0243641,0.0,-0.7738
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,883.60544,x,+,295.9299916,295.9689047,0.0,-0.2276
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,907.41497,x,+,295.9729028,295.9216941,0.0,0.2996
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,931.22449,x,+,296.0095805,295.9003171,0.0,0.6392
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,955.03401,x,+,296.0190244,295.916414,0.0,0.6002
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,978.84354,x,+,296.0026727,295.9813637,0.0,0.1246
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1002.65306,x,+,295.9678718,296.0366642,0.0,-0.4023
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1026.46259,x,+,295.935191,296.0327936,0.0,-0.5709
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1050.27211,x,+,295.9253755,296.0163666,0.0,-0.5322
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1074.08163,x,+,295.9367271,295.991896,0.0,-0.3227
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1097.89116,x,+,295.9627164,295.9313349,0.0,0.1836
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1121.70068,x,+,295.9986482,295.9187718,0.0,0.4672
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1145.5102,x,+,296.0021405,295.9283754,0.0,0.4315
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1169.31973,x,+,295.9906144,295.9132773,0.0,0.4524
+balanced,plk_han_062_011,44100,mic,standard,933,Pitched percussion,Hang,D4,,C2-B5,1193.12925,x,+,295.9690003,295.8856931,0.0,0.4874
+balanced,orch_violinenspizz_079_v2_46d42a,44100,mic,standard,233,Plucked,ViolinPizz,G5,,C2-B5,209.00227,x,+,780.7204744,792.2410143,0.0,-25.3599
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,550.27211,x,+,523.1802445,523.5840064,0.0,-1.3356
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,574.08163,x,+,523.3209888,523.5849606,0.0,-0.873
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,597.89116,x,+,523.4038391,523.5255454,0.0,-0.4025
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,621.70068,x,+,523.452348,523.5191098,0.0,-0.2208
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,693.12925,x,+,523.5290702,523.5358209,0.0,-0.0223
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,716.93878,x,+,523.4419928,523.5476627,0.0,-0.3495
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,740.7483,x,+,523.4653057,523.4676953,0.0,-0.0079
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,764.55782,x,+,523.4906735,523.4734642,0.0,0.0569
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,788.36735,x,+,523.4979705,523.5052744,0.0,-0.0242
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,812.17687,x,+,523.5102587,523.4375918,0.0,0.2403
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,835.98639,x,+,523.5279754,523.4833352,0.0,0.1476
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,859.79592,x,+,523.5268277,523.5328279,0.0,-0.0198
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,883.60544,x,+,523.5168742,523.4621345,0.0,0.181
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,907.41497,x,+,523.5144154,523.4876287,0.0,0.0886
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,931.22449,x,+,523.5150107,523.4946764,0.0,0.0672
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,955.03401,x,+,523.5289061,523.4730807,0.0,0.1846
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,978.84354,x,+,523.5641647,523.5738418,0.0,-0.032
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1002.65306,x,+,523.6011803,523.6503,0.0,-0.1624
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1026.46259,x,+,523.6147783,523.6218929,0.0,-0.0235
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1050.27211,x,+,523.6145053,523.6747717,0.0,-0.1992
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1074.08163,x,+,523.621226,523.708281,0.0,-0.2878
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1097.89116,x,+,523.6478227,523.6756073,0.0,-0.0919
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1121.70068,x,+,523.6882041,523.7367864,0.0,-0.1606
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1145.5102,x,+,523.7281104,523.7317921,0.0,-0.0122
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1169.31973,x,+,523.6810335,523.6560717,0.0,0.0825
+balanced,ext_harpsichord_072_4627a801,44100,mic,standard,933,Plucked,Harpsichord,C5,,C2-B5,1193.12925,x,+,523.6909391,523.5371648,0.0,0.5084
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,616.39456,u,+,1108.3855532,1106.792878,-7.254,2.4895
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,640.20408,u,+,1108.3016006,1106.9933699,-7.347,2.0447
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,664.01361,u,+,1108.1172987,1107.3020168,-8.499,1.2742
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,687.82313,u,+,1107.9802163,1107.9512702,-11.054,0.0452
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,711.63265,u,+,1107.9248162,1109.6976414,-14.55,-2.768
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,735.44218,u,+,1107.8666153,1111.1370057,-15.88,-5.103
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,759.2517,u,+,1107.7380294,1109.4018772,-12.307,-2.5984
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,783.06122,u,+,1107.5379374,1107.0521955,-4.875,0.7594
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,806.87075,u,+,1107.5150216,1106.0761777,-0.272,2.2506
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,1092.58503,u,+,1111.1718161,1106.6773329,-6.362,7.0167
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,1116.39456,u,+,1108.9106257,1110.871706,-14.592,-3.0589
+balanced,plk_eg_085_109,44100,mic,strong,117,Plucked,ElectricGuitar,C#6,,C6-B6,1140.20408,u,+,1106.8171786,1111.2136539,-17.564,-6.8631
+balanced,plk_han_067_026,44100,mic,strong,117,Pitched percussion,Hang,G4,,C2-B5,259.2517,x,+,394.7416694,396.3869458,0.0,-7.2008
+balanced,plk_han_067_026,44100,mic,strong,117,Pitched percussion,Hang,G4,,C2-B5,283.06122,x,+,396.556116,396.2237562,0.0,1.4516
+balanced,plk_han_067_026,44100,mic,strong,117,Pitched percussion,Hang,G4,,C2-B5,306.87075,x,+,394.6288786,396.0760957,0.0,-6.3373
+balanced,plk_han_067_026,44100,mic,strong,117,Pitched percussion,Hang,G4,,C2-B5,330.68027,x,+,395.3320322,396.0239128,0.0,-3.0272
+balanced,plk_han_067_026,44100,mic,strong,233,Pitched percussion,Hang,G4,,C2-B5,256.62132,x,+,394.5380516,396.4020827,0.0,-8.1601
+balanced,plk_han_067_026,44100,mic,strong,233,Pitched percussion,Hang,G4,,C2-B5,328.04989,x,+,396.387532,396.0235165,0.0,1.5906
+balanced,plk_han_067_026,44100,mic,strong,233,Pitched percussion,Hang,G4,,C2-B5,351.85941,x,+,396.3310295,396.0630711,0.0,1.1709
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,927.35417,u,+,1109.250718,1108.7959827,-1.532,0.7099
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,951.1875,u,+,1109.0461883,1104.6992853,-7.705,6.7989
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,975.02083,u,+,1106.3618695,1102.7413802,-11.032,5.6746
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,998.85417,u,+,1108.7196977,1106.6677576,-5.109,3.207
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1022.6875,u,+,1107.9723683,1108.5475262,-1.255,-0.8985
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1046.52083,u,+,1105.7139198,1109.1761582,-2.631,-5.4124
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1070.35417,u,+,1108.1672667,1108.9682277,-2.82,-1.2508
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1118.02083,u,+,1106.70443,1107.1296459,-3.993,-0.665
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1141.85417,u,+,1106.0963645,1106.3045538,-11.447,-0.3258
+balanced,plk_eg_085_110,48000,direct,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1165.6875,u,+,1106.1067589,1104.9279263,-16.269,1.846
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,948.54167,u,+,1108.1993901,1105.3231498,-6.814,4.4991
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,972.375,u,+,1108.5422668,1102.6592065,-11.222,9.2122
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,996.20833,u,+,1109.0192857,1106.1684898,-5.827,4.456
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1020.04167,u,+,1106.4259245,1108.4386981,-1.422,-3.1465
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1043.875,u,+,1106.1395247,1109.1397261,-2.434,-4.6893
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1067.70833,u,+,1108.4832863,1109.043308,-2.939,-0.8744
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1091.54167,u,+,1108.5441674,1108.0651854,-1.32,0.7482
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1139.20833,u,+,1106.3560335,1106.4098974,-10.767,-0.0843
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1163.04167,u,+,1106.11194,1105.18608,-15.735,1.4497
+balanced,plk_eg_085_110,48000,direct,strong,254,Plucked,ElectricGuitar,C#6,,C6-B6,1186.875,u,+,1106.249524,1101.8138353,-20.662,6.9556
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,945.89583,u,+,1108.7024119,1106.0011881,-5.941,4.2231
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,969.72917,u,+,1108.3805238,1102.6499777,-11.271,8.974
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,993.5625,u,+,1108.9227412,1105.5935995,-6.578,5.2052
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1017.39583,u,+,1106.3114103,1108.320542,-1.665,-3.1412
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1041.22917,u,+,1105.7775554,1109.0936426,-2.203,-5.184
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1065.0625,u,+,1108.3818768,1109.1054514,-3.02,-1.1298
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1088.89583,u,+,1108.5225265,1108.1888451,-1.395,0.5212
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1136.5625,u,+,1106.3978121,1106.5721719,-9.774,-0.2728
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1160.39583,u,+,1106.1223029,1105.411305,-15.204,1.1132
+balanced,plk_eg_085_110,48000,direct,strong,381,Plucked,ElectricGuitar,C#6,,C6-B6,1184.22917,u,+,1106.2156092,1102.2775686,-20.113,6.1741
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,519.54167,x,+,466.8140845,466.938596,0.0,-0.4617
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,543.375,x,+,466.5625459,466.9456406,0.0,-1.4209
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,567.20833,x,+,466.6249671,466.9373886,0.0,-1.1587
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,662.54167,x,+,466.4062891,466.8976927,0.0,-1.8231
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,686.375,x,+,466.4936217,466.8312507,0.0,-1.2525
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,710.20833,x,+,466.5980605,466.8313373,0.0,-0.8653
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,734.04167,x,+,466.6558167,466.8932695,0.0,-0.8807
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,757.875,x,+,466.704183,466.9009293,0.0,-0.7297
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,781.70833,x,+,466.7533027,466.928269,0.0,-0.6488
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,805.54167,x,+,466.7847316,466.93186,0.0,-0.5456
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,829.375,x,+,466.8180831,466.8809328,0.0,-0.2331
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,853.20833,x,+,466.8574492,466.8903693,0.0,-0.1221
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,877.04167,x,+,466.8861976,466.9591667,0.0,-0.2706
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,900.875,x,+,466.8983104,466.9220719,0.0,-0.0881
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,924.70833,x,+,466.9090814,466.8678718,0.0,0.1528
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,948.54167,x,+,466.9143808,466.9038583,0.0,0.039
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,972.375,x,+,466.9116147,466.8651445,0.0,0.1723
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,996.20833,x,+,466.9090664,466.8181093,0.0,0.3373
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1020.04167,x,+,466.904518,466.8782333,0.0,0.0975
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1043.875,x,+,466.8916436,466.9028967,0.0,-0.0417
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1067.70833,x,+,466.8809537,466.8589145,0.0,0.0817
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1091.54167,x,+,466.8739559,466.8938642,0.0,-0.0738
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1115.375,x,+,466.8719457,466.9629637,0.0,-0.3375
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1139.20833,x,+,466.8711518,466.9117355,0.0,-0.1505
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1163.04167,x,+,466.886055,466.8450452,0.0,0.1521
+balanced,ext_handchimes_070_30f2180a,48000,direct,strong,254,Pitched percussion,HandChimes,A#4,,C2-B5,1186.875,x,+,466.9059809,466.8489178,0.0,0.2116
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,127,Plucked,DanTranh,G#5,,C2-B5,283.85417,x,+,825.6408098,827.17182,0.0,-3.2073
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,127,Plucked,DanTranh,G#5,,C2-B5,307.6875,x,+,826.5500842,827.25007,0.0,-1.4655
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,127,Plucked,DanTranh,G#5,,C2-B5,331.52083,x,+,826.9228197,827.325643,0.0,-0.8431
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,127,Plucked,DanTranh,G#5,,C2-B5,355.35417,x,+,827.057657,827.4005998,0.0,-0.7177
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,254,Plucked,DanTranh,G#5,,C2-B5,281.20833,x,+,825.6267428,827.1750035,0.0,-3.2435
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,254,Plucked,DanTranh,G#5,,C2-B5,305.04167,x,+,826.4980433,827.2257485,0.0,-1.5236
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,254,Plucked,DanTranh,G#5,,C2-B5,328.875,x,+,826.8771057,827.3334541,0.0,-0.9552
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,254,Plucked,DanTranh,G#5,,C2-B5,352.70833,x,+,827.0555916,827.3778537,0.0,-0.6744
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,381,Plucked,DanTranh,G#5,,C2-B5,302.39583,x,+,826.4071977,827.2031395,0.0,-1.6666
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,381,Plucked,DanTranh,G#5,,C2-B5,326.22917,x,+,829.5143728,827.3394172,0.0,4.5452
+balanced,ext_dantranh_080_72c54bc7,48000,mic,prostrong,381,Plucked,DanTranh,G#5,,C2-B5,350.0625,x,+,827.0479537,827.3561584,0.0,-0.645
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,458.625,x,+,496.2351066,498.0494348,0.0,-6.3182
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,482.45833,x,+,495.9108744,497.6406312,0.0,-6.0281
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,506.29167,x,+,496.358771,497.3203092,0.0,-3.3505
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,530.125,x,+,496.8115256,497.1201097,0.0,-1.075
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,553.95833,x,+,496.9304616,497.0205372,0.0,-0.3138
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,577.79167,x,+,497.0048266,497.0095013,0.0,-0.0163
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,601.625,x,+,497.0138475,497.0765394,0.0,-0.2184
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,625.45833,x,+,497.3656657,497.2368796,0.0,0.4483
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,649.29167,x,+,497.2022862,497.579324,0.0,-1.3123
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,673.125,x,+,497.135671,498.1871158,0.0,-3.6577
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,696.95833,x,+,497.1761393,498.8924297,0.0,-5.9661
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,720.79167,x,+,497.3535803,499.1247816,0.0,-6.1544
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,744.625,x,+,497.6811189,498.6124317,0.0,-3.2366
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,768.45833,x,+,498.0609781,497.8554327,0.0,0.7146
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,792.29167,x,+,498.3249592,497.3012899,0.0,3.56
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,816.125,x,+,498.4270025,496.9685453,0.0,5.0732
+balanced,plk_cg_071_026,48000,mic,standard,890,Plucked,ClassicalGuitar,B4,,C2-B5,839.95833,-,+,497.1077842,496.7809453,0.0,1.1386
+balanced,orch_oboesusvib_074_v3_3d45ff,48000,mic,standard,636,Woodwind,Oboe,D5,,C2-B5,1035.91667,u,+,588.6084709,589.4757634,-5.437,-2.549
+balanced,orch_oboesusvib_074_v3_3d45ff,48000,mic,standard,636,Woodwind,Oboe,D5,,C2-B5,1131.25,u,+,586.8119004,584.1600891,-4.74,7.8412
+balanced,orch_oboesusvib_074_v3_3d45ff,48000,mic,standard,636,Woodwind,Oboe,D5,,C2-B5,1155.08333,u,+,586.5913831,583.5363417,-5.101,9.04
+balanced,plk_eg_085_111,48000,mic,strong,127,Plucked,ElectricGuitar,C#6,,C6-B6,1118.02083,u,+,1106.144207,1105.9386558,-19.153,0.3217
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,503.64583,u,+,1103.6024418,1106.619643,-14.861,-4.7267
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,551.3125,u,+,1109.1907051,1104.5430212,-18.359,7.2694
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,575.14583,u,+,1109.2030068,1107.7793243,-12.376,2.2235
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,598.97917,u,+,1108.6035764,1108.1355153,-12.086,0.7311
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,694.3125,u,+,1103.4833924,1107.1136834,-15.839,-5.6861
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,718.14583,u,+,1107.6853303,1103.9768907,-24.51,5.8058
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,741.97917,u,+,1108.2598366,1101.7924722,-29.601,10.1324
+balanced,plk_eg_085_111,48000,mic,strong,1017,Plucked,ElectricGuitar,C#6,,C6-B6,1123.3125,u,+,1105.8196401,1106.6697335,-20.615,-1.3304

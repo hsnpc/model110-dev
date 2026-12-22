@@ -1,0 +1,22 @@
+panel,group,n,hits17,hits18,lost,gained,changed,delayed
+overlap,all,1008,358,358,0,0,0,0
+overlap,dry,112,112,112,0,0,0,0
+overlap,early,112,6,6,0,0,0,0
+overlap,in-tune,112,0,0,0,0,0,0
+overlap,legato,112,0,0,0,0,0,0
+overlap,muted,112,16,16,0,0,0,0
+overlap,overlap,112,0,0,0,0,0,0
+overlap,rise,112,112,112,0,0,0,0
+overlap,soft,112,0,0,0,0,0,0
+overlap,solo,112,112,112,0,0,0,0
+overlap,second-voice,672,22,22,0,0,0,0
+duet,all,512,97,97,0,0,0,0
+duet,Bowed,64,21,21,0,0,0,0
+duet,Brass,64,25,25,0,0,0,0
+duet,Free reed,64,0,0,0,0,0,0
+duet,Organ,64,0,0,0,0,0,0
+duet,Piano,64,6,6,0,0,0,0
+duet,Pitched percussion,64,26,26,0,0,0,0
+duet,Plucked,64,18,18,0,0,0,0
+duet,Woodwind,64,1,1,0,0,0,0
+duet,prior-final-three,408,51,51,0,0,0,0

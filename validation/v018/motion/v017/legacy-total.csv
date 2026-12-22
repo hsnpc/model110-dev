@@ -1,0 +1,5 @@
+panel,version,turns,cross,hit3,valley_frames,valley_blank,valley_off,valley_paired,valley_over5_vs_dry
+primary,v017,576,255,106,1224,248,69,902,85
+primary,current,576,255,106,1224,248,69,902,85
+disjoint,v017,72,21,12,612,109,12,464,2
+disjoint,current,72,21,12,612,109,12,464,2
