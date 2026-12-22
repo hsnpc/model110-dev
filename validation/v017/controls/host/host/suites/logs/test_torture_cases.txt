@@ -1,0 +1,6 @@
+[PASS] A. Reverse unmuted 4D3 -> 5A2 switch — A2=88, D1_subharm=0, stuckD3=0
+[PASS] B. POLY single-string 6E2 pluck harmonic isolation — 6E_lit=101, false_other_strings=0
+[PASS] C. 6E2 decay over 41.4 Hz room swell (No E1 drop) — E2=170, E1_suboctave_drop=0
+[PASS] D. Full 6-string unmuted Chromatic walk (6E->1E in Stable mode) — S6(43) S5(44) S4(43) S3(43) S2(43) S1(43) sub70_err=0
+
+Torture failures: 0

@@ -1,6 +1,6 @@
 # MODEL 110 · v0.0.13 MONO validation
 
-19 December 2026 · [Engineering record](../../RELEASE_013.md) · [Interactive comparison](field/index.html) · [Paired metrics](metrics.csv) · [Reproduce the checks](../../tests/release13/README.md)
+19 December 2026 · [Engineering record](../../docs/v013/RELEASE.md) · [Interactive comparison](field/index.html) · [Paired metrics](metrics.csv) · [Reproduce the checks](../../tests/release13/README.md)
 
 **The new build recovered more short kalimba notes and stalled chromaharp turns.** It met all 58 targets on those two recordings. Previously successful notes can still be lost, especially on a descent. The new register audit found some additional wrong octaves. A separate check also found more short disagreements between the displayed pitch estimate and the first strobe band. The field gains justify trying this build on hardware. They do not establish that every register or every start improved.
 

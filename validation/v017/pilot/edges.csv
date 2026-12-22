@@ -1,0 +1,569 @@
+id,family,note,version,rate,route,mode,start_ms,end_ms,hops,late_hops,left,right,left_db,right_db,center_db,all_three,distinct_windows
+iowa_piano_ff_bb6,Piano,A#6,15,48000,direct,standard,405.6667,739.3333,14,10,1,1,-47.24,-48.26,-47.11,1,0
+iowa_piano_ff_bb6,Piano,A#6,16,48000,direct,standard,405.6667,739.3333,14,10,1,1,-47.24,-48.26,-47.11,1,0
+meta_049_3,Piano,C#3,16,48000,direct,standard,572.5,1073.0,21,18,1,1,-32.19,-33.51,-34.42,1,1
+meta_099_4,Piano,D#7,15,48000,direct,standard,930.0,1200.0,12,3,1,0,-57.59,-60.12,-58.61,0,0
+meta_099_4,Piano,D#7,16,48000,direct,standard,930.0,1200.0,12,3,1,0,-57.59,-60.12,-58.61,0,0
+meta_100_3,Piano,E7,15,48000,direct,standard,882.3333,1200.0,14,5,1,1,-57.16,-59.72,-57.79,1,0
+meta_100_3,Piano,E7,16,48000,direct,standard,882.3333,1200.0,14,5,1,1,-57.16,-59.72,-57.79,1,0
+meta_100_4,Piano,E7,15,48000,direct,standard,739.3333,1200.0,20,11,1,1,-56.37,-58.01,-54.51,1,0
+meta_100_4,Piano,E7,16,48000,direct,standard,739.3333,1200.0,20,11,1,1,-56.37,-58.01,-54.51,1,0
+plk_gla_075_017,Pitched percussion,D#5,16,48000,direct,standard,358.0,1200.0,36,21,1,1,-30.33,-46.56,-37.4,1,1
+plk_han_062_012,Pitched percussion,D4,16,48000,direct,standard,405.6667,1200.0,34,21,1,1,-17.78,-38.75,-27.39,1,1
+plk_han_074_048,Pitched percussion,D5,16,48000,direct,standard,334.1667,1200.0,37,21,1,1,-22.24,-29.74,-23.41,1,1
+orch_celloenspizz_060_v2_fbc866,Plucked,C4,15,48000,direct,standard,501.0,787.0,12,12,1,1,-43.98,-51.19,-47.28,1,0
+orch_celloenspizz_060_v2_fbc866,Plucked,C4,16,48000,direct,standard,501.0,787.0,12,12,1,1,-43.98,-51.19,-47.28,1,0
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,15,48000,direct,standard,501.0,691.6667,8,8,1,1,-53.92,-56.55,-55.15,1,0
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,16,48000,direct,standard,501.0,691.6667,8,8,1,1,-53.92,-56.55,-55.15,1,0
+orch_celloensspic_043_v2_7f536c,Bowed,G2,15,48000,direct,standard,715.5,1200.0,21,12,1,1,-45.01,-47.32,-44.45,1,1
+orch_celloensspic_043_v2_7f536c,Bowed,G2,16,48000,direct,standard,715.5,1200.0,21,12,1,1,-45.01,-47.32,-44.45,1,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,48000,direct,standard,429.5,1200.0,33,21,1,0,-50.2,-103.02,-57.28,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,48000,direct,standard,429.5,1200.0,33,21,1,0,-50.2,-103.02,-57.28,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,48000,direct,standard,477.1667,1200.0,31,21,1,1,-49.41,-55.38,-47.49,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,48000,direct,standard,477.1667,1200.0,31,21,1,1,-49.41,-55.38,-47.49,1,1
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,15,48000,direct,standard,834.6667,1200.0,16,7,1,1,-22.74,-24.37,-24.15,1,0
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,16,48000,direct,standard,834.6667,1200.0,16,7,1,1,-22.74,-24.37,-24.15,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,15,48000,direct,standard,858.5,1200.0,15,6,1,1,-24.05,-24.29,-23.51,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,16,48000,direct,standard,858.5,1200.0,15,6,1,1,-24.05,-24.29,-23.51,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,48000,direct,standard,667.8333,1200.0,23,14,1,1,-20.21,-19.17,-22.52,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,48000,direct,standard,667.8333,1200.0,23,14,1,1,-20.21,-19.17,-22.52,1,1
+orch_harp_079_mf_f2004d,Plucked,G5,15,48000,direct,standard,453.3333,1200.0,32,21,1,1,-44.07,-57.49,-59.01,1,1
+orch_harp_079_mf_f2004d,Plucked,G5,16,48000,direct,standard,453.3333,1200.0,32,21,1,1,-44.07,-57.49,-59.01,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,48000,direct,standard,644.0,1200.0,24,15,1,1,-28.5,-31.44,-28.32,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,48000,direct,standard,644.0,1200.0,24,15,1,1,-28.5,-31.44,-28.32,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,15,48000,direct,standard,644.0,1200.0,24,15,1,1,-28.84,-28.21,-29.27,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,16,48000,direct,standard,644.0,1200.0,24,15,1,1,-28.84,-28.21,-29.27,1,1
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,15,48000,direct,standard,644.0,930.0,12,12,1,1,-33.73,-34.58,-33.72,1,0
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,16,48000,direct,standard,644.0,930.0,12,12,1,1,-33.73,-34.58,-33.72,1,0
+orch_violaensspic_048_v1_cc3a55,Bowed,C3,15,48000,direct,standard,429.5,572.5,6,3,1,1,-42.35,-42.35,-42.35,1,0
+orch_violaensspic_048_v1_cc3a55,Bowed,C3,16,48000,direct,standard,429.5,572.5,6,3,1,1,-42.35,-42.35,-42.35,1,0
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,15,48000,direct,standard,596.3333,1200.0,26,17,1,1,-44.06,-58.24,-52.06,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,16,48000,direct,standard,596.3333,1200.0,26,17,1,1,-44.06,-58.24,-52.06,1,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,48000,direct,standard,620.1667,1200.0,25,16,1,0,-51.72,-64.44,-58.89,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,48000,direct,standard,620.1667,1200.0,25,16,1,0,-51.72,-64.44,-58.89,0,1
+orch_violinenstrem_057_v2_846f4b,Bowed,A3,15,48000,direct,standard,715.5,1200.0,21,12,1,1,-29.23,-27.68,-27.58,1,1
+orch_violinenstrem_057_v2_846f4b,Bowed,A3,16,48000,direct,standard,715.5,1200.0,21,12,1,1,-29.23,-27.68,-27.58,1,1
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,15,48000,direct,standard,930.0,1200.0,12,3,1,1,-26.37,-24.22,-25.29,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,16,48000,direct,standard,930.0,1200.0,12,3,1,1,-26.37,-24.22,-25.29,1,0
+orch_violinenstrem_079_v2_e20f6d,Bowed,G5,15,48000,direct,standard,739.3333,1073.0,14,11,1,1,-21.44,-22.12,-23.22,1,0
+orch_violinenstrem_079_v2_e20f6d,Bowed,G5,16,48000,direct,standard,739.3333,1073.0,14,11,1,1,-21.44,-22.12,-23.22,1,0
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,15,48000,direct,standard,644.0,1200.0,24,15,0,0,-72.61,-140.0,-59.29,0,1
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,16,48000,direct,standard,644.0,1200.0,24,15,0,0,-72.61,-140.0,-59.29,0,1
+ext_dantranh_078_22ad6cf8,Plucked,F#5,15,48000,direct,standard,358.0,1200.0,36,21,1,0,-49.77,-62.73,-57.28,0,1
+ext_dantranh_078_22ad6cf8,Plucked,F#5,16,48000,direct,standard,358.0,1200.0,36,21,1,0,-49.77,-62.73,-57.28,0,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,48000,direct,standard,381.8333,596.3333,9,4,1,1,-28.26,-30.14,-29.2,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,48000,direct,standard,381.8333,596.3333,9,4,1,1,-28.26,-30.14,-29.2,1,0
+meta_049_3,Piano,C#3,16,48000,direct,strong,596.3333,1073.0,20,17,1,1,-32.62,-33.51,-34.56,1,0
+meta_099_4,Piano,D#7,15,48000,direct,strong,930.0,1200.0,12,3,1,0,-57.59,-60.12,-58.61,0,0
+meta_099_4,Piano,D#7,16,48000,direct,strong,930.0,1200.0,12,3,1,0,-57.59,-60.12,-58.61,0,0
+meta_100_3,Piano,E7,15,48000,direct,strong,834.6667,1200.0,16,7,1,1,-57.24,-59.72,-57.25,1,0
+meta_100_3,Piano,E7,16,48000,direct,strong,834.6667,1200.0,16,7,1,1,-57.24,-59.72,-57.25,1,0
+meta_100_4,Piano,E7,15,48000,direct,strong,691.6667,1200.0,22,13,1,1,-54.44,-58.01,-54.47,1,1
+meta_100_4,Piano,E7,16,48000,direct,strong,691.6667,1200.0,22,13,1,1,-54.44,-58.01,-54.47,1,1
+plk_cg_072_027,Plucked,C5,16,48000,direct,strong,477.1667,596.3333,5,4,1,1,-24.22,-24.22,-24.22,1,0
+plk_gla_075_017,Pitched percussion,D#5,16,48000,direct,strong,334.1667,1200.0,37,21,1,1,-30.26,-46.56,-37.1,1,1
+plk_han_062_012,Pitched percussion,D4,16,48000,direct,strong,405.6667,1200.0,34,21,1,1,-17.78,-38.75,-27.39,1,1
+plk_han_065_021,Pitched percussion,F4,15,48000,direct,strong,524.8333,1200.0,29,20,1,1,-18.33,-27.14,-23.08,1,1
+plk_han_065_021,Pitched percussion,F4,16,48000,direct,strong,524.8333,1200.0,29,20,1,1,-18.33,-27.14,-23.08,1,1
+plk_han_070_039,Pitched percussion,A#4,16,48000,direct,strong,334.1667,1200.0,37,21,1,0,-26.76,-49.24,-38.78,0,1
+plk_han_074_048,Pitched percussion,D5,16,48000,direct,strong,334.1667,1200.0,37,21,1,1,-22.24,-29.74,-23.41,1,1
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,15,48000,direct,strong,501.0,667.8333,7,7,1,1,-53.92,-54.31,-54.08,1,0
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,16,48000,direct,strong,501.0,667.8333,7,7,1,1,-53.92,-54.31,-54.08,1,0
+orch_celloensspic_043_v2_7f536c,Bowed,G2,15,48000,direct,strong,715.5,1200.0,21,12,1,1,-45.01,-47.32,-44.45,1,1
+orch_celloensspic_043_v2_7f536c,Bowed,G2,16,48000,direct,strong,715.5,1200.0,21,12,1,1,-45.01,-47.32,-44.45,1,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,48000,direct,strong,429.5,1200.0,33,21,1,0,-50.2,-103.02,-57.28,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,48000,direct,strong,429.5,1200.0,33,21,1,0,-50.2,-103.02,-57.28,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,48000,direct,strong,429.5,1200.0,33,21,1,1,-46.23,-55.38,-46.89,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,48000,direct,strong,429.5,1200.0,33,21,1,1,-46.23,-55.38,-46.89,1,1
+orch_celloensspic_064_v2_1daf39,Bowed,E4,15,48000,direct,strong,334.1667,1200.0,37,21,1,0,-37.26,-64.95,-57.13,0,1
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,15,48000,direct,strong,858.5,1200.0,15,6,1,1,-22.68,-24.37,-23.9,1,0
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,16,48000,direct,strong,858.5,1200.0,15,6,1,1,-22.68,-24.37,-23.9,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,15,48000,direct,strong,858.5,1200.0,15,6,1,1,-24.05,-24.29,-23.51,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,16,48000,direct,strong,858.5,1200.0,15,6,1,1,-24.05,-24.29,-23.51,1,0
+orch_celloenstrem_064_v1_4cb619,Bowed,E4,15,48000,direct,strong,787.0,1192.1667,17,9,1,1,-49.78,-48.08,-51.39,1,0
+orch_celloenstrem_064_v1_4cb619,Bowed,E4,16,48000,direct,strong,787.0,1192.1667,17,9,1,1,-49.78,-48.08,-51.39,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,48000,direct,strong,620.1667,906.1667,12,12,1,1,-22.58,-19.21,-19.26,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,48000,direct,strong,620.1667,906.1667,12,12,1,1,-22.58,-19.21,-19.26,1,0
+orch_harp_079_mf_f2004d,Plucked,G5,15,48000,direct,strong,453.3333,1200.0,32,21,1,1,-44.07,-57.49,-59.01,1,1
+orch_harp_079_mf_f2004d,Plucked,G5,16,48000,direct,strong,453.3333,1200.0,32,21,1,1,-44.07,-57.49,-59.01,1,1
+orch_harp_083_mf_f2757b,Plucked,B5,15,48000,direct,strong,381.8333,620.1667,10,5,1,1,-49.53,-50.38,-50.05,1,0
+orch_harp_083_mf_f2757b,Plucked,B5,16,48000,direct,strong,381.8333,620.1667,10,5,1,1,-49.53,-50.38,-50.05,1,0
+orch_sviolinspic_055_v2_3bcd4e,Bowed,G3,15,48000,direct,strong,262.6667,1200.0,40,21,1,0,-37.32,-62.96,-54.75,0,1
+orch_sviolinspic_055_v2_3bcd4e,Bowed,G3,16,48000,direct,strong,262.6667,1200.0,40,21,1,0,-37.32,-62.96,-54.75,0,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,48000,direct,strong,572.5,1200.0,27,18,1,1,-27.85,-31.44,-27.98,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,48000,direct,strong,572.5,1200.0,27,18,1,1,-27.85,-31.44,-27.98,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,15,48000,direct,strong,620.1667,1200.0,25,16,1,1,-28.55,-28.21,-29.1,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,16,48000,direct,strong,620.1667,1200.0,25,16,1,1,-28.55,-28.21,-29.1,1,1
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,15,48000,direct,strong,644.0,1001.5,15,15,1,1,-33.73,-33.73,-34.18,1,0
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,16,48000,direct,strong,644.0,1001.5,15,15,1,1,-33.73,-33.73,-34.18,1,0
+orch_violaensspic_048_v2_ca9f0a,Bowed,C3,15,48000,direct,strong,501.0,1200.0,30,21,1,1,-39.42,-45.28,-40.79,1,1
+orch_violaensspic_048_v2_ca9f0a,Bowed,C3,16,48000,direct,strong,501.0,1200.0,30,21,1,1,-39.42,-45.28,-40.79,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,15,48000,direct,strong,596.3333,1200.0,26,17,1,1,-44.06,-58.24,-52.06,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,16,48000,direct,strong,596.3333,1200.0,26,17,1,1,-44.06,-58.24,-52.06,1,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,48000,direct,strong,572.5,1200.0,27,18,1,0,-49.52,-64.44,-58.57,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,48000,direct,strong,572.5,1200.0,27,18,1,0,-49.52,-64.44,-58.57,0,1
+iop_bass_pizz_mf_suld_c3b3_052,Plucked,E3,15,48000,direct,strong,453.3333,1200.0,32,21,1,0,-53.56,-61.91,-57.33,0,1
+iop_bass_pizz_mf_suld_c3b3_052,Plucked,E3,16,48000,direct,strong,453.3333,1200.0,32,21,1,0,-53.56,-61.91,-57.33,0,1
+iop_bass_pizz_pp_suld_c3b3_049,Plucked,C#3,15,48000,direct,strong,286.5,1200.0,39,21,1,0,-46.34,-60.98,-52.56,0,1
+iop_bass_pizz_pp_suld_c3b3_049,Plucked,C#3,16,48000,direct,strong,286.5,1200.0,39,21,1,0,-46.34,-60.98,-52.56,0,1
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,15,48000,direct,strong,644.0,1200.0,24,15,0,0,-72.61,-140.0,-59.29,0,1
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,16,48000,direct,strong,644.0,1200.0,24,15,0,0,-72.61,-140.0,-59.29,0,1
+ext_dantranh_071_ca19d788,Plucked,B4,15,48000,direct,strong,572.5,1200.0,27,18,1,1,-45.2,-48.8,-45.65,1,1
+ext_dantranh_071_ca19d788,Plucked,B4,16,48000,direct,strong,572.5,1200.0,27,18,1,1,-45.2,-48.8,-45.65,1,1
+ext_dantranh_078_22ad6cf8,Plucked,F#5,15,48000,direct,strong,358.0,1200.0,36,21,1,0,-49.77,-62.73,-57.28,0,1
+ext_dantranh_078_22ad6cf8,Plucked,F#5,16,48000,direct,strong,358.0,1200.0,36,21,1,0,-49.77,-62.73,-57.28,0,1
+ext_harpsichord_050_2987d89f,Plucked,D3,15,48000,direct,strong,858.5,1200.0,15,6,1,1,-38.65,-39.79,-39.18,1,0
+ext_harpsichord_050_2987d89f,Plucked,D3,16,48000,direct,strong,858.5,1200.0,15,6,1,1,-38.65,-39.79,-39.18,1,0
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,48000,direct,strong,334.1667,1200.0,37,21,1,1,-19.23,-29.22,-24.2,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,48000,direct,strong,334.1667,1200.0,37,21,1,1,-19.23,-29.22,-24.2,1,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,48000,direct,strong,429.5,596.3333,7,4,1,1,-29.89,-30.14,-29.99,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,48000,direct,strong,429.5,596.3333,7,4,1,1,-29.89,-30.14,-29.99,1,0
+iowa_piano_ff_g6,Piano,G6,15,48000,mic,standard,930.0,1200.0,12,3,0,1,-61.47,-59.0,-59.82,0,0
+iowa_piano_ff_g6,Piano,G6,16,48000,mic,standard,930.0,1200.0,12,3,0,1,-61.47,-59.0,-59.82,0,0
+iowa_piano_mf_bb5,Piano,A#5,15,48000,mic,standard,763.1667,1200.0,19,10,0,1,-61.37,-54.12,-55.75,0,0
+iowa_piano_mf_bb5,Piano,A#5,16,48000,mic,standard,763.1667,1200.0,19,10,0,1,-61.37,-54.12,-55.75,0,0
+iowa_piano_pp_g5,Piano,G5,15,48000,mic,standard,358.0,1200.0,36,21,1,1,-59.15,-59.42,-54.57,1,1
+iowa_piano_pp_g5,Piano,G5,16,48000,mic,standard,358.0,1200.0,36,21,1,1,-59.15,-59.42,-54.57,1,1
+iowa_violin_arco_ff_sule_a5,Bowed,A5,15,48000,mic,standard,858.5,1200.0,15,6,0,1,-63.29,-57.38,-58.91,0,0
+iowa_violin_arco_ff_sule_a5,Bowed,A5,16,48000,mic,standard,858.5,1200.0,15,6,0,1,-63.29,-57.38,-58.91,0,0
+meta_079_1,Piano,G5,15,48000,mic,standard,858.5,1200.0,15,6,0,1,-60.16,-54.99,-57.22,0,0
+meta_079_1,Piano,G5,16,48000,mic,standard,858.5,1200.0,15,6,0,1,-60.16,-54.99,-57.22,0,0
+meta_099_4,Piano,D#7,15,48000,mic,standard,429.5,1200.0,33,21,1,0,-43.18,-60.12,-51.34,0,1
+meta_099_4,Piano,D#7,16,48000,mic,standard,429.5,1200.0,33,21,1,0,-43.18,-60.12,-51.34,0,1
+meta_100_3,Piano,E7,15,48000,mic,standard,810.8333,1200.0,17,8,1,1,-57.92,-59.72,-57.05,1,0
+meta_100_3,Piano,E7,16,48000,mic,standard,810.8333,1200.0,17,8,1,1,-57.92,-59.72,-57.05,1,0
+meta_100_4,Piano,E7,15,48000,mic,standard,691.6667,1200.0,22,13,1,1,-54.44,-58.01,-54.47,1,1
+meta_100_4,Piano,E7,16,48000,mic,standard,691.6667,1200.0,22,13,1,1,-54.44,-58.01,-54.47,1,1
+plk_gla_075_017,Pitched percussion,D#5,16,48000,mic,standard,334.1667,1200.0,37,21,1,1,-30.26,-46.56,-37.1,1,1
+plk_han_062_012,Pitched percussion,D4,16,48000,mic,standard,405.6667,1200.0,34,21,1,1,-17.78,-38.75,-27.39,1,1
+plk_han_074_048,Pitched percussion,D5,16,48000,mic,standard,334.1667,1200.0,37,21,1,1,-22.24,-29.74,-23.41,1,1
+orch_celloenspizz_057_v2_187df4,Plucked,A3,15,48000,mic,standard,405.6667,882.3333,20,16,1,1,-31.52,-41.61,-36.3,1,0
+orch_celloenspizz_060_v1_633538,Plucked,C4,15,48000,mic,standard,810.8333,1200.0,17,8,0,0,-61.33,-60.97,-58.37,0,0
+orch_celloenspizz_060_v1_633538,Plucked,C4,16,48000,mic,standard,810.8333,1200.0,17,8,0,0,-61.33,-60.97,-58.37,0,0
+orch_celloensspic_047_v2_3883a6,Bowed,B2,15,48000,mic,standard,477.1667,1200.0,31,21,1,0,-41.13,-61.95,-47.62,0,1
+orch_celloensspic_047_v2_3883a6,Bowed,B2,16,48000,mic,standard,477.1667,1200.0,31,21,1,0,-41.13,-61.95,-47.62,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,48000,mic,standard,501.0,1200.0,30,21,1,1,-49.93,-55.38,-47.79,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,48000,mic,standard,501.0,1200.0,30,21,1,1,-49.93,-55.38,-47.79,1,1
+orch_celloenstrem_043_v2_3409e8,Bowed,G2,15,48000,mic,standard,667.8333,1200.0,23,14,1,1,-21.77,-22.49,-21.12,1,1
+orch_celloenstrem_043_v2_3409e8,Bowed,G2,16,48000,mic,standard,667.8333,1200.0,23,14,1,1,-21.77,-22.49,-21.12,1,1
+orch_celloenstrem_050_v2_1bd5cb,Bowed,D3,15,48000,mic,standard,810.8333,1200.0,17,8,1,1,-23.86,-23.41,-23.45,1,0
+orch_celloenstrem_050_v2_1bd5cb,Bowed,D3,16,48000,mic,standard,810.8333,1200.0,17,8,1,1,-23.86,-23.41,-23.45,1,0
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,15,48000,mic,standard,691.6667,1200.0,22,13,1,1,-26.46,-23.74,-24.87,1,1
+orch_celloenstrem_053_v2_7f003a,Bowed,F3,16,48000,mic,standard,691.6667,1200.0,22,13,1,1,-26.46,-23.74,-24.87,1,1
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,15,48000,mic,standard,834.6667,1200.0,16,7,1,1,-22.74,-24.37,-24.15,1,0
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,16,48000,mic,standard,834.6667,1200.0,16,7,1,1,-22.74,-24.37,-24.15,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,15,48000,mic,standard,739.3333,1200.0,20,11,1,1,-24.13,-24.29,-23.52,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,16,48000,mic,standard,739.3333,1200.0,20,11,1,1,-24.13,-24.29,-23.52,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,48000,mic,standard,667.8333,1200.0,23,14,1,1,-20.21,-19.17,-22.52,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,48000,mic,standard,667.8333,1200.0,23,14,1,1,-20.21,-19.17,-22.52,1,1
+orch_harp_086_mf_b040b6,Plucked,D6,15,48000,mic,standard,644.0,1200.0,24,15,0,0,-61.99,-65.45,-59.36,0,1
+orch_harp_086_mf_b040b6,Plucked,D6,16,48000,mic,standard,644.0,1200.0,24,15,0,0,-61.99,-65.45,-59.36,0,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,15,48000,mic,standard,477.1667,1200.0,31,21,1,1,-42.91,-49.31,-46.08,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,16,48000,mic,standard,477.1667,1200.0,31,21,1,1,-42.91,-49.31,-46.08,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,15,48000,mic,standard,810.8333,1200.0,17,8,1,1,-58.52,-59.79,-59.37,1,0
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,16,48000,mic,standard,810.8333,1200.0,17,8,1,1,-58.52,-59.79,-59.37,1,0
+orch_sviolinspic_055_v2_3bcd4e,Bowed,G3,15,48000,mic,standard,572.5,1200.0,27,18,1,0,-52.23,-62.96,-57.15,0,1
+orch_sviolinspic_055_v2_3bcd4e,Bowed,G3,16,48000,mic,standard,572.5,1200.0,27,18,1,0,-52.23,-62.96,-57.15,0,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,48000,mic,standard,620.1667,1200.0,25,16,1,1,-28.08,-31.44,-28.11,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,48000,mic,standard,620.1667,1200.0,25,16,1,1,-28.08,-31.44,-28.11,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,15,48000,mic,standard,644.0,1200.0,24,15,1,1,-28.84,-28.21,-29.27,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,16,48000,mic,standard,644.0,1200.0,24,15,1,1,-28.84,-28.21,-29.27,1,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,15,48000,mic,standard,310.3333,1200.0,38,21,1,0,-44.96,-88.44,-57.86,0,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,16,48000,mic,standard,310.3333,1200.0,38,21,1,0,-44.96,-88.44,-57.86,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,48000,mic,standard,596.3333,1200.0,26,17,1,0,-50.62,-64.44,-58.75,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,48000,mic,standard,596.3333,1200.0,26,17,1,0,-50.62,-64.44,-58.75,0,1
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,15,48000,mic,standard,882.3333,1200.0,14,5,1,1,-28.02,-28.79,-29.34,1,0
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,16,48000,mic,standard,882.3333,1200.0,14,5,1,1,-28.02,-28.79,-29.34,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,15,48000,mic,standard,906.1667,1200.0,13,4,1,1,-54.19,-55.51,-52.81,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,16,48000,mic,standard,906.1667,1200.0,13,4,1,1,-54.19,-55.51,-52.81,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,48000,mic,standard,429.5,620.1667,8,5,1,1,-29.89,-30.97,-30.4,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,48000,mic,standard,429.5,620.1667,8,5,1,1,-29.89,-30.97,-30.4,1,0
+iowa_piano_ff_g6,Piano,G6,15,48000,mic,strong,930.0,1200.0,12,3,0,1,-61.47,-59.0,-59.82,0,0
+iowa_piano_ff_g6,Piano,G6,16,48000,mic,strong,930.0,1200.0,12,3,0,1,-61.47,-59.0,-59.82,0,0
+iowa_piano_mf_bb5,Piano,A#5,15,48000,mic,strong,787.0,1200.0,18,9,1,1,-59.99,-54.12,-55.48,1,0
+iowa_piano_mf_bb5,Piano,A#5,16,48000,mic,strong,787.0,1200.0,18,9,1,1,-59.99,-54.12,-55.48,1,0
+iowa_piano_pp_g5,Piano,G5,15,48000,mic,strong,358.0,1200.0,36,21,1,1,-59.15,-59.42,-54.57,1,1
+iowa_piano_pp_g5,Piano,G5,16,48000,mic,strong,358.0,1200.0,36,21,1,1,-59.15,-59.42,-54.57,1,1
+iowa_violin_arco_ff_sule_a5,Bowed,A5,15,48000,mic,strong,882.3333,1200.0,14,5,0,1,-61.92,-57.38,-58.53,0,0
+iowa_violin_arco_ff_sule_a5,Bowed,A5,16,48000,mic,strong,882.3333,1200.0,14,5,0,1,-61.92,-57.38,-58.53,0,0
+meta_100_3,Piano,E7,15,48000,mic,strong,667.8333,1200.0,23,14,1,1,-55.59,-59.72,-57.38,1,1
+meta_100_3,Piano,E7,16,48000,mic,strong,667.8333,1200.0,23,14,1,1,-55.59,-59.72,-57.38,1,1
+meta_100_4,Piano,E7,15,48000,mic,strong,667.8333,1200.0,23,14,1,1,-53.92,-58.01,-54.42,1,1
+meta_100_4,Piano,E7,16,48000,mic,strong,667.8333,1200.0,23,14,1,1,-53.92,-58.01,-54.42,1,1
+plk_gla_074_015,Pitched percussion,D5,15,48000,mic,strong,548.6667,1200.0,28,19,1,1,-36.98,-46.48,-40.68,1,1
+plk_gla_074_015,Pitched percussion,D5,16,48000,mic,strong,548.6667,1200.0,28,19,1,1,-36.98,-46.48,-40.68,1,1
+plk_gla_075_017,Pitched percussion,D#5,16,48000,mic,strong,286.5,1200.0,39,21,1,1,-30.5,-46.56,-36.69,1,1
+plk_han_062_012,Pitched percussion,D4,16,48000,mic,strong,405.6667,1200.0,34,21,1,1,-17.78,-38.75,-27.39,1,1
+plk_han_065_021,Pitched percussion,F4,15,48000,mic,strong,524.8333,1200.0,29,20,1,1,-18.33,-27.14,-23.08,1,1
+plk_han_065_021,Pitched percussion,F4,16,48000,mic,strong,524.8333,1200.0,29,20,1,1,-18.33,-27.14,-23.08,1,1
+plk_han_070_039,Pitched percussion,A#4,16,48000,mic,strong,334.1667,1200.0,37,21,1,0,-26.76,-49.24,-38.78,0,1
+plk_han_074_048,Pitched percussion,D5,16,48000,mic,strong,334.1667,1200.0,37,21,1,1,-22.24,-29.74,-23.41,1,1
+plk_uke_073_008,Plucked,C#5,16,48000,mic,strong,477.1667,1200.0,31,21,1,1,-26.24,-34.13,-30.03,1,1
+orch_celloenspizz_060_v1_633538,Plucked,C4,15,48000,mic,strong,810.8333,1200.0,17,8,0,0,-61.33,-60.97,-58.37,0,0
+orch_celloenspizz_060_v1_633538,Plucked,C4,16,48000,mic,strong,810.8333,1200.0,17,8,0,0,-61.33,-60.97,-58.37,0,0
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,48000,mic,strong,501.0,1200.0,30,21,1,1,-49.93,-55.38,-47.79,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,48000,mic,strong,501.0,1200.0,30,21,1,1,-49.93,-55.38,-47.79,1,1
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,15,48000,mic,strong,858.5,1200.0,15,6,1,1,-22.68,-24.37,-23.9,1,0
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,16,48000,mic,strong,858.5,1200.0,15,6,1,1,-22.68,-24.37,-23.9,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,15,48000,mic,strong,739.3333,1200.0,20,11,1,1,-24.13,-24.29,-23.52,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,16,48000,mic,strong,739.3333,1200.0,20,11,1,1,-24.13,-24.29,-23.52,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,48000,mic,strong,620.1667,1200.0,25,16,1,1,-22.58,-19.17,-20.93,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,48000,mic,strong,620.1667,1200.0,25,16,1,1,-22.58,-19.17,-20.93,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,15,48000,mic,strong,405.6667,1200.0,34,21,1,1,-42.19,-49.31,-45.69,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,16,48000,mic,strong,405.6667,1200.0,34,21,1,1,-42.19,-49.31,-45.69,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,15,48000,mic,strong,787.0,1200.0,18,9,1,1,-58.57,-59.79,-59.21,1,0
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,16,48000,mic,strong,787.0,1200.0,18,9,1,1,-58.57,-59.79,-59.21,1,0
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,15,48000,mic,strong,858.5,1200.0,15,6,1,1,-24.73,-23.29,-24.35,1,0
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,16,48000,mic,strong,858.5,1200.0,15,6,1,1,-24.73,-23.29,-24.35,1,0
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,48000,mic,strong,596.3333,1200.0,26,17,1,1,-28.2,-31.44,-28.03,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,48000,mic,strong,596.3333,1200.0,26,17,1,1,-28.2,-31.44,-28.03,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,15,48000,mic,strong,620.1667,1200.0,25,16,1,1,-28.55,-28.21,-29.1,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,16,48000,mic,strong,620.1667,1200.0,25,16,1,1,-28.55,-28.21,-29.1,1,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,15,48000,mic,strong,310.3333,1200.0,38,21,1,0,-44.96,-88.44,-57.86,0,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,16,48000,mic,strong,310.3333,1200.0,38,21,1,0,-44.96,-88.44,-57.86,0,1
+orch_violinensspic_055_v1_3b0784,Bowed,G3,15,48000,mic,strong,715.5,1200.0,21,12,1,0,-59.28,-60.68,-59.95,0,1
+orch_violinensspic_055_v1_3b0784,Bowed,G3,16,48000,mic,strong,715.5,1200.0,21,12,1,0,-59.28,-60.68,-59.95,0,1
+iop_bass_pizz_mf_suld_c3b3_052,Plucked,E3,15,48000,mic,strong,453.3333,1200.0,32,21,1,0,-53.56,-61.91,-57.33,0,1
+iop_bass_pizz_mf_suld_c3b3_052,Plucked,E3,16,48000,mic,strong,453.3333,1200.0,32,21,1,0,-53.56,-61.91,-57.33,0,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,48000,mic,strong,334.1667,1200.0,37,21,1,1,-19.23,-29.22,-24.2,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,48000,mic,strong,334.1667,1200.0,37,21,1,1,-19.23,-29.22,-24.2,1,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,48000,mic,strong,429.5,620.1667,8,5,1,1,-29.89,-30.97,-30.4,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,48000,mic,strong,429.5,620.1667,8,5,1,1,-29.89,-30.97,-30.4,1,0
+iowa_piano_ff_g6,Piano,G6,15,48000,mic,prostrong,930.0,1200.0,12,3,0,1,-61.47,-59.0,-59.82,0,0
+iowa_piano_ff_g6,Piano,G6,16,48000,mic,prostrong,930.0,1200.0,12,3,0,1,-61.47,-59.0,-59.82,0,0
+iowa_piano_mf_bb5,Piano,A#5,15,48000,mic,prostrong,763.1667,1200.0,19,10,0,1,-61.37,-54.12,-55.75,0,0
+iowa_piano_mf_bb5,Piano,A#5,16,48000,mic,prostrong,763.1667,1200.0,19,10,0,1,-61.37,-54.12,-55.75,0,0
+iowa_piano_pp_g5,Piano,G5,15,48000,mic,prostrong,358.0,1200.0,36,21,1,1,-59.15,-59.42,-54.57,1,1
+iowa_piano_pp_g5,Piano,G5,16,48000,mic,prostrong,358.0,1200.0,36,21,1,1,-59.15,-59.42,-54.57,1,1
+iowa_violin_arco_ff_sule_a5,Bowed,A5,15,48000,mic,prostrong,858.5,1200.0,15,6,0,1,-63.29,-57.38,-58.91,0,0
+iowa_violin_arco_ff_sule_a5,Bowed,A5,16,48000,mic,prostrong,858.5,1200.0,15,6,0,1,-63.29,-57.38,-58.91,0,0
+meta_079_1,Piano,G5,15,48000,mic,prostrong,906.1667,1200.0,13,4,1,1,-58.69,-54.99,-56.56,1,0
+meta_079_1,Piano,G5,16,48000,mic,prostrong,906.1667,1200.0,13,4,1,1,-58.69,-54.99,-56.56,1,0
+meta_100_3,Piano,E7,15,48000,mic,prostrong,667.8333,1200.0,23,14,1,1,-55.59,-59.72,-57.38,1,1
+meta_100_3,Piano,E7,16,48000,mic,prostrong,667.8333,1200.0,23,14,1,1,-55.59,-59.72,-57.38,1,1
+meta_100_4,Piano,E7,15,48000,mic,prostrong,667.8333,1200.0,23,14,1,1,-53.92,-58.01,-54.42,1,1
+meta_100_4,Piano,E7,16,48000,mic,prostrong,667.8333,1200.0,23,14,1,1,-53.92,-58.01,-54.42,1,1
+plk_gla_074_015,Pitched percussion,D5,15,48000,mic,prostrong,548.6667,1200.0,28,19,1,1,-36.98,-46.48,-40.68,1,1
+plk_gla_074_015,Pitched percussion,D5,16,48000,mic,prostrong,548.6667,1200.0,28,19,1,1,-36.98,-46.48,-40.68,1,1
+plk_han_062_012,Pitched percussion,D4,16,48000,mic,prostrong,405.6667,1200.0,34,21,1,1,-17.78,-38.75,-27.39,1,1
+plk_han_065_021,Pitched percussion,F4,15,48000,mic,prostrong,524.8333,1200.0,29,20,1,1,-18.33,-27.14,-23.08,1,1
+plk_han_065_021,Pitched percussion,F4,16,48000,mic,prostrong,524.8333,1200.0,29,20,1,1,-18.33,-27.14,-23.08,1,1
+plk_han_070_039,Pitched percussion,A#4,16,48000,mic,prostrong,334.1667,1200.0,37,21,1,0,-26.76,-49.24,-38.78,0,1
+plk_han_074_048,Pitched percussion,D5,16,48000,mic,prostrong,334.1667,1200.0,37,21,1,1,-22.24,-29.74,-23.41,1,1
+plk_uke_073_008,Plucked,C#5,16,48000,mic,prostrong,477.1667,1200.0,31,21,1,1,-26.24,-34.13,-30.03,1,1
+orch_celloenspizz_060_v1_633538,Plucked,C4,15,48000,mic,prostrong,810.8333,1200.0,17,8,0,0,-61.33,-60.97,-58.37,0,0
+orch_celloenspizz_060_v1_633538,Plucked,C4,16,48000,mic,prostrong,810.8333,1200.0,17,8,0,0,-61.33,-60.97,-58.37,0,0
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,48000,mic,prostrong,501.0,1200.0,30,21,1,1,-49.93,-55.38,-47.79,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,48000,mic,prostrong,501.0,1200.0,30,21,1,1,-49.93,-55.38,-47.79,1,1
+orch_celloensspic_064_v2_1daf39,Bowed,E4,15,48000,mic,prostrong,310.3333,1200.0,38,21,1,0,-36.59,-64.95,-56.02,0,1
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,15,48000,mic,prostrong,858.5,1200.0,15,6,1,1,-22.68,-24.37,-23.9,1,0
+orch_celloenstrem_057_v2_8a23cb,Bowed,A3,16,48000,mic,prostrong,858.5,1200.0,15,6,1,1,-22.68,-24.37,-23.9,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,15,48000,mic,prostrong,739.3333,1200.0,20,11,1,1,-24.13,-24.29,-23.52,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,16,48000,mic,prostrong,739.3333,1200.0,20,11,1,1,-24.13,-24.29,-23.52,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,48000,mic,prostrong,620.1667,1200.0,25,16,1,1,-22.58,-19.17,-20.93,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,48000,mic,prostrong,620.1667,1200.0,25,16,1,1,-22.58,-19.17,-20.93,1,1
+orch_harp_086_mf_b040b6,Plucked,D6,15,48000,mic,prostrong,667.8333,1200.0,23,14,0,0,-61.04,-65.45,-59.44,0,1
+orch_harp_086_mf_b040b6,Plucked,D6,16,48000,mic,prostrong,667.8333,1200.0,23,14,0,0,-61.04,-65.45,-59.44,0,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,15,48000,mic,prostrong,334.1667,1200.0,37,21,1,1,-41.54,-49.31,-45.29,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,16,48000,mic,prostrong,334.1667,1200.0,37,21,1,1,-41.54,-49.31,-45.29,1,1
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,15,48000,mic,prostrong,858.5,1200.0,15,6,1,1,-24.73,-23.29,-24.35,1,0
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,16,48000,mic,prostrong,858.5,1200.0,15,6,1,1,-24.73,-23.29,-24.35,1,0
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,48000,mic,prostrong,596.3333,1200.0,26,17,1,1,-28.2,-31.44,-28.03,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,48000,mic,prostrong,596.3333,1200.0,26,17,1,1,-28.2,-31.44,-28.03,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,15,48000,mic,prostrong,620.1667,1200.0,25,16,1,1,-28.55,-28.21,-29.1,1,1
+orch_sviolintrem_067_v2_c4b020,Bowed,G4,16,48000,mic,prostrong,620.1667,1200.0,25,16,1,1,-28.55,-28.21,-29.1,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,15,48000,mic,prostrong,620.1667,1200.0,25,16,1,1,-44.99,-58.24,-52.56,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,16,48000,mic,prostrong,620.1667,1200.0,25,16,1,1,-44.99,-58.24,-52.56,1,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,15,48000,mic,prostrong,310.3333,1200.0,38,21,1,0,-44.96,-88.44,-57.86,0,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,16,48000,mic,prostrong,310.3333,1200.0,38,21,1,0,-44.96,-88.44,-57.86,0,1
+orch_violaenstrem_048_v2_e47638,Bowed,C3,15,48000,mic,prostrong,691.6667,1200.0,22,13,1,0,-23.14,-24.45,-22.6,0,1
+orch_violaenstrem_048_v2_e47638,Bowed,C3,16,48000,mic,prostrong,691.6667,1200.0,22,13,1,0,-23.14,-24.45,-22.6,0,1
+orch_violinensspic_055_v1_3b0784,Bowed,G3,15,48000,mic,prostrong,644.0,1200.0,24,15,1,0,-57.79,-60.68,-58.7,0,1
+orch_violinensspic_055_v1_3b0784,Bowed,G3,16,48000,mic,prostrong,644.0,1200.0,24,15,1,0,-57.79,-60.68,-58.7,0,1
+iop_guitar_ff_sule_e2b2_stereo_047,Plucked,B2,15,48000,mic,prostrong,596.3333,1200.0,26,17,1,1,-31.47,-35.2,-34.41,1,1
+iop_guitar_ff_sule_e2b2_stereo_047,Plucked,B2,16,48000,mic,prostrong,596.3333,1200.0,26,17,1,1,-31.47,-35.2,-34.41,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,48000,mic,prostrong,334.1667,1200.0,37,21,1,1,-19.23,-29.22,-24.2,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,48000,mic,prostrong,334.1667,1200.0,37,21,1,1,-19.23,-29.22,-24.2,1,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,48000,mic,prostrong,429.5,572.5,6,3,1,1,-29.64,-29.64,-29.64,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,48000,mic,prostrong,429.5,572.5,6,3,1,1,-29.64,-29.64,-29.64,1,0
+iowa_piano_ff_bb6,Piano,A#6,15,44100,direct,standard,380.9524,666.6667,12,7,1,1,-47.57,-47.25,-46.94,1,0
+iowa_piano_ff_bb6,Piano,A#6,15,44100,direct,standard,738.0952,833.3333,4,4,1,1,-50.97,-50.97,-50.97,1,0
+iowa_piano_ff_bb6,Piano,A#6,16,44100,direct,standard,380.9524,666.6667,12,7,1,1,-47.57,-47.25,-46.94,1,0
+iowa_piano_ff_bb6,Piano,A#6,16,44100,direct,standard,738.0952,833.3333,4,4,1,1,-50.97,-50.97,-50.97,1,0
+iowa_piano_ff_eb7,Piano,D#7,15,44100,direct,standard,309.5238,880.9524,24,16,1,0,-50.97,-60.21,-58.44,0,1
+iowa_piano_ff_eb7,Piano,D#7,16,44100,direct,standard,309.5238,880.9524,24,16,1,0,-50.97,-60.21,-58.44,0,1
+meta_063_1,Piano,D#4,15,44100,direct,standard,261.9048,1200.0,40,21,1,1,-34.45,-43.06,-40.83,1,1
+meta_063_1,Piano,D#4,16,44100,direct,standard,261.9048,1200.0,40,21,1,1,-34.45,-43.06,-40.83,1,1
+meta_099_3,Piano,D#7,15,44100,direct,standard,404.7619,1200.0,34,21,1,0,-44.7,-64.03,-54.44,0,1
+meta_099_3,Piano,D#7,16,44100,direct,standard,404.7619,1200.0,34,21,1,0,-44.7,-64.03,-54.44,0,1
+meta_099_4,Piano,D#7,15,44100,direct,standard,404.7619,666.6667,11,7,1,1,-41.94,-45.23,-44.49,1,0
+meta_099_4,Piano,D#7,16,44100,direct,standard,404.7619,666.6667,11,7,1,1,-41.94,-45.23,-44.49,1,0
+meta_102_4,Piano,F#7,15,44100,direct,standard,880.9524,1200.0,14,5,0,1,-58.95,-57.17,-58.52,0,0
+meta_102_4,Piano,F#7,16,44100,direct,standard,880.9524,1200.0,14,5,0,1,-58.95,-57.17,-58.52,0,0
+plk_cg_077_032,Plucked,F5,15,44100,direct,standard,666.6667,1200.0,23,14,1,1,-31.95,-46.08,-38.64,1,1
+plk_cg_077_032,Plucked,F5,16,44100,direct,standard,666.6667,1200.0,23,14,1,1,-31.95,-46.08,-38.64,1,1
+plk_gla_075_017,Pitched percussion,D#5,16,44100,direct,standard,500.0,1200.0,30,21,1,1,-34.72,-46.56,-40.21,1,1
+plk_uke_081_012,Plucked,A5,16,44100,direct,standard,404.7619,1200.0,34,21,1,1,-29.2,-45.89,-37.71,1,1
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,15,44100,direct,standard,476.1905,714.2857,10,9,1,1,-52.51,-58.31,-54.96,1,0
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,16,44100,direct,standard,476.1905,714.2857,10,9,1,1,-52.51,-58.31,-54.96,1,0
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,44100,direct,standard,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,44100,direct,standard,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,44100,direct,standard,476.1905,1200.0,31,21,1,1,-49.28,-55.38,-47.5,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,44100,direct,standard,476.1905,1200.0,31,21,1,1,-49.28,-55.38,-47.5,1,1
+orch_celloenstrem_053_v1_4dc64f,Bowed,F3,15,44100,direct,standard,714.2857,1200.0,21,12,1,1,-47.96,-50.08,-53.58,1,1
+orch_celloenstrem_053_v1_4dc64f,Bowed,F3,16,44100,direct,standard,714.2857,1200.0,21,12,1,1,-47.96,-50.08,-53.58,1,1
+orch_celloenstrem_060_v2_286d47,Bowed,C4,15,44100,direct,standard,833.3333,1200.0,16,7,1,1,-24.88,-24.29,-23.48,1,0
+orch_celloenstrem_060_v2_286d47,Bowed,C4,16,44100,direct,standard,833.3333,1200.0,16,7,1,1,-24.88,-24.29,-23.48,1,0
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,44100,direct,standard,714.2857,1200.0,21,12,1,1,-19.03,-19.17,-22.45,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,44100,direct,standard,714.2857,1200.0,21,12,1,1,-19.03,-19.17,-22.45,1,1
+orch_sviolinpizz_076_f_5704be,Plucked,E5,15,44100,direct,standard,500.0,1200.0,30,21,1,1,-43.09,-56.89,-50.32,1,1
+orch_sviolinpizz_076_f_5704be,Plucked,E5,16,44100,direct,standard,500.0,1200.0,30,21,1,1,-43.09,-56.89,-50.32,1,1
+orch_sviolinspic_055_v2_3bcd4e,Bowed,G3,15,44100,direct,standard,357.1429,1200.0,36,21,1,0,-43.05,-62.96,-56.07,0,1
+orch_sviolinspic_055_v2_3bcd4e,Bowed,G3,16,44100,direct,standard,357.1429,1200.0,36,21,1,0,-43.05,-62.96,-56.07,0,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,44100,direct,standard,595.2381,1200.0,26,17,1,1,-28.17,-31.44,-28.02,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,44100,direct,standard,595.2381,1200.0,26,17,1,1,-28.17,-31.44,-28.02,1,1
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,15,44100,direct,standard,571.4286,1095.2381,22,18,1,1,-34.32,-33.06,-34.26,1,1
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,16,44100,direct,standard,571.4286,1095.2381,22,18,1,1,-34.32,-33.06,-34.26,1,1
+orch_violaenstrem_052_v2_fa69e0,Bowed,E3,15,44100,direct,standard,666.6667,880.9524,9,9,1,1,-26.65,-26.67,-26.95,1,0
+orch_violaenstrem_052_v2_fa69e0,Bowed,E3,16,44100,direct,standard,666.6667,880.9524,9,9,1,1,-26.65,-26.67,-26.95,1,0
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,44100,direct,standard,619.0476,1200.0,25,16,1,0,-51.69,-64.44,-58.9,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,44100,direct,standard,619.0476,1200.0,25,16,1,0,-51.69,-64.44,-58.9,0,1
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,15,44100,direct,standard,880.9524,1200.0,14,5,1,1,-28.05,-28.79,-29.34,1,0
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,16,44100,direct,standard,880.9524,1200.0,14,5,1,1,-28.05,-28.79,-29.34,1,0
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,15,44100,direct,standard,642.8571,1200.0,24,15,0,0,-72.62,-140.0,-59.28,0,1
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,16,44100,direct,standard,642.8571,1200.0,24,15,0,0,-72.62,-140.0,-59.28,0,1
+ext_dantranh_051_185e046e,Plucked,D#3,15,44100,direct,standard,261.9048,1200.0,40,21,1,1,-38.85,-51.18,-51.95,1,1
+ext_dantranh_051_185e046e,Plucked,D#3,16,44100,direct,standard,261.9048,1200.0,40,21,1,1,-38.85,-51.18,-51.95,1,1
+ext_dantranh_071_ca19d788,Plucked,B4,15,44100,direct,standard,523.8095,809.5238,12,12,1,1,-44.58,-44.63,-45.21,1,0
+ext_dantranh_071_ca19d788,Plucked,B4,16,44100,direct,standard,523.8095,809.5238,12,12,1,1,-44.58,-44.63,-45.21,1,0
+meta_063_1,Piano,D#4,15,44100,direct,strong,285.7143,1200.0,39,21,1,1,-35.09,-43.06,-40.96,1,1
+meta_063_1,Piano,D#4,16,44100,direct,strong,285.7143,1200.0,39,21,1,1,-35.09,-43.06,-40.96,1,1
+meta_099_3,Piano,D#7,15,44100,direct,strong,476.1905,1200.0,31,21,1,0,-48.28,-64.03,-55.14,0,1
+meta_099_3,Piano,D#7,16,44100,direct,strong,476.1905,1200.0,31,21,1,0,-48.28,-64.03,-55.14,0,1
+meta_099_4,Piano,D#7,15,44100,direct,strong,928.5714,1200.0,12,3,1,0,-57.53,-60.12,-58.58,0,0
+meta_099_4,Piano,D#7,16,44100,direct,strong,928.5714,1200.0,12,3,1,0,-57.53,-60.12,-58.58,0,0
+meta_102_4,Piano,F#7,15,44100,direct,strong,857.1429,1200.0,15,6,0,1,-58.6,-57.17,-58.9,0,0
+meta_102_4,Piano,F#7,16,44100,direct,strong,857.1429,1200.0,15,6,0,1,-58.6,-57.17,-58.9,0,0
+plk_cg_072_027,Plucked,C5,16,44100,direct,strong,476.1905,595.2381,5,4,1,1,-24.24,-24.24,-24.24,1,0
+plk_cg_077_032,Plucked,F5,15,44100,direct,strong,571.4286,1200.0,27,18,1,1,-28.74,-46.08,-36.87,1,1
+plk_cg_077_032,Plucked,F5,16,44100,direct,strong,571.4286,1200.0,27,18,1,1,-28.74,-46.08,-36.87,1,1
+plk_gla_071_006,Pitched percussion,B4,15,44100,direct,strong,571.4286,1200.0,27,18,1,1,-32.65,-43.77,-38.23,1,1
+plk_gla_071_006,Pitched percussion,B4,16,44100,direct,strong,571.4286,1200.0,27,18,1,1,-32.65,-43.77,-38.23,1,1
+plk_han_065_021,Pitched percussion,F4,15,44100,direct,strong,452.381,1200.0,32,21,1,1,-16.66,-27.14,-22.44,1,1
+plk_han_065_021,Pitched percussion,F4,16,44100,direct,strong,452.381,1200.0,32,21,1,1,-16.66,-27.14,-22.44,1,1
+plk_han_074_048,Pitched percussion,D5,16,44100,direct,strong,333.3333,1200.0,37,21,1,1,-22.22,-29.74,-23.41,1,1
+plk_uke_081_012,Plucked,A5,16,44100,direct,strong,214.2857,1200.0,42,21,1,1,-23.46,-45.89,-35.24,1,1
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,15,44100,direct,strong,476.1905,714.2857,10,9,1,1,-52.51,-58.31,-54.96,1,0
+orch_celloenspizz_064_v2_ad0720,Plucked,E4,16,44100,direct,strong,476.1905,714.2857,10,9,1,1,-52.51,-58.31,-54.96,1,0
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,44100,direct,strong,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,44100,direct,strong,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,44100,direct,strong,452.381,1200.0,32,21,1,1,-47.92,-55.38,-47.17,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,44100,direct,strong,452.381,1200.0,32,21,1,1,-47.92,-55.38,-47.17,1,1
+orch_celloenstrem_040_v2_1f43cb,Bowed,E2,15,44100,direct,strong,690.4762,809.5238,5,5,1,1,-23.93,-23.93,-23.93,1,0
+orch_celloenstrem_040_v2_1f43cb,Bowed,E2,16,44100,direct,strong,690.4762,809.5238,5,5,1,1,-23.93,-23.93,-23.93,1,0
+orch_celloenstrem_053_v1_4dc64f,Bowed,F3,15,44100,direct,strong,666.6667,1200.0,23,14,1,1,-47.73,-50.08,-53.78,1,1
+orch_celloenstrem_053_v1_4dc64f,Bowed,F3,16,44100,direct,strong,666.6667,1200.0,23,14,1,1,-47.73,-50.08,-53.78,1,1
+orch_celloenstrem_064_v1_4cb619,Bowed,E4,15,44100,direct,strong,690.4762,952.381,11,11,1,1,-51.69,-49.77,-49.55,1,0
+orch_celloenstrem_064_v1_4cb619,Bowed,E4,16,44100,direct,strong,690.4762,952.381,11,11,1,1,-51.69,-49.77,-49.55,1,0
+orch_sviolinpizz_076_f_5704be,Plucked,E5,15,44100,direct,strong,214.2857,1200.0,42,21,1,1,-37.09,-56.89,-46.82,1,1
+orch_sviolinpizz_076_f_5704be,Plucked,E5,16,44100,direct,strong,214.2857,1200.0,42,21,1,1,-37.09,-56.89,-46.82,1,1
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,15,44100,direct,strong,595.2381,1200.0,26,17,1,1,-23.19,-23.29,-23.03,1,1
+orch_sviolintrem_055_v2_d18c1e,Bowed,G3,16,44100,direct,strong,595.2381,1200.0,26,17,1,1,-23.19,-23.29,-23.03,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,44100,direct,strong,547.619,1200.0,28,19,1,1,-28.12,-31.44,-28.08,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,44100,direct,strong,547.619,1200.0,28,19,1,1,-28.12,-31.44,-28.08,1,1
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,15,44100,direct,strong,547.619,1095.2381,23,19,1,1,-34.68,-33.06,-34.18,1,1
+orch_sviolintrem_076_v1_20dca8,Bowed,E5,16,44100,direct,strong,547.619,1095.2381,23,19,1,1,-34.68,-33.06,-34.18,1,1
+orch_violaensspic_048_v2_ca9f0a,Bowed,C3,15,44100,direct,strong,547.619,1200.0,28,19,1,1,-39.41,-45.28,-41.06,1,1
+orch_violaensspic_048_v2_ca9f0a,Bowed,C3,16,44100,direct,strong,547.619,1200.0,28,19,1,1,-39.41,-45.28,-41.06,1,1
+orch_violaenstrem_059_v2_aa994c,Bowed,B3,15,44100,direct,strong,785.7143,857.1429,3,3,1,1,-24.17,-24.17,-24.17,1,0
+orch_violaenstrem_059_v2_aa994c,Bowed,B3,16,44100,direct,strong,785.7143,857.1429,3,3,1,1,-24.17,-24.17,-24.17,1,0
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,44100,direct,strong,547.619,1200.0,28,19,1,0,-48.46,-64.44,-58.35,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,44100,direct,strong,547.619,1200.0,28,19,1,0,-48.46,-64.44,-58.35,0,1
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,15,44100,direct,strong,642.8571,1200.0,24,15,0,0,-72.62,-140.0,-59.28,0,1
+iop_bass_pizz_pp_suld_c3b3_058,Plucked,A#3,16,44100,direct,strong,642.8571,1200.0,24,15,0,0,-72.62,-140.0,-59.28,0,1
+ext_dantranh_051_185e046e,Plucked,D#3,15,44100,direct,strong,261.9048,1200.0,40,21,1,1,-38.85,-51.18,-51.95,1,1
+ext_dantranh_051_185e046e,Plucked,D#3,16,44100,direct,strong,261.9048,1200.0,40,21,1,1,-38.85,-51.18,-51.95,1,1
+ext_dantranh_071_ca19d788,Plucked,B4,15,44100,direct,strong,476.1905,880.9524,17,16,1,1,-42.81,-44.69,-45.09,1,0
+ext_dantranh_071_ca19d788,Plucked,B4,16,44100,direct,strong,476.1905,880.9524,17,16,1,1,-42.81,-44.69,-45.09,1,0
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,44100,direct,strong,476.1905,1200.0,31,21,1,1,-21.24,-29.22,-25.27,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,44100,direct,strong,476.1905,1200.0,31,21,1,1,-21.24,-29.22,-25.27,1,1
+ext_mbira_068_1ba3cb11,Pitched percussion,G#4,15,44100,direct,strong,333.3333,1200.0,37,21,1,1,-18.8,-30.4,-25.06,1,1
+ext_mbira_068_1ba3cb11,Pitched percussion,G#4,16,44100,direct,strong,333.3333,1200.0,37,21,1,1,-18.8,-30.4,-25.06,1,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,44100,direct,strong,404.7619,595.2381,8,4,1,1,-29.04,-30.07,-29.57,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,44100,direct,strong,404.7619,595.2381,8,4,1,1,-29.04,-30.07,-29.57,1,0
+iowa_piano_ff_g6,Piano,G6,15,44100,mic,standard,928.5714,1200.0,12,3,0,1,-61.52,-59.0,-59.84,0,0
+iowa_piano_ff_g6,Piano,G6,16,44100,mic,standard,928.5714,1200.0,12,3,0,1,-61.52,-59.0,-59.84,0,0
+iowa_piano_mf_bb5,Piano,A#5,15,44100,mic,standard,761.9048,1200.0,19,10,0,1,-61.44,-54.12,-55.77,0,0
+iowa_piano_mf_bb5,Piano,A#5,16,44100,mic,standard,761.9048,1200.0,19,10,0,1,-61.44,-54.12,-55.77,0,0
+iowa_piano_pp_g5,Piano,G5,15,44100,mic,standard,357.1429,1200.0,36,21,1,1,-59.2,-59.42,-54.58,1,1
+iowa_piano_pp_g5,Piano,G5,16,44100,mic,standard,357.1429,1200.0,36,21,1,1,-59.2,-59.42,-54.58,1,1
+iowa_violin_arco_ff_sule_a5,Bowed,A5,15,44100,mic,standard,880.9524,1200.0,14,5,0,1,-62.0,-57.38,-58.54,0,0
+iowa_violin_arco_ff_sule_a5,Bowed,A5,16,44100,mic,standard,880.9524,1200.0,14,5,0,1,-62.0,-57.38,-58.54,0,0
+meta_063_1,Piano,D#4,15,44100,mic,standard,261.9048,1200.0,40,21,1,1,-34.45,-43.06,-40.83,1,1
+meta_063_1,Piano,D#4,16,44100,mic,standard,261.9048,1200.0,40,21,1,1,-34.45,-43.06,-40.83,1,1
+meta_099_3,Piano,D#7,15,44100,mic,standard,404.7619,1200.0,34,21,1,0,-44.7,-64.03,-54.44,0,1
+meta_099_3,Piano,D#7,16,44100,mic,standard,404.7619,1200.0,34,21,1,0,-44.7,-64.03,-54.44,0,1
+meta_099_4,Piano,D#7,15,44100,mic,standard,404.7619,1200.0,34,21,1,0,-41.94,-60.12,-51.13,0,1
+meta_099_4,Piano,D#7,16,44100,mic,standard,404.7619,1200.0,34,21,1,0,-41.94,-60.12,-51.13,0,1
+meta_100_3,Piano,E7,15,44100,mic,standard,833.3333,1200.0,16,7,1,1,-57.26,-59.72,-57.24,1,0
+meta_100_3,Piano,E7,16,44100,mic,standard,833.3333,1200.0,16,7,1,1,-57.26,-59.72,-57.24,1,0
+meta_100_4,Piano,E7,15,44100,mic,standard,785.7143,1200.0,18,9,1,1,-55.67,-58.01,-54.62,1,0
+meta_100_4,Piano,E7,16,44100,mic,standard,785.7143,1200.0,18,9,1,1,-55.67,-58.01,-54.62,1,0
+plk_cg_077_032,Plucked,F5,15,44100,mic,standard,571.4286,1200.0,27,18,1,1,-28.74,-46.08,-36.87,1,1
+plk_cg_077_032,Plucked,F5,16,44100,mic,standard,571.4286,1200.0,27,18,1,1,-28.74,-46.08,-36.87,1,1
+plk_gla_074_015,Pitched percussion,D5,16,44100,mic,standard,357.1429,1200.0,36,21,1,1,-30.58,-46.48,-38.21,1,1
+plk_gla_084_043,Pitched percussion,C6,15,44100,mic,standard,523.8095,1200.0,29,20,1,0,-43.8,-64.69,-53.65,0,1
+plk_gla_084_043,Pitched percussion,C6,16,44100,mic,standard,523.8095,1200.0,29,20,1,0,-43.8,-64.69,-53.65,0,1
+plk_uke_081_012,Plucked,A5,16,44100,mic,standard,404.7619,1200.0,34,21,1,1,-29.2,-45.89,-37.71,1,1
+orch_celloenspizz_057_v1_3ef328,Plucked,A3,15,44100,mic,standard,261.9048,1200.0,40,21,1,0,-34.43,-64.47,-42.75,0,1
+orch_celloenspizz_057_v1_3ef328,Plucked,A3,16,44100,mic,standard,261.9048,1200.0,40,21,1,0,-34.43,-64.47,-42.75,0,1
+orch_celloensspic_047_v2_3883a6,Bowed,B2,15,44100,mic,standard,476.1905,1200.0,31,21,1,0,-41.1,-61.95,-47.59,0,1
+orch_celloensspic_047_v2_3883a6,Bowed,B2,16,44100,mic,standard,476.1905,1200.0,31,21,1,0,-41.1,-61.95,-47.59,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,44100,mic,standard,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,44100,mic,standard,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,44100,mic,standard,476.1905,1200.0,31,21,1,1,-49.28,-55.38,-47.5,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,44100,mic,standard,476.1905,1200.0,31,21,1,1,-49.28,-55.38,-47.5,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,44100,mic,standard,714.2857,1200.0,21,12,1,1,-19.03,-19.17,-22.45,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,44100,mic,standard,714.2857,1200.0,21,12,1,1,-19.03,-19.17,-22.45,1,1
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,15,44100,mic,standard,571.4286,1095.2381,22,18,1,1,-45.28,-45.43,-45.91,1,1
+orch_contrabasspizz_042_v1_6f91a2,Plucked,F#2,16,44100,mic,standard,571.4286,1095.2381,22,18,1,1,-45.28,-45.43,-45.91,1,1
+orch_harp_086_mf_b040b6,Plucked,D6,15,44100,mic,standard,642.8571,1200.0,24,15,0,0,-62.03,-65.45,-59.36,0,1
+orch_harp_086_mf_b040b6,Plucked,D6,16,44100,mic,standard,642.8571,1200.0,24,15,0,0,-62.03,-65.45,-59.36,0,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,15,44100,mic,standard,452.381,1200.0,32,21,1,1,-42.64,-49.31,-45.94,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,16,44100,mic,standard,452.381,1200.0,32,21,1,1,-42.64,-49.31,-45.94,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,15,44100,mic,standard,809.5238,1200.0,17,8,1,1,-58.54,-59.79,-59.38,1,0
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,16,44100,mic,standard,809.5238,1200.0,17,8,1,1,-58.54,-59.79,-59.38,1,0
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,44100,mic,standard,571.4286,1200.0,27,18,1,1,-27.84,-31.44,-27.99,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,44100,mic,standard,571.4286,1200.0,27,18,1,1,-27.84,-31.44,-27.99,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,15,44100,mic,standard,595.2381,1200.0,26,17,1,1,-43.99,-58.24,-52.03,1,1
+orch_violaensspic_059_v2_1d9b8a,Bowed,B3,16,44100,mic,standard,595.2381,1200.0,26,17,1,1,-43.99,-58.24,-52.03,1,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,44100,mic,standard,714.2857,1200.0,21,12,1,0,-56.19,-64.44,-59.72,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,44100,mic,standard,714.2857,1200.0,21,12,1,0,-56.19,-64.44,-59.72,0,1
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,15,44100,mic,standard,857.1429,1200.0,15,6,1,1,-27.84,-28.79,-29.28,1,0
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,16,44100,mic,standard,857.1429,1200.0,15,6,1,1,-27.84,-28.79,-29.28,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,15,44100,mic,standard,809.5238,1200.0,17,8,1,1,-24.78,-24.22,-26.38,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,16,44100,mic,standard,809.5238,1200.0,17,8,1,1,-24.78,-24.22,-26.38,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,15,44100,mic,standard,904.7619,1200.0,13,4,1,1,-54.2,-55.51,-52.81,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,16,44100,mic,standard,904.7619,1200.0,13,4,1,1,-54.2,-55.51,-52.81,1,0
+ext_dantranh_071_ca19d788,Plucked,B4,15,44100,mic,standard,500.0,1200.0,30,21,1,1,-43.74,-48.8,-45.24,1,1
+ext_dantranh_071_ca19d788,Plucked,B4,16,44100,mic,standard,500.0,1200.0,30,21,1,1,-43.74,-48.8,-45.24,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,44100,mic,standard,476.1905,785.7143,13,12,1,1,-21.24,-23.36,-22.31,1,0
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,44100,mic,standard,476.1905,785.7143,13,12,1,1,-21.24,-23.36,-22.31,1,0
+iowa_piano_ff_g6,Piano,G6,15,44100,mic,strong,928.5714,1200.0,12,3,0,1,-61.52,-59.0,-59.84,0,0
+iowa_piano_ff_g6,Piano,G6,16,44100,mic,strong,928.5714,1200.0,12,3,0,1,-61.52,-59.0,-59.84,0,0
+iowa_piano_mf_bb5,Piano,A#5,15,44100,mic,strong,785.7143,1200.0,18,9,0,1,-60.06,-54.12,-55.5,0,0
+iowa_piano_mf_bb5,Piano,A#5,16,44100,mic,strong,785.7143,1200.0,18,9,0,1,-60.06,-54.12,-55.5,0,0
+iowa_piano_pp_g5,Piano,G5,15,44100,mic,strong,357.1429,1200.0,36,21,1,1,-59.2,-59.42,-54.58,1,1
+iowa_piano_pp_g5,Piano,G5,16,44100,mic,strong,357.1429,1200.0,36,21,1,1,-59.2,-59.42,-54.58,1,1
+iowa_violin_arco_ff_sule_a5,Bowed,A5,15,44100,mic,strong,880.9524,1200.0,14,5,0,1,-62.0,-57.38,-58.54,0,0
+iowa_violin_arco_ff_sule_a5,Bowed,A5,16,44100,mic,strong,880.9524,1200.0,14,5,0,1,-62.0,-57.38,-58.54,0,0
+meta_063_1,Piano,D#4,15,44100,mic,strong,285.7143,1200.0,39,21,1,1,-35.09,-43.06,-40.96,1,1
+meta_063_1,Piano,D#4,16,44100,mic,strong,285.7143,1200.0,39,21,1,1,-35.09,-43.06,-40.96,1,1
+meta_099_4,Piano,D#7,15,44100,mic,strong,476.1905,1200.0,31,21,1,0,-45.03,-60.12,-52.02,0,1
+meta_099_4,Piano,D#7,16,44100,mic,strong,476.1905,1200.0,31,21,1,0,-45.03,-60.12,-52.02,0,1
+meta_100_3,Piano,E7,15,44100,mic,strong,833.3333,1200.0,16,7,1,1,-57.26,-59.72,-57.24,1,0
+meta_100_3,Piano,E7,16,44100,mic,strong,833.3333,1200.0,16,7,1,1,-57.26,-59.72,-57.24,1,0
+meta_100_4,Piano,E7,15,44100,mic,strong,761.9048,1200.0,19,10,1,1,-55.83,-58.01,-54.45,1,0
+meta_100_4,Piano,E7,16,44100,mic,strong,761.9048,1200.0,19,10,1,1,-55.83,-58.01,-54.45,1,0
+plk_cg_077_032,Plucked,F5,15,44100,mic,strong,571.4286,1200.0,27,18,1,1,-28.74,-46.08,-36.87,1,1
+plk_cg_077_032,Plucked,F5,16,44100,mic,strong,571.4286,1200.0,27,18,1,1,-28.74,-46.08,-36.87,1,1
+plk_gla_071_006,Pitched percussion,B4,15,44100,mic,strong,571.4286,1200.0,27,18,1,1,-32.65,-43.77,-38.23,1,1
+plk_gla_071_006,Pitched percussion,B4,16,44100,mic,strong,571.4286,1200.0,27,18,1,1,-32.65,-43.77,-38.23,1,1
+plk_gla_084_043,Pitched percussion,C6,15,44100,mic,strong,523.8095,1200.0,29,20,1,0,-43.8,-64.69,-53.65,0,1
+plk_gla_084_043,Pitched percussion,C6,16,44100,mic,strong,523.8095,1200.0,29,20,1,0,-43.8,-64.69,-53.65,0,1
+plk_han_065_021,Pitched percussion,F4,15,44100,mic,strong,452.381,1200.0,32,21,1,1,-16.66,-27.14,-22.44,1,1
+plk_han_065_021,Pitched percussion,F4,16,44100,mic,strong,452.381,1200.0,32,21,1,1,-16.66,-27.14,-22.44,1,1
+plk_han_074_048,Pitched percussion,D5,16,44100,mic,strong,333.3333,1200.0,37,21,1,1,-22.22,-29.74,-23.41,1,1
+plk_uke_073_008,Plucked,C#5,16,44100,mic,strong,476.1905,1200.0,31,21,1,1,-26.22,-34.13,-30.02,1,1
+plk_uke_081_012,Plucked,A5,16,44100,mic,strong,404.7619,1200.0,34,21,1,1,-29.2,-45.89,-37.71,1,1
+orch_celloenspizz_060_v1_633538,Plucked,C4,15,44100,mic,strong,809.5238,1200.0,17,8,0,0,-61.37,-60.97,-58.37,0,0
+orch_celloenspizz_060_v1_633538,Plucked,C4,16,44100,mic,strong,809.5238,1200.0,17,8,0,0,-61.37,-60.97,-58.37,0,0
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,44100,mic,strong,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,44100,mic,strong,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,44100,mic,strong,452.381,1200.0,32,21,1,1,-47.92,-55.38,-47.17,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,44100,mic,strong,452.381,1200.0,32,21,1,1,-47.92,-55.38,-47.17,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,44100,mic,strong,571.4286,1166.6667,25,18,1,1,-23.39,-19.16,-19.4,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,44100,mic,strong,571.4286,1166.6667,25,18,1,1,-23.39,-19.16,-19.4,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,15,44100,mic,strong,404.7619,1200.0,34,21,1,1,-42.15,-49.31,-45.7,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,16,44100,mic,strong,404.7619,1200.0,34,21,1,1,-42.15,-49.31,-45.7,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,15,44100,mic,strong,452.381,1200.0,32,21,1,1,-48.53,-59.79,-58.3,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,16,44100,mic,strong,452.381,1200.0,32,21,1,1,-48.53,-59.79,-58.3,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,44100,mic,strong,595.2381,1200.0,26,17,1,1,-28.17,-31.44,-28.02,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,44100,mic,strong,595.2381,1200.0,26,17,1,1,-28.17,-31.44,-28.02,1,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,15,44100,mic,strong,333.3333,1200.0,37,21,1,0,-45.88,-88.44,-58.31,0,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,16,44100,mic,strong,333.3333,1200.0,37,21,1,0,-45.88,-88.44,-58.31,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,44100,mic,strong,523.8095,1200.0,29,20,1,0,-47.49,-64.44,-58.08,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,44100,mic,strong,523.8095,1200.0,29,20,1,0,-47.49,-64.44,-58.08,0,1
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,15,44100,mic,strong,857.1429,1200.0,15,6,1,1,-27.84,-28.79,-29.28,1,0
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,16,44100,mic,strong,857.1429,1200.0,15,6,1,1,-27.84,-28.79,-29.28,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,15,44100,mic,strong,857.1429,976.1905,5,5,1,1,-25.23,-25.23,-25.23,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,16,44100,mic,strong,857.1429,976.1905,5,5,1,1,-25.23,-25.23,-25.23,1,0
+orch_violinenstrem_072_v2_fb63b0,Bowed,C5,15,44100,mic,strong,904.7619,1200.0,13,4,1,1,-21.75,-23.1,-23.54,1,0
+orch_violinenstrem_072_v2_fb63b0,Bowed,C5,16,44100,mic,strong,904.7619,1200.0,13,4,1,1,-21.75,-23.1,-23.54,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,15,44100,mic,strong,904.7619,1200.0,13,4,1,1,-54.2,-55.51,-52.81,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,16,44100,mic,strong,904.7619,1200.0,13,4,1,1,-54.2,-55.51,-52.81,1,0
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,44100,mic,strong,476.1905,1200.0,31,21,1,1,-21.24,-29.22,-25.27,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,44100,mic,strong,476.1905,1200.0,31,21,1,1,-21.24,-29.22,-25.27,1,1
+ext_mbira_068_1ba3cb11,Pitched percussion,G#4,15,44100,mic,strong,333.3333,1200.0,37,21,1,1,-18.8,-30.4,-25.06,1,1
+ext_mbira_068_1ba3cb11,Pitched percussion,G#4,16,44100,mic,strong,333.3333,1200.0,37,21,1,1,-18.8,-30.4,-25.06,1,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,44100,mic,strong,428.5714,595.2381,7,4,1,1,-29.83,-30.07,-29.98,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,44100,mic,strong,428.5714,595.2381,7,4,1,1,-29.83,-30.07,-29.98,1,0
+iowa_piano_ff_g6,Piano,G6,15,44100,mic,prostrong,928.5714,1200.0,12,3,0,1,-61.52,-59.0,-59.84,0,0
+iowa_piano_ff_g6,Piano,G6,16,44100,mic,prostrong,928.5714,1200.0,12,3,0,1,-61.52,-59.0,-59.84,0,0
+iowa_piano_mf_bb5,Piano,A#5,15,44100,mic,prostrong,761.9048,1200.0,19,10,0,1,-61.44,-54.12,-55.77,0,0
+iowa_piano_mf_bb5,Piano,A#5,16,44100,mic,prostrong,761.9048,1200.0,19,10,0,1,-61.44,-54.12,-55.77,0,0
+iowa_piano_pp_g5,Piano,G5,15,44100,mic,prostrong,357.1429,1200.0,36,21,1,1,-59.2,-59.42,-54.58,1,1
+iowa_piano_pp_g5,Piano,G5,16,44100,mic,prostrong,357.1429,1200.0,36,21,1,1,-59.2,-59.42,-54.58,1,1
+iowa_violin_arco_ff_sule_a5,Bowed,A5,15,44100,mic,prostrong,880.9524,1200.0,14,5,0,1,-62.0,-57.38,-58.54,0,0
+iowa_violin_arco_ff_sule_a5,Bowed,A5,16,44100,mic,prostrong,880.9524,1200.0,14,5,0,1,-62.0,-57.38,-58.54,0,0
+meta_063_1,Piano,D#4,15,44100,mic,prostrong,285.7143,1200.0,39,21,1,1,-35.09,-43.06,-40.96,1,1
+meta_063_1,Piano,D#4,16,44100,mic,prostrong,285.7143,1200.0,39,21,1,1,-35.09,-43.06,-40.96,1,1
+meta_099_4,Piano,D#7,15,44100,mic,prostrong,476.1905,1200.0,31,21,1,0,-45.03,-60.12,-52.02,0,1
+meta_099_4,Piano,D#7,16,44100,mic,prostrong,476.1905,1200.0,31,21,1,0,-45.03,-60.12,-52.02,0,1
+meta_100_3,Piano,E7,15,44100,mic,prostrong,833.3333,1200.0,16,7,1,1,-57.26,-59.72,-57.24,1,0
+meta_100_3,Piano,E7,16,44100,mic,prostrong,833.3333,1200.0,16,7,1,1,-57.26,-59.72,-57.24,1,0
+plk_gla_071_006,Pitched percussion,B4,15,44100,mic,prostrong,571.4286,1200.0,27,18,1,1,-32.65,-43.77,-38.23,1,1
+plk_gla_071_006,Pitched percussion,B4,16,44100,mic,prostrong,571.4286,1200.0,27,18,1,1,-32.65,-43.77,-38.23,1,1
+plk_gla_084_043,Pitched percussion,C6,15,44100,mic,prostrong,523.8095,1200.0,29,20,1,0,-43.8,-64.69,-53.65,0,1
+plk_gla_084_043,Pitched percussion,C6,16,44100,mic,prostrong,523.8095,1200.0,29,20,1,0,-43.8,-64.69,-53.65,0,1
+plk_han_065_021,Pitched percussion,F4,15,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-16.66,-27.14,-22.44,1,1
+plk_han_065_021,Pitched percussion,F4,16,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-16.66,-27.14,-22.44,1,1
+plk_han_074_048,Pitched percussion,D5,16,44100,mic,prostrong,333.3333,1200.0,37,21,1,1,-22.22,-29.74,-23.41,1,1
+plk_uke_073_008,Plucked,C#5,16,44100,mic,prostrong,476.1905,1200.0,31,21,1,1,-26.22,-34.13,-30.02,1,1
+plk_uke_081_012,Plucked,A5,16,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-30.57,-45.89,-38.32,1,1
+orch_celloenspizz_060_v1_633538,Plucked,C4,15,44100,mic,prostrong,809.5238,1200.0,17,8,0,0,-61.37,-60.97,-58.37,0,0
+orch_celloenspizz_060_v1_633538,Plucked,C4,16,44100,mic,prostrong,809.5238,1200.0,17,8,0,0,-61.37,-60.97,-58.37,0,0
+orch_celloensspic_053_v2_840ea9,Bowed,F3,15,44100,mic,prostrong,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_053_v2_840ea9,Bowed,F3,16,44100,mic,prostrong,404.7619,1200.0,34,21,1,0,-47.64,-103.02,-57.18,0,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,15,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-47.92,-55.38,-47.17,1,1
+orch_celloensspic_060_v2_278a14,Bowed,C4,16,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-47.92,-55.38,-47.17,1,1
+orch_celloensspic_071_v2_94323b,Bowed,B4,15,44100,mic,prostrong,523.8095,1200.0,29,20,1,0,-43.89,-67.89,-51.16,0,1
+orch_celloensspic_071_v2_94323b,Bowed,B4,16,44100,mic,prostrong,523.8095,1200.0,29,20,1,0,-43.89,-67.89,-51.16,0,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,15,44100,mic,prostrong,571.4286,1166.6667,25,18,1,1,-23.39,-19.16,-19.4,1,1
+orch_celloenstrem_064_v2_1ab36a,Bowed,E4,16,44100,mic,prostrong,571.4286,1166.6667,25,18,1,1,-23.39,-19.16,-19.4,1,1
+orch_harp_086_mf_b040b6,Plucked,D6,15,44100,mic,prostrong,619.0476,1200.0,25,16,0,0,-62.96,-65.45,-59.26,0,1
+orch_harp_086_mf_b040b6,Plucked,D6,16,44100,mic,prostrong,619.0476,1200.0,25,16,0,0,-62.96,-65.45,-59.26,0,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,15,44100,mic,prostrong,333.3333,1200.0,37,21,1,1,-41.5,-49.31,-45.29,1,1
+orch_marimba_055_loud_3bd173,Pitched percussion,G3,16,44100,mic,prostrong,333.3333,1200.0,37,21,1,1,-41.5,-49.31,-45.29,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,15,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-48.53,-59.79,-58.3,1,1
+orch_organquiet_042_quiet_0a85d5,Organ,F#2,16,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-48.53,-59.79,-58.3,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,15,44100,mic,prostrong,595.2381,1200.0,26,17,1,1,-28.17,-31.44,-28.02,1,1
+orch_sviolintrem_057_v2_de42f2,Bowed,A3,16,44100,mic,prostrong,595.2381,1200.0,26,17,1,1,-28.17,-31.44,-28.02,1,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,15,44100,mic,prostrong,333.3333,1200.0,37,21,1,0,-45.88,-88.44,-58.31,0,1
+orch_violaensspic_062_v2_7eab07,Bowed,D4,16,44100,mic,prostrong,333.3333,1200.0,37,21,1,0,-45.88,-88.44,-58.31,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,15,44100,mic,prostrong,523.8095,1200.0,29,20,1,0,-47.49,-64.44,-58.08,0,1
+orch_violinensspic_055_v2_a6bee0,Bowed,G3,16,44100,mic,prostrong,523.8095,1200.0,29,20,1,0,-47.49,-64.44,-58.08,0,1
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,15,44100,mic,prostrong,857.1429,1200.0,15,6,1,1,-27.84,-28.79,-29.28,1,0
+orch_violinenstrem_055_v2_12ad17,Bowed,G3,16,44100,mic,prostrong,857.1429,1200.0,15,6,1,1,-27.84,-28.79,-29.28,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,15,44100,mic,prostrong,857.1429,976.1905,5,5,1,1,-25.23,-25.23,-25.23,1,0
+orch_violinenstrem_062_v2_bf2f89,Bowed,D4,16,44100,mic,prostrong,857.1429,976.1905,5,5,1,1,-25.23,-25.23,-25.23,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,15,44100,mic,prostrong,904.7619,1200.0,13,4,1,1,-54.2,-55.51,-52.81,1,0
+iop_guitar_pp_sule_e2b2_stereo_045,Plucked,A2,16,44100,mic,prostrong,904.7619,1200.0,13,4,1,1,-54.2,-55.51,-52.81,1,0
+ext_dantranh_071_ca19d788,Plucked,B4,15,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-41.82,-48.8,-44.92,1,1
+ext_dantranh_071_ca19d788,Plucked,B4,16,44100,mic,prostrong,452.381,1200.0,32,21,1,1,-41.82,-48.8,-44.92,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,15,44100,mic,prostrong,476.1905,1200.0,31,21,1,1,-21.24,-29.22,-25.27,1,1
+ext_mbira_065_afae4be1,Pitched percussion,F4,16,44100,mic,prostrong,476.1905,1200.0,31,21,1,1,-21.24,-29.22,-25.27,1,1
+ext_mbira_068_1ba3cb11,Pitched percussion,G#4,15,44100,mic,prostrong,333.3333,1200.0,37,21,1,1,-18.8,-30.4,-25.06,1,1
+ext_mbira_068_1ba3cb11,Pitched percussion,G#4,16,44100,mic,prostrong,333.3333,1200.0,37,21,1,1,-18.8,-30.4,-25.06,1,1
+ext_strumstick_054_6e78fc72,Plucked,F#3,15,44100,mic,prostrong,428.5714,571.4286,6,3,1,1,-29.59,-29.59,-29.59,1,0
+ext_strumstick_054_6e78fc72,Plucked,F#3,16,44100,mic,prostrong,428.5714,571.4286,6,3,1,1,-29.59,-29.59,-29.59,1,0

@@ -1,6 +1,6 @@
 # Reproducing the v0.0.10 comparison
 
-[Engineering record](../../RELEASE_010.md) · [Result tables](../../validation/v010/README.md) · [Archived measurements](../../validation/v010)
+[Engineering record](../../docs/v010/RELEASE.md) · [Result tables](../../validation/v010/README.md) · [Archived measurements](../../validation/v010)
 
 Run in a **separate working directory for each build**. Keep the kit and both app versions in sibling folders. The instructions below start in the Dev root on Linux. They use a C++17 compiler, GNU ar, Python 3.11 or newer, NumPy, SciPy and SoundFile. Node is required for the About checks. The optional layout check uses Qt WebEngine. FFmpeg is needed only for original video decoding.
 

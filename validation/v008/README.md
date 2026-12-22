@@ -1,6 +1,6 @@
 # MODEL 110 MONO · v0.0.8 validation
 
-19 December 2026 · [Engineering record](../../RELEASE_008.md) · [Interactive comparison](index.html) · [Recording breakdown](range/README.md)
+19 December 2026 · [Engineering record](../../docs/v008/RELEASE.md) · [Interactive comparison](index.html) · [Recording breakdown](range/README.md)
 
 The arrows compare v0.0.7 with v0.0.8. All results below are Linux native replays. The main improvement is fewer sustained errors on pitched percussion, followed by gains on bowed and plucked strings. The results also show faster acquisition of short treble notes under some attack alignments. Ambiguous overlapping pitches and weak fundamentals remain open issues. No reference panel in this kit is an independent field estimate.
 

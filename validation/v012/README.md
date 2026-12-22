@@ -1,6 +1,6 @@
 # MODEL 110 · v0.0.12 validation
 
-19 December 2026 · Compared with v0.0.11 · [Engineering record](../../RELEASE_012.md) · [Verification guide](../../tests/release12/README.md) · [Open the event viewer](index.html)
+19 December 2026 · Compared with v0.0.11 · [Engineering record](../../docs/v012/RELEASE.md) · [Verification guide](../../tests/release12/README.md) · [Open the event viewer](index.html)
 
 MONO captured many more fast changes on the supplied kalimba performance. The largest reduction in false high readings was in three selected bright strikes. The earlier instrument and tuning controls retained their reference results. Across different recordings the benefits were smaller. Some rapid E4 → F4 attacks regressed, and existing failures on weak C8 and isolated high components remain.
 

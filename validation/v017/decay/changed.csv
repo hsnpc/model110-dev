@@ -1,0 +1,173 @@
+id,family,instrument,note,review,rate,route,mode,period,base,new
+iowa_piano_mf_db3,Piano,Piano,C#3,,48000,direct,standard,early,-----++++++++++-+++++,-----++++++++++++++++
+meta_049_3,Piano,FeltUpright,C#3,,48000,direct,standard,late,+++------------------,+++++++++++++++++++++
+meta_049_3,Piano,FeltUpright,C#3,,48000,direct,standard,end,---++++++,+++++++++
+plk_gla_075_017,Pitched percussion,WaterGlass,D#5,,48000,direct,standard,early,----+++++++++++------,----+++++++++++++++++
+plk_gla_075_017,Pitched percussion,WaterGlass,D#5,,48000,direct,standard,late,---------------------,++++++++++++++++++---
+plk_gla_079_028,Pitched percussion,WaterGlass,G5,,48000,direct,standard,end,+++++++--,++++++++-
+plk_gla_082_038,Pitched percussion,WaterGlass,A#5,,48000,direct,standard,end,++++++---,+++++++--
+plk_han_062_012,Pitched percussion,Hang,D4,,48000,direct,standard,early,-------++++++++++----,-------+++++++++++++-
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,direct,standard,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,direct,standard,late,---------------------,+++++++++++++++++----
+orch_celloenspizz_057_v1_3ef328,Plucked,CelloPizz,A3,,48000,direct,standard,early,--------+++++++-+++++,--------+++++++++++++
+orch_celloenspizz_060_v2_fbc866,Plucked,CelloPizz,C4,,48000,direct,standard,late,------------+++++++++,+++++++++++++++++++++
+orch_celloensspic_060_v1_c8975c,Bowed,CelloArco,C4,,48000,direct,standard,late,++-------------------,+++------------------
+orch_celloensspic_067_v1_aac27c,Bowed,CelloArco,G4,,48000,direct,standard,early,--------++++++++++++-,--------+++++++++++++
+orch_celloensspic_067_v1_aac27c,Bowed,CelloArco,G4,,48000,direct,standard,late,---------------------,+--------------------
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,,48000,direct,standard,early,--xx+++++++++++++++--,--xx+++++++++++++++++
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,,48000,direct,standard,late,---------------------,+++++++--------------
+orch_violaensspic_048_v2_ca9f0a,Bowed,ViolaArco,C3,,48000,direct,standard,early,------+++++++++uuuuuu,------+++++++++++++uu
+orch_violaensspic_059_v2_1d9b8a,Bowed,ViolaArco,B3,,48000,direct,standard,late,++++-----------------,++++++++++++---------
+orch_violaensspic_062_v2_7eab07,Bowed,ViolaArco,D4,,48000,direct,standard,early,--------++-+++++++++-,--------++-++++++++++
+orch_violaensspic_069_v2_f6baad,Bowed,ViolaArco,A4,,48000,direct,standard,late,+++++----------------,++++++---------------
+orch_violaensspic_072_v2_3b4c06,Bowed,ViolaArco,C5,,48000,direct,standard,early,------+++uuu++++++---,------+++uuu+++++++--
+orch_violaensspic_076_v2_d66d31,Bowed,ViolaArco,E5,,48000,direct,standard,early,------+++++++++++++--,------++++++++++++++-
+orch_violinensspic_079_v2_334545,Bowed,ViolinArco,G5,,48000,direct,standard,late,+++++++----------,++++++++---------
+orch_xylophone_096_ff_183d04,Pitched percussion,Xylophone,C7,,48000,direct,standard,early,--+++++++++++++++++--,--+++++++++++++++++++
+orch_xylophone_103_ff_8d46e7,Pitched percussion,Xylophone,G7,,48000,direct,standard,early,--++++++++++++++++---,--+++++++++++++++++--
+ext_mbira_065_afae4be1,Pitched percussion,Mbira,F4,,48000,direct,standard,early,----xxxxx+++++++++---,----xxxxx++++++++++--
+iowa_piano_mf_db3,Piano,Piano,C#3,,48000,direct,strong,early,-----+++++++++-++++++,-----++++++++++++++++
+meta_049_3,Piano,FeltUpright,C#3,,48000,direct,strong,late,++++-----------------,+++++++++++++++++++++
+meta_049_3,Piano,FeltUpright,C#3,,48000,direct,strong,end,---+-++++,+++++++++
+plk_cg_072_027,Plucked,ClassicalGuitar,C5,,48000,direct,strong,early,-------+++++++++++++-,-------++++++++++++++
+plk_cg_072_027,Plucked,ClassicalGuitar,C5,,48000,direct,strong,late,----+----------------,+++++----------------
+plk_cg_080_035,Plucked,ClassicalGuitar,G#5,,48000,direct,strong,late,++++++++++++++++++-,+++++++++++++++++++
+plk_gla_075_017,Pitched percussion,WaterGlass,D#5,,48000,direct,strong,early,-------+++++++-------,-------++++++++++++++
+plk_gla_075_017,Pitched percussion,WaterGlass,D#5,,48000,direct,strong,late,---------------------,+++++++++++++++++----
+plk_gla_084_045,Pitched percussion,WaterGlass,C6,,48000,direct,strong,end,+++++----,++++++---
+plk_gla_088_056,Pitched percussion,WaterGlass,E6,,48000,direct,strong,end,++++++++-,+++++++++
+plk_han_062_012,Pitched percussion,Hang,D4,,48000,direct,strong,early,-------++++++++++----,-------+++++++++++++-
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,direct,strong,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,direct,strong,late,---------------------,+++++++++++++++++----
+orch_celloensspic_053_v2_840ea9,Bowed,CelloArco,F3,,48000,direct,strong,early,------------++++++---,------------++++++++-
+orch_celloensspic_060_v1_c8975c,Bowed,CelloArco,C4,,48000,direct,strong,early,--------++++++++++++-,--------+++++++++++++
+orch_celloensspic_067_v1_aac27c,Bowed,CelloArco,G4,,48000,direct,strong,early,--------++++++++++++-,--------+++++++++++++
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,,48000,direct,strong,early,--xx+++++++++++++++--,--xx+++++++++++++++++
+orch_harp_079_mf_f2004d,Plucked,Harp,G5,,48000,direct,strong,late,---------------------,+++++----------------
+orch_violaensspic_059_v2_1d9b8a,Bowed,ViolaArco,B3,,48000,direct,strong,late,++++-----------------,+++++++++++----------
+orch_violaensspic_072_v2_3b4c06,Bowed,ViolaArco,C5,,48000,direct,strong,early,--------++++++++++---,--------+++++++++++--
+orch_violaensspic_076_v2_d66d31,Bowed,ViolaArco,E5,,48000,direct,strong,early,------+++++++++++++--,------++++++++++++++-
+iop_guitar_ff_sule_e2b2_stereo_047,Plucked,Guitar,B2,,48000,direct,strong,end,+--------,+++++++++
+ext_dantranh_071_ca19d788,Plucked,DanTranh,B4,,48000,direct,strong,late,+++------------------,+++++++--------------
+plk_gla_075_018,Pitched percussion,WaterGlass,D#5,,48000,mic,standard,early,----+++++++-+-++-----,----++++++++++++-----
+plk_han_062_012,Pitched percussion,Hang,D4,,48000,mic,standard,early,-------++++++++++----,-------+++++++++++++-
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,mic,standard,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,mic,standard,late,---------------------,+++++++++++++++++----
+orch_celloenspizz_057_v1_3ef328,Plucked,CelloPizz,A3,,48000,mic,standard,early,--------+++++++-+++++,--------+++++++++++++
+orch_celloensspic_047_v2_3883a6,Bowed,CelloArco,B2,,48000,mic,standard,early,------------++++++++-,------------+++++++++
+orch_celloensspic_047_v2_3883a6,Bowed,CelloArco,B2,,48000,mic,standard,late,---------------------,++-------------------
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,48000,mic,standard,early,----xxxxxx++++++++++-,----xxxxxx+++++++++++
+orch_sviolinspic_067_v2_af5163,Bowed,ViolinArco,G4,,48000,mic,standard,early,-------+++++++-------,-------++++++++------
+orch_violaensspic_072_v2_3b4c06,Bowed,ViolaArco,C5,,48000,mic,standard,early,------++x+++++++++---,------++x++++++++++--
+ext_mbira_065_afae4be1,Pitched percussion,Mbira,F4,,48000,mic,standard,early,----xxxxx+++++++++---,----xxxxx++++++++++--
+kw_096_H,Piano,KawaiUpright,C7,,48000,mic,strong,late,++++-----------------,+++++----------------
+plk_han_062_012,Pitched percussion,Hang,D4,,48000,mic,strong,early,-------++++++++++----,-------+++++++++++++-
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,mic,strong,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,mic,strong,late,---------------------,+++++++++++++++++----
+plk_uke_073_008,Plucked,Ukulele,C#5,,48000,mic,strong,early,-------+++++++++++++-,-------++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,48000,mic,strong,late,---------------------,+++++++++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,48000,mic,strong,end,---------,++-------
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,48000,mic,strong,early,----xxxxxx+++++++----,----xxxxxx+++++++++++
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,48000,mic,strong,late,---------------------,+--------------------
+kw_096_H,Piano,KawaiUpright,C7,,48000,mic,prostrong,late,++++-----------------,+++++----------------
+plk_han_062_012,Pitched percussion,Hang,D4,,48000,mic,prostrong,early,-------++++++++++----,-------+++++++++++++-
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,mic,prostrong,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,48000,mic,prostrong,late,---------------------,+++++++++++++++++----
+plk_uke_073_008,Plucked,Ukulele,C#5,,48000,mic,prostrong,early,-------+++++++++++++-,-------++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,48000,mic,prostrong,late,---------------------,+++++++++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,48000,mic,prostrong,end,---------,++-------
+orch_celloensspic_064_v2_1daf39,Bowed,CelloArco,E4,,48000,mic,prostrong,early,---------++++-++++++-,---------++++-+++++++
+orch_celloensspic_064_v2_1daf39,Bowed,CelloArco,E4,,48000,mic,prostrong,late,---------------------,+--------------------
+orch_violaensspic_059_v2_1d9b8a,Bowed,ViolaArco,B3,,48000,mic,prostrong,late,+++++----------------,++++++---------------
+ext_tenorrecorder_072_a4844949,Woodwind,TenorRecorder,C5,,48000,mic,prostrong,end,++-++++++,+++++++++
+meta_047_1,Piano,FeltUpright,B2,,44100,direct,standard,early,----++++++++uu++xx+++,----++++++++++++uu+++
+meta_047_2,Piano,FeltUpright,B2,,44100,direct,standard,early,----++++++++uu+xxx+++,----+++++++++++uuu+++
+plk_cg_080_035,Plucked,ClassicalGuitar,G#5,,44100,direct,standard,late,++++++++++++++++++-,+++++++++++++++++++
+plk_cg_083_038,Plucked,ClassicalGuitar,B5,,44100,direct,standard,late,++++++++++++++++-----,+++++++++++++++++----
+plk_gla_075_017,Pitched percussion,WaterGlass,D#5,,44100,direct,standard,late,---------------------,+++++++++++++++++++++
+plk_gla_075_017,Pitched percussion,WaterGlass,D#5,,44100,direct,standard,end,---------,+++------
+plk_gla_079_028,Pitched percussion,WaterGlass,G5,,44100,direct,standard,end,+++++----,++++++---
+plk_gla_082_037,Pitched percussion,WaterGlass,A#5,,44100,direct,standard,end,+++++++--,++++++++-
+plk_gla_083_042,Pitched percussion,WaterGlass,B5,,44100,direct,standard,end,++++++---,+++++++--
+plk_gla_084_044,Pitched percussion,WaterGlass,C6,,44100,direct,standard,end,++++++++-,+++++++++
+plk_gla_084_045,Pitched percussion,WaterGlass,C6,,44100,direct,standard,end,++-------,+++------
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,direct,standard,early,------+++++++++++----,------+++++++++++++++
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,direct,standard,late,---------------------,++++++++++++++++++++-
+orch_celloensspic_060_v1_c8975c,Bowed,CelloArco,C4,,44100,direct,standard,late,+--------------------,++-------------------
+orch_celloensspic_067_v1_aac27c,Bowed,CelloArco,G4,,44100,direct,standard,late,+--------------------,++-------------------
+orch_sviolinpizz_076_f_5704be,Plucked,ViolinPizz,E5,,44100,direct,standard,late,---------------------,+++++++++------------
+orch_sviolinspic_057_v2_4d7f95,Bowed,ViolinArco,A3,,44100,direct,standard,late,+--------------------,++-------------------
+orch_sviolinspic_067_v2_af5163,Bowed,ViolinArco,G4,,44100,direct,standard,early,-----+++++++++-++----,-----++++++++++++----
+orch_violaensspic_069_v2_f6baad,Bowed,ViolaArco,A4,,44100,direct,standard,late,---------------------,+--------------------
+orch_violinensspic_079_v2_334545,Bowed,ViolinArco,G5,,44100,direct,standard,late,++++++-----------,+++++++----------
+orch_xylophone_084_ff_b2ceeb,Pitched percussion,Xylophone,C6,,44100,direct,standard,late,+++++++++++++++------,++++++++++++++++-----
+orch_xylophone_091_ff_d5b45e,Pitched percussion,Xylophone,G6,,44100,direct,standard,late,++++-----------------,+++++----------------
+ext_dantranh_071_ca19d788,Plucked,DanTranh,B4,,44100,direct,standard,late,+------------+-------,+++++++------+-------
+ext_mbira_065_afae4be1,Pitched percussion,Mbira,F4,,44100,direct,standard,early,--------+-+-++++++++-,--------+-+-+++++++++
+ext_strumstick_073_fb7230df,Plucked,Strumstick,C#5,,44100,direct,standard,late,---U-----------------,+--U-----------------
+ext_strumstick_078_aa85a5e3,Plucked,Strumstick,F#5,,44100,direct,standard,end,++++++---,+++++++--
+plk_cg_072_027,Plucked,ClassicalGuitar,C5,,44100,direct,strong,early,------++++++++++++++-,------+++++++++++++++
+plk_cg_072_027,Plucked,ClassicalGuitar,C5,,44100,direct,strong,late,----+----------------,+++++----------------
+plk_gla_071_006,Pitched percussion,WaterGlass,B4,,44100,direct,strong,late,+++------------------,+++++++++++++++++++++
+plk_gla_071_006,Pitched percussion,WaterGlass,B4,,44100,direct,strong,end,---------,++++++---
+plk_gla_081_035,Pitched percussion,WaterGlass,A5,,44100,direct,strong,end,++++++++-,+++++++++
+plk_gla_082_037,Pitched percussion,WaterGlass,A#5,,44100,direct,strong,end,++++++---,+++++++--
+plk_gla_083_042,Pitched percussion,WaterGlass,B5,,44100,direct,strong,end,+++++----,++++++---
+plk_gla_084_044,Pitched percussion,WaterGlass,C6,,44100,direct,strong,end,++++++++-,+++++++++
+plk_gla_086_049,Pitched percussion,WaterGlass,D6,,44100,direct,strong,late,++++++++++++++++++++-,+++++++++++++++++++++
+plk_gla_088_056,Pitched percussion,WaterGlass,E6,,44100,direct,strong,end,+++++----,++++++---
+plk_han_065_023,Pitched percussion,Hang,F4,,44100,direct,strong,early,-----------xxxxxxx--x,-----------xxxxxxxxxx
+plk_han_074_048,Pitched percussion,Hang,D5,,44100,direct,strong,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,44100,direct,strong,late,---------------------,+++++++++++++++++----
+orch_celloensspic_060_v2_278a14,Bowed,CelloArco,C4,,44100,direct,strong,early,--------+++++++++++--,--------++++++++++++-
+orch_celloensspic_064_v2_1daf39,Bowed,CelloArco,E4,,44100,direct,strong,early,------++++++++++++++-,------+++++++++++++++
+orch_celloensspic_064_v2_1daf39,Bowed,CelloArco,E4,,44100,direct,strong,late,---------------------,+++++----------------
+orch_marimba_065_loud_379e74,Pitched percussion,Marimba,F4,,44100,direct,strong,early,-----+++++++++-+-----,-----+++++++++++-----
+orch_sviolinspic_067_v2_af5163,Bowed,ViolinArco,G4,,44100,direct,strong,early,-----++++++++++------,-----+++++++++++-----
+orch_violaensspic_069_v2_f6baad,Bowed,ViolaArco,A4,,44100,direct,strong,early,---------++++++++++--,---------+++++++++++-
+orch_violinensspic_079_v2_334545,Bowed,ViolinArco,G5,,44100,direct,strong,late,+++++------------,++++++-----------
+orch_xylophone_084_ff_b2ceeb,Pitched percussion,Xylophone,C6,,44100,direct,strong,late,++++++++++++++-------,+++++++++++++++------
+orch_xylophone_091_ff_d5b45e,Pitched percussion,Xylophone,G6,,44100,direct,strong,late,++++-----------------,+++++----------------
+iop_guitar_ff_sule_e2b2_stereo_047,Plucked,Guitar,B2,,44100,direct,strong,late,--++++++++-----------,--+++++++++++++++++++
+iop_guitar_ff_sule_e2b2_stereo_047,Plucked,Guitar,B2,,44100,direct,strong,end,---------,+++++++++
+ext_strumstick_073_fb7230df,Plucked,Strumstick,C#5,,44100,direct,strong,late,---U-----------------,+--U-----------------
+meta_047_2,Piano,FeltUpright,B2,,44100,mic,standard,early,----++++++++uu+++++++,----+++++++++++++++++
+plk_gla_075_018,Pitched percussion,WaterGlass,D#5,,44100,mic,standard,early,-----++++++-+-++-----,-----+++++++++++-----
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,mic,standard,early,------+++++++++++----,------+++++++++++++++
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,mic,standard,late,---------------------,++++++++++++++++++++-
+orch_celloensspic_047_v2_3883a6,Bowed,CelloArco,B2,,44100,mic,standard,early,----------++++++++++-,----------+++++++++++
+orch_celloensspic_060_v1_c8975c,Bowed,CelloArco,C4,,44100,mic,standard,early,-------++++++++++----,-------+++++++++++---
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,44100,mic,standard,early,---xxxxxx++++++++++--,---xxxxxx++++++++++++
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,44100,mic,standard,late,---------------------,++-------------------
+orch_sviolinspic_067_v2_af5163,Bowed,ViolinArco,G4,,44100,mic,standard,early,-----+++++++++-------,-----++++++++++------
+orch_violaensspic_069_v2_f6baad,Bowed,ViolaArco,A4,,44100,mic,standard,late,---------------------,+--------------------
+ext_altorecorder_065_eab9aad4,Woodwind,AltoRecorder,F4,,44100,mic,standard,end,++++++++-,+++++++++
+ext_dantranh_071_ca19d788,Plucked,DanTranh,B4,,44100,mic,standard,late,---------------------,+--------------------
+ext_mbira_065_afae4be1,Pitched percussion,Mbira,F4,,44100,mic,standard,early,--------+-+-++++++++-,--------+-+-+++++++++
+plk_gla_071_006,Pitched percussion,WaterGlass,B4,,44100,mic,strong,late,+++------------------,++++-----------------
+plk_han_065_023,Pitched percussion,Hang,F4,,44100,mic,strong,early,-----------xxxxxxx--x,-----------xxxxxxxxxx
+plk_han_074_048,Pitched percussion,Hang,D5,,44100,mic,strong,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,44100,mic,strong,late,---------------------,+++++++++++++++++----
+plk_uke_073_008,Plucked,Ukulele,C#5,,44100,mic,strong,early,------++++++++++++++-,------+++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,44100,mic,strong,late,---------------------,+++++++++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,44100,mic,strong,end,---------,++-------
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,mic,strong,early,------+++++++++++----,------+++++++++++++++
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,mic,strong,late,---------------------,++++++++++++++++++++-
+orch_celloensspic_060_v2_278a14,Bowed,CelloArco,C4,,44100,mic,strong,early,--------+++++++++++--,--------++++++++++++-
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,44100,mic,strong,early,---xxxxxx++++++++----,---xxxxxx++++++++++++
+orch_marimba_055_loud_3bd173,Pitched percussion,Marimba,G3,,44100,mic,strong,late,---------------------,++-------------------
+orch_sviolinspic_067_v2_af5163,Bowed,ViolinArco,G4,,44100,mic,strong,early,------++++++++-------,------+++++++++------
+ext_dantranh_061_d2d4aca4,Plucked,DanTranh,C#4,spectral offset at least 50c,44100,mic,strong,early,-----------xxxxxx----,-----------xxxxxxx---
+plk_gla_071_006,Pitched percussion,WaterGlass,B4,,44100,mic,prostrong,late,+++------------------,++++-----------------
+plk_han_065_023,Pitched percussion,Hang,F4,,44100,mic,prostrong,early,-----------xxxxxxx--x,-----------xxxxxxxxxx
+plk_han_074_048,Pitched percussion,Hang,D5,,44100,mic,prostrong,early,------++++++++-------,------+++++++++++++++
+plk_han_074_048,Pitched percussion,Hang,D5,,44100,mic,prostrong,late,---------------------,+++++++++++++++++----
+plk_uke_073_008,Plucked,Ukulele,C#5,,44100,mic,prostrong,early,------++++++++++++++-,------+++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,44100,mic,prostrong,late,---------------------,+++++++++++++++++++++
+plk_uke_073_008,Plucked,Ukulele,C#5,,44100,mic,prostrong,end,---------,++-------
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,mic,prostrong,early,------+++++++++++++--,------+++++++++++++++
+plk_uke_081_012,Plucked,Ukulele,A5,,44100,mic,prostrong,late,---------------------,+++++++++++++++++++++
+orch_celloensspic_060_v2_278a14,Bowed,CelloArco,C4,,44100,mic,prostrong,early,--------+++++++++++--,--------++++++++++++-
+orch_celloensspic_071_v2_94323b,Bowed,CelloArco,B4,,44100,mic,prostrong,late,+--------------------,++-------------------
+orch_sviolinspic_067_v2_af5163,Bowed,ViolinArco,G4,,44100,mic,prostrong,early,------+++++++--------,------++++++++-------
+ext_dantranh_061_d2d4aca4,Plucked,DanTranh,C#4,spectral offset at least 50c,44100,mic,prostrong,early,-----------xxxxxx----,-----------xxxxxxx---

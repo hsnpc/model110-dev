@@ -1,0 +1,13 @@
+scope,setting,rows,changed,gained,lost,new_off,corrected,different_from_release
+all,neither,380,0,0,0,0,0,134
+all,score,380,8,54,0,0,10,126
+all,tail,380,126,703,0,8,0,8
+all,final,380,134,757,0,8,10,0
+queued,neither,299,0,0,0,0,0,53
+queued,score,299,2,42,0,0,0,51
+queued,tail,299,51,597,0,0,0,2
+queued,final,299,53,639,0,0,0,0
+original_positions,neither,300,0,0,0,0,0,53
+original_positions,score,300,2,41,0,0,0,51
+original_positions,tail,300,51,597,0,0,0,2
+original_positions,final,300,53,638,0,0,0,0

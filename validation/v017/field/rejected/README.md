@@ -1,0 +1,9 @@
+# Why the first fourth-partial exception was rejected
+
+The earlier candidate could continue a strong, established carrier when two other lines supported a lower fundamental. It relied on the time-domain period and the existing track. On this chromaharp sequence, a re-strike drove the input RMS from 0.0383 through 0.1111 to 0.2600 over three analysis hops. The rule remained eligible despite the return of strong energy. This field case and two A3 staccato violin cases in the wider suite led to rejection. The revised rule also requires at least three upper partials and a fall in power between disjoint intervals.
+
+This archive isolates Standard, chromaharp 2608, 1,024 samples of leading silence. It contains only the discarded candidate's changed native rows relative to v0.0.16. The first change was at 107.3328125 s, when the estimate changed from 129.00123 to 128.99271 Hz. The difference initially measured less than 0.12 cents. Later the two runs diverged in voicing, with 129 previously voiced frames blanked and 64 newly voiced. The midpoint delay changed on five turns. Three moved earlier, one later and turn 17 lost its crossing entirely. These were mixed effects on a single recording and alignment. The other traces of this discarded build were stopped early.
+
+The final replay of this alignment reproduced all 8,256 ten-column rows of v0.0.16 byte for byte, restoring the crossing at turn 17. This recording helped select the rule. Treat this as a regression case. Other validation data should be used to evaluate generalization.
+
+The [counterexample check](../../../../tests/release17/field/counterexample.py) verifies both the original and discarded native stream hashes, the final restored trace and the [affected midpoint times](turns.csv). The discarded archive hash was `86f7c0946214fa9088a499baa2d3cfcd9cbf4ec1b14d8a68e4e1fa5029d039e1`. The field driver hash was `171d126fafa0d462e8f105734de51560a751b6589f7d041e052d846a1ab5d3a7`.

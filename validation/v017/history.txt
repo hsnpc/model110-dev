@@ -1,0 +1,4 @@
+OK en entries 57 Basic and Pro, open, history, back, close
+OK ko entries 57 Basic and Pro, open, history, back, close
+OK unknown entries 57 Basic and Pro, open, history, back, close
+History height cap and scrolling declarations present

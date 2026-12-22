@@ -1,0 +1,21 @@
+group,level,n,cross_success,cross_window,cross_control,cross_rendered,cross_criterion,settle_success,settle_window,settle_control,settle_rendered,settle_criterion
+all,all,576,255,0,106,0,215,106,0,159,5,306
+band,A0-B1,72,15,0,9,0,48,0,0,18,0,54
+band,C2-B5,204,109,0,20,0,75,41,0,31,1,131
+band,C6-B6,192,92,0,44,0,56,37,0,67,4,84
+band,C7-C8,108,39,0,33,0,36,28,0,43,0,37
+family,Bowed,72,25,0,0,0,47,2,0,9,1,60
+family,Brass,72,20,0,12,0,40,6,0,27,0,39
+family,Free reed,72,46,0,12,0,14,27,0,12,0,33
+family,Organ,72,56,0,3,0,13,21,0,12,0,39
+family,Piano,72,17,0,18,0,37,5,0,31,0,36
+family,Pitched percussion,72,16,0,40,0,16,15,0,44,1,12
+family,Plucked,72,29,0,21,0,22,9,0,24,3,36
+family,Woodwind,72,46,0,0,0,26,21,0,0,0,51
+mode,basic,192,85,0,38,0,69,36,0,54,1,101
+mode,prostrong,192,78,0,38,0,76,33,0,57,1,101
+mode,standard,192,92,0,30,0,70,37,0,48,3,104
+path,fast,144,78,0,28,0,38,36,0,31,0,77
+path,late,144,28,0,34,0,82,18,0,48,1,77
+path,slow,144,76,0,16,0,52,8,0,45,4,87
+path,trough,144,73,0,28,0,43,44,0,35,0,65

@@ -1,6 +1,6 @@
 # Reproduce MONO v0.0.13
 
-The [release report](../../validation/v013/README.md) compares the paired host builds. The [engineering record](../../RELEASE_013.md) describes the changes. The original [development plan](../../PLAN_013.md) predates the implementation. The Android project and test kit are separate downloads. Keep previous reference archives in the Dev tree when rerunning calculations. All commands below start from the Dev root.
+The [release report](../../validation/v013/README.md) compares the paired host builds. The [engineering record](../../docs/v013/RELEASE.md) describes the changes. The original [development plan](../../docs/v013/PLAN.md) predates the implementation. The Android project and test kit are separate downloads. Keep previous reference archives in the Dev tree when rerunning calculations. All commands below start from the Dev root.
 
 ## Read and verify without private audio
 

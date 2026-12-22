@@ -2,7 +2,7 @@
 
 19 December 2026 · frozen v0.0.8 versus final v0.0.9
 
-[Engineering record](../../RELEASE_009.md) · [Reproduction](../../tests/release9/README.md) · [Field replay](field/README.md) · [Recorded-motion comparison](motion/recorded-comparison.md)
+[Engineering record](../../docs/v009/RELEASE.md) · [Reproduction](../../tests/release9/README.md) · [Field replay](field/README.md) · [Recorded-motion comparison](motion/recorded-comparison.md)
 
 The v0.0.8 source and corpus identities were checked before testing. The final native archive (SHA-256 be22b083bbc3a8fd66cf22ad3b295e24cb6afc7e76f033176351d5df83ef6484) was independently rebuilt from the delivered Android source. The archive and both replay executables match byte for byte. See [build details](build.json) and the [public app source manifest](app-files.sha256). The rejected prototypes have different archive digests and are retained for diagnosis only. They must not be counted as v0.0.9 results.
 

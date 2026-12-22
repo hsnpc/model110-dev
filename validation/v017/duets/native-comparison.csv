@@ -1,0 +1,11 @@
+source,scene,mode,n,changed_streams,held_correct_16,held_correct_17,held_correct_higher,held_correct_lower,blank_16,blank_17,blank_higher,blank_lower,outside5_16,outside5_17,outside5_higher,outside5_lower,last_wrong_16,last_wrong_17,last_wrong_higher,last_wrong_lower,last_correct_16,last_correct_17,last_correct_higher,last_correct_lower
+holdout,cross,standard,64,0,4,4,0,0,255,255,0,0,487,487,0,0,563,563,0,0,66,66,0,0
+holdout,open,standard,64,0,13,13,0,0,255,255,0,0,107,107,0,0,520,520,0,0,169,169,0,0
+holdout,still,standard,64,0,0,0,0,0,255,255,0,0,115,115,0,0,449,449,0,0,194,194,0,0
+recorded,open,basic,48,1,0,0,0,0,521,521,0,0,306,306,0,0,296,296,0,0,9,9,0,0
+recorded,open,prostrong,48,1,0,0,0,0,525,525,0,0,306,306,0,0,302,302,0,0,10,10,0,0
+recorded,open,standard,48,1,0,0,0,0,309,309,0,0,334,334,0,0,302,302,0,0,16,16,0,0
+recorded,still,basic,48,1,0,0,0,0,523,523,0,0,313,313,0,0,278,278,0,0,27,27,0,0
+recorded,still,prostrong,48,1,0,0,0,0,527,527,0,0,310,310,0,0,277,277,0,0,27,27,0,0
+recorded,still,standard,48,1,0,0,0,0,311,311,0,0,303,303,0,0,254,254,0,0,41,41,0,0
+single,still,standard,64,0,0,0,0,0,265,265,0,0,2610,2610,0,0,0,0,0,0,0,0,0,0

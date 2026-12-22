@@ -1,6 +1,6 @@
 # MODEL 110 · MONO validation for v0.0.7
 
-19 December 2026 · [Comparison browser](index.html) · [Engineering notes](../../RELEASE_007.md) · [Replay instructions](../../tests/release/README.md)
+19 December 2026 · [Comparison browser](index.html) · [Engineering notes](../../docs/v007/RELEASE.md) · [Replay instructions](../../tests/release/README.md)
 
 Each arrow runs from v0.0.6 to v0.0.7. All comparisons use the same source recordings, trial identities and scoring windows. The reference is the archived v0.0.6 run. The tested AppOnly ZIP has SHA-256 4bc98dc422b91610abc71ce2d66782c3c61f9f2a29da74ea3f6f97e71958465e. All 70 original app files matched its SHA-256 manifest. The new release was compiled from the companion Android sources. These measurements exercise native frames on a Linux host. Neither microphone capture nor Android display latency is included.
 

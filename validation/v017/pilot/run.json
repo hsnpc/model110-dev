@@ -1,0 +1,84 @@
+{
+  "15": {
+    "core.a": "48d8102f8c162aff5d9c3913f66e3f750675931ccff393dd8483ebfd35694327",
+    "play": "ed0d8a0b69036285ada06d58b2f76c754518e29033cf7cf4213d77dd56f41ccf",
+    "pro": "574a5c079321b1680279383be91606f7501e9f53dc0685e40f8a4367af8ceef2"
+  },
+  "16": {
+    "core.a": "d9722ce1a64a40146775a73abb2e8d5c02bfd03e5b32493421ffb0a83ee32d06",
+    "play": "c94f14c796da090b700e3c204c80f1506ac67cdaa00325b3fd5f640f57c048e3",
+    "pro": "7df965d781a972d826d07a95565addb518f9b125fd7df1c2a1f62427bd52d025"
+  },
+  "clips": 3247,
+  "files": 2577,
+  "modes": [
+    [
+      48000,
+      "direct",
+      "standard"
+    ],
+    [
+      48000,
+      "direct",
+      "strong"
+    ],
+    [
+      48000,
+      "mic",
+      "standard"
+    ],
+    [
+      48000,
+      "mic",
+      "strong"
+    ],
+    [
+      48000,
+      "mic",
+      "prostrong"
+    ],
+    [
+      44100,
+      "direct",
+      "standard"
+    ],
+    [
+      44100,
+      "direct",
+      "strong"
+    ],
+    [
+      44100,
+      "mic",
+      "standard"
+    ],
+    [
+      44100,
+      "mic",
+      "strong"
+    ],
+    [
+      44100,
+      "mic",
+      "prostrong"
+    ]
+  ],
+  "paired_replays": 32470,
+  "one_second": 3019,
+  "early_checks": 12988,
+  "late_checks": 676,
+  "staged_events": 300,
+  "guarded_release": {
+    "probe": "play",
+    "daily_changed": "0",
+    "daily_pass": "259",
+    "missing": "1046",
+    "wrong": "318",
+    "transition_changed": "0",
+    "hits": "604",
+    "lost": "0",
+    "gained": "0",
+    "sustained_other": "76",
+    "sustained_octave": "1"
+  }
+}

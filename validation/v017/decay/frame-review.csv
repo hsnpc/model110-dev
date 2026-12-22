@@ -1,0 +1,74 @@
+panel,id,note,family,route,mode,rate,pad,ms,ref_hz,rms_dbfs,mark16,mark17,hz16,hz17,cents16,cents17
+balanced,meta_048_1,C3,Piano,direct,strong,48000,127,403.0208,130.81278,-33.912,-,+,0.0,130.42597,,-5.1269
+balanced,meta_048_1,C3,Piano,direct,strong,48000,127,522.1875,130.81278,-35.703,+,-,130.20831,0.0,-8.0184,
+balanced,orch_tubasus_046_v3_b69c98,A#2,Brass,direct,strong,48000,763,604.2708,116.54094,-24.049,-,+,0.0,116.84254,,4.4745
+balanced,orch_tubasus_046_v3_b69c98,A#2,Brass,direct,strong,48000,763,628.1042,116.54094,-23.924,+,-,116.96182,0.0,6.2409,
+offset,orch_violaensspic_048_v1_cc3a55,C3,Bowed,mic,standard,48000,763,937.9375,130.81278,-69.541,-,u,0.0,260.79975,,1194.5267
+offset,orch_violaensspic_048_v1_cc3a55,C3,Bowed,mic,standard,48000,890,935.2917,130.81278,-69.576,-,u,0.0,260.79322,,1194.4834
+native,meta_047_1,B2,Piano,direct,standard,44100,0,285.7143,123.47083,-23.682,u,+,246.96225,123.09048,1200.1444,-5.3413
+native,meta_047_1,B2,Piano,direct,standard,44100,0,309.5238,123.47083,-24.479,u,+,246.53735,123.10456,1197.1632,-5.1432
+native,meta_047_1,B2,Piano,direct,standard,44100,0,380.9524,123.47083,-26.368,x,u,369.51573,246.42481,1897.7587,1196.3728
+native,meta_047_1,B2,Piano,direct,standard,44100,0,404.7619,123.47083,-27.137,x,u,369.71203,246.54964,1898.6782,1197.2496
+native,meta_047_2,B2,Piano,direct,standard,44100,0,285.7143,123.47083,-19.445,u,+,246.76668,123.10627,1198.7729,-5.1191
+native,meta_047_2,B2,Piano,direct,standard,44100,0,309.5238,123.47083,-20.124,u,+,246.4536,123.1038,1196.5751,-5.1538
+native,meta_047_2,B2,Piano,direct,standard,44100,0,357.1429,123.47083,-21.621,x,u,369.68798,246.54297,1898.5655,1197.2027
+native,meta_047_2,B2,Piano,direct,standard,44100,0,380.9524,123.47083,-22.127,x,u,369.70552,246.38139,1898.6477,1196.0677
+native,meta_047_2,B2,Piano,direct,standard,44100,0,404.7619,123.47083,-22.768,x,u,369.72294,246.48458,1898.7293,1196.7926
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,328.0499,130.81278,-30.192,u,+,262.15214,131.12843,1203.481,4.1724
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,351.8594,130.81278,-32.476,u,+,261.65038,131.07248,1200.1642,3.4335
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,399.4785,130.81278,-35.381,x,u,395.74799,261.49941,1916.4942,1199.165
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,423.288,130.81278,-36.069,x,u,394.05004,261.40805,1909.0504,1198.5601
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,447.0975,130.81278,-36.608,x,+,393.59427,130.66345,1907.0468,-1.9774
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,470.907,130.81278,-37.71,x,+,392.80595,130.49242,1903.5759,-4.245
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,494.7166,130.81278,-38.713,x,+,392.69344,130.55631,1903.08,-3.3976
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,518.5261,130.81278,-39.223,x,+,392.68158,130.54643,1903.0277,-3.5286
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,542.3356,130.81278,-39.665,x,+,392.60165,130.53812,1902.6753,-3.6388
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,566.1451,130.81278,-39.393,x,+,392.55646,130.46161,1902.476,-4.6539
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,589.9546,130.81278,-39.451,x,+,392.41205,130.31855,1901.839,-6.5533
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,613.7642,130.81278,-39.499,x,+,392.26344,130.21286,1901.1832,-7.9579
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,637.5737,130.81278,-39.288,x,+,392.12909,130.17542,1900.5902,-8.4557
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,661.3832,130.81278,-39.382,x,+,392.08571,130.17139,1900.3986,-8.5094
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,685.1927,130.81278,-39.476,x,+,392.1089,130.1781,1900.501,-8.4201
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,709.0023,130.81278,-39.396,x,+,392.15369,130.18969,1900.6988,-8.266
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,732.8118,130.81278,-39.548,x,+,392.20126,130.20266,1900.9088,-8.0935
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,756.6213,130.81278,-39.869,x,+,392.23304,130.2152,1901.0491,-7.9267
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,780.4308,130.81278,-40.116,x,+,392.26094,130.22628,1901.1722,-7.7795
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,804.2404,130.81278,-40.129,x,+,392.29019,130.23597,1901.3013,-7.6507
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,828.0499,130.81278,-40.475,x,+,392.30953,130.2448,1901.3866,-7.5334
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,851.8594,130.81278,-40.73,x,+,392.3201,130.25294,1901.4333,-7.4252
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,875.6689,130.81278,-40.768,x,+,392.325,130.26084,1901.4549,-7.3201
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,899.4785,130.81278,-41.247,x,+,392.32706,130.2689,1901.464,-7.213
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,923.288,130.81278,-41.435,x,+,392.32812,130.27617,1901.4687,-7.1164
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,947.0975,130.81278,-41.919,x,+,392.32843,130.28307,1901.47,-7.0247
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,970.907,130.81278,-42.037,x,+,392.32844,130.29003,1901.4701,-6.9322
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,994.7166,130.81278,-42.621,x,+,392.32844,130.29717,1901.4701,-6.8373
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1018.5261,130.81278,-42.826,x,+,392.32955,130.30401,1901.475,-6.7464
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1042.3356,130.81278,-43.387,x,+,392.33053,130.31022,1901.4793,-6.6639
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1066.1451,130.81278,-43.983,x,+,392.33146,130.31518,1901.4834,-6.5981
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1089.9546,130.81278,-44.373,x,+,392.33173,130.31882,1901.4846,-6.5496
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1113.7642,130.81278,-45.054,x,+,392.33184,130.32105,1901.4851,-6.52
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1137.5737,130.81278,-45.516,x,+,392.34983,130.32226,1901.5645,-6.5039
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1161.3832,130.81278,-46.135,x,+,392.34983,130.32284,1901.5645,-6.4963
+offset,orch_violaensspic_048_v2_ca9f0a,C3,Bowed,direct,standard,44100,233,1185.1927,130.81278,-46.539,x,+,392.34984,130.32298,1901.5645,-6.4944
+balanced,meta_047_2,B2,Piano,direct,standard,44100,233,256.6213,123.47083,-19.29,u,+,246.3886,122.93978,1196.1184,-7.462
+balanced,meta_047_2,B2,Piano,direct,standard,44100,233,280.4308,123.47083,-19.335,u,+,246.52232,123.06825,1197.0577,-5.6539
+balanced,meta_047_2,B2,Piano,direct,standard,44100,233,351.8594,123.47083,-21.376,x,u,369.67448,246.58648,1898.5023,1197.5082
+balanced,meta_047_2,B2,Piano,direct,standard,44100,233,375.6689,123.47083,-21.926,x,u,369.60227,246.34882,1898.1641,1195.8389
+balanced,meta_047_2,B2,Piano,direct,standard,44100,233,399.4785,123.47083,-22.453,x,u,369.61762,246.43195,1898.236,1196.4229
+native,plk_han_065_023,F4,Pitched percussion,direct,strong,44100,0,428.5714,349.22823,-15.494,-,x,0.0,1051.46049,,1908.183
+native,plk_han_065_023,F4,Pitched percussion,direct,strong,44100,0,452.381,349.22823,-15.945,-,x,0.0,1051.39811,,1908.0803
+balanced,orch_violinensspic_057_v1_6f2e19,A3,Bowed,direct,strong,44100,933,526.4626,220.0,-56.917,-,u,0.0,441.85403,,1207.2796
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,350,396.8254,277.18263,-53.738,-,x,0.0,285.976,,54.0687
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,350,420.6349,277.18263,-53.854,-,x,0.0,285.93748,,53.8355
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,467,394.1723,277.18263,-53.574,-,x,0.0,285.98243,,54.1076
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,467,417.9819,277.18263,-53.848,-,x,0.0,285.95569,,53.9457
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,583,391.542,277.18263,-53.646,-,x,0.0,286.01369,,54.2968
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,583,415.3515,277.18263,-53.786,-,x,0.0,285.96773,,54.0186
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,817,386.2358,277.18263,-53.8,-,x,0.0,286.17225,,55.2563
+balanced,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,standard,44100,933,407.415,277.18263,-53.791,-,x,0.0,286.0108,,54.2793
+native,plk_han_065_023,F4,Pitched percussion,mic,strong,44100,0,428.5714,349.22823,-33.687,-,x,0.0,1051.46049,,1908.183
+native,plk_han_065_023,F4,Pitched percussion,mic,strong,44100,0,452.381,349.22823,-34.138,-,x,0.0,1051.39811,,1908.0803
+native,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,strong,44100,0,404.7619,277.18263,-53.685,-,x,0.0,286.01561,,54.3084
+native,plk_han_065_023,F4,Pitched percussion,mic,prostrong,44100,0,428.5714,349.22823,-33.687,-,x,0.0,1051.46049,,1908.183
+native,plk_han_065_023,F4,Pitched percussion,mic,prostrong,44100,0,452.381,349.22823,-34.138,-,x,0.0,1051.39811,,1908.0803
+native,ext_dantranh_061_d2d4aca4,C#4,Plucked,mic,prostrong,44100,0,404.7619,277.18263,-53.685,-,x,0.0,286.01561,,54.3084

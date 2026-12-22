@@ -1,0 +1,18 @@
+{
+  "reference": "d9722ce1a64a40146775a73abb2e8d5c02bfd03e5b32493421ffb0a83ee32d06",
+  "tested": "36760993a092db969989ca4a9ff0385ff4013d57026c53a7a9ebb75542491b40",
+  "reference_rerun": false,
+  "gemini": {
+    "active_checks_passed": 249,
+    "checks_failed": 1,
+    "optional_fixture_checks_skipped": 19,
+    "suites_passed": 19,
+    "suites_total": 20,
+    "failures": [
+      "[FAIL] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=2.19%, bassMid(0% wake)=21.56%, mixed=22.80%, continuousTreble(100% wake)=26.06%"
+    ],
+    "repeat": [
+      "[PASS] 6. 48 kHz Single-Core CPU Occupancy & Conditional Wake Budget -- idle=0.68%, bassMid(0% wake)=9.11%, mixed=8.59%, continuousTreble(100% wake)=10.56%"
+    ]
+  }
+}

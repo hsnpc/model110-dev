@@ -1,0 +1,4 @@
+mode,protocol,region,db,starts,up_16,up_17,down_16,down_17,third_16,third_17,fourth_16,fourth_17,low_16,low_17,high_16,high_17,added_up,added_down,added_third,added_fourth,added_low,added_high,added_octave,added_divisor,added_outside,removed_up,removed_down,removed_third,removed_fourth,removed_low,removed_high,removed_octave,removed_divisor,removed_outside
+standard,full,all,0,630,0,0,0,0,1,1,0,0,18,18,46,46,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+prostrong,full,all,0,630,0,0,0,0,0,0,0,0,13,13,49,49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+basic,full,all,0,630,0,0,0,0,0,0,0,0,13,13,50,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

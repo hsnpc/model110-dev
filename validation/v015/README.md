@@ -1,6 +1,6 @@
 # MODEL 110 v0.0.15 · MONO validation
 
-[Open the piano comparison](piano/index.html) · [Engineering changes](../../RELEASE_015.md) · [Original milestones](../../PLAN_015.md) · [Replay and verification](../../tests/release15/README.md) · [Host scope and timing](host/README.md)
+[Open the piano comparison](piano/index.html) · [Engineering changes](../../docs/v015/RELEASE.md) · [Original milestones](../../docs/v015/PLAN.md) · [Replay and verification](../../tests/release15/README.md) · [Host scope and timing](host/README.md)
 
 The release recovers more short C7–C8 changes and some very quiet high attacks under Strong suppression. It also keeps the lower note through simple second-partial swells and releases one verified flute octave earlier. The main remaining tradeoffs are brief returns to a ringing note, occasional missed repeated C8s and weaker coverage of upper strobe bands on corrected frames. Host replay cannot establish what the phone displayed.
 

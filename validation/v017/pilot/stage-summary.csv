@@ -1,0 +1,6 @@
+stage,events,clips,direct,mic,tail_flag,first_blank_since_500
+front,43,9,4,39,0,37
+level,35,13,9,26,7,22
+no_candidate,208,65,102,106,37,111
+settling,2,1,0,2,0,0
+tracker,12,7,4,8,0,7

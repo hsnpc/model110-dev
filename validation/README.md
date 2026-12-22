@@ -20,7 +20,7 @@ The comparison used identical synthetic PCM for the original v0.0.5 and final v0
 - **Soft treble.** The 200 v0.0.6 inputs had no wrong tracked frames. Both profiles had a median first correct time of 60.4 ms and a maximum of 84.8 ms. The 95th percentiles were 72.0 ms for Standard and 84.2 ms for Strong. No previously passing Standard case acquired later. Some frames remain untracked during acquisition.
 - **Transitions.** The new note appeared one or two hops earlier in 24 cases and at the same time in 12. At 4× or 10× amplitude, 48 kHz latency fell from 96.33 to 72.50 ms. At 44.1 kHz it fell from 95.24 to 47.62 or 71.43 ms. Repeated harp C6 plucks produced zero false C7 frames in the final suite.
 - **Phase.** The largest stationary A4 phase step fell from 3.058 rad to approximately 0.000003 rad. Both ±3-cent cases followed the expected direction. This measures first-partial phase in the core. The UI continues to rotate based on cents.
-- **Diagnostics.** The 56 observation-only inputs had unchanged correct, missing and wrong frame counts and unchanged first correct times. They remain excluded from the table. Important failures include downward octave jumps with competing lower tones, sparse-partial beat error, missed E1 and C2, and the initial 14 wrong frames in pickup C0. See [known issues](../KNOWN_ISSUES.md).
+- **Diagnostics.** The 56 observation-only inputs had unchanged correct, missing and wrong frame counts and unchanged first correct times. They remain excluded from the table. Important failures include downward octave jumps with competing lower tones, sparse-partial beat error, missed E1 and C2, and the initial 14 wrong frames in pickup C0. See [known issues](../docs/KNOWN_ISSUES.md).
 
 ## Frame comparison and extended suites
 

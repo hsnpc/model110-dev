@@ -1,0 +1,9 @@
+scene,basis,inside,trials,hit500,hit1000,any_octave_run,outside_frames
+C0,nominal,1,144,0,16,8,0
+C0,nominal,0,48,3,4,4,0
+C0,comb,1,112,0,16,1,0
+C0,comb,0,80,3,4,11,0
+C8,nominal,1,144,70,70,0,0
+C8,nominal,0,48,5,5,0,0
+C8,comb,1,120,70,70,0,0
+C8,comb,0,72,5,5,0,0

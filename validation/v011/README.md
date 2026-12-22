@@ -1,6 +1,6 @@
 # MONO v0.0.11 · paired comparison with v0.0.10
 
-[Offline viewer](index.html) · [Release decisions](../../RELEASE_011.md) · [Reproduction](../../tests/release11/README.md) · [Companion source inventory](app-files.sha256)
+[Offline viewer](index.html) · [Release decisions](../../docs/v011/RELEASE.md) · [Reproduction](../../tests/release11/README.md) · [Companion source inventory](app-files.sha256)
 
 The clearest improvement is a reduction in long upper-partial locks on the two chromaharp recordings. The largest remaining error is fourth-partial tracking in Strong. The weak piano attack change helps Standard. Results on individual instrument recordings changed very little.
 

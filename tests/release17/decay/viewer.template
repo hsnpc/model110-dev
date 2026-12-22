@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decay review · MODEL 110</title>
+<style>
+*{box-sizing:border-box}body{color:#182b32;background:#f5f6f2;margin:0;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{margin:auto;max-width:1100px;padding:30px 4vw 60px}h1{letter-spacing:-.045em;font-weight:650;margin:8px 0;font-size:clamp(32px,5vw,56px);line-height:1.1}
+h2{font-size:18px;line-height:1.35;margin:0}p{max-width:74ch;margin:12px 0;color:#42555c}
+a{color:#126451;text-underline-offset:3px}header{color:#116651;font-weight:700;font-size:12px;letter-spacing:.14em}section{margin:24px 0;display:flex;gap:15px;flex-wrap:wrap;align-items:end}
+input,select,button{background:#fff;border:1px solid #a9b6b4;border-radius:6px;min-height:42px;color:inherit;font:inherit;padding:8px;width:100%}button{cursor:pointer;width:auto;padding-inline:18px}
+label{min-width:142px;flex:1;font-weight:600;font-size:13px}input,select{margin-top:4px;font-weight:400;font-size:14px}label:first-child{flex:1.45}
+#stats{background:#13343b;color:#d3e4e7;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:20px;border-radius:10px;margin:24px 0 12px;font-size:13px}
+#stats b{display:block;color:white;font-weight:600;font-size:25px}#list{margin-top:20px}article{padding:18px;background:white;border:1px solid #dce3e1;border-radius:10px;margin-bottom:14px;overflow-wrap:anywhere}small,article p{font-size:13px;color:#53666c}article p{margin:6px 0 14px;max-width:none}
+.strip{display:grid;grid-template-columns:55px 1fr;align-items:center;margin:4px 0;font-size:13px}.track{display:flex;gap:1px;height:16px}.track i{flex:1;min-width:0}.blank{background:#dbe2e3}.right{background:#218567}.other{background:#c0592d}.support{background:#264b80}
+.key{display:inline-block;height:10px;width:12px;margin-inline:10px 4px}.key:first-child{margin-left:0}.fine{font-size:13px}#more{display:block;margin:20px auto}#more[hidden]{display:none}footer{margin-top:24px}
+@media(max-width:650px){#stats{grid-template-columns:repeat(2,1fr)}article{padding:13px}section{gap:10px}}
+</style>
+<main>
+<header>MODEL 110 &nbsp; / &nbsp; MONO &nbsp; / &nbsp; 0.0.16 → 0.0.17</header>
+<h1>Decay review</h1>
+<p>Inspect the 300 gaps flagged on v0.0.16. Each row follows the same audio and start position in both builds. The selected gaps come from 82 excerpts. They do not represent the entire listening bank.</p>
+<section>
+<label>Note or recording<input id="query" type="search" placeholder="C#3, upright, meta_049_3"></label>
+<label>Family<select id="family"><option value="">All families</option></select></label>
+<label>Mode<select id="mode"><option value="">All modes</option><option value="standard">Pro Standard</option><option value="strong">Basic Strong</option><option value="prostrong">Pro Strong</option></select></label>
+<label>Recovery<select id="result"><option value="">All gaps</option><option value="some">Any recovery</option><option value="full">Full recovery</option><option value="part">Partial recovery</option><option value="none">No recovery</option></select></label>
+<button id="reset">Reset</button>
+</section>
+<div id="stats" aria-live="polite"></div>
+<div class="fine"><span class="key right"></span>Within 50 cents <span class="key blank"></span>Blank <span class="key other"></span>Other pitch <span class="key support"></span>Both evidence checks</div>
+<p class="fine">Each strip spans one original gap. The evidence strip marks positions with a falling periodic signal and spectral support for the labeled note. Some positions reuse the same audio window. Hover for the time after onset. The screen cannot establish whether a musician still hears the note.</p>
+<div id="list"></div>
+<button id="more">Show next 20</button>
+<footer><a href="gaps.csv">All gaps</a> &nbsp; · &nbsp; <a href="crosscheck.csv">Individual readings</a> &nbsp; · &nbsp; <a href="README.md">Method and limitations</a></footer>
+</main>
+<script>
+"use strict";
+const events=%%EVENTS%%;
+const el=id=>document.getElementById(id);
+const modes={standard:"Pro Standard",strong:"Basic Strong",prostrong:"Pro Strong"};
+const reasons={no_candidate:"Missing candidate",level:"Low musical energy",front:"Input gate",tracker:"Tracker",settling:"Settling"};
+for(const value of [...new Set(events.map(g=>g.family))].sort())el("family").add(new Option(value,value));
+events.sort((a,b)=>b.match-a.match||b.hops-a.hops||a.id.localeCompare(b.id));
+function node(tag,text,cls=""){const e=document.createElement(tag);e.textContent=text;e.className=cls;return e}
+function card(g){
+ const c=node("article","");
+ c.append(node("h2",g.instrument+" · "+g.note+" · "+g.match+" of "+g.hops+" recovered"));
+ c.append(node("small",g.id+" · "+g.family));
+ c.append(node("p",[reasons[g.stage],modes[g.mode],g.rate/1000+" kHz",g.route==="mic"?"Simulated mic":"Direct",Math.round(g.start_ms)+"–"+Math.round(g.end_ms)+" ms"].join("  ·  ")));
+ for(const [key,marks] of [["0.0.16","-".repeat(g.hops)],["0.0.17",g.new],["Checks",g.strict]]){
+  const row=node("div","","strip"),line=node("div","","track");
+  row.append(node("span",key),line);
+  for(let j=0;j<marks.length;j++){
+   const mark=marks[j],color=mark==="1"?"support":mark==="0"?"":mark==="-"?"blank":mark==="+"?"right":"other";
+   const cell=node("i","",color);
+   cell.title=g.times[j]+" ms · "+({support:"Both checks",blank:"Blank",right:"Within 50 cents",other:"Other pitch"}[color]||"Insufficient evidence");
+   line.append(cell);
+  }
+  c.append(row);
+ }
+ return c;
+}
+let limit=20;
+function selected(){
+ const q=el("query").value.toLowerCase().trim();
+ return events.filter(g=>{
+  if(![g.note,g.id,g.instrument,g.family].join(" ").toLowerCase().includes(q))return false;
+  for(const k of ["family","mode"])if(el(k).value&&g[k]!==el(k).value)return false;
+  const pick=el("result").value;
+  return !pick||(pick==="some"&&+g.match>0)||(pick==="full"&&g.match===g.hops)||(pick==="part"&&+g.match>0&&g.match!==g.hops)||(pick==="none"&&+g.match===0);
+ });
+}
+function show(){
+ const rows=selected(),tot=k=>rows.reduce((s,g)=>s+Number(g[k]),0);
+ let yes=0,checks=0;
+ for(const g of rows)for(let i=0;i<g.new.length;i++)if(g.strict[i]==="1"){checks++;if(g.new[i]==="+")yes++}
+ const stats=el("stats");stats.replaceChildren();
+ for(const [name,value] of [["Selected gaps",rows.length],["Excerpts",new Set(rows.map(g=>g.id)).size],["Recovered positions",tot("match")+" / "+tot("hops")],["Recovered with both checks",yes+" / "+checks]]){
+  const cell=node("div","");cell.append(node("b",value),name);stats.append(cell);
+ }
+ el("list").replaceChildren(...rows.slice(0,limit).map(card));
+ if(!rows.length)el("list").append(node("p","No matching gaps. Try a different note or clear the filters."));
+ el("more").hidden=rows.length<=limit;
+}
+for(const k of ["query","family","mode","result"])el(k).oninput=()=>{limit=20;show()};
+el("reset").onclick=()=>{for(const k of ["query","family","mode","result"])el(k).value="";limit=20;show()};
+el("more").onclick=()=>{limit+=20;show()};
+show();
+</script>
+</html>

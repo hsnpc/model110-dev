@@ -1,6 +1,6 @@
 # MONO gate review
 
-[Measured counts](../../../validation/v014/gates/summary.csv) · [One change per probe](../../../validation/v014/gates/bypass.csv) · [Engineering decisions](../../../RELEASE_014.md)
+[Measured counts](../../../validation/v014/gates/summary.csv) · [One change per probe](../../../validation/v014/gates/bypass.csv) · [Engineering decisions](../../../docs/v014/RELEASE.md)
 
 These diagnostics operate on complete recordings of take 2607. Reuse the acquisition labels, thresholds and sample clocks from [the field panel](../field/README.md). For each build there are 70 certain changes × 9 starting offsets × 2 MIC profiles. The profiles are Standard at −66 dB and Basic Strong at −68 dB. Pro Strong at −66 dB has a separate full release comparison in the field panel.
 

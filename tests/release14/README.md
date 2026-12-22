@@ -1,6 +1,6 @@
 # Reproduce v0.0.14
 
-[Validation report](../../validation/v014/README.md) · [Decisions](../../RELEASE_014.md) · [Pre-release plan](../../PLAN_014.md) · [Android checks](../../validation/v014/android.md)
+[Validation report](../../validation/v014/README.md) · [Decisions](../../docs/v014/RELEASE.md) · [Pre-release plan](../../docs/v014/PLAN.md) · [Android checks](../../validation/v014/android.md)
 
 Use the development kit as the working directory. Keep older validation directories in place. Some records are compact deltas against exact preceding versions. The companion Android ZIP contains only the application project and its local SDK setting.
 

@@ -1,6 +1,6 @@
 # MODEL 110 · MONO v0.0.9 → v0.0.10
 
-[Open the offline chromaharp comparison](index.html) · [Engineering decisions](../../RELEASE_010.md) · [Reproduction guide](../../tests/release10/README.md)
+[Open the offline chromaharp comparison](index.html) · [Engineering decisions](../../docs/v010/RELEASE.md) · [Reproduction guide](../../tests/release10/README.md)
 
 The main gain is recovery of the same string when the third harmonic takes over. A second check addresses false sub-bass selection. The ordinary pitch response is unchanged on the earlier controlled motion and beat panels. An independent attack sharing a ringing third can take an additional hop.
 

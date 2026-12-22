@@ -1,6 +1,6 @@
 # MODEL 110 · v0.0.15 to v0.0.16 validation
 
-[Engineering record](../../RELEASE_016.md) · [Interactive gate review](gates/index.html) · [Reproduction](../../tests/release16/README.md) · [App hashes](app-files.sha256) · [Development kit hashes](checksums.sha256)
+[Engineering record](../../docs/v016/RELEASE.md) · [Interactive gate review](gates/index.html) · [Reproduction](../../tests/release16/README.md) · [App hashes](app-files.sha256) · [Development kit hashes](checksums.sha256)
 
 The main gains are earlier or additional acquisitions on quiet notes, fewer low substitutions on pickup fifths, and more timely top-octave transitions. Sustained errors in the main recording bank and aggregate response during tuning are unchanged. This report also records the new gaps and interference tradeoffs. All measurements are from portable C++ host runs. A repeated note, offset or transformed waveform is a test condition. It does not add another independent recording.
 
@@ -32,7 +32,7 @@ The [5,252 derived cases](range/probes-summary.csv) per setting gained 51 stable
 
 The [protocol](gates/README.md) and [decision table](gates/review.csv) refer to v0.0.15 source positions. We reproduced 16,998 reference trials before rerunning every exposed trial for each of 32 mutable checks, for 174,646 isolated bypasses. Two checks protect frequency bounds and valid targets. Both versions passed 8,282 [contract cases](bounds/README.md) with those checks active. Selected combinations and low-register challenges expose interactions. The inventory covers 43 candidate exits in one scoring file, nine of which had earlier individual probes. It does not exhaust all possible rejections in the engine.
 
-Only line 1252 received a conditional exception among the 34. We kept the other 31 mutable checks and both contracts. Five single bypasses left the captured stream unchanged. Three more changed the stream without changing its coarse status. Their necessity remains uncertain. For instance, 1667 affected 13 status tracks when paired with 1684. Earlier work on two separate weak-start checks led to additional changes. The [engineering record](../../RELEASE_016.md) describes these and the decisions outside scoring.
+Only line 1252 received a conditional exception among the 34. We kept the other 31 mutable checks and both contracts. Five single bypasses left the captured stream unchanged. Three more changed the stream without changing its coarse status. Their necessity remains uncertain. For instance, 1667 affected 13 status tracks when paired with 1684. Earlier work on two separate weak-start checks led to additional changes. The [engineering record](../../docs/v016/RELEASE.md) describes these and the decisions outside scoring.
 
 ## Other paired measurements
 

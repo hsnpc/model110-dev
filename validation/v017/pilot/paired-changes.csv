@@ -1,0 +1,6 @@
+id,rate,route,mode,screen15,screen16,late15,late16
+meta_049_3,48000,direct,standard,0,1,+++++++++++++++++++++,+++------------------
+meta_049_3,48000,direct,strong,0,1,+++++++++++++++++++++,++++-----------------
+orch_celloenspizz_057_v2_187df4,48000,mic,standard,1,0,----------------+++++,----------------+++++
+orch_celloensspic_064_v2_1daf39,48000,direct,strong,1,0,---------------------,---------------------
+orch_celloensspic_064_v2_1daf39,48000,mic,prostrong,1,0,---------------------,---------------------

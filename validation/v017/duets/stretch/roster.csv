@@ -1,0 +1,49 @@
+pair,family,instrument,note,fixed,moving,ratio,carrier_hz,initial_hz
+0,Bowed,ViolinArco,E5,orch_violinenssusvib_076_v2_030c09,orch_sviolintrem_076_v2_aa1b19,0.72,645.2777097643971,648.640987553332
+1,Bowed,ViolaArco,A3,iop_viola_arco_sulc_pp_c3b3_057,iop_viola_arco_sulc_ff_c3b3_057,0.72,223.01955114285227,221.86316923475505
+2,Bowed,CelloArco,E4,orch_celloensspic_064_v1_d0892c,orch_celloenstrem_064_v1_4cb619,1.1764705882352942,327.36956212071067,330.98217517676494
+3,Bowed,DoubleBassArco,G#2,orch_contrabasssusvb_044_v3_93ffb0,orch_contrabassspic_044_v1_5d8548,1.1764705882352942,106.85616830519137,105.68985175496294
+4,Bowed,ViolinArco,C6,orch_sviolinspic_084_v2_28788d,orch_sviolinvib_084_f_7ec8e0,1.0,1050.9850121623947,1066.8880219173611
+5,Bowed,DoubleBassArco,A3,iop_bass_arco_mf_suld_c3b3_057,iop_bass_arco_pp_suld_c3b3_057,1.0,216.1456083379744,212.9237465799668
+6,Brass,Horn,D3,orch_fhornsus_050_v2_9155ef,orch_fhornstac_050_v2_aa488c,1.1764705882352942,143.7192711184088,145.30525275911347
+7,Brass,BbTrumpetNonVibrato,E4,iop_trumpet_novib_pp_c4b4_064,iop_trumpet_novib_ff_c4b4_064,1.1764705882352942,334.1517717591965,330.5045631059926
+8,Brass,BassTrombone,A2,iop_basstrombone_pp_c2b2_045,iop_basstrombone_ff_c2b2_045,1.0,109.24648464022934,110.89955094548023
+9,Brass,Trumpet,A5,orch_trumpetsus_081_v3_0cd9d6,orch_trumpetharmonmutesus_081_v1_d005e7,1.0,905.6813337919657,892.1812674398287
+10,Brass,TenorTrombone,G3,iop_tenortrombone_ff_c3b3_055,iop_tenortrombone_mf_c3b3_055,0.72,196.8372851767801,197.86322867250544
+11,Brass,Tuba,F2,orch_tubasus_041_v1_ae5f0a,orch_tubasus_041_v2_e31fda,0.72,85.77744151350174,85.33267565785913
+12,Free reed,DiatonicHarmonica,C6,ext_diatonicharmonica_084_2a411eda,ext_diatonicharmonica_084_f853e42f,1.0,1024.3145152916343,1039.8139596607984
+13,Free reed,ChromaticHarmonica,C3,ext_chromaticharmonica_048_f16582f8,ext_chromaticharmonica_048_33692555,1.0,132.60821850189657,130.63156326807513
+14,Free reed,DiatonicHarmonica,C4,ext_diatonicharmonica_060_5e5cfb0c,ext_diatonicharmonica_060_54f247f1,0.72,259.83339364639244,261.1876816815294
+15,Free reed,ChromaticHarmonica,G4,ext_chromaticharmonica_067_cb97dc5e,ext_chromaticharmonica_067_4b271bde,0.72,403.43516965944747,401.34331211200987
+16,Free reed,DiatonicHarmonica,C5,ext_diatonicharmonica_072_e6b2f8a8,ext_diatonicharmonica_072_acc2212d,1.1764705882352942,525.4925060811973,531.2914602540585
+17,Free reed,DiatonicHarmonica,E5,ext_diatonicharmonica_076_0ff58c05,ext_diatonicharmonica_076_d70ec8e7,1.1764705882352942,647.704989217205,640.6354015595981
+18,Organ,PipeOrgan,D#5,orch_organloud_075_loud_cd5305,orch_organquiet_075_quiet_f7547d,0.72,609.0610547926875,612.2355663040761
+19,Organ,PipeOrgan,D#3,orch_organloud_051_loud_aeb0fb,orch_organquiet_051_quiet_eb92c5,0.72,157.69863695029088,156.88095146143388
+20,Organ,PipeOrgan,F#4,orch_organloud_066_loud_5b0043,orch_organquiet_066_quiet_7ad420,1.1764705882352942,367.4599092521554,371.5149303028033
+21,Organ,PipeOrgan,D#6,orch_organquiet_087_quiet_ce6f6f,orch_organloud_087_loud_92185a,1.1764705882352942,1280.826825436752,1266.8468227080666
+22,Organ,PipeOrgan,A2,orch_organquiet_045_quiet_f19bf4,orch_organloud_045_loud_d0c1af,1.0,110.4711911515924,112.14278913842939
+23,Organ,PipeOrgan,A3,orch_organquiet_057_quiet_c39ec6,orch_organloud_057_loud_4b58d8,1.0,216.1456083379744,212.9237465799668
+24,Piano,FeltUpright,E3,meta_052_3,meta_052_2,1.1764705882352942,161.31942744109924,163.09963164210566
+25,Piano,KawaiUpright,A4,kw_069_H,kw_069_L,1.1764705882352942,446.03910228570453,441.17066281893415
+26,Piano,Piano,A2,iowa_piano_pp_a2,iowa_piano_mf_a2,1.0,109.24648464022934,110.89955094548023
+27,Piano,FeltUpright,D#5,meta_075_3,meta_075_1,1.0,640.413412718376,630.8674242543116
+28,Piano,KawaiUpright,C6,kw_084_H,kw_084_L,0.72,1050.9850121623947,1056.4628932272774
+29,Piano,Piano,A3,iowa_piano_ff_a3,iowa_piano_mf_a3,0.72,216.1456083379744,215.02486861037715
+30,Pitched percussion,WaterGlass,D#6,plk_gla_087_053,plk_gla_087_052,1.0,1218.122109585375,1236.554159107774
+31,Pitched percussion,Mbira,G#4,ext_mbira_068_2c8c23c2,ext_mbira_068_1ba3cb11,1.0,421.0048510990789,414.7293619039857
+32,Pitched percussion,Hang,A3,plk_han_057_001,plk_han_057_002,0.72,218.4929692804587,219.63178523442636
+33,Pitched percussion,Kalimba,D#5,ext_kalimba_075_d519b86c,ext_kalimba_075_a3f24996,0.72,640.413412718376,637.092795847006
+34,Pitched percussion,VibraphoneSustain,A4,iop_vibraphone_sustain_pp_c4b4_069,iop_vibraphone_sustain_mf_c4b4_069,1.1764705882352942,441.8847646063696,446.7610843825491
+35,Pitched percussion,TubularBells,E5,ext_tubularbells_076_b03894bf,ext_tubularbells_076_33164047,1.1764705882352942,647.704989217205,640.6354015595981
+36,Plucked,ElectricGuitar,A#5,plk_eg_082_108,plk_eg_082_107,0.72,912.56048864586,917.316881709
+37,Plucked,Guitar,A2,iop_guitar_pp_sule_e2b2_stereo_045,iop_guitar_mf_sule_e2b2_stereo_045,0.72,111.50977557142613,110.93158461737752
+38,Plucked,CelloPizz,D3,orch_celloenspizz_050_v1_434925,iop_cello_pizz_mf_suld_d3b3_050,1.1764705882352942,145.82656162575265,147.43579779614055
+39,Plucked,ViolinPizz,G4,orch_sviolinpizz_067_f_006bd7,orch_sviolinpizz_067_p_8117f0,1.1764705882352942,403.43516965944747,399.0317447305829
+40,Plucked,ViolaPizz,B3,orch_violaenspizz_059_v1_3114d2,orch_violaenspizz_059_v2_5d4d54,1.0,247.99943899838533,251.7520495988951
+41,Plucked,DanTranh,B4,ext_dantranh_071_ca19d788,ext_dantranh_071_cf8b437e,1.0,485.23048453623653,477.9976494397108
+42,Woodwind,AltoSaxVibrato,A#4,iop_altosax_vib_mf_c4b4_070,iop_altosax_vib_ff_c4b4_070,1.1764705882352942,456.28024432293,461.31542217264365
+43,Woodwind,Flute,C5,orch_fluteexpvib_072_v1_af29be,orch_flutesusnv_072_v3_9e09ce,1.1764705882352942,530.4328740075863,524.6432911547429
+44,Woodwind,Bassoon,G3,orch_bassoonsus_055_v2_74f59f,orch_bassoonvib_055_v1_acd5d0,1.0,194.6551062546372,197.60053555933519
+45,Woodwind,Oboe,F6,orch_oboesusnv_089_v3_9c24e5,orch_oboesusnv_089_v1_4b9f2e,1.0,1437.6795020093284,1416.2494824803057
+46,Woodwind,EbClarinet,E4,iop_ebclar_mf_c4b4_064,iop_ebclar_pp_c4b4_064,0.72,331.039534986855,332.76495940247156
+47,Woodwind,Bagpipe,D5,plk_bag_074_016,plk_bag_074_017,0.72,577.0395446267103,574.0475285176133

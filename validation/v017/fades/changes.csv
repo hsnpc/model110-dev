@@ -1,0 +1,11 @@
+job,mode,scene,family,id,early_ok,late_ok,all_ok,eligible,supported_hits,supported_blank,supported_off,gap3,other3,oct3,prior3,late_blank,late_other,voiced_mute,after100,status_changed,stream_changed,old_early,new_early,old_late,new_late
+318,standard,dry,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,1,1,--+++++++++++++++++++,--+++++++++++++++++++,+++++++++++++++++----,++++++++++++++++++---
+318,prostrong,dry,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,-1,0,0,0,-1,0,0,0,1,1,---++++++++++++++++++,---++++++++++++++++++,++++++++++++++++++---,+++++++++++++++++++--
+318,basic,dry,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,-1,0,0,0,-1,0,0,0,1,1,---++++++++++++++++++,---++++++++++++++++++,++++++++++++++++++---,+++++++++++++++++++--
+319,standard,fade6,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,1,1,--+++++++++++++++++++,--+++++++++++++++++++,++++++++++++++-------,+++++++++++++++------
+319,prostrong,fade6,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,1,1,---++++++++++++++++++,---++++++++++++++++++,+++++++++++++++------,++++++++++++++++-----
+319,basic,fade6,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,1,1,---++++++++++++++++++,---++++++++++++++++++,+++++++++++++++------,++++++++++++++++-----
+320,standard,fade12,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,1,1,--+++++++++++++++++++,--+++++++++++++++++++,++++++++++++---------,+++++++++++++--------
+320,basic,fade12,Pitched percussion,orch_xylophone_084_ff_b2ceeb,0,0,0,0,1,-1,0,0,0,0,0,-1,0,0,0,1,1,---++++++++++++++++++,---++++++++++++++++++,+++++++++++++--------,++++++++++++++-------
+347,prostrong,restart,Pitched percussion,plk_gla_072_008,0,0,0,0,0,0,0,0,0,0,0,-2,0,0,0,1,1,-----++++++++++++++++,-----++++++++++++++++,----++++++++++--,----++++++++++++
+347,basic,restart,Pitched percussion,plk_gla_072_008,0,0,0,0,0,0,0,0,0,0,0,-2,0,0,0,1,1,-----++++++++++++++++,-----++++++++++++++++,----++++++++++--,----++++++++++++

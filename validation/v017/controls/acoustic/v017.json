@@ -1,0 +1,7 @@
+{
+  "core": "36760993a092db969989ca4a9ff0385ff4013d57026c53a7a9ebb75542491b40",
+  "driver": "0afde475b21365b8df63991becef28fde3e18f522f2afb2a2b7d2222009317c3",
+  "trials": 2280,
+  "samples": 570,
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+}

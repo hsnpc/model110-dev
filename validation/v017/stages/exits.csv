@@ -1,0 +1,44 @@
+line,reason,events,clips,matching_exits,primary_events,only_reason
+143,Initial fundamental or coprime harmonic evidence,117,43,184,94,41
+1784,Minimum comb score,66,30,157,59,4
+1363,Insufficient prime and consecutive support,41,18,51,11,2
+797,Dominant upper fundamental,22,7,28,20,5
+1002,Zero qualified tonal components,9,2,9,0,5
+1329,Harmonic order ambiguity without a root,6,5,8,3,1
+1378,Two-note overlap mimicking a lower root,2,2,2,2,0
+942,Upper line without a supporting low series,1,1,1,1,0
+217,Frequency inside the current analysis window,0,0,0,0,0
+221,Resolvable target,0,0,0,0,0
+468,Decaying lower octave after upward switch,0,0,0,0,0
+853,34–55 Hz subharmonic of a buzzing string,0,0,0,0,0
+897,Treble-dominated power with weak low orders,0,0,0,0,0
+908,Isolated treble at 9–68 times the candidate,0,0,0,0,0
+995,"Weak wake, lower line",0,0,0,0,0
+999,"Weak wake, upper line",0,0,0,0,0
+1012,Broadband friction,0,0,0,0,0
+1019,Broadband noise without an onset,0,0,0,0,0
+1022,Weak periodicity without an onset,0,0,0,0,0
+1029,"Strong, low raw purity below 880 Hz",0,0,0,0,0
+1090,"Single-line shape, persistence and concentration",0,0,0,0,0
+1093,Noisy preset far from target,0,0,0,0,0
+1098,"Strong, diffuse spectrum",0,0,0,0,0
+1108,Broad or unstable comb,0,0,0,0,0
+1229,"Automatic MIC below 52 Hz, deep comb",0,0,0,0,0
+1235,Weak low orders at 52–64 Hz,0,0,0,0,0
+1255,Midrange domination without orders 1–4,0,0,0,0,0
+1278,"No low anchor, ladder or calibration exception",0,0,0,0,0
+1283,Weak bass continuation,0,0,0,0,0
+1326,New low line after a high anchor,0,0,0,0,0
+1337,Missing root related to a recent anchor,0,0,0,0,0
+1357,Missing root with insufficient power in orders 1–4,0,0,0,0,0
+1364,Insufficient run with one prime hit,0,0,0,0,0
+1373,No strong second or third harmonic,0,0,0,0,0
+1374,Low-order power share,0,0,0,0,0
+1631,Upper harmonic pair of a midrange note,0,0,0,0,0
+1643,Insufficient first and second partial support,0,0,0,0,0
+1672,Isolated 880–1150 Hz line with weak concentration,0,0,0,0,0
+1681,Weak treble fundamental,0,0,0,0,0
+1687,Diffuse treble spike,0,0,0,0,0
+1693,"Strong, breath-like spectrum",0,0,0,0,0
+1710,Midrange continuum masking a treble spike,0,0,0,0,0
+1765,Treble with competing low components,0,0,0,0,0

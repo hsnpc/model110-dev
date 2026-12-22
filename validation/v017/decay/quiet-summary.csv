@@ -1,0 +1,7 @@
+scene,n,base_locked,lower_locked,base_old,lower_old,base_any,lower_any,release_locked,release_old,release_any
+noise,36,36,36,0,0,0,0,36,0,0
+overtone,36,36,36,45,235,45,235,36,45,45
+quiet,36,36,36,52,492,52,492,36,52,52
+semitone,36,36,36,49,249,50,278,36,49,50
+silence,36,36,36,0,0,0,0,36,0,0
+wrong,36,36,36,49,252,49,252,36,49,49

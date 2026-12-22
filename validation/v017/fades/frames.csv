@@ -1,0 +1,13 @@
+job,mode,scene,family,id,window,hop,prior,now,mask,kind
+318,standard,dry,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,17,-,+,+,gained
+318,prostrong,dry,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,18,-,+,+,gained
+318,basic,dry,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,18,-,+,+,gained
+319,standard,fade6,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,14,-,+,+,gained
+319,prostrong,fade6,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,15,-,+,+,gained
+319,basic,fade6,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,15,-,+,+,gained
+320,standard,fade12,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,12,-,+,+,gained
+320,basic,fade12,Pitched percussion,orch_xylophone_084_ff_b2ceeb,late,13,-,+,+,gained
+347,prostrong,restart,Pitched percussion,plk_gla_072_008,late,14,-,+,.,gained
+347,prostrong,restart,Pitched percussion,plk_gla_072_008,late,15,-,+,.,gained
+347,basic,restart,Pitched percussion,plk_gla_072_008,late,14,-,+,.,gained
+347,basic,restart,Pitched percussion,plk_gla_072_008,late,15,-,+,.,gained

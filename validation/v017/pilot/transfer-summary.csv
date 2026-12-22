@@ -1,0 +1,7 @@
+probe,n,files,gain_files,loss_files,early_delta,late_delta,tail_delta,gained,lost,new_off,new_run,full_delta
+play,64,41,0,0,0,0,0,0,0,0,0,0
+four,64,41,2,0,9,56,16,56,0,0,0,81
+coast,64,41,4,1,18,50,7,52,2,8,0,75
+flux,64,41,5,4,5,9,-16,29,20,28,0,-2
+reentry,64,41,10,1,2,97,17,100,3,0,0,116
+narrow,64,41,1,0,0,35,7,35,0,0,0,42

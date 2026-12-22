@@ -1,0 +1,4 @@
+panel,rows,changed,changed_clips,review_rows,review_clips,lost,gained,new_off,corrected,less_correct,stable_loss,early_loss,late_loss,new_off3,extended_off3,new_oct3,extended_oct3
+native,32470,134,59,6,3,0,757,8,10,0,0,0,0,0,5,1,0
+offset,12160,418,35,2,1,0,4146,2,34,0,0,0,0,0,2,0,2
+balanced,24760,65,26,9,5,2,193,9,82,0,0,0,0,0,6,1,1

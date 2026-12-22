@@ -1,0 +1,5 @@
+[PASS] [SYNTH] 1. Video 10/11 Strong Mode (-66 dB): 4/4 Low-Gain 6E2 Plucks, 0 A6 Spikes, 0 B1 Decay Drops -- strong6E2Plucks=4/4, A6_1742Hz_spikes=0, B1_61Hz_drops=0
+[PASS] 2. Built-In MIC (15.5x Pre-Gain + Strong NS) Multi-Second Sustain (>=2.8s E2, >=3.2s D3) -- E2_sustain=204_fr(4.86s), D3_sustain=232_fr(5.52s)
+[SKIP] [FIELD] 3. video_1844_48k.f32 (disabled)
+
+Video 10/11 (1000031843/1844) Built-In MIC Strong & Sustain Suite failures: 0

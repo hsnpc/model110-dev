@@ -1,0 +1,44 @@
+line,reason
+143,Initial fundamental or coprime harmonic evidence
+217,Frequency inside the current analysis window
+221,Resolvable target
+468,Decaying lower octave after upward switch
+797,Dominant upper fundamental
+853,34–55 Hz subharmonic of a buzzing string
+897,Treble-dominated power with weak low orders
+908,Isolated treble at 9–68 times the candidate
+942,Upper line without a supporting low series
+995,"Weak wake, lower line"
+999,"Weak wake, upper line"
+1002,Zero qualified tonal components
+1012,Broadband friction
+1019,Broadband noise without an onset
+1022,Weak periodicity without an onset
+1029,"Strong, low raw purity below 880 Hz"
+1090,"Single-line shape, persistence and concentration"
+1093,Noisy preset far from target
+1098,"Strong, diffuse spectrum"
+1108,Broad or unstable comb
+1229,"Automatic MIC below 52 Hz, deep comb"
+1235,Weak low orders at 52–64 Hz
+1255,Midrange domination without orders 1–4
+1278,"No low anchor, ladder or calibration exception"
+1283,Weak bass continuation
+1326,New low line after a high anchor
+1329,Harmonic order ambiguity without a root
+1337,Missing root related to a recent anchor
+1357,Missing root with insufficient power in orders 1–4
+1363,Insufficient prime and consecutive support
+1364,Insufficient run with one prime hit
+1373,No strong second or third harmonic
+1374,Low-order power share
+1378,Two-note overlap mimicking a lower root
+1631,Upper harmonic pair of a midrange note
+1643,Insufficient first and second partial support
+1672,Isolated 880–1150 Hz line with weak concentration
+1681,Weak treble fundamental
+1687,Diffuse treble spike
+1693,"Strong, breath-like spectrum"
+1710,Midrange continuum masking a treble spike
+1765,Treble with competing low components
+1784,Minimum comb score

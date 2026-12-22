@@ -1,0 +1,23 @@
+{
+  "stretch": true,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "prefix_checks": 41,
+  "paired_checks": 376,
+  "rows": 652,
+  "inputs": {
+    "tests/release17/duets/run.py": "6a565f2349912bfed187054d4378e2e51dba0f791dfeb945d628a67e6a0b617a",
+    "tests/release17/duets/observer.py": "f23b4555e85a2cca8d87f189ce1edfe3d2c5641bfa54ad40207f5f12a3a9578a",
+    "tests/release16/motion/duets.py": "86870040fc723d8260be0756f91699413c246e1b8f0ddf493be7d4fee70ea55a",
+    "tests/release16/motion/composite.py": "656fe6afe24d1904c396eb046130553b2c2eee17abd1bcda2b5a2a2bc672133a",
+    "tests/motion9/recorded/run.py": "6c8445732b0afa8561d10c628ed45fff5bf8bee917f2dd3de514fb3d7bc3778a",
+    "validation/v016/motion/v016/duets-trials.csv": "6affe71532cbbf9713e169759d6e1ad382f535c5038c06919af16033ee617ac6",
+    "validation/v016/motion/v016/duets-hops.csv.gz": "004b8a30e6cb4354d920109507270748475f0646f20b4fe521e18ca2ef28bc92",
+    "validation/v016/motion/v016/recorded-trials.csv": "8cdcfa0a86dc0f1113f4e052632168edda718055afdca84320c0b13f836950b4",
+    "validation/v016/motion/v016/composite-trials.csv": "4961912144f3a31acbaccaa92a2f3c168b056022c50519f204a6fa69dc15eedc"
+  },
+  "references": {
+    "catalog.csv": "f5ae3452141d8a79848ed1092f8f09b91ca47d66bb83b7163b6e7e8e3f8ef5ec",
+    "sources.csv": "440d761bacd6dbe6a18cceabe511f53d478f0b449fa74329b0d782248f01839f"
+  }
+}

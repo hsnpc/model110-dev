@@ -1,0 +1,2 @@
+Release and history OK, 17 versions, 29 translation units
+Debug observer and silent host input OK, 41 hops

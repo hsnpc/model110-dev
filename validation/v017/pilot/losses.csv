@@ -1,0 +1,9 @@
+id,note,instrument,rate,route,mode,full,common,from_ms,from_500_ms,to_ms,loss_total,loss_late,loss_end,db_early,db_mid,drop_db,cycles,corr,offset_c,lines,supported,evidence
+meta_049_3,C#3,FeltUpright,48000,direct,standard,1,1,572.5,572.5,1073.0,21,18,3,-20.34,-34.42,14.09,22.17,0.99117,0.216,1 2 3 4 5 6 7,1,falling
+orch_trumpetstac_067_v3_fc88e8,G4,Trumpet,48000,direct,standard,1,1,1168.333,1168.333,1192.167,1,0,1,-32.96,-73.44,40.48,9.34,,,,0,no_peak
+orch_violinensspic_069_v1_63ac2d,A4,ViolinArco,48000,direct,standard,0,0,644.0,644.0,667.833,1,1,0,-36.73,-82.71,45.98,10.48,0.95995,8.077,,0,uncertain
+meta_049_3,C#3,FeltUpright,48000,direct,strong,1,1,596.333,596.333,1073.0,20,17,3,-20.34,-34.56,14.22,22.17,0.99109,0.164,1 2 3 4 5 6 7,1,falling
+meta_049_3,C#3,FeltUpright,48000,direct,strong,1,1,1096.833,1096.833,1120.667,1,0,1,-20.34,-32.13,11.8,3.3,,,,0,short
+orch_clarinetstac_082_v2_b49882,A#5,Clarinet,48000,mic,strong,0,0,143.5,501.0,548.667,17,2,0,-37.78,-66.12,28.34,44.44,0.68352,-13.67,,0,uncertain
+orch_celloenspizz_071_v1_ded9d0,B4,CelloPizz,44100,direct,standard,1,1,690.476,690.476,714.286,1,1,0,-43.63,-87.22,43.59,11.75,0.94087,5.328,,0,uncertain
+orch_celloenspizz_071_v2_016e6c,B4,CelloPizz,44100,direct,standard,1,1,380.952,500.0,619.048,10,5,0,-36.82,-77.1,40.28,58.79,0.95973,-6.926,,0,uncertain

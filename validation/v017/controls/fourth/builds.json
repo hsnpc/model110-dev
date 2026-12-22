@@ -1,0 +1,18 @@
+{
+  "v016": {
+    "core_sha256": "d9722ce1a64a40146775a73abb2e8d5c02bfd03e5b32493421ffb0a83ee32d06",
+    "driver_sha256": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+    "driver_binary_sha256": "c94f14c796da090b700e3c204c80f1506ac67cdaa00325b3fd5f640f57c048e3",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "batch_driver_sha256": "fbe32c13e717faa7cb792b7daa57cb70feb14e40e78be4048f44033be935b1b2",
+    "binary_sha256": "9195a9f329f4e00e12158754ec4d703a96346441c5e6a9fa33b34288eb850149"
+  },
+  "v017": {
+    "core_sha256": "36760993a092db969989ca4a9ff0385ff4013d57026c53a7a9ebb75542491b40",
+    "driver_sha256": "42130a033dd1376026d4cf396cf0c01aef1b2a940e4795e7b6c548595fd0a706",
+    "driver_binary_sha256": "768d2cac825033a691ddf8417cd007e9ce487bf0d0c3a0c7fc312628487bc148",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "batch_driver_sha256": "fbe32c13e717faa7cb792b7daa57cb70feb14e40e78be4048f44033be935b1b2",
+    "binary_sha256": "387f2b8442f9c075eeaffad263201365d71f58b9f1f4bbcec9ebc17ca58bfe43"
+  }
+}

@@ -1,6 +1,6 @@
 # MODEL 110 v0.0.14 validation
 
-[Compare a strike or turn](field/index.html) · [Engineering record](../../RELEASE_014.md) · [Reproduction guide](../../tests/release14/README.md) · [Android and package verification](android.md)
+[Compare a strike or turn](field/index.html) · [Engineering record](../../docs/v014/RELEASE.md) · [Reproduction guide](../../tests/release14/README.md) · [Android and package verification](android.md)
 
 This release improves recognition of short note changes in the new kalimba recording. It also reduces several long jumps to upper partials on chromaharp. Some new short and sustained errors remain. Tuning response on the measured movements did not get faster. The Android release build and tests on a phone are outstanding.
 

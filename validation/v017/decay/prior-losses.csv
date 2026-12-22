@@ -1,0 +1,5 @@
+id,note,family,rate,route,mode,late15,late16,late17,lost,restored
+meta_049_3,C#3,Piano,48000,direct,standard,+++++++++++++++++++++,+++------------------,+++++++++++++++++++++,18,18
+meta_049_3,C#3,Piano,48000,direct,strong,+++++++++++++++++++++,++++-----------------,+++++++++++++++++++++,17,17
+orch_celloenspizz_071_v1_ded9d0,B4,Plucked,44100,direct,standard,+++++++++------------,++++++++-------------,++++++++-------------,1,0
+orch_celloenspizz_071_v2_016e6c,B4,Plucked,44100,direct,standard,+++++----------------,---------------------,---------------------,5,0

@@ -1,0 +1,33 @@
+group,criterion,clips,hops,on,gained_clips,off,remaining
+all,raw,82,7339,638,19,0,6701
+all,supported,82,6247,638,19,0,5609
+all,spectral,57,4863,635,18,0,4228
+all,both,57,3862,583,16,0,3279
+500-1000,raw,82,4411,488,15,0,3923
+500-1000,supported,79,3954,488,15,0,3466
+500-1000,spectral,56,2921,486,15,0,2435
+500-1000,both,54,2485,473,14,0,2012
+disjoint,raw,37,4180,582,13,0,3598
+disjoint,supported,37,4065,582,13,0,3483
+disjoint,spectral,30,3197,581,13,0,2616
+disjoint,both,30,2792,532,11,0,2260
+Bowed,raw,34,2708,26,5,0,2682
+Bowed,supported,34,2203,26,5,0,2177
+Bowed,spectral,16,1189,26,5,0,1163
+Bowed,both,16,878,26,5,0,852
+Organ,raw,1,116,0,0,0,116
+Organ,supported,1,116,0,0,0,116
+Organ,spectral,1,69,0,0,0,69
+Organ,both,1,59,0,0,0,59
+Piano,raw,13,1312,41,1,0,1271
+Piano,supported,13,1088,41,1,0,1047
+Piano,spectral,10,816,39,1,0,777
+Piano,both,10,640,39,1,0,601
+Pitched percussion,raw,11,1732,322,6,0,1410
+Pitched percussion,supported,11,1657,322,6,0,1335
+Pitched percussion,spectral,11,1659,321,5,0,1338
+Pitched percussion,both,11,1409,273,3,0,1136
+Plucked,raw,23,1471,249,7,0,1222
+Plucked,supported,23,1183,249,7,0,934
+Plucked,spectral,19,1130,249,7,0,881
+Plucked,both,19,876,245,7,0,631

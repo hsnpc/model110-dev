@@ -1,6 +1,6 @@
 # MODEL 110 · v0.0.12 replay guide
 
-[Results](../../validation/v012/README.md) · [Implementation notes](../../RELEASE_012.md) · [Offline event comparison](../../validation/v012/index.html)
+[Results](../../validation/v012/README.md) · [Implementation notes](../../docs/v012/RELEASE.md) · [Offline event comparison](../../validation/v012/index.html)
 
 ## Verify an extracted release
 
