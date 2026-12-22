@@ -1,0 +1,4 @@
+set,id,mode,align,path,sign,frame,ms,move,dev3,dev4,delta,spectrum
+base,meta_021_3,basic,0,notch,0,53,897.0,0,-30.88197605,-30.77350811,0.10846794,
+base,meta_021_3,prostrong,0,notch,0,53,897.0,0,-30.95030168,-30.85214553,0.09815614,
+transfer,orch_harp_028_f_70f534,basic,0,historical,1,62,1000.0,12.0,-14.00226433,-13.63484278,0.36742154,-24.33825361

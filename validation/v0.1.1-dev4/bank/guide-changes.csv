@@ -1,0 +1,11 @@
+id,tick,ms,rate,route,mode,family,note,band,source,dev3_c,dev4_c
+meta_033_1,700,690.4762,44100,mic,prostrong,Piano,A1,A0-B1,upper_only,-0.6514,-0.2337
+meta_023_1,900,904.7619,44100,mic,strong,Piano,B0,A0-B1,upper_only,-2.3325,-2.0556
+meta_033_1,700,690.4762,44100,mic,strong,Piano,A1,A0-B1,upper_only,-0.6506,-0.2333
+meta_023_3,900,906.1667,48000,direct,strong,Piano,B0,A0-B1,upper_only,-2.2419,-2.0791
+meta_023_1,900,906.1667,48000,mic,prostrong,Piano,B0,A0-B1,upper_only,-2.6975,-2.3099
+meta_022_3,900,906.1667,48000,mic,standard,Piano,A#0,A0-B1,upper_only,-3.6414,-3.4982
+meta_023_1,900,906.1667,48000,mic,standard,Piano,B0,A0-B1,upper_only,-2.6763,-2.292
+meta_026_3,700,691.6667,48000,mic,standard,Piano,D1,A0-B1,upper_only,1.362,1.5788
+meta_023_1,900,906.1667,48000,mic,strong,Piano,B0,A0-B1,upper_only,-2.6987,-2.3114
+meta_023_3,900,906.1667,48000,mic,strong,Piano,B0,A0-B1,upper_only,-2.2393,-2.0687

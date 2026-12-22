@@ -1,0 +1,28 @@
+--- final/mono/settling.cpp
++++ five/mono/settling.cpp
+@@ -211,11 +211,8 @@
+ 
+     // A cycle can leave the history while the underlying tracker still
+     // lags. Re-measure both orders before handing back the output.
+-    constexpr unsigned maxHops = 5;
+-    // A confirmed plateau may outlast the moving blend. Refit the tone
+-    // for at most three more hops while the internal estimate converges.
+-    constexpr unsigned plateauHops = maxHops + 3;
+-    if (recentCycle && cycle_.age < plateauHops && 2.0 * cycle_.live < input_.rate_ * 0.39 &&
++    constexpr unsigned maxHops = 5;  // About 119 ms, with fresh evidence on every hop.
++    if (recentCycle && cycle_.age < maxHops && 2.0 * cycle_.live < input_.rate_ * 0.39 &&
+         std::abs(cents(guide, cycle_.live)) < 24.0) {
+         const auto half = 2 * ((n + 2) / 4);
+         const auto root = localSlope(input_, end, cycle_.live, half);
+@@ -226,10 +223,7 @@
+         // The shorter fit is about three quarters of a hop more recent.
+         const bool steady = std::abs(root.offset) < 1.0 && root.spread < 0.4 &&
+                             std::abs(history.offset) < 0.6 && history.spread < 0.4;
+-        if ((cycle_.age < maxHops || (steady && std::abs(previous.offset) < 1.0 &&
+-                                      previous.spread < 0.4 && std::abs(upper.offset) < 1.0 &&
+-                                      std::abs(cents(cycle_.live, cycle_.output)) < 0.5)) &&
+-            root.level > std::max(gate * 2.0, cycle_.level * 0.78) &&
++        if (root.level > std::max(gate * 2.0, cycle_.level * 0.78) &&
+             root.level < cycle_.level * 1.22 && std::abs(root.offset) < 11.0 &&
+             upper.level > std::max(gate * 2.0, root.level * 0.14) &&
+             std::abs(upper.offset - root.offset) < 1.25 &&

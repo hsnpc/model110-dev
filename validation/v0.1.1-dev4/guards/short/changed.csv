@@ -1,0 +1,16 @@
+id,mode,path,t_s,dev3,dev4
+iowa_piano_mf_f1,standard,fine,0.66667,-16.17078,-15.73384
+iowa_piano_mf_f1,standard,medium,0.88095,9.31751,9.5483
+iowa_piano_mf_f1,strong,medium,0.88095,9.28488,9.48373
+orch_bassoonsus_034_v1_266347,standard,reverse,1.02381,11.07067,11.1205
+orch_bassoonsus_034_v1_266347,strong,reverse,1.02381,11.07055,11.12039
+orch_bassoonsus_034_v2_6d3a27,standard,fine,0.92857,0.53449,0.47498
+orch_bassoonsus_034_v2_6d3a27,strong,fine,0.92857,0.53449,0.47499
+orch_bassoonsus_034_v2_6d3a27,standard,medium,0.7381,-10.03615,-10.06979
+orch_bassoonsus_034_v2_6d3a27,strong,medium,0.7381,-10.03615,-10.0698
+orch_bassoonsus_034_v2_6d3a27,standard,late,0.78571,-2.59802,-2.50971
+orch_bassoonsus_034_v2_6d3a27,strong,late,0.78571,-2.59804,-2.50973
+orch_bassoonsus_034_v2_6d3a27,standard,reverse,1.02381,11.5434,11.5777
+orch_bassoonsus_034_v2_6d3a27,standard,reverse,1.04762,11.50955,11.55244
+orch_bassoonsus_034_v2_6d3a27,strong,reverse,1.02381,11.54351,11.57784
+orch_bassoonsus_034_v2_6d3a27,strong,reverse,1.04762,11.50965,11.55254

@@ -1,0 +1,199 @@
+--- final/mono/settling.cpp
++++ three/mono/settling.cpp
+@@ -149,13 +149,22 @@
+ 
+ }  // namespace
+ 
+-void MonoEngine::balanceBass(Pitch& pitch, const HopEvidence& hop, double lag) const noexcept {
++// A new direction can outrun both the re-pluck limiter and the velocity
++// accumulated on the previous leg. Verify a sustained physical displacement
++// in the PCM history before using a newer observation for this frame alone.
++void MonoEngine::refineTurn(Pitch& pitch, const HopEvidence& hop) noexcept {
++    const auto n = input_.hop_;
++    const auto end = input_.end_;
++    const bool continuing = turn_.end + n == end && turn_.target == pitch.targetHz;
++    const double guide = hop.turnCandidateHz;
++    const double lag = cents(guide, pitch.hz);
+     // A weak bass fundamental can leave a single lower partial driving the
+     // fast follower against the spectrum and the rest of the phase bank.
+     // Require a coherent, independent upper group at its amplitude crests.
+-    if (noteTrackHops_ >= 24 &&
+-        !hop.onsetActive && !hop.hardPluckOnset &&
+-        motionOutputHz_ <= 0.0 && lastPegSlew01_ > 0.0 &&
++    if (noteTrackHops_ >= 24 && guide * n < 3.0 * input_.rate_ &&
++        !hop.onsetActive && !hop.hardPluckOnset && !hop.inAttackBlank &&
++        !hop.semitoneSwitchOnset && !semitoneOverlapHops_ &&
++        postDipHz_ <= 0.0 && motionOutputHz_ <= 0.0 && lastPegSlew01_ > 0.0 &&
+         lockIn_.trackConfidence(0) < 0.25 && lockIn_.trackConfidence(1) >= 0.60 &&
+         std::abs(lag) < 2.0) {
+         const double low = lockIn_.trackCentsRelativeTo(1, pitch.hz) - fletcher_.stretchAtOrder(1);
+@@ -178,106 +187,77 @@
+             }
+         }
+     }
+-}
+-
+-bool MonoEngine::followCycle(Pitch& pitch, double guide, double gate, bool continuing) noexcept {
+-    const auto n = input_.hop_;
+-    const auto end = input_.end_;
+-    // An independently verified cycle supersedes a stale plateau, even
+-    // if the previous motion follower is still catching up.
+-    CycleFit fit;
+-    const double line = oscillatingLine(input_, guide, gate, fit);
+-    const bool recentCycle = cycle_.end + n == end && cycle_.target == pitch.targetHz;
+-    const auto valid = [&](double hz) {
+-        return hz > 0.0 && std::abs(cents(hz, pitch.targetHz)) <= 50.0 &&
+-               insideChromaticRange(hz, ctx_.config_.referenceHz);
+-    };
+-    if (valid(line)) {
+-        double output = line;
+-        const double origin = recentCycle ? cycle_.output : (continuing ? turn_.hz : pitch.hz);
+-        const double step = cents(line, origin);
+-        // Ease an initial jump against the measured motion while the
+-        // carrier is moving. A stationary line needs no such ramp.
+-        if (step * fit.motion < 0.0 && std::abs(fit.motion) > 0.15 &&
+-            std::abs(step) > 4.0 && std::abs(step) < 36.0) {
+-            const double eased = origin * std::exp2(std::copysign(4.0, step) / 1200.0);
+-            if (valid(eased)) output = eased;
+-        }
+-        cycle_ = {end, pitch.targetHz, fit.live, fit.level, fit.center, output, 0};
+-        pitch = tracked(output, pitch.targetHz);
+-        turn_ = {};
+-        return true;
+-    }
+-
+-    // A cycle can leave the history while the underlying tracker still
+-    // lags. Re-measure both orders before handing back the output.
+-    constexpr unsigned maxHops = 5;
+-    // A confirmed plateau may outlast the moving blend. Refit the tone
+-    // for at most three more hops while the internal estimate converges.
+-    constexpr unsigned plateauHops = maxHops + 3;
+-    if (recentCycle && cycle_.age < plateauHops && 2.0 * cycle_.live < input_.rate_ * 0.39 &&
+-        std::abs(cents(guide, cycle_.live)) < 24.0) {
+-        const auto half = 2 * ((n + 2) / 4);
+-        const auto root = localSlope(input_, end, cycle_.live, half);
+-        const auto upper = localSlope(input_, end, 2.0 * cycle_.live, half);
+-        const auto history = localSlope(input_, end, cycle_.live);
+-        const auto previous = localSlope(input_, end - n, cycle_.live, half);
+-        // A hop is twice the distance between the long-window phase slopes.
+-        // The shorter fit is about three quarters of a hop more recent.
+-        const bool steady = std::abs(root.offset) < 1.0 && root.spread < 0.4 &&
+-                            std::abs(history.offset) < 0.6 && history.spread < 0.4;
+-        if ((cycle_.age < maxHops || (steady && std::abs(previous.offset) < 1.0 &&
+-                                      previous.spread < 0.4 && std::abs(upper.offset) < 1.0 &&
+-                                      std::abs(cents(cycle_.live, cycle_.output)) < 0.5)) &&
+-            root.level > std::max(gate * 2.0, cycle_.level * 0.78) &&
+-            root.level < cycle_.level * 1.22 && std::abs(root.offset) < 11.0 &&
+-            upper.level > std::max(gate * 2.0, root.level * 0.14) &&
+-            std::abs(upper.offset - root.offset) < 1.25 &&
+-            root.spread < 3.0 && previous.level > gate &&
+-            std::abs(root.offset - previous.offset - 2.0 * history.change) < 2.0 &&
+-            std::abs(root.offset - history.offset - 1.5 * history.change) < 1.5 &&
+-            std::abs(upper.change - root.change) < 0.35) {
+-            const double live = cycle_.live * std::exp2(root.offset / 1200.0);
+-            const double offset = cents(live, cycle_.center);
+-            const double measured = steady ? live : cycle_.center * std::exp2(0.60 * offset / 1200.0);
+-            const double gap = cents(measured, pitch.hz);
+-            const double blend = steady ? 1.0 : double(maxHops - cycle_.age) / maxHops;
+-            const double output = pitch.hz * std::exp2(blend * gap / 1200.0);
+-            if (std::abs(offset) < 30.0 && std::abs(gap) > 0.5 &&
+-                valid(measured) && valid(output)) {
+-                cycle_ = {end, pitch.targetHz, live, root.level, cycle_.center,
+-                          output, cycle_.age + 1};
+-                pitch = tracked(output, pitch.targetHz);
+-                return true;
+-            }
+-        }
+-    }
+-    return false;
+-}
+ 
+-// A new direction can outrun both the re-pluck limiter and the velocity
+-// accumulated on the previous leg. Verify a sustained physical displacement
+-// in the PCM history before using a newer observation for this frame alone.
+-void MonoEngine::refineTurn(Pitch& pitch, const HopEvidence& hop) noexcept {
+-    const auto n = input_.hop_;
+-    const auto end = input_.end_;
+-    const bool continuing = turn_.end + n == end && turn_.target == pitch.targetHz;
+-    const double guide = hop.turnCandidateHz;
+-    const double lag = cents(guide, pitch.hz);
+     if (noteTrackHops_ < 6 || semitoneOverlapHops_ || hop.semitoneSwitchOnset ||
+         hop.inAttackBlank || hop.confirmedTrebleRestrike ||
+         postDipHz_ > 0.0 ||
+-        end < 16 * n || 16 * n > ringSize ||
++        end < 16 * n || 16 * n > ringSize || guide * n < 3.0 * input_.rate_ ||
+         guide > input_.rate_ * 0.39)
+         return;
+ 
+-    if (guide * n < 3.0 * input_.rate_) {
+-        balanceBass(pitch, hop, lag);
+-        return;
+-    }
+     const double gate = hop.baseGate;
+-    if (!hop.hardPluckOnset && noteTrackHops_ >= 24 && std::abs(lag) <= 35.0 &&
+-        followCycle(pitch, guide, gate, continuing)) return;
++    // An independently verified cycle supersedes a stale plateau, even
++    // if the previous motion follower is still catching up.
++    if (!hop.hardPluckOnset && noteTrackHops_ >= 24 && std::abs(lag) <= 35.0) {
++        CycleFit fit;
++        const double line = oscillatingLine(input_, guide, gate, fit);
++        const bool recentCycle = cycle_.end + n == end && cycle_.target == pitch.targetHz;
++        const auto valid = [&](double hz) {
++            return hz > 0.0 && std::abs(cents(hz, pitch.targetHz)) <= 50.0 &&
++                   insideChromaticRange(hz, ctx_.config_.referenceHz);
++        };
++        if (valid(line)) {
++            double output = line;
++            const double origin = recentCycle ? cycle_.output : (continuing ? turn_.hz : pitch.hz);
++            const double step = cents(line, origin);
++            // Ease an initial jump against the measured motion while the
++            // carrier is moving. A stationary line needs no such ramp.
++            if (step * fit.motion < 0.0 && std::abs(fit.motion) > 0.15 &&
++                std::abs(step) > 4.0 && std::abs(step) < 36.0) {
++                const double eased = origin * std::exp2(std::copysign(4.0, step) / 1200.0);
++                if (valid(eased)) output = eased;
++            }
++            cycle_ = {end, pitch.targetHz, fit.live, fit.level, fit.center, output, 0};
++            pitch = tracked(output, pitch.targetHz);
++            turn_ = {};
++            return;
++        }
++
++        // A cycle can leave the history while the underlying tracker still
++        // lags. Re-measure both orders before handing back the output.
++        if (recentCycle && cycle_.age < 5 && 2.0 * cycle_.live < input_.rate_ * .39 &&
++            std::abs(cents(guide, cycle_.live)) < 24.0) {
++            const auto half = 2 * ((n + 2) / 4);
++            const auto root = localSlope(input_, end, cycle_.live, half);
++            const auto upper = localSlope(input_, end, 2.0 * cycle_.live, half);
++            const auto history = localSlope(input_, end, cycle_.live);
++            const auto previous = localSlope(input_, end - n, cycle_.live, half);
++            const bool steady = std::abs(root.offset) < 1.0 && root.spread < 0.4 &&
++                                std::abs(history.offset) < 0.6 && history.spread < 0.4;
++            if (root.level > std::max(gate * 2.0, cycle_.level * 0.78) &&
++                root.level < cycle_.level * 1.22 && std::abs(root.offset) < 11.0 &&
++                upper.level > std::max(gate * 2.0, root.level * 0.14) &&
++                std::abs(upper.offset - root.offset) < 1.25 &&
++                root.spread < 3.0 && previous.level > gate &&
++                std::abs(root.offset - previous.offset - 2.0 * history.change) < 2.0 &&
++                std::abs(root.offset - history.offset - 1.5 * history.change) < 1.5 &&
++                std::abs(upper.change - root.change) < 0.35) {
++                const double live = cycle_.live * std::exp2(root.offset / 1200.0);
++                const double offset = cents(live, cycle_.center);
++                const double measured = steady ? live : cycle_.center * std::exp2(0.60 * offset / 1200.0);
++                const double gap = cents(measured, pitch.hz);
++                const double blend = steady ? 1.0 : (5.0 - cycle_.age) / 5.0;
++                const double output = pitch.hz * std::exp2(blend * gap / 1200.0);
++                if (std::abs(offset) < 30.0 && std::abs(gap) > 0.5 &&
++                    valid(measured) && valid(output)) {
++                    cycle_ = {end, pitch.targetHz, live, root.level, cycle_.center,
++                              output, cycle_.age + 1};
++                    pitch = tracked(output, pitch.targetHz);
++                    return;
++                }
++            }
++        }
++    }
+     // The slower multi-partial follower may take over after the correction.
+     // Finish a handoff only if it still trails the newly measured plateau.
+     if (motionOutputHz_ > 0.0 && !continuing) return;
