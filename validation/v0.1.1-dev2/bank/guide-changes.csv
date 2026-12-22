@@ -1,0 +1,12 @@
+id,tick,ms,rate,route,mode,family,note,band,source,dev1_c,dev2_c
+ext_tenorrecorder_069_a3e67be9,350,357.1429,44100,direct,strong,Woodwind,A4,C2-B5,spectral,-7.6786,-3.9465
+ext_tenorrecorder_069_a3e67be9,450,452.381,44100,direct,strong,Woodwind,A4,C2-B5,spectral,-5.4353,2.0508
+ext_tenorrecorder_069_a3e67be9,350,357.1429,44100,mic,prostrong,Woodwind,A4,C2-B5,spectral,-7.6707,-3.9465
+ext_tenorrecorder_069_a3e67be9,450,452.381,44100,mic,prostrong,Woodwind,A4,C2-B5,spectral,-5.4325,2.0508
+ext_tenorrecorder_069_a3e67be9,350,357.1429,44100,mic,strong,Woodwind,A4,C2-B5,spectral,-7.6691,-3.9465
+ext_tenorrecorder_069_a3e67be9,450,452.381,44100,mic,strong,Woodwind,A4,C2-B5,spectral,-5.4293,2.0508
+orch_trumpetharmonmutesus_070_v1_50451b,350,358.0,48000,direct,standard,Brass,A#4,C2-B5,spectral,-1.0777,-0.027
+iop_altoflute_ff_c4b4_066,350,358.0,48000,direct,standard,Woodwind,F#4,C2-B5,spectral,-2.8639,4.2092
+ext_altorecorder_068_bfe2ce85,350,358.0,48000,direct,strong,Woodwind,G#4,C2-B5,spectral,-5.644,1.1157
+ext_altorecorder_068_bfe2ce85,350,358.0,48000,mic,prostrong,Woodwind,G#4,C2-B5,spectral,-5.5068,1.1157
+iop_altoflute_ff_c4b4_066,350,358.0,48000,mic,standard,Woodwind,F#4,C2-B5,spectral,-1.9926,4.2092

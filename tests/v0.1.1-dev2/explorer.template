@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MONO · Recorded tuning response · Instrument Tuner 110</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111719;color:#f3f5f2;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1150px;padding:30px 26px 50px;margin:auto}header,.line,.legend,nav,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.line,nav{justify-content:space-between}header{color:#98d4c6;letter-spacing:.13em;font-size:12px;font-weight:700;padding-bottom:14px;border-bottom:1px solid #3a474b}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3.5vw,39px);font-weight:580;letter-spacing:-.03em;line-height:1.12;margin:27px 0 12px}
+h2{font-size:23px;font-weight:560;letter-spacing:-.02em}a{color:#a4ded1;text-decoration:none}a:hover{text-decoration:underline}p,.muted,small{color:#afbec0}
+#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}#stats div{border-top:1px solid #435154;padding:10px 0 14px}
+b{font-weight:600}#stats b{display:block;font-size:24px;color:#e4eeef}#stats em{color:#68e4c6;font-style:normal}
+fieldset{border:0;padding:0;margin:5px 0 15px}label{color:#bfd0d3;font-size:13px}select,button{font:inherit;background:#202a2f;color:#effaff;border:1px solid #45545a;padding:9px;border-radius:5px;max-width:100%}
+select{display:block;margin:4px 0 0;min-height:41px}select:focus,button:focus{outline:2px solid #80cabb}button{cursor:pointer;min-width:38px}button:hover{background:#314a4f}
+.tools label:last-child{flex:1;min-width:min(270px,100%)}#case{width:100%}article{background:#182124;border:1px solid #314044;padding:21px;border-radius:9px}
+.legend{font-size:13px;gap:16px;color:#c2cecf;margin:12px 0}.dot{display:inline-block;vertical-align:middle;width:18px;margin-right:5px;border-top:3px solid}
+svg{display:block;width:100%;min-width:610px;touch-action:pan-y;overflow:visible}svg text{font:13px system-ui,sans-serif;fill:#a7bbbf}#scroll{overflow-x:auto}#read{color:#d7e3e6;min-height:27px;font:13px/1.5 ui-monospace,monospace;margin-bottom:8px}
+#read,#origin{overflow-wrap:anywhere}#origin{font-size:12px}table{border-collapse:collapse;width:100%;text-align:right}td,th{font-weight:400;padding:8px 5px;border-top:1px solid #304049}td:first-child,th:first-child{text-align:left}
+th{color:#99abad;font-size:13px}.pass{color:#7be6ce}footer{margin-top:17px}footer p{margin:10px 0;font-size:14px}
+@media(max-width:720px){#stats{grid-template-columns:1fr 1fr;gap:7px}main{padding:20px 12px}article{padding:14px}td,th{font-size:12px;padding:7px 3px}h2{font-size:19px}}
+</style>
+<main>
+<header><span>INSTRUMENT TUNER 110</span><span>MONO &nbsp; / &nbsp; 0.1.1-DEV2</span></header>
+<h1>Recorded tuning response</h1>
+<p>Compare identical short pitch changes on 82 recordings. Scores below cover all 738 trials across eight families.</p>
+<section id="stats"></section>
+<fieldset class="tools">
+<label>Show<select id="filter"><option value="diff">Changed trials</option><option value="new">New strict holds</option><option value="late">Still below 0.0.17</option><option value="miss">No strict arrival</option><option value="all">All trials</option></select></label>
+<label>Family<select id="family"><option value="">All families</option></select></label>
+<label>Trial<select id="case"></select></label>
+</fieldset>
+<article>
+<nav><div><h2 id="title"></h2><div class="muted" id="details"></div></div><div><button id="prev" aria-label="Previous trial">←</button> <button id="next" aria-label="Next trial">→</button></div></nav>
+<div class="line"><div class="legend"><span><i class="dot" style="border-color:#fdba75"></i>dev1</span><span><i class="dot" style="border-color:#64ebcf"></i>dev2</span><span><i class="dot" style="border-color:#bbc9d2;border-top-style:dashed"></i>Target</span><span>Shaded end window</span></div>
+<label>Reference<select id="ref"><option value="2">Matched dry control</option><option value="3">Spectral estimate</option></select></label></div>
+<div id="scroll"><svg id="graph" viewBox="0 0 970 307" role="img" aria-label="Applied and measured pitch displacement in cents by callback time"></svg></div>
+<div id="read" aria-live="polite"></div>
+<table><thead><tr><th>Dry control</th><th>First arrival</th><th>Peak late error</th><th>Strict hold</th><th>±5¢ hold</th></tr></thead><tbody id="scores"></tbody></table>
+<div id="origin" class="muted"></div>
+</article>
+<footer>
+<p id="explain"></p>
+<p>Missing observations leave gaps. Arrows mark off-scale values. The alternative spectral estimate can be sparse or biased by partial stretch. The table always uses the dry control. An arrival needs three consecutive readings. A hold needs 90% of the end window and all three final readings in tolerance.</p>
+<p>These are replayed recordings with imposed pitch changes. Each instrument appears in multiple trials. This view does not measure phone display latency.</p>
+<a href="short/paired.csv">Trial table ↗</a> &nbsp; <a href="short/summary.csv">Group counts ↗</a> &nbsp; <a href="README.md">Full report ↗</a>
+</footer></main>
+<script>
+const records=__DATA__;
+const el=k=>document.getElementById(k);
+const count=k=>records.filter(r=>k(r)).length;
+const metrics=[['Strict holds',r=>+r.held_1,r=>+r.held_2],['±5¢ holds',r=>+r.held_5_1,r=>+r.held_5_2],['Strict arrivals',r=>r.settle_ms_1!=='',r=>r.settle_ms_2!==''],['Previous holds lost',r=>+r.held_1&&!+r.held_2]];
+el('stats').innerHTML=metrics.map(([name,f,g])=>'<div><small>'+name+'</small><b>'+(g?count(f)+' → <em>'+count(g)+'</em>':count(f))+'</b></div>').join('');
+const add=(k,name,v)=>el(k).add(new Option(name,v));
+for(const f of [...new Set(records.map(r=>r.family))].sort())add('family',f,f);
+let rows=[],current=0;
+function choose(){
+ const family=el('family').value,mode=el('filter').value;
+ rows=records.filter(r=>(!family||r.family===family)&&({all:true,diff:+r.changed>0,new:+r.held_2>+r.held_1,late:+r.held_17>+r.held_2,miss:!r.settle_ms_2})[mode]);
+ if(!rows.length){el('filter').value='all';choose();return}
+ rows.sort((x,y)=>+y.id.includes('handchimes_070')-+x.id.includes('handchimes_070')||(+y.held_2- +y.held_1)-(+x.held_2- +x.held_1)||x.title.localeCompare(y.title));
+ el('case').innerHTML='';
+ rows.forEach((r,i)=>add('case',(i+1)+' / '+rows.length+' · '+r.title+' · '+r.mode+' · '+r.path,i));
+ draw(0);
+}
+const fmt=(x,unit)=>x===''||x===null?'—':Number(x).toFixed(unit===' ms'?1:3)+unit;
+const flag=x=>+x?'<td class="pass">Pass</td>':'<td>Miss</td>';
+function draw(i){
+ current=(i+rows.length)%rows.length;el('case').value=String(current);
+ const r=rows[current],ref=Number(el('ref').value);
+ el('title').textContent=r.title+'  ·  '+r.path;
+ el('details').textContent=r.family+'   /   '+r.mode+'   /   final '+(+r.amp>0?'+':'')+r.amp+'¢';
+ el('origin').textContent=r.source+'   /   '+r.id;
+ el('scores').innerHTML=[1,2].map(n=>'<tr><td>dev'+n+'</td><td>'+fmt(r['settle_ms_'+n],' ms')+'</td><td>'+fmt(r['max_c_'+n],'¢')+'</td>'+flag(r['held_'+n])+flag(r['held_5_'+n])+'</tr>').join('');
+ el('explain').textContent='Strict tolerance for this trial is ±'+r.limit_c+'¢. It is one quarter of the final displacement, capped at 1¢. The final '+r.end_n+' callbacks form the end window.';
+ const data=r.s.map(v=>[v[0],v[1],...v.slice(4).map(y=>y===null||v[ref]===null||(ref===2&&(Math.abs(v[ref])>50||Math.abs(y-v[1])>50))?null:y-v[ref])]);
+ const lo=data[0][0],hi=data.at(-1)[0],lim=Math.max(5,Math.ceil(Math.max(...data.map(v=>Math.abs(v[1])))*1.22/5)*5);
+ const x=t=>58+888*(t-lo)/(hi-lo),y=c=>135-115*Math.max(-1,Math.min(1,c/lim));
+ const start=x(data.at(-Number(r.end_n))[0]);
+ let html='<rect x="'+start+'" y="20" width="'+(946-start)+'" height="230" fill="#253739"/>';
+ for(let i=-2;i<=2;i++){
+   const v=i*lim/2;html+='<path d="M58 '+y(v)+' H946" stroke="#405157" opacity="'+(i===0?1:.55)+'"/><text x="49" y="'+(y(v)+4)+'" text-anchor="end">'+v+'¢</text>';
+ }
+ for(let j=0;j<=5;j++){const t=lo+(hi-lo)*j/5;html+='<text text-anchor="middle" x="'+x(t)+'" y="273">'+Math.round(t)+'</text>'}
+ html+='<text x="502" y="300" text-anchor="middle">Callback time from clip onset (ms)</text>';
+ for(const [k,color] of [[1,'#bbc9d2'],[2,'#fdba75'],[3,'#64ebcf']]){
+   let path='',dots='',pen=false;
+   for(const v of data){
+     const a=v[k];if(a===null){pen=false;continue}
+     path+=(pen?'L':'M')+x(v[0])+' '+y(a);pen=true;
+     if(k>1)dots+=Math.abs(a)>lim?'<text x="'+x(v[0])+'" y="'+(y(a)+(a>0?-4:13))+'" style="fill:'+color+'">'+(a>0?'↑':'↓')+'</text>':'<circle cx="'+x(v[0])+'" cy="'+y(a)+'" r="'+(k===2?3.4:2.1)+'" fill="'+color+'"/>';
+   }
+   html+='<path d="'+path+'" fill="none" stroke="'+color+'" stroke-width="'+(k===2?3:1.8)+'" '+(k===1?'stroke-dasharray="5 5"':'')+'/>'+dots;
+ }
+ const graph=el('graph');graph.innerHTML=html+'<path id="cursor" d="M0 20 V250" stroke="#bbdbd9" opacity=".65"/>';
+ function read(p){const v=data[p];el('cursor').setAttribute('transform','translate('+x(v[0])+',0)');el('read').textContent=fmt(v[0],' ms')+'   /   target '+fmt(v[1],'¢')+'   /   dev1 '+fmt(v[2],'¢')+'   /   dev2 '+fmt(v[3],'¢')}
+ read(data.length-Number(r.end_n));
+ graph.onpointermove=e=>{const rect=graph.getBoundingClientRect();let t=(e.clientX-rect.left)*970/rect.width;read(Math.min(data.length-1,Math.max(0,Math.round((t-58)*(data.length-1)/888))))};
+}
+el('family').onchange=el('filter').onchange=choose;
+el('prev').onclick=()=>draw(current-1);el('next').onclick=()=>draw(current+1);
+el('case').onchange=()=>draw(Number(el('case').value));el('ref').onchange=()=>draw(current);
+choose();
+</script>
+</html>

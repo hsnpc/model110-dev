@@ -1,0 +1,6 @@
+{
+  "core": "b8b73a0d998ad886c6f934d79fffa2a633d741b75f8d1d57a7c2d3232aac9bf6",
+  "driver_source": "ec396492efbf9532048dbafdfcf16a72977d22cd22163f8bfd6819e0dd2fb8ec",
+  "renderer": "9f758d400e16152107a933ecbc07c286c8ed095e3076b6cb8f952675f59a4bb8",
+  "numpy": "2.3.5"
+}

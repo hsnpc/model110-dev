@@ -1,0 +1,11 @@
+scene,reference,cases,frames,missing,dev1_mae,dev2_mae,dev1_over5,dev2_over5,dev1_jump5,dev2_jump5,improved,worse
+after_turn,36ms_earlier,36,1026,0,1.6458,1.6229,105,103,44,42,4,0
+after_turn,callback,36,1026,0,1.7994,1.7765,107,105,44,42,4,0
+beat_after,36ms_earlier,36,1026,0,10.0508,9.8459,539,527,61,65,12,0
+beat_after,callback,36,1026,0,10.2044,9.9995,539,527,61,65,12,0
+beat_only,36ms_earlier,36,1025,1,8.0719,8.0719,224,224,12,12,0,0
+beat_only,callback,36,1025,1,8.0719,8.0719,224,224,12,12,0,0
+vibrato,36ms_earlier,36,1980,0,11.1925,11.1925,1574,1574,53,53,0,0
+vibrato,callback,36,1980,0,11.6845,11.6845,1624,1624,53,53,0,0
+waver,36ms_earlier,36,1980,0,11.5509,10.5185,1432,1298,246,289,168,13
+waver,callback,36,1980,0,13.6174,13.4708,1647,1658,246,289,82,99

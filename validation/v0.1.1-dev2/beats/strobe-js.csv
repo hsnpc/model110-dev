@@ -1,0 +1,13 @@
+refresh_hz,group,mode,streams,ring_updates,tracked,fallback,changed_tracked,changed_fallback,changed_first,peak_speed_delta
+60,solo,standard,8,2864,2662,202,22,8,0,4.295884859668567
+60,solo,prostrong,8,2872,2669,203,22,8,0,4.2958865372576795
+60,solo,basic,8,1436,1387,49,0,0,0,0
+60,together,standard,1,348,348,0,0,0,0,0
+60,together,prostrong,2,696,696,0,0,0,0,0
+60,together,basic,2,348,348,0,0,0,0,0
+120,solo,standard,8,5720,5319,401,22,6,0,4.295884859668567
+120,solo,prostrong,8,5736,5332,404,22,6,0,4.2958865372576795
+120,solo,basic,8,2868,2771,97,0,0,0,0
+120,together,standard,1,696,696,0,0,0,0,0
+120,together,prostrong,2,1392,1392,0,0,0,0,0
+120,together,basic,2,696,696,0,0,0,0,0
