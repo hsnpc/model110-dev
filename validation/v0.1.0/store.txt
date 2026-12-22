@@ -1,0 +1,11 @@
+icon-512.png 512 512 RGBA 172120
+en-US/feature-1024x500.png 1024 500 RGB 295961
+en-US/phone/01-pro-strobe.png 1080 1920 RGB 740248
+en-US/phone/02-basic-guitar.png 1080 1920 RGB 813194
+en-US/phone/03-basic-chromatic.png 1080 1920 RGB 449196
+en-US/phone/04-violin-presets.png 1080 1920 RGB 359383
+ko-KR/feature-1024x500.png 1024 500 RGB 278285
+ko-KR/phone/01-pro-strobe.png 1080 1920 RGB 736831
+ko-KR/phone/02-basic-guitar.png 1080 1920 RGB 812839
+ko-KR/phone/03-basic-chromatic.png 1080 1920 RGB 448163
+ko-KR/phone/04-violin-presets.png 1080 1920 RGB 358438

@@ -6,6 +6,7 @@ Each report describes the tested release, including its limitations. The plan re
 
 | Release | Engineering record | Results | Replay guide | Offline viewer |
 |---|---|---|---|---|
+| 0.1.0 | [Release](v0.1.0/RELEASE.md) | [Report](../validation/v0.1.0/README.md) | [Replay guide](../tests/release19/README.md) | [Motion](../validation/v0.1.0/motion/README.md) |
 | 0.0.18 | [Release](v018/RELEASE.md) · [Plan](v018/PLAN.md) | [Report](../validation/v018/README.md) | [Replay guide](../tests/release18/README.md) | [Settlement and decay](../validation/v018/index.html) |
 | 0.0.17 | [Release](v017/RELEASE.md) · [Plan](v017/PLAN.md) | [Report](../validation/v017/README.md) | [Replay guide](../tests/release17/README.md) | [Decay](../validation/v017/decay/index.html) |
 | 0.0.16 | [Release](v016/RELEASE.md) | [Report](../validation/v016/README.md) | [Host and audio tests](../tests/release16/README.md) | [34-gate review](../validation/v016/gates/index.html) |

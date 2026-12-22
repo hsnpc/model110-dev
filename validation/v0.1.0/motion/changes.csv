@@ -1,0 +1,10 @@
+panel,id,path,mode,metric,v018,v0_1_0
+recorded-moving,orch_bassoonvib_055_v2_cb6cf2,reverse,standard,end_ok,10,13
+recorded-moving,orch_bassoonvib_055_v2_cb6cf2,reverse,standard,end_error,7.074683,6.383288
+recorded-moving,orch_bassoonvib_055_v2_cb6cf2,reverse,standard,settle_ms,455.25,288.416667
+recorded-moving,orch_clarinetsus_089_v3_13355c,through,standard,end_ok,20,21
+recorded-moving,orch_clarinetsus_089_v3_13355c,through,standard,end_error,5.771228,3.082525
+recorded-moving,orch_clarinetsus_089_v3_13355c,through,prostrong,end_ok,20,21
+recorded-moving,orch_clarinetsus_089_v3_13355c,through,prostrong,end_error,5.746531,3.057279
+recorded-moving,orch_clarinetsus_089_v3_13355c,through,basic,end_ok,20,21
+recorded-moving,orch_clarinetsus_089_v3_13355c,through,basic,end_error,5.727508,3.036224
