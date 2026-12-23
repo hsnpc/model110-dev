@@ -1,9 +1,9 @@
-# Instrument Tuner 110 · 0.1.1-dev15 development kit
+# Instrument Tuner 110 · 0.1.1-dev16 development kit
 
-[Results](validation/v0.1.1-dev15/README.md) · [Offline explorer](validation/v0.1.1-dev15/index.html) · [Engine changes](docs/v0.1.1-dev15/DEVELOPMENT.md) · [Replay and verification](tests/v0.1.1-dev15/README.md) · [Release archive](docs/README.md)
+[Validation results](validation/v0.1.1-dev16/README.md) · [Offline replay viewer](validation/v0.1.1-dev16/index.html) · [Engineering notes](docs/v0.1.1-dev16/DEVELOPMENT.md) · [Replay guide](tests/v0.1.1-dev16/README.md) · [Archive](docs/README.md)
 
-Extract the archive and open the explorer in a browser. It compares dev13, dev14 and dev15 using identical recordings, both signs of each adjustment, reversals with matched holds and stationary or moving beating pairs. The reports cover [detection and natural motion](validation/v0.1.1-dev15/bank/README.md), [continuous tuning](validation/v0.1.1-dev15/transfer/README.md) and [beat stability](validation/v0.1.1-dev15/safety/README.md).
+This development candidate improves relative settling on specific plucked and struck recordings. The fresh confirmation group showed no reduction in departures. The comparison includes adverse results, alternate references and the implementation limits. Review the validation notes before promoting this build.
 
-The results separate the standard start, nine analysis positions, alternative references and new interference trials. Read the limitations alongside the headline counts.
+Extract the kit first and open the HTML viewer locally. It contains all 2,880 historical movements for dev14, dev15 and dev16. No audio is needed to inspect results. Signal replay needs the separate development app sources and test recordings.
 
-Keep the developer kit outside the Android project. The app source is a separate ZIP. No audio is needed to review the reports, check the archived evidence or explore the traces. Native replay requires the source projects and the input recordings listed in the test guide. The earlier development and validation archives are retained.
+Keep the kit separate from the Android source tree. The [app patch](docs/v0.1.1-dev16/model110-dev16.patch) applies to the dev15 develop commit edb2977. The Android source ZIP contains the complete app. Private recordings, signing keys and Android tool downloads are excluded.

@@ -1,0 +1,152 @@
+panel,id,rate,route,mode,pad,family,instrument,note,lag_hops,start_ms,reference,direction,old,new,dev15,dev16
+balanced,iowa_piano_mf_c5,44100,direct,standard,817,Piano,Piano,C5,0,950,-0.08106284093110205,still,flat,flat,-0.047533057471012656,-0.20902062048251976
+balanced,iowa_piano_mf_c5,44100,direct,standard,933,Piano,Piano,C5,0,950,-0.08106284093110205,still,flat,flat,-0.061157213047124674,-0.2046845723071401
+balanced,kw_072_L,44100,direct,standard,117,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.4629297497539853,-1.1636337724855403
+balanced,kw_072_L,44100,direct,standard,233,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.4190770402050359,-1.110592242957426
+balanced,kw_072_L,44100,direct,standard,350,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.5455433571464197,-1.1715791580922421
+balanced,kw_072_L,44100,direct,standard,467,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.5104486489239846,-1.174065857697682
+balanced,kw_072_L,44100,direct,standard,583,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.4539818261621376,-1.139107111578437
+balanced,kw_072_L,44100,direct,standard,700,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.4172273686841046,-1.1032379109851331
+balanced,meta_050_1,44100,direct,standard,817,Piano,FeltUpright,D3,0,650,-1.6139540856199464,down,flat,opposed,-0.17256197667464823,0.3588958370644213
+balanced,meta_050_1,44100,direct,standard,933,Piano,FeltUpright,D3,0,650,-1.6139540856199464,down,flat,opposed,-0.22283529057058826,0.2692606975729519
+balanced,meta_078_2,44100,direct,standard,117,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,moved,0.26847588510024806,-0.6841638798233665
+balanced,meta_078_2,44100,direct,standard,233,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,flat,0.8433450344828167,-0.06645215135881066
+balanced,meta_078_2,44100,direct,standard,350,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,flat,0.28317572500574584,-0.16001996386546297
+balanced,meta_078_2,44100,direct,standard,467,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,flat,moved,0.15443083170148386,-0.3358447789472634
+balanced,meta_078_2,44100,direct,standard,583,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,flat,moved,0.14470930148825575,-0.3331338406204282
+balanced,meta_078_2,44100,direct,standard,700,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,moved,1.3222022509692046,0.9408668466354401
+balanced,meta_078_2,44100,direct,standard,817,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,moved,1.1614005050601135,0.44992050887019114
+balanced,meta_078_2,44100,direct,standard,933,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,moved,1.3090060100801155,0.977712405570151
+balanced,plk_cg_055_011,44100,direct,standard,117,Plucked,ClassicalGuitar,G3,0,750,1.1232982825346536,up,correct,correct,3.9727636731123877,3.5587982354471546
+balanced,plk_cg_055_011,44100,direct,standard,117,Plucked,ClassicalGuitar,G3,1.5,750,1.1232982825346536,up,correct,correct,4.017702266216612,3.042707278003804
+balanced,plk_cg_055_011,44100,direct,standard,233,Plucked,ClassicalGuitar,G3,1.5,750,1.1232982825346536,up,correct,correct,3.8126448709623872,3.3524910434765536
+balanced,kw_081_L,44100,direct,strong,233,Piano,KawaiUpright,A5,1.5,750,-1.7668163900662086,down,flat,flat,-3.714976154512847e-05,0.11861114380451117
+balanced,kw_081_L,44100,direct,strong,583,Piano,KawaiUpright,A5,0,750,-1.7668163900662086,down,flat,opposed,-3.910244641225135e-05,0.8828497766948245
+balanced,kw_081_L,44100,direct,strong,583,Piano,KawaiUpright,A5,1.5,750,-1.7668163900662086,down,flat,opposed,-4.3445435810237726e-05,1.0379454137761708
+balanced,plk_han_072_042,44100,direct,strong,583,Pitched percussion,Hang,C5,0,650,6.363357117689871,up,flat,correct,0.004051528524594473,0.40112330420017345
+balanced,plk_han_072_042,44100,direct,strong,583,Pitched percussion,Hang,C5,0,750,-2.0354657729160244,down,flat,correct,-0.00020851532500589017,-0.3972802910007042
+balanced,plk_han_072_042,44100,direct,strong,700,Pitched percussion,Hang,C5,0,650,6.363357117689871,up,flat,correct,0.0056366738438768,0.4022544819861115
+balanced,plk_han_072_042,44100,direct,strong,700,Pitched percussion,Hang,C5,0,750,-2.0354657729160244,down,flat,correct,-0.00023860088167414146,-0.3968564090237604
+balanced,plk_han_062_009,44100,mic,standard,583,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,correct,correct,0.6515684880305658,0.9406952588339876
+balanced,plk_han_062_009,44100,mic,standard,817,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,flat,correct,0.13789591822363467,0.6771343776324289
+balanced,plk_han_062_011,44100,mic,standard,233,Pitched percussion,Hang,D4,1.5,550,1.3553409195025492,up,flat,correct,0.20339191926931463,0.8668560171663819
+balanced,kw_066_H,44100,mic,strong,117,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,flat,-0.35428764304024224,-0.08569115213766242
+balanced,kw_066_H,44100,mic,strong,467,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,moved,0.11740705581079156,0.582652906652714
+balanced,kw_066_H,44100,mic,strong,583,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,moved,moved,0.4375891228545592,1.2100638892729798
+balanced,kw_066_H,44100,mic,strong,700,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,moved,0.35785703987095074,0.6279632120236479
+balanced,kw_066_H,44100,mic,strong,700,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,moved,0.10982085975115952,0.501779675205439
+balanced,kw_066_H,44100,mic,strong,817,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,moved,0.4254577172969623,0.7088691235740824
+balanced,kw_066_H,44100,mic,strong,817,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,moved,0.1265494890776158,0.5416234190549871
+balanced,kw_066_H,44100,mic,strong,933,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,flat,flat,0.021209027406387082,0.13861655038783396
+balanced,kw_066_H,44100,mic,strong,933,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,flat,0.026855353726894442,0.14025182057427082
+balanced,plk_han_062_010,44100,mic,strong,933,Pitched percussion,Hang,D4,1.5,750,-1.1895411069934263,down,flat,flat,-0.15989160624448204,-0.15022607168747676
+balanced,plk_eg_048_030,48000,direct,standard,127,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,1.9481983489037769,1.3622465904230905
+balanced,plk_eg_048_030,48000,direct,standard,127,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.825885558790233,2.4118373172707694
+balanced,plk_eg_048_030,48000,direct,standard,254,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,1.3542435317410462,0.8809016078123013
+balanced,plk_eg_048_030,48000,direct,standard,254,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,2.0382095711344914,2.511551495063241
+balanced,plk_eg_048_030,48000,direct,standard,381,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,1.7828260131577842,1.2874673716624656
+balanced,plk_eg_048_030,48000,direct,standard,381,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.9709174021332059,2.466276043628282
+balanced,plk_eg_048_030,48000,direct,standard,636,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,2.4356650265684596,1.9601530792082715
+balanced,plk_eg_048_030,48000,direct,standard,636,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.9742212308451623,2.4497331782052654
+balanced,plk_eg_048_030,48000,direct,standard,763,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,2.6161262773118024,2.1574917746110933
+balanced,plk_eg_048_030,48000,direct,standard,763,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,2.3780405139772016,2.8366750166777748
+balanced,plk_eg_048_030,48000,direct,standard,1017,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,2.976551131451089,2.3680717351234817
+balanced,plk_eg_048_030,48000,direct,standard,1017,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.817068537277164,2.4255479336048507
+balanced,meta_078_3,48000,direct,strong,254,Piano,FeltUpright,F#5,1.5,850,-0.035749516925778414,still,moved,moved,1.5258208425166468,1.235539404129085
+native,iowa_piano_mf_c5,44100,direct,standard,0,Piano,Piano,C5,0,950,-0.08106284093110205,still,flat,flat,-0.04474926466283073,-0.20097622542434432
+native,kw_066_H,44100,direct,standard,0,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,flat,flat,0.00807016315106634,0.014591780677078768
+native,kw_066_H,44100,direct,standard,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,flat,0.025563765934494356,0.10857044617358581
+native,kw_066_L,44100,direct,standard,0,Piano,KawaiUpright,F#4,0,650,-1.81415254894556,down,correct,opposed,-0.26483044661961513,0.6275253722060347
+native,kw_066_L,44100,direct,standard,0,Piano,KawaiUpright,F#4,1.5,650,-1.81415254894556,down,correct,opposed,-0.2651745841311193,0.5035516903286753
+native,kw_072_L,44100,direct,standard,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.6803325275531977,-1.3141258261030382
+native,kw_081_L,44100,direct,standard,0,Piano,KawaiUpright,A5,0,750,-1.7668163900662086,down,flat,correct,-6.077678854112534e-05,-2.0924490635290347
+native,meta_078_2,44100,direct,standard,0,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,moved,moved,0.7096965049437266,0.327270001568139
+native,meta_078_3,44100,direct,standard,0,Piano,FeltUpright,F#5,1.5,850,-0.035749516925778414,still,flat,flat,0.18076233781831974,-0.11159108531913754
+native,meta_079_4,44100,direct,standard,0,Piano,FeltUpright,G5,0,950,0.15826286445309545,still,flat,moved,-2.6482051250657254e-05,-0.9332962371314861
+native,meta_079_4,44100,direct,standard,0,Piano,FeltUpright,G5,1.5,650,-1.0715308060821709,down,flat,flat,6.251527174081553e-06,0.21581646838427712
+native,meta_079_4,44100,direct,standard,0,Piano,FeltUpright,G5,1.5,950,0.15826286445309545,still,flat,moved,-4.792065036769363e-05,-0.8232557332872708
+native,plk_eg_048_030,44100,direct,standard,0,Plucked,ElectricGuitar,C3,1.5,850,1.2735052616083384,up,correct,correct,1.629229657960793,1.1367752051043594
+native,plk_eg_048_030,44100,direct,standard,0,Plucked,ElectricGuitar,C3,1.5,950,0.1282941637219345,still,moved,moved,0.40745403634267674,0.899908489198951
+native,plk_eg_048_032,44100,direct,standard,0,Plucked,ElectricGuitar,C3,1.5,950,1.1927029563381581,up,correct,correct,1.4731480560844805,0.9481570547441728
+native,kw_066_H,44100,direct,strong,0,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,flat,flat,0.01937027917587597,0.1192226760340705
+native,kw_066_H,44100,direct,strong,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,flat,0.0351160290030105,0.15733028634540905
+native,kw_066_L,44100,direct,strong,0,Piano,KawaiUpright,F#4,0,650,-1.81415254894556,down,correct,opposed,-0.2648301878953418,0.6275406339432136
+native,kw_066_L,44100,direct,strong,0,Piano,KawaiUpright,F#4,1.5,650,-1.81415254894556,down,correct,opposed,-0.26517415440892705,0.5035898781966491
+native,kw_072_L,44100,direct,strong,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.6183308349637378,-1.2841508144357383
+native,meta_078_2,44100,direct,strong,0,Piano,FeltUpright,F#5,1.5,850,0.05459718895016968,still,flat,moved,0.06719583137525391,-0.36005947825540685
+native,meta_078_3,44100,direct,strong,0,Piano,FeltUpright,F#5,1.5,850,-0.035749516925778414,still,flat,flat,0.16991568132785678,-0.10490109537302711
+native,plk_eg_048_030,44100,direct,strong,0,Plucked,ElectricGuitar,C3,1.5,850,1.2735052616083384,up,correct,correct,1.6309289718399693,1.1385813552717836
+native,plk_eg_048_030,44100,direct,strong,0,Plucked,ElectricGuitar,C3,1.5,950,0.1282941637219345,still,moved,moved,0.40894525014380256,0.9012928667118482
+native,plk_eg_048_032,44100,direct,strong,0,Plucked,ElectricGuitar,C3,1.5,950,1.1927029563381581,up,correct,correct,1.4800515291198304,0.9527004427744098
+native,iowa_piano_ff_g5,44100,direct,strong,0,Piano,Piano,G5,0,650,-0.1849134930447305,still,flat,moved,0.19622145855062842,-0.5986379233756265
+native,iowa_piano_ff_g5,44100,direct,strong,0,Piano,Piano,G5,0,750,-0.08477993247644025,still,moved,moved,-0.39611337421597115,0.398746007710129
+native,kw_066_H,44100,mic,prostrong,0,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,moved,-0.8118135637064251,-0.283857724507902
+native,kw_066_H,44100,mic,prostrong,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,moved,moved,-0.7485690885309242,0.3862460017874557
+native,kw_066_L,44100,mic,prostrong,0,Piano,KawaiUpright,F#4,0,650,-1.81415254894556,down,correct,opposed,-0.26482811386718114,0.6275511138208195
+native,kw_072_L,44100,mic,prostrong,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.705724979626315,-1.3138825097481632
+native,plk_eg_048_030,44100,mic,prostrong,0,Plucked,ElectricGuitar,C3,1.5,850,1.2735052616083384,up,correct,correct,1.6313615052450083,1.1402341040430701
+native,plk_eg_048_030,44100,mic,prostrong,0,Plucked,ElectricGuitar,C3,1.5,950,0.1282941637219345,still,moved,moved,0.40818475623290795,0.8993121574347956
+native,plk_eg_048_032,44100,mic,prostrong,0,Plucked,ElectricGuitar,C3,1.5,950,1.1927029563381581,up,correct,correct,1.4802231048788068,0.9541900108469571
+native,kw_066_H,44100,mic,standard,0,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,flat,-0.44691566915722797,-0.10074483477503463
+native,kw_066_H,44100,mic,standard,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,moved,moved,-0.2893742102296005,0.3995021467386281
+native,kw_066_L,44100,mic,standard,0,Piano,KawaiUpright,F#4,0,650,-1.81415254894556,down,correct,opposed,-0.2648284392696998,0.6277295486443739
+native,kw_066_L,44100,mic,standard,0,Piano,KawaiUpright,F#4,1.5,650,-1.81415254894556,down,correct,opposed,-0.2651713978615979,0.503453747988892
+native,kw_072_L,44100,mic,standard,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.6841169499256496,-1.3127522569018764
+native,meta_079_4,44100,mic,standard,0,Piano,FeltUpright,G5,1.5,650,-1.0715308060821709,down,flat,flat,6.291879584370385e-06,0.20752484661309528
+native,plk_eg_048_030,44100,mic,standard,0,Plucked,ElectricGuitar,C3,1.5,850,1.2735052616083384,up,correct,correct,1.6293255753564886,1.1380088638137242
+native,plk_eg_048_030,44100,mic,standard,0,Plucked,ElectricGuitar,C3,1.5,950,0.1282941637219345,still,moved,moved,0.40692806352827,0.8982447750708509
+native,plk_eg_048_032,44100,mic,standard,0,Plucked,ElectricGuitar,C3,1.5,950,1.1927029563381581,up,correct,correct,1.4886875060980427,0.9504385721954778
+native,kw_066_H,44100,mic,strong,0,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,moved,-0.8117256999685857,-0.2837407167166817
+native,kw_066_H,44100,mic,strong,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,moved,moved,-0.7484880900352924,0.38648224842943923
+native,kw_072_L,44100,mic,strong,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.7057809054006545,-1.3138788336187095
+native,plk_eg_048_030,44100,mic,strong,0,Plucked,ElectricGuitar,C3,1.5,850,1.2735052616083384,up,correct,correct,1.6313615052450083,1.1402341040430701
+native,plk_eg_048_030,44100,mic,strong,0,Plucked,ElectricGuitar,C3,1.5,950,0.1282941637219345,still,moved,moved,0.40818475623290795,0.8993121574347956
+native,plk_eg_048_032,44100,mic,strong,0,Plucked,ElectricGuitar,C3,1.5,950,1.1927029563381581,up,correct,correct,1.4801689179318276,0.9541106643918633
+native,iowa_piano_mf_c5,48000,direct,standard,0,Piano,Piano,C5,0,950,-0.08106284093110205,still,moved,moved,1.6564407940957846,1.6342731276928986
+native,kw_072_L,48000,direct,standard,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.5067061357189402,-1.1118119856973714
+native,plk_cg_055_011,48000,direct,standard,0,Plucked,ClassicalGuitar,G3,0,750,1.1232982825346536,up,correct,correct,2.9803647467694137,2.9337796687586475
+native,plk_cg_055_011,48000,direct,standard,0,Plucked,ClassicalGuitar,G3,1.5,750,1.1232982825346536,up,correct,correct,2.180091230684702,2.0119185251343605
+native,plk_eg_048_030,48000,direct,standard,0,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,3.1162711271319803,2.5190260109809897
+native,plk_eg_048_030,48000,direct,standard,0,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.8265869650850644,2.4238320812359113
+native,plk_han_062_009,48000,direct,standard,0,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,opposed,opposed,-1.109170670374153,-0.7980177968056325
+native,iop_guitar_ff_sulg_g3b3_stereo_058,48000,direct,strong,0,Plucked,Guitar,A#3,1.5,450,-1.247763331035588,down,flat,opposed,-0.05598702331654299,1.3571024584766276
+native,kw_066_H,48000,direct,strong,0,Piano,KawaiUpright,F#4,0,350,-0.1332981032920492,still,moved,flat,-0.5411905561931388,-0.12512512186180025
+native,kw_066_H,48000,direct,strong,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,moved,0.036833374312464244,0.7171565774576952
+native,kw_072_L,48000,direct,strong,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.4850497602400032,-1.09216432119601
+native,plk_eg_048_030,48000,direct,strong,0,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,2.776059427026201,2.186604125110923
+native,plk_eg_048_030,48000,direct,strong,0,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.8219244118972684,2.4113797138128157
+native,plk_han_062_007,48000,direct,strong,0,Pitched percussion,Hang,D4,0,550,1.1322585602781814,up,flat,correct,-0.1006117535121782,0.3638097815907608
+native,plk_han_062_007,48000,direct,strong,0,Pitched percussion,Hang,D4,0,650,-0.15778060593501606,still,flat,moved,-0.03030687755202656,-0.49472841265511525
+native,plk_han_062_007,48000,direct,strong,0,Pitched percussion,Hang,D4,1.5,550,1.1322585602781814,up,flat,flat,-0.062120900179136636,0.2289565455306061
+native,plk_han_062_007,48000,direct,strong,0,Pitched percussion,Hang,D4,1.5,650,-0.15778060593501606,still,flat,moved,-0.017506096435034608,-0.5947019797934533
+native,plk_han_062_009,48000,direct,strong,0,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,flat,correct,-0.20997907649096972,0.43323807789459606
+native,plk_han_064_015,48000,direct,strong,0,Pitched percussion,Hang,E4,0,550,0.0029754092711462552,still,flat,moved,-0.08384957178653474,-0.4182974371190825
+native,plk_han_064_015,48000,direct,strong,0,Pitched percussion,Hang,E4,1.5,550,0.0029754092711462552,still,flat,moved,-0.06138505285421605,-0.2644262532851447
+native,kw_066_H,48000,mic,prostrong,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,moved,flat,-0.6094581018495986,-0.18440434922389085
+native,kw_072_L,48000,mic,prostrong,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.50043667007192,-1.107592853117529
+native,plk_eg_048_030,48000,mic,prostrong,0,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,2.7617740247189566,2.172702260023283
+native,plk_eg_048_030,48000,mic,prostrong,0,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.822248044679099,2.4113198093744543
+native,plk_han_062_007,48000,mic,prostrong,0,Pitched percussion,Hang,D4,0,550,1.1322585602781814,up,flat,correct,-0.10074110702015672,0.3628833093434415
+native,plk_han_062_007,48000,mic,prostrong,0,Pitched percussion,Hang,D4,0,650,-0.15778060593501606,still,flat,moved,-0.03034695641368457,-0.49397137277736053
+native,plk_han_062_007,48000,mic,prostrong,0,Pitched percussion,Hang,D4,1.5,550,1.1322585602781814,up,flat,flat,-0.06237481186322563,0.22832878413951352
+native,plk_han_062_007,48000,mic,prostrong,0,Pitched percussion,Hang,D4,1.5,650,-0.15778060593501606,still,flat,moved,-0.017461886121476578,-0.5936879344426601
+native,plk_han_062_009,48000,mic,prostrong,0,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,flat,correct,-0.2100196213307563,0.43308464727841867
+native,plk_han_064_015,48000,mic,prostrong,0,Pitched percussion,Hang,E4,0,550,0.0029754092711462552,still,flat,moved,-0.0838509836401484,-0.4182924783388655
+native,plk_han_064_015,48000,mic,prostrong,0,Pitched percussion,Hang,E4,1.5,550,0.0029754092711462552,still,flat,moved,-0.06138548776611407,-0.2644457316631966
+native,kw_066_H,48000,mic,standard,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,flat,moved,-0.11842410219944999,0.2851878191649155
+native,kw_072_L,48000,mic,standard,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.4852833147394415,-1.0928578616576228
+native,plk_cg_055_011,48000,mic,standard,0,Plucked,ClassicalGuitar,G3,0,750,1.1232982825346536,up,correct,correct,4.19768633108707,3.6370215234022085
+native,plk_eg_048_030,48000,mic,standard,0,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,3.11146423002854,2.5145391703878612
+native,plk_eg_048_030,48000,mic,standard,0,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.8268323343468038,2.423757393987672
+native,plk_han_062_009,48000,mic,standard,0,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,opposed,opposed,-1.109478805008681,-0.7980955508134508
+native,kw_066_H,48000,mic,strong,0,Piano,KawaiUpright,F#4,1.5,350,-0.1332981032920492,still,moved,flat,-0.6096059529062989,-0.18442168573998335
+native,kw_072_L,48000,mic,strong,0,Piano,KawaiUpright,C5,1.5,950,-1.0592232660973135,down,correct,correct,-1.500459821743113,-1.1076035506489628
+native,plk_eg_048_030,48000,mic,strong,0,Plucked,ElectricGuitar,C3,0,750,2.2712584799245104,up,correct,correct,2.7620334319547872,2.1729609070849194
+native,plk_eg_048_030,48000,mic,strong,0,Plucked,ElectricGuitar,C3,0,850,1.2735052616083384,up,correct,correct,1.8222472115790929,2.4113197364491215
+native,plk_han_062_007,48000,mic,strong,0,Pitched percussion,Hang,D4,0,550,1.1322585602781814,up,flat,correct,-0.10075385387256655,0.3627124357109646
+native,plk_han_062_007,48000,mic,strong,0,Pitched percussion,Hang,D4,0,650,-0.15778060593501606,still,flat,moved,-0.030391664844061694,-0.49385795442777713
+native,plk_han_062_007,48000,mic,strong,0,Pitched percussion,Hang,D4,1.5,550,1.1322585602781814,up,flat,flat,-0.06223500621385011,0.2282704953087193
+native,plk_han_062_007,48000,mic,strong,0,Pitched percussion,Hang,D4,1.5,650,-0.15778060593501606,still,flat,moved,-0.017564295148919107,-0.593629881585239
+native,plk_han_062_009,48000,mic,strong,0,Pitched percussion,Hang,D4,0,550,1.2054842737172287,up,flat,correct,-0.20997925850482982,0.4332370533492524
+native,plk_han_064_015,48000,mic,strong,0,Pitched percussion,Hang,E4,0,550,0.0029754092711462552,still,flat,moved,-0.08384958498035766,-0.41829743456386065
+native,plk_han_064_015,48000,mic,strong,0,Pitched percussion,Hang,E4,1.5,550,0.0029754092711462552,still,flat,moved,-0.06138501072279447,-0.26442625512925455

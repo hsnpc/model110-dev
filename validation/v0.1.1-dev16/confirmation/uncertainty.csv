@@ -1,0 +1,15 @@
+panel,metric,delta,decreases,increases,low,high,leave_one_out_min,leave_one_out_max
+dev15,departed,0,0,0,0.0,0.0,0,0
+dev15,unresolved,0,0,0,0.0,0.0,0,0
+dev15,hold,-1,1,0,-3.0,0.0,-1,0
+dev15,arrived,0,0,0,0.0,0.0,0,0
+dev15,eligible_after,0,0,0,0.0,0.0,0,0
+dev15,over5_run,0,0,0,0.0,0.0,0,0
+dev15,terminal3,0,0,0,0.0,0.0,0,0
+spectral,departed,0,0,0,0.0,0.0,0,0
+spectral,unresolved,0,0,0,0.0,0.0,0,0
+spectral,hold,0,0,0,0.0,0.0,0,0
+spectral,arrived,0,0,0,0.0,0.0,0,0
+spectral,eligible_after,0,0,0,0.0,0.0,0,0
+spectral,over5_run,0,0,0,0.0,0.0,0,0
+spectral,terminal3,0,0,0,0.0,0.0,0,0

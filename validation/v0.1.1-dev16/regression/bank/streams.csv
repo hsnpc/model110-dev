@@ -1,0 +1,179 @@
+panel,id,rate,route,mode,pad,family,instrument,note,starts,callbacks,changed_mono,changed_ring_frames,changed_targets,changed_track,changed_labels,changed_onsets,changed_frames
+native,iowa_piano_mf_c5,44100,direct,standard,0,Piano,Piano,C5,1,71,1,0,0,0,0,0,7
+native,iowa_piano_mf_gb4,44100,direct,standard,0,Piano,Piano,F#4,1,71,1,0,0,0,0,0,2
+native,kw_066_H,44100,direct,standard,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+native,kw_066_L,44100,direct,standard,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,4
+native,kw_072_L,44100,direct,standard,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+native,kw_078_L,44100,direct,standard,0,Piano,KawaiUpright,F#5,1,71,1,0,0,0,0,0,2
+native,kw_081_L,44100,direct,standard,0,Piano,KawaiUpright,A5,1,71,1,0,0,0,0,0,3
+native,meta_062_2,44100,direct,standard,0,Piano,FeltUpright,D4,1,71,1,0,0,0,0,0,1
+native,meta_078_2,44100,direct,standard,0,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,7
+native,meta_078_3,44100,direct,standard,0,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,5
+native,meta_079_4,44100,direct,standard,0,Piano,FeltUpright,G5,1,71,1,0,0,0,0,0,12
+native,plk_eg_048_030,44100,direct,standard,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,3
+native,plk_eg_048_032,44100,direct,standard,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,2
+native,plk_han_072_042,44100,direct,standard,0,Pitched percussion,Hang,C5,1,71,1,0,0,0,0,0,3
+native,iowa_piano_ff_g5,44100,direct,strong,0,Piano,Piano,G5,1,71,1,0,0,0,0,0,3
+native,iowa_piano_mf_gb4,44100,direct,strong,0,Piano,Piano,F#4,1,71,1,0,0,0,0,0,2
+native,kw_066_H,44100,direct,strong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+native,kw_066_L,44100,direct,strong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,4
+native,kw_072_L,44100,direct,strong,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+native,meta_069_3,44100,direct,strong,0,Piano,FeltUpright,A4,1,71,1,0,0,0,0,0,2
+native,meta_078_2,44100,direct,strong,0,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,8
+native,meta_078_3,44100,direct,strong,0,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,5
+native,plk_eg_048_030,44100,direct,strong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,3
+native,plk_eg_048_032,44100,direct,strong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,2
+native,plk_han_062_010,44100,direct,strong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,1
+native,plk_han_072_046,44100,direct,strong,0,Pitched percussion,Hang,C5,1,71,1,0,0,0,0,0,1
+native,kw_066_H,44100,mic,prostrong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+native,kw_066_L,44100,mic,prostrong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,3
+native,kw_072_L,44100,mic,prostrong,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+native,meta_069_3,44100,mic,prostrong,0,Piano,FeltUpright,A4,1,71,1,0,0,0,0,0,2
+native,plk_eg_048_030,44100,mic,prostrong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,3
+native,plk_eg_048_032,44100,mic,prostrong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,2
+native,plk_han_072_046,44100,mic,prostrong,0,Pitched percussion,Hang,C5,1,71,1,0,0,0,0,0,1
+native,kw_066_H,44100,mic,standard,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+native,kw_066_L,44100,mic,standard,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,4
+native,kw_072_L,44100,mic,standard,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+native,meta_062_2,44100,mic,standard,0,Piano,FeltUpright,D4,1,71,1,0,0,0,0,0,1
+native,meta_079_4,44100,mic,standard,0,Piano,FeltUpright,G5,1,71,1,0,0,0,0,0,3
+native,plk_eg_048_030,44100,mic,standard,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,3
+native,plk_eg_048_032,44100,mic,standard,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,2
+native,kw_066_H,44100,mic,strong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+native,kw_072_L,44100,mic,strong,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+native,meta_069_3,44100,mic,strong,0,Piano,FeltUpright,A4,1,71,1,0,0,0,0,0,2
+native,plk_eg_048_030,44100,mic,strong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,3
+native,plk_eg_048_032,44100,mic,strong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,2
+native,plk_han_062_010,44100,mic,strong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,1
+native,plk_han_072_046,44100,mic,strong,0,Pitched percussion,Hang,C5,1,71,1,0,0,0,0,0,1
+native,iowa_piano_mf_c5,48000,direct,standard,0,Piano,Piano,C5,1,71,1,0,0,0,0,0,1
+native,iowa_piano_mf_gb4,48000,direct,standard,0,Piano,Piano,F#4,1,71,1,0,0,0,0,0,1
+native,kw_072_L,48000,direct,standard,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,1
+native,plk_cg_055_011,48000,direct,standard,0,Plucked,ClassicalGuitar,G3,1,71,1,0,0,0,0,0,2
+native,plk_eg_048_030,48000,direct,standard,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+native,plk_han_062_009,48000,direct,standard,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,11
+native,plk_han_064_013,48000,direct,standard,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_014,48000,direct,standard,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_015,48000,direct,standard,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,orch_violaenssusvib_069_v1_7cea64,48000,direct,standard,0,Bowed,ViolaArco,A4,1,71,1,0,0,0,0,0,1
+native,iowa_piano_mf_gb4,48000,direct,strong,0,Piano,Piano,F#4,1,71,1,0,0,0,0,0,3
+native,kw_066_H,48000,direct,strong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+native,kw_072_L,48000,direct,strong,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,1
+native,plk_eg_041_016,48000,direct,strong,0,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+native,plk_eg_048_030,48000,direct,strong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+native,plk_han_062_007,48000,direct,strong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,6
+native,plk_han_062_009,48000,direct,strong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_013,48000,direct,strong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_014,48000,direct,strong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+native,plk_han_064_015,48000,direct,strong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,12
+native,iop_guitar_ff_sulg_g3b3_stereo_058,48000,direct,strong,0,Plucked,Guitar,A#3,1,71,1,0,0,0,0,0,3
+native,kw_066_H,48000,mic,prostrong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,1
+native,kw_072_L,48000,mic,prostrong,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,1
+native,plk_eg_041_016,48000,mic,prostrong,0,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+native,plk_eg_048_030,48000,mic,prostrong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+native,plk_han_062_007,48000,mic,prostrong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,6
+native,plk_han_062_009,48000,mic,prostrong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_013,48000,mic,prostrong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_014,48000,mic,prostrong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+native,plk_han_064_015,48000,mic,prostrong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,11
+native,kw_066_H,48000,mic,standard,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,1
+native,kw_072_L,48000,mic,standard,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,1
+native,plk_cg_055_011,48000,mic,standard,0,Plucked,ClassicalGuitar,G3,1,71,1,0,0,0,0,0,2
+native,plk_eg_041_016,48000,mic,standard,0,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+native,plk_eg_048_030,48000,mic,standard,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+native,plk_han_062_009,48000,mic,standard,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,8
+native,plk_han_064_013,48000,mic,standard,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_014,48000,mic,standard,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_015,48000,mic,standard,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,kw_066_H,48000,mic,strong,0,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,1
+native,kw_072_L,48000,mic,strong,0,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,1
+native,plk_eg_041_016,48000,mic,strong,0,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+native,plk_eg_048_030,48000,mic,strong,0,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+native,plk_han_062_007,48000,mic,strong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,6
+native,plk_han_062_009,48000,mic,strong,0,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_013,48000,mic,strong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+native,plk_han_064_014,48000,mic,strong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+native,plk_han_064_015,48000,mic,strong,0,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,11
+balanced,iowa_piano_mf_c5,44100,direct,standard,817,Piano,Piano,C5,1,72,1,0,0,0,0,0,7
+balanced,iowa_piano_mf_c5,44100,direct,standard,933,Piano,Piano,C5,1,72,1,0,0,0,0,0,7
+balanced,kw_072_L,44100,direct,standard,117,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+balanced,kw_072_L,44100,direct,standard,233,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+balanced,kw_072_L,44100,direct,standard,350,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+balanced,kw_072_L,44100,direct,standard,467,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,3
+balanced,kw_072_L,44100,direct,standard,583,Piano,KawaiUpright,C5,1,71,1,0,0,0,0,0,2
+balanced,kw_072_L,44100,direct,standard,700,Piano,KawaiUpright,C5,1,72,1,0,0,0,0,0,2
+balanced,meta_050_1,44100,direct,standard,817,Piano,FeltUpright,D3,1,72,1,0,0,0,0,0,1
+balanced,meta_050_1,44100,direct,standard,933,Piano,FeltUpright,D3,1,72,1,0,0,0,0,0,1
+balanced,meta_078_2,44100,direct,standard,117,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,8
+balanced,meta_078_2,44100,direct,standard,233,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,7
+balanced,meta_078_2,44100,direct,standard,350,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,6
+balanced,meta_078_2,44100,direct,standard,467,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,3
+balanced,meta_078_2,44100,direct,standard,583,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,6
+balanced,meta_078_2,44100,direct,standard,700,Piano,FeltUpright,F#5,1,72,1,0,0,0,0,0,7
+balanced,meta_078_2,44100,direct,standard,817,Piano,FeltUpright,F#5,1,72,1,0,0,0,0,0,4
+balanced,meta_078_2,44100,direct,standard,933,Piano,FeltUpright,F#5,1,72,1,0,0,0,0,0,6
+balanced,plk_cg_055_011,44100,direct,standard,117,Plucked,ClassicalGuitar,G3,1,71,1,0,0,0,0,0,2
+balanced,plk_cg_055_011,44100,direct,standard,233,Plucked,ClassicalGuitar,G3,1,71,1,0,0,0,0,0,1
+balanced,plk_cg_055_011,44100,direct,standard,350,Plucked,ClassicalGuitar,G3,1,71,1,0,0,0,0,0,1
+balanced,plk_cg_055_011,44100,direct,standard,467,Plucked,ClassicalGuitar,G3,1,71,1,0,0,0,0,0,1
+balanced,plk_cg_055_011,44100,direct,standard,817,Plucked,ClassicalGuitar,G3,1,72,1,0,0,0,0,0,1
+balanced,plk_eg_048_025,44100,direct,standard,117,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+balanced,kw_081_L,44100,direct,strong,233,Piano,KawaiUpright,A5,1,71,1,0,0,0,0,0,4
+balanced,kw_081_L,44100,direct,strong,583,Piano,KawaiUpright,A5,1,71,1,0,0,0,0,0,6
+balanced,plk_han_072_042,44100,direct,strong,117,Pitched percussion,Hang,C5,1,71,1,0,0,0,0,0,2
+balanced,plk_han_072_042,44100,direct,strong,583,Pitched percussion,Hang,C5,1,71,1,0,0,0,0,0,6
+balanced,plk_han_072_042,44100,direct,strong,700,Pitched percussion,Hang,C5,1,72,1,0,0,0,0,0,6
+balanced,plk_han_072_042,44100,direct,strong,817,Pitched percussion,Hang,C5,1,72,1,0,0,0,0,0,4
+balanced,plk_eg_048_026,44100,mic,standard,933,Plucked,ElectricGuitar,C3,1,72,1,0,0,0,0,0,1
+balanced,plk_han_062_009,44100,mic,standard,233,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,5
+balanced,plk_han_062_009,44100,mic,standard,350,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,5
+balanced,plk_han_062_009,44100,mic,standard,467,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,5
+balanced,plk_han_062_009,44100,mic,standard,583,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,6
+balanced,plk_han_062_009,44100,mic,standard,817,Pitched percussion,Hang,D4,1,72,1,0,0,0,0,0,6
+balanced,plk_han_062_011,44100,mic,standard,233,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,1
+balanced,kw_066_H,44100,mic,strong,117,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+balanced,kw_066_H,44100,mic,strong,233,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,1
+balanced,kw_066_H,44100,mic,strong,350,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,1
+balanced,kw_066_H,44100,mic,strong,467,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+balanced,kw_066_H,44100,mic,strong,583,Piano,KawaiUpright,F#4,1,71,1,0,0,0,0,0,2
+balanced,kw_066_H,44100,mic,strong,700,Piano,KawaiUpright,F#4,1,72,1,0,0,0,0,0,2
+balanced,kw_066_H,44100,mic,strong,817,Piano,KawaiUpright,F#4,1,72,1,0,0,0,0,0,2
+balanced,kw_066_H,44100,mic,strong,933,Piano,KawaiUpright,F#4,1,72,1,0,0,0,0,0,2
+balanced,meta_079_4,44100,mic,strong,467,Piano,FeltUpright,G5,1,71,1,0,0,0,0,0,1
+balanced,meta_079_4,44100,mic,strong,583,Piano,FeltUpright,G5,1,71,1,0,0,0,0,0,1
+balanced,meta_079_4,44100,mic,strong,700,Piano,FeltUpright,G5,1,72,1,0,0,0,0,0,3
+balanced,plk_han_062_010,44100,mic,strong,117,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,1
+balanced,plk_han_062_010,44100,mic,strong,233,Pitched percussion,Hang,D4,1,71,1,0,0,0,0,0,1
+balanced,plk_han_062_010,44100,mic,strong,933,Pitched percussion,Hang,D4,1,72,1,0,0,0,0,0,2
+balanced,kw_084_H,48000,direct,standard,763,Piano,KawaiUpright,C6,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_048_030,48000,direct,standard,127,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_048_030,48000,direct,standard,254,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_048_030,48000,direct,standard,381,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_048_030,48000,direct,standard,636,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_048_030,48000,direct,standard,763,Plucked,ElectricGuitar,C3,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_048_030,48000,direct,standard,1017,Plucked,ElectricGuitar,C3,1,72,1,0,0,0,0,0,1
+balanced,meta_078_3,48000,direct,strong,254,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,4
+balanced,meta_078_3,48000,direct,strong,381,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,3
+balanced,meta_078_3,48000,direct,strong,508,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,3
+balanced,meta_078_3,48000,direct,strong,636,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,4
+balanced,meta_078_3,48000,direct,strong,763,Piano,FeltUpright,F#5,1,71,1,0,0,0,0,0,4
+balanced,meta_078_3,48000,direct,strong,890,Piano,FeltUpright,F#5,1,72,1,0,0,0,0,0,4
+balanced,meta_078_3,48000,direct,strong,1017,Piano,FeltUpright,F#5,1,72,1,0,0,0,0,0,4
+balanced,plk_eg_041_016,48000,direct,strong,127,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_041_016,48000,direct,strong,636,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_041_016,48000,direct,strong,763,Plucked,ElectricGuitar,F2,1,71,1,0,0,0,0,0,1
+balanced,plk_eg_041_016,48000,direct,strong,890,Plucked,ElectricGuitar,F2,1,72,1,0,0,0,0,0,1
+balanced,plk_eg_041_016,48000,direct,strong,1017,Plucked,ElectricGuitar,F2,1,72,1,0,0,0,0,0,1
+balanced,plk_han_064_014,48000,mic,prostrong,127,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+balanced,plk_han_064_014,48000,mic,prostrong,254,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+balanced,plk_han_064_014,48000,mic,prostrong,381,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+balanced,plk_han_064_014,48000,mic,prostrong,508,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+balanced,plk_han_064_013,48000,mic,standard,127,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,4
+balanced,plk_han_064_013,48000,mic,standard,254,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+balanced,plk_han_064_013,48000,mic,standard,381,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+balanced,plk_han_064_013,48000,mic,standard,508,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,3
+balanced,plk_han_064_013,48000,mic,standard,636,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+balanced,plk_han_064_013,48000,mic,standard,763,Pitched percussion,Hang,E4,1,71,1,0,0,0,0,0,2
+balanced,plk_han_064_013,48000,mic,standard,890,Pitched percussion,Hang,E4,1,72,1,0,0,0,0,0,2
+balanced,plk_han_064_013,48000,mic,standard,1017,Pitched percussion,Hang,E4,1,72,1,0,0,0,0,0,2
+balanced,plk_eg_055_052,48000,mic,strong,763,Plucked,ElectricGuitar,G3,1,71,1,0,0,0,0,0,1

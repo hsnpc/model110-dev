@@ -1,0 +1,271 @@
+id,family,split,amount,path,mode,pad,origin,retained,order,lag_ms,n,dev15_abs,dev16_abs
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,1,0,1,0.45914793007804633,0.1694166753172226
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,2,0,1,5.792644516541639,6.082375771302463
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,3,0,1,4.807702186559645,5.097433441320469
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,1,24,1,0.12854611749708766,0.4182773722579114
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,2,24,1,5.863749838725596,6.15348109348642
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,3,24,1,4.482786375916621,4.772517630677445
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,1,48,1,0.3062187266382139,0.5959499813990377
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,2,48,1,6.057686077150191,6.347417331911014
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,3,48,1,4.12713080255465,4.416862057315473
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,1,72,1,0.08667140157502828,0.376402656335852
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,2,72,1,6.046616726197339,6.336347980958163
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,3,72,1,3.880514400396816,4.17024565515764
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,1,96,1,0.08330339666675357,0.3730346514275773
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,2,96,1,5.826581738232338,6.116312992993162
+iowa_piano_mf_e3,Piano,reserved,20.0,pause,standard,6,6,0,3,96,1,3.6833660147966185,3.9730972695574422
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,1,0,11,56.27737253377574,2.479495624689628
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,2,0,11,79.85787145235827,134.22918444149903
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,3,0,11,100.00378362352726,154.37509661266802
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,1,24,11,56.063709619276274,2.284670304239766
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,2,24,11,78.81911422432611,133.19042721346685
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,3,24,11,100.0524648877996,154.42377787694033
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,1,48,11,55.75634646412095,2.388681718008483
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,2,48,11,78.14722595495279,132.51853894409354
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,3,48,11,99.88553138603382,154.25684437517455
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,1,72,11,55.63196758157217,2.245912993268753
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,2,72,11,77.72239773277859,132.09371072191936
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,3,72,11,99.8149075417214,154.18622053086216
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,1,96,11,55.15086551632791,2.103932694142001
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,2,96,11,77.95850895262777,132.3298219417685
+plk_han_064_013,Pitched percussion,development,-20.0,pause,standard,1,1,0,3,96,11,100.0826174242774,154.45393041341814
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,1,0,11,44.66223900156842,2.6619695792273586
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,2,0,11,91.47300498456559,134.0467104869609
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,3,0,11,111.61891715573455,154.1926226581299
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,1,24,11,44.448576087068965,2.2918706199029746
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,2,24,11,90.43424775653342,133.00795325892872
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,3,24,11,111.6675984200069,154.2413039224022
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,1,48,11,44.14121293191364,2.3842418074774496
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,2,48,11,89.7623594871601,132.3360649895554
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,3,48,11,111.50066491824114,154.07437042063646
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,1,72,11,44.01683404936487,2.428386947807258
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,2,72,11,89.33753126498591,131.9112367673812
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,3,72,11,111.43004107392872,154.00374657632403
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,1,96,11,43.535731984120595,1.920752023102052
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,2,96,11,89.57364248483506,132.1473479872304
+plk_han_064_013,Pitched percussion,development,-20.0,pause,prostrong,1,1,1,3,96,11,111.69775095648471,154.27145645888004
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,1,0,11,44.66223900156842,2.6619695792273586
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,2,0,11,91.47300498456559,134.0467104869609
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,3,0,11,111.61891715573455,154.1926226581299
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,1,24,11,44.448576087068965,2.2918706199029746
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,2,24,11,90.43424775653342,133.00795325892872
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,3,24,11,111.6675984200069,154.2413039224022
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,1,48,11,44.14121293191364,2.3842418074774496
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,2,48,11,89.7623594871601,132.3360649895554
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,3,48,11,111.50066491824114,154.07437042063646
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,1,72,11,44.01683404936487,2.428386947807258
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,2,72,11,89.33753126498591,131.9112367673812
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,3,72,11,111.43004107392872,154.00374657632403
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,1,96,11,43.535731984120595,1.920752023102052
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,2,96,11,89.57364248483506,132.1473479872304
+plk_han_064_013,Pitched percussion,development,-20.0,pause,basic,1,1,1,3,96,11,111.69775095648471,154.27145645888004
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,1,0,1,2.1787783662608033,1.6996457374124656
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,2,0,1,5.309924185829232,5.78905681467757
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,3,0,1,4.757696763926427,4.27856413507809
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,1,24,1,2.309265993901,1.8301333650526623
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,2,24,1,2.8253959229981302,3.304528551846468
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,3,24,1,4.859709233385114,4.380576604536776
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,1,48,1,2.231136809801014,1.7520041809526763
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,2,48,1,1.1780999794206286,1.6572326082689663
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,3,48,1,4.86244359420108,4.383310965352743
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,1,72,1,2.0859695539410175,1.60683692509268
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,2,72,1,0.07993423297454649,0.5590668618228842
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,3,72,1,4.756616092993465,4.277483464145127
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,1,96,1,1.8982317678387508,1.419099138990413
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,2,96,1,0.5511808076323828,0.07204817878404501
+plk_eg_041_014,Plucked,development,0.5,slow,prostrong,3,3,1,3,96,1,4.549935447520497,4.070802818672158
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,1,0,1,2.1787783662608033,1.6996457374124656
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,2,0,1,5.309924185829232,5.78905681467757
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,3,0,1,4.757696763926427,4.27856413507809
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,1,24,1,2.309265993901,1.8301333650526623
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,2,24,1,2.8253959229981302,3.304528551846468
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,3,24,1,4.859709233385114,4.380576604536776
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,1,48,1,2.231136809801014,1.7520041809526763
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,2,48,1,1.1780999794206286,1.6572326082689663
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,3,48,1,4.86244359420108,4.383310965352743
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,1,72,1,2.0859695539410175,1.60683692509268
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,2,72,1,0.07993423297454649,0.5590668618228842
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,3,72,1,4.756616092993465,4.277483464145127
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,1,96,1,1.8982317678387508,1.419099138990413
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,2,96,1,0.5511808076323828,0.07204817878404501
+plk_eg_041_014,Plucked,development,0.5,slow,basic,3,3,1,3,96,1,4.549935447520497,4.070802818672158
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,1,0,1,2.1861853691569086,1.7022047122343733
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,2,0,1,5.303171215960713,5.787151872883248
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,3,0,1,4.765214814954435,4.2812341580319
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,1,24,1,2.316786119184423,1.8328054622618875
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,2,24,1,2.8183478409094485,3.302328497831984
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,3,24,1,4.867260673692445,4.38328001676991
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,1,48,1,2.238554251702133,1.7545735947795982
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,2,48,1,1.1708911977253824,1.6548718546479175
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,3,48,1,4.870009039314255,4.3860283823917205
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,1,72,1,2.093533102227849,1.6095524453053143
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,2,72,1,0.07264159835200834,0.5566222552745435
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,3,72,1,4.764257998752338,4.2802773418298035
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,1,96,1,1.9059644983980517,1.4219838414755166
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,2,96,1,0.558661058153501,0.07468040123096586
+plk_eg_041_014,Plucked,development,0.5,pause,prostrong,3,3,1,3,96,1,4.557651712036501,4.073671055113965
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,1,0,1,2.1861853691569086,1.7022047122343733
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,2,0,1,5.303171215960713,5.787151872883248
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,3,0,1,4.765214814954435,4.2812341580319
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,1,24,1,2.316786119184423,1.8328054622618875
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,2,24,1,2.8183478409094485,3.302328497831984
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,3,24,1,4.867260673692445,4.38328001676991
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,1,48,1,2.238554251702133,1.7545735947795982
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,2,48,1,1.1708911977253824,1.6548718546479175
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,3,48,1,4.870009039314255,4.3860283823917205
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,1,72,1,2.093533102227849,1.6095524453053143
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,2,72,1,0.07264159835200834,0.5566222552745435
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,3,72,1,4.764257998752338,4.2802773418298035
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,1,96,1,1.9059644983980517,1.4219838414755166
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,2,96,1,0.558661058153501,0.07468040123096586
+plk_eg_041_014,Plucked,development,0.5,pause,basic,3,3,1,3,96,1,4.557651712036501,4.073671055113965
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,1,0,6,7.894755389642752,3.5477148674269454
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,2,0,6,10.674424517464573,21.24536023427686
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,1,24,6,7.913336051148072,4.281126404916758
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,2,24,6,10.856721501291648,21.42765721810394
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,1,48,6,8.89752729044571,3.133248571335395
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,2,48,6,11.055108754275038,21.62604447108733
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,1,72,6,9.607419418814455,1.5221213675335932
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,2,72,6,11.143612812193277,21.71454852900557
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,1,96,6,10.066497542243766,2.571423147781328
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,2,96,6,11.086117000094282,21.65705271690657
+plk_cg_058_014,Plucked,development,5.0,pause,standard,6,6,0,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,1,0,15,12.560465623141415,9.16678836335879
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,2,0,15,41.73182272645729,62.334408365311745
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,1,24,15,13.510318487623604,8.452832925949288
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,2,24,15,41.468918523109444,62.071504161963894
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,1,48,15,14.915094705985481,7.009569714363787
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,2,48,15,41.180782863934304,61.78336850278876
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,1,72,15,16.948231426146048,5.443532803634236
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,2,72,15,40.87106730181882,61.47365294067327
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,1,96,15,17.927991347378587,4.870417718713165
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,2,96,15,40.63190530543932,61.234490944293775
+plk_cg_058_014,Plucked,development,-5.0,slow,standard,6,6,1,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,1,0,15,7.173830949757701,7.063019977317665
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,2,0,15,55.9126095666058,62.72408769178075
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,1,24,15,7.199371943819836,6.177242740645764
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,2,24,15,56.01459230979749,62.82607043497244
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,1,48,15,7.509101647240199,5.628387437056323
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,2,48,15,56.0743359892781,62.88581411445305
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,1,72,15,7.847920573791724,4.920291331640176
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,2,72,15,56.165086157681024,62.976564282855975
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,1,96,15,7.579106494943808,3.6934722953322945
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,2,96,15,56.364796306892146,63.17627443206709
+plk_cg_058_014,Plucked,development,-5.0,slow,prostrong,6,6,0,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,1,0,15,7.173830949757701,7.063019977317665
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,2,0,15,55.9126095666058,62.72408769178075
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,1,24,15,7.199371943819836,6.177242740645764
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,2,24,15,56.01459230979749,62.82607043497244
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,1,48,15,7.509101647240199,5.628387437056323
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,2,48,15,56.0743359892781,62.88581411445305
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,1,72,15,7.847920573791724,4.920291331640176
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,2,72,15,56.165086157681024,62.976564282855975
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,1,96,15,7.579106494943808,3.6934722953322945
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,2,96,15,56.364796306892146,63.17627443206709
+plk_cg_058_014,Plucked,development,-5.0,slow,basic,6,6,0,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,1,0,14,12.739757661525559,9.427694754001962
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,2,0,14,37.5902578828691,58.120614769941675
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,1,24,14,13.383358301644314,8.155859520054983
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,2,24,14,37.25990338258148,57.79026026965404
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,1,48,14,14.795209778137998,6.475316914681228
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,2,48,14,36.94878506815581,57.479141955228364
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,1,72,14,16.819940926822998,5.381380698460331
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,2,72,14,36.63105936373401,57.16141625080657
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,1,96,14,18.015912878119607,4.960986515651342
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,2,96,14,36.27372408083546,56.804080967908014
+plk_cg_058_014,Plucked,development,-5.0,quick,standard,6,6,1,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,1,0,13,5.61405905485369,6.133777108318128
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,2,0,13,48.98506892395159,55.091322662518735
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,1,24,13,5.09139295339254,4.815771875624218
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,2,24,13,48.71636050412611,54.82261424269325
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,1,48,13,5.752926337506335,4.61150429641742
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,2,48,13,48.643135815184706,54.74938955375185
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,1,72,13,6.387701111542172,4.174156815076371
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,2,72,13,48.669011521615154,54.77526526018231
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,1,96,13,6.1486384016095945,3.052294048721727
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,2,96,13,48.745788978648186,54.852042717215326
+plk_cg_058_014,Plucked,development,-5.0,quick,prostrong,6,6,0,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,1,0,13,5.61405905485369,6.133777108318128
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,2,0,13,48.98506892395159,55.091322662518735
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,1,24,13,5.09139295339254,4.815771875624218
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,2,24,13,48.71636050412611,54.82261424269325
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,1,48,13,5.752926337506335,4.61150429641742
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,2,48,13,48.643135815184706,54.74938955375185
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,1,72,13,6.387701111542172,4.174156815076371
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,2,72,13,48.669011521615154,54.77526526018231
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,1,96,13,6.1486384016095945,3.052294048721727
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,2,96,13,48.745788978648186,54.852042717215326
+plk_cg_058_014,Plucked,development,-5.0,quick,basic,6,6,0,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,1,0,14,12.718449775926901,9.486894366233752
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,2,0,14,37.60284399793376,57.5569040024096
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,1,24,14,13.359157962842247,8.14629409100622
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,2,24,14,37.271426019215546,57.2254860236914
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,1,48,14,15.038530269779248,7.233806309947614
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,2,48,14,36.96118617948244,56.915246183958295
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,1,72,14,16.77308016638024,5.698528022278374
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,2,72,14,36.64318871261756,56.597248717093414
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,1,96,14,17.991258505721664,4.542597772928483
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,2,96,14,36.28738623330496,56.24144623778081
+plk_cg_058_014,Plucked,development,-5.0,reverse,standard,6,6,1,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,1,0,12,4.788412258692731,5.74861384409992
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,2,0,12,45.437798262167234,51.21426283200728
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,1,24,12,4.723309416347942,4.694518168920863
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,2,24,12,45.05756444827229,50.83402901811232
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,1,48,12,5.025385659536679,4.245173243266529
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,2,48,12,44.7539792770785,50.53044384691854
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,1,72,12,5.546632026076941,3.7573811937172836
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,2,72,12,44.635287540216446,50.41175211005647
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,1,96,12,5.758081472380373,2.9548759266195015
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,2,96,12,44.71631464347097,50.492779213311
+plk_cg_058_014,Plucked,development,-5.0,reverse,prostrong,6,6,0,3,96,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,1,0,12,4.788412258692731,5.74861384409992
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,2,0,12,45.437798262167234,51.21426283200728
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,3,0,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,1,24,12,4.723309416347942,4.694518168920863
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,2,24,12,45.05756444827229,50.83402901811232
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,3,24,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,1,48,12,5.025385659536679,4.245173243266529
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,2,48,12,44.7539792770785,50.53044384691854
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,3,48,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,1,72,12,5.546632026076941,3.7573811937172836
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,2,72,12,44.635287540216446,50.41175211005647
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,3,72,0,0.0,0.0
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,1,96,12,5.758081472380373,2.9548759266195015
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,2,96,12,44.71631464347097,50.492779213311
+plk_cg_058_014,Plucked,development,-5.0,reverse,basic,6,6,0,3,96,0,0.0,0.0

@@ -1,0 +1,146 @@
+diff --git a/app/build.gradle b/app/build.gradle
+index faf47f3..8115915 100644
+--- a/app/build.gradle
++++ b/app/build.gradle
+@@ -11,7 +11,7 @@ android {
+         minSdk 26
+         targetSdk 36
+         versionCode 19
+-        versionName "0.1.1-dev15"
++        versionName "0.1.1-dev16"
+ 
+         ndk {
+             abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64'
+diff --git a/app/src/main/assets/index.html b/app/src/main/assets/index.html
+index d2fb7a5..8449eb6 100644
+--- a/app/src/main/assets/index.html
++++ b/app/src/main/assets/index.html
+@@ -1433,7 +1433,7 @@
+             <p id="aboutLeadDesc" class="m90-about-lead" data-i18n="aboutLeadDesc">An everyday and precision instrument tuner.</p>
+             <p id="aboutSubDesc" class="m90-about-sub" data-i18n="aboutSubDesc">Tune quickly and easily on a clean, clear screen.</p>
+           </div>
+-          <span class="m90-version-pill font-mono-num">v0.1.1-dev15</span>
++          <span class="m90-version-pill font-mono-num">v0.1.1-dev16</span>
+         </div>
+         <div class="m90-about-divider"></div>
+         <div class="m90-about-actions">
+diff --git a/app/src/main/cpp/mono/mono_engine.cpp b/app/src/main/cpp/mono/mono_engine.cpp
+index dd293f0..36926b2 100644
+--- a/app/src/main/cpp/mono/mono_engine.cpp
++++ b/app/src/main/cpp/mono/mono_engine.cpp
+@@ -53,6 +53,7 @@ void MonoEngine::resetNoteLoopOnly() noexcept {
+     carrierRun_ = {};
+     stackRun_ = {};
+     clampRun_ = {};
++    rootRun_ = {};
+     sparseRun_ = {};
+     reversalRun_ = {};
+     lastMonoHz_ = 0.0;
+@@ -461,6 +462,12 @@ Frame MonoEngine::finishMonoFrame(Frame& result,
+         published.mono = tracked(fallback, lastTargetHz_);
+     else
+         partialMotion_.residual = {};
++    if (published.mono.detection == Detection::tracked && published.mono.hz == lastMonoHz_ &&
++        published.mono.targetHz == lastTargetHz_ && hop.turnSupported && hop.turnCandidateHz > 0.0 &&
++        hop.chromaticMode && ctx_.config_.inputProfile == InputProfile::mic &&
++        !hop.semitoneSwitchOnset && !hop.inAttackBlank && !hop.confirmedTrebleRestrike &&
++        !hop.hardPluckOnset && !semitoneOverlapHops_ && postDipHz_ <= 0.0 && motionOutputHz_ <= 0.0)
++        reconcileRoot(published.mono, hop);
+     return published;
+ }
+ 
+diff --git a/app/src/main/cpp/mono/mono_engine.hpp b/app/src/main/cpp/mono/mono_engine.hpp
+index 98a0b2c..511aefe 100644
+--- a/app/src/main/cpp/mono/mono_engine.hpp
++++ b/app/src/main/cpp/mono/mono_engine.hpp
+@@ -147,7 +147,8 @@ private:
+         std::uint64_t end = 0;
+         double target = 0.0, offset = 0.0;
+         unsigned age = 0;
+-    } sparseRun_{};
++    } sparseRun_{}, rootRun_{};
++    void reconcileRoot(Pitch& pitch, const HopEvidence& hop) noexcept;
+     struct ReversalRun {
+         std::uint64_t end = 0;
+         double target = 0.0, offset = 0.0, carrier = 0.0;
+diff --git a/app/src/main/cpp/mono/settling.cpp b/app/src/main/cpp/mono/settling.cpp
+index 768ed33..d02b33e 100644
+--- a/app/src/main/cpp/mono/settling.cpp
++++ b/app/src/main/cpp/mono/settling.cpp
+@@ -878,6 +878,49 @@ static double sustainedBass(const FrontEnd& input, double carrier, double gate,
+     return 0.90 * lag;
+ }
+ 
++// Display only. Never add to a correction already applied on this hop.
++void MonoEngine::reconcileRoot(Pitch& pitch, const HopEvidence& hop) noexcept {
++    const auto n = input_.hop_;
++    const auto end = input_.end_;
++    const double hz = pitch.hz;
++    const double lag = cents(hop.turnCandidateHz, hz);
++    const double gate = hop.baseGate;
++    if (noteTrackHops_ < 15 || end < 9 * n || 9 * n > ringSize ||
++        2 * hz >= input_.rate_ * 0.4 || std::abs(lag) >= 8.0) return;
++    const auto publish = [&](SparseRun& state, double correction, unsigned age) {
++        const double next = hz * std::exp2(correction / 1200.0);
++        if (std::abs(cents(next, pitch.targetHz)) > chromaticMarginCents ||
++            !insideChromaticRange(next, ctx_.config_.referenceHz)) return;
++        state = {end, pitch.targetHz, correction, age};
++        pitch = tracked(next, pitch.targetHz);
++    };
++    const auto continuing = [&](const SparseRun& run) {
++        return run.end + n == end && run.target == pitch.targetHz && run.offset * lag > 0;
++    };
++
++    // The carrier may coast through a resolved fundamental toward an
++    // inharmonic second order. Start close to the crossing and give the
++    // spectrum full weight only after consecutive, same-direction fits.
++    const bool extending = continuing(rootRun_);
++    if (hz * n < 3 * input_.rate_ || lockIn_.trackConfidence(0) <= 0.7 ||
++        (!extending && (std::abs(lag) >= 2.0 || monoKalman_.vel * lag >= 0 ||
++                        std::abs(monoKalman_.vel) <= 5.0))) return;
++    const auto root = localSlope(input_, end, hz, 3 * n);
++    if (root.level <= 10 * gate || root.spread >= 0.6 || root.offset * lag <= 0 ||
++        std::abs(root.offset - lag) >= 0.7 ||
++        std::abs(cents(lockIn_.trackHz(0), hz) - root.offset) >= 0.7) return;
++    const auto upper = localSlope(input_, end, 2 * hz, 3 * n);
++    if (upper.level <= gate || upper.level * 2 >= root.level || upper.spread >= 1 ||
++        upper.offset * root.offset >= 0 || std::abs(upper.offset) <= 1 ||
++        std::abs(root.offset - upper.offset) <= 2.5) return;
++    const auto a = localSlope(input_, end, hz, 2 * n);
++    const auto b = localSlope(input_, end, 2 * hz, 2 * n);
++    if (a.level > 10 * gate && b.level > gate && a.level > 2 * b.level &&
++        a.spread < 1.25 && b.spread < 1 && std::abs(a.offset - b.offset) > 2.5 &&
++        std::abs(a.offset - root.offset) < 0.85 && std::abs(b.offset - upper.offset) < 1)
++        publish(rootRun_, (extending ? 1.0 : 0.5) * lag, 0);
++}
++
+ void MonoEngine::refineTurn(Pitch& pitch, const HopEvidence& hop) noexcept {
+     const auto n = input_.hop_;
+     const auto end = input_.end_;
+diff --git a/app/src/main/cpp/mono/strobe.cpp b/app/src/main/cpp/mono/strobe.cpp
+index 04a3f2b..6d991c8 100644
+--- a/app/src/main/cpp/mono/strobe.cpp
++++ b/app/src/main/cpp/mono/strobe.cpp
+@@ -849,7 +849,7 @@ static double clampedResidual(const FrontEnd& in, const FletcherStiffStringModel
+                               double hz, double gate, double lag) noexcept {
+     const auto n = in.hop_;
+     if (hz * n < 2 * in.rate_ || hz * n > 4 * in.rate_ || model.stretchAtOrder(5) < 1.0 ||
+-        std::abs(lag) < 0.85 || std::abs(lag) > 2.4) return 0.0;
++        std::abs(lag) < 0.5 || std::abs(lag) > 2.4) return 0.0;
+     const auto second = localSlope(in, in.end_, 2 * hz, 2 * n);
+     if (second.offset * lag >= 0.0 || second.level < 5 * gate || second.spread <= 0.8)
+         return 0.0;
+@@ -863,6 +863,13 @@ static double clampedResidual(const FrontEnd& in, const FletcherStiffStringModel
+             a * lag <= 0 || b * lag <= 0 || std::abs(a - lag) > 3.0 ||
+             std::abs(a - b) > 1.7 || line.level < 0.6 * before.level) return 0.0;
+     }
++    // A line just starting to separate can expose a smaller residual.
++    // Limit the early blend to the onset of disagreement, before the
++    // second order has already slipped far from the other lines.
++    if (std::abs(lag) < 0.85) {
++        if (std::abs(second.offset) > 2.0 || second.spread > 1.5) return 0.0;
++        return 0.65 * lag;
++    }
+     return 0.9 * lag;
+ }
+ 

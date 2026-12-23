@@ -1,0 +1,162 @@
+{
+  "screen": {
+    "edited": 178,
+    "controls": 71,
+    "targeted": 54,
+    "revisions": 0,
+    "remaining": 178
+  },
+  "motion": [
+    {
+      "lag": "0",
+      "guide": "moving",
+      "scheduled": 209340,
+      "valid": 174253,
+      "changed": 47,
+      "closer": 25,
+      "farther": 22,
+      "off_note16": 0,
+      "dev15_right": 59757,
+      "dev15_wrong": 61758,
+      "dev15_flat": 52738,
+      "dev15_over1": 158227,
+      "dev15_mae": 6.343012953206811,
+      "dev16_right": 59765,
+      "dev16_wrong": 61765,
+      "dev16_flat": 52723,
+      "dev16_over1": 158230,
+      "dev16_mae": 6.3430197049007715
+    },
+    {
+      "lag": "0",
+      "guide": "still",
+      "scheduled": 62172,
+      "valid": 50379,
+      "changed": 23,
+      "closer": 6,
+      "farther": 17,
+      "off_note16": 0,
+      "dev15_right": 0,
+      "dev15_wrong": 0,
+      "dev15_flat": 35822,
+      "dev15_over1": 5542,
+      "dev15_mae": 0.47614307658245236,
+      "dev15_moved": 14557,
+      "dev16_right": 0,
+      "dev16_wrong": 0,
+      "dev16_flat": 35817,
+      "dev16_over1": 5543,
+      "dev16_mae": 0.47618069298456983,
+      "dev16_moved": 14562
+    },
+    {
+      "lag": "1.5",
+      "guide": "moving",
+      "scheduled": 209340,
+      "valid": 175419,
+      "changed": 42,
+      "closer": 33,
+      "farther": 9,
+      "off_note16": 0,
+      "dev15_right": 69769,
+      "dev15_wrong": 52447,
+      "dev15_flat": 53203,
+      "dev15_over1": 153575,
+      "dev15_mae": 5.930331430811585,
+      "dev16_right": 69767,
+      "dev16_wrong": 52452,
+      "dev16_flat": 53200,
+      "dev16_over1": 153570,
+      "dev16_mae": 5.930303244222218
+    },
+    {
+      "lag": "1.5",
+      "guide": "still",
+      "scheduled": 62172,
+      "valid": 50323,
+      "changed": 39,
+      "closer": 13,
+      "farther": 26,
+      "off_note16": 0,
+      "dev15_right": 0,
+      "dev15_wrong": 0,
+      "dev15_flat": 37749,
+      "dev15_over1": 4224,
+      "dev15_mae": 0.3662832727451871,
+      "dev15_moved": 12574,
+      "dev16_right": 0,
+      "dev16_wrong": 0,
+      "dev16_flat": 37738,
+      "dev16_over1": 4222,
+      "dev16_mae": 0.3664029149549237,
+      "dev16_moved": 12585
+    }
+  ],
+  "primary": {
+    "streams": 81,
+    "changed": 0,
+    "maximum": 0.0,
+    "hops": 405906,
+    "pitch_frames": 0,
+    "target_frames": 0,
+    "tracking_frames": 0,
+    "ring_frames": 0
+  },
+  "older": {
+    "streams": 12,
+    "changed": 0,
+    "maximum": 0.0,
+    "hops": 86171,
+    "pitch_frames": 0,
+    "target_frames": 0,
+    "tracking_frames": 0,
+    "ring_frames": 0
+  },
+  "offgrid": {
+    "changed": 4,
+    "callbacks": 13,
+    "other": 0,
+    "fixed": [
+      {
+        "axis": "all",
+        "value": "all",
+        "window": "regular",
+        "trials": "1536",
+        "metric": "strict",
+        "dev15": "198",
+        "dev16": "197"
+      }
+    ],
+    "own": []
+  },
+  "starts": {
+    "changes": {
+      "axis": "total",
+      "value": "all",
+      "starts": "69390",
+      "callbacks": "4841472",
+      "changed_mono": "178",
+      "changed_ring_frames": "0",
+      "changed_targets": "0",
+      "changed_track": "0",
+      "changed_labels": "0",
+      "changed_onsets": "0",
+      "changed_frames": "505"
+    },
+    "clips": 33,
+    "maximum": 2.0923882867403822,
+    "families": {
+      "Piano": 249,
+      "Plucked": 61,
+      "Pitched percussion": 194,
+      "Bowed": 1
+    },
+    "non_pitch": 0
+  },
+  "interference": {
+    "streams": 9694,
+    "changed": 0,
+    "labels": 0,
+    "rings": 0
+  }
+}

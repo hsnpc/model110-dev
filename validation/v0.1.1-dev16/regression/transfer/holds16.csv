@@ -1,0 +1,289 @@
+id,family,mode,amount,scheduled,supported,correct,halfway,overshoot,wrong,weak,right
+iowa_violin_arco_ff_sulg_c4,Bowed,standard,-0.5,10,10,167.3809523809523,191.19047619047615,0,1,4,5
+iowa_violin_arco_ff_sulg_c4,Bowed,prostrong,-0.5,10,10,167.3809523809523,191.19047619047615,0,1,4,5
+iowa_violin_arco_ff_sulg_c4,Bowed,basic,-0.5,10,10,167.3809523809523,191.19047619047615,0,1,4,5
+orch_contrabasssusvb_034_v3_f5fca5,Bowed,standard,-1.0,10,10,165.6875,213.35416666666652,0,0,5,5
+orch_contrabasssusvb_034_v3_f5fca5,Bowed,prostrong,-1.0,10,10,165.6875,237.1874999999999,0,0,5,5
+orch_contrabasssusvb_034_v3_f5fca5,Bowed,basic,-1.0,10,10,165.6875,237.1874999999999,0,0,5,5
+orch_violaenstrem_086_v1_731570,Bowed,standard,3.0,10,2,,,0,2,0,0
+orch_violaenstrem_086_v1_731570,Bowed,prostrong,3.0,10,8,,,0,4,4,0
+orch_violaenstrem_086_v1_731570,Bowed,basic,3.0,10,10,,,0,0,10,0
+orch_sviolinvib_096_f_f8223a,Bowed,standard,5.0,10,10,112.7291666666666,,0,4,3,3
+orch_sviolinvib_096_f_f8223a,Bowed,prostrong,5.0,10,10,,,0,7,2,1
+orch_sviolinvib_096_f_f8223a,Bowed,basic,5.0,10,10,,,0,7,2,1
+orch_celloensspic_064_v2_1daf39,Bowed,standard,-10.0,10,0,,,0,0,0,0
+orch_celloensspic_064_v2_1daf39,Bowed,prostrong,-10.0,10,2,,,0,0,2,0
+orch_celloensspic_064_v2_1daf39,Bowed,basic,-10.0,10,2,,,0,0,2,0
+orch_contrabassspic_031_v3_239a92,Bowed,standard,-20.0,10,10,178.9166666666666,,0,2,3,5
+orch_contrabassspic_031_v3_239a92,Bowed,prostrong,-20.0,10,10,202.7499999999999,,0,3,3,4
+orch_contrabassspic_031_v3_239a92,Bowed,basic,-20.0,10,10,202.7499999999999,,0,3,3,4
+orch_sviolinvib_091_p_eb40e7,Bowed,standard,-0.5,9,9,199.12698412698404,,0,1,5,3
+orch_sviolinvib_091_p_eb40e7,Bowed,prostrong,-0.5,9,9,175.3174603174603,199.12698412698404,0,1,4,4
+orch_sviolinvib_091_p_eb40e7,Bowed,basic,-0.5,9,9,151.50793650793636,199.12698412698404,0,0,4,5
+orch_violaenssusvib_048_v2_09db4e,Bowed,standard,-1.0,10,10,125.95833333333329,,0,0,5,5
+orch_violaenssusvib_048_v2_09db4e,Bowed,prostrong,-1.0,10,10,,,0,0,9,1
+orch_violaenssusvib_048_v2_09db4e,Bowed,basic,-1.0,10,10,,,0,0,9,1
+orch_contrabasstrem_031_v1_1cae60,Bowed,standard,3.0,10,1,,,0,0,0,1
+orch_contrabasstrem_031_v1_1cae60,Bowed,prostrong,3.0,10,0,,,0,0,0,0
+orch_contrabasstrem_031_v1_1cae60,Bowed,basic,3.0,10,0,,,0,0,0,0
+orch_celloenstrem_050_v2_1bd5cb,Bowed,standard,5.0,11,9,,,0,4,4,1
+orch_celloenstrem_050_v2_1bd5cb,Bowed,prostrong,5.0,11,7,,,0,0,7,0
+orch_celloenstrem_050_v2_1bd5cb,Bowed,basic,5.0,11,7,,,0,0,7,0
+orch_violinenstrem_086_v1_76e614,Bowed,standard,-10.0,10,10,69.48979591836729,,0,0,1,9
+orch_violinenstrem_086_v1_76e614,Bowed,prostrong,-10.0,10,10,69.48979591836729,,0,0,1,9
+orch_violinenstrem_086_v1_76e614,Bowed,basic,-10.0,10,10,69.48979591836729,,0,0,1,9
+orch_contrabasssusnv_030_v3_a6e1d3,Bowed,standard,-20.0,10,10,115.3749999999999,,0,0,3,7
+orch_contrabasssusnv_030_v3_a6e1d3,Bowed,prostrong,-20.0,10,10,115.3749999999999,,0,0,3,7
+orch_contrabasssusnv_030_v3_a6e1d3,Bowed,basic,-20.0,10,10,115.3749999999999,,0,0,3,7
+orch_fhornmute_051_v1_399809,Brass,standard,1.0,10,10,209.7165532879819,,0,5,1,4
+orch_fhornmute_051_v1_399809,Brass,prostrong,1.0,10,10,209.7165532879819,,0,5,1,4
+orch_fhornmute_051_v1_399809,Brass,basic,1.0,10,10,209.7165532879819,,0,5,1,4
+orch_tubasus_029_v1_cfcf17,Brass,standard,3.0,10,10,160.3958333333333,,0,0,4,6
+orch_tubasus_029_v1_cfcf17,Brass,prostrong,3.0,10,10,160.3958333333333,,0,0,4,6
+orch_tubasus_029_v1_cfcf17,Brass,basic,3.0,10,10,160.3958333333333,,0,0,4,6
+orch_trumpetstraightmutesus_067_v1_8c530a,Brass,standard,-5.0,10,10,109.172335600907,204.41043083900223,0,2,1,7
+orch_trumpetstraightmutesus_067_v1_8c530a,Brass,prostrong,-5.0,10,10,109.172335600907,204.41043083900223,0,2,1,7
+orch_trumpetstraightmutesus_067_v1_8c530a,Brass,basic,-5.0,10,10,109.172335600907,204.41043083900223,0,2,1,7
+orch_trombonesus_034_v2_c81925,Brass,standard,-10.0,10,10,83.58333333333334,,0,0,2,8
+orch_trombonesus_034_v2_c81925,Brass,prostrong,-10.0,10,10,83.58333333333334,,0,0,2,8
+orch_trombonesus_034_v2_c81925,Brass,basic,-10.0,10,10,83.58333333333334,,0,0,2,8
+iop_tuba_mf_c2b2_041,Brass,standard,20.0,10,10,103.88888888888886,,0,1,2,7
+iop_tuba_mf_c2b2_041,Brass,prostrong,20.0,10,10,103.88888888888886,,0,1,2,7
+iop_tuba_mf_c2b2_041,Brass,basic,20.0,10,10,103.88888888888886,,0,1,2,7
+orch_fhornstac_033_v1_a34f47,Brass,standard,0.5,9,0,,,0,0,0,0
+orch_fhornstac_033_v1_a34f47,Brass,prostrong,0.5,9,1,,,0,0,1,0
+orch_fhornstac_033_v1_a34f47,Brass,basic,0.5,9,1,,,0,0,1,0
+orch_trumpetsusvib_070_v1_9abc3c,Brass,standard,1.0,9,9,98.60544217687072,193.84353741496597,0,0,2,7
+orch_trumpetsusvib_070_v1_9abc3c,Brass,prostrong,1.0,9,9,146.2244897959183,193.84353741496597,0,0,4,5
+orch_trumpetsusvib_070_v1_9abc3c,Brass,basic,1.0,9,9,146.2244897959183,193.84353741496597,0,0,4,5
+iowa_tuba_ff_g1,Brass,standard,3.0,10,10,144.49999999999997,192.1666666666666,3,0,4,6
+iowa_tuba_ff_g1,Brass,prostrong,3.0,10,0,,,0,0,0,0
+iowa_tuba_ff_g1,Brass,basic,3.0,10,0,,,0,0,0,0
+orch_fhornmute_053_v1_29d442,Brass,standard,-5.0,10,10,69.48979591836729,,0,0,1,9
+orch_fhornmute_053_v1_29d442,Brass,prostrong,-5.0,10,10,69.48979591836729,,0,0,1,9
+orch_fhornmute_053_v1_29d442,Brass,basic,-5.0,10,10,69.48979591836729,,0,0,1,9
+orch_tubasus_034_v3_13617e,Brass,standard,-10.0,10,10,115.3749999999999,,0,1,2,7
+orch_tubasus_034_v3_13617e,Brass,prostrong,-10.0,10,10,115.3749999999999,,0,1,2,7
+orch_tubasus_034_v3_13617e,Brass,basic,-10.0,10,10,115.3749999999999,,0,1,2,7
+orch_trombonesus_037_v2_b95725,Brass,standard,20.0,10,10,111.82539682539682,183.25396825396822,0,1,2,7
+orch_trombonesus_037_v2_b95725,Brass,prostrong,20.0,10,10,111.82539682539682,183.25396825396822,0,1,2,7
+orch_trombonesus_037_v2_b95725,Brass,basic,20.0,10,10,88.015873015873,183.25396825396822,0,0,2,8
+orch_fhornstac_036_v2_52ecbe,Brass,standard,0.5,10,6,,,0,0,6,0
+orch_fhornstac_036_v2_52ecbe,Brass,prostrong,0.5,10,5,,,0,0,5,0
+orch_fhornstac_036_v2_52ecbe,Brass,basic,0.5,10,5,,,0,0,5,0
+plk_acc_071_013,Free reed,standard,-3.0,10,10,205.41666666666657,,0,5,2,3
+plk_acc_071_013,Free reed,prostrong,-3.0,10,10,205.41666666666657,,0,0,7,3
+plk_acc_071_013,Free reed,basic,-3.0,10,10,205.41666666666657,,0,0,7,3
+ext_diatonicharmonica_091_57e37134,Free reed,standard,-5.0,10,10,82.7324263038548,201.78004535147386,0,0,2,8
+ext_diatonicharmonica_091_57e37134,Free reed,prostrong,-5.0,10,10,82.7324263038548,201.78004535147386,0,0,2,8
+ext_diatonicharmonica_091_57e37134,Free reed,basic,-5.0,10,10,82.7324263038548,201.78004535147386,0,0,2,8
+ext_chromaticharmonica_052_f6ef8954,Free reed,standard,10.0,10,10,104.77083333333326,,0,1,2,7
+ext_chromaticharmonica_052_f6ef8954,Free reed,prostrong,10.0,10,10,128.60416666666663,,0,1,2,7
+ext_chromaticharmonica_052_f6ef8954,Free reed,basic,10.0,10,10,80.9375,,0,0,2,8
+ext_diatonicharmonica_084_56e0e396,Free reed,standard,20.0,10,10,53.61678004535142,,0,0,1,9
+ext_diatonicharmonica_084_56e0e396,Free reed,prostrong,20.0,10,10,53.61678004535142,,0,0,1,9
+ext_diatonicharmonica_084_56e0e396,Free reed,basic,20.0,10,10,53.61678004535142,,0,0,1,9
+plk_acc_057_005,Free reed,standard,-0.5,9,9,,,0,0,9,0
+plk_acc_057_005,Free reed,prostrong,-0.5,9,9,,,0,0,9,0
+plk_acc_057_005,Free reed,basic,-0.5,9,9,,,0,0,9,0
+ext_chromaticharmonica_079_60f8bada,Free reed,standard,-1.0,10,10,119.76190476190473,214.99999999999997,0,0,3,7
+ext_chromaticharmonica_079_60f8bada,Free reed,prostrong,-1.0,10,10,119.76190476190473,214.99999999999997,0,0,3,7
+ext_chromaticharmonica_079_60f8bada,Free reed,basic,-1.0,10,10,119.76190476190473,214.99999999999997,0,0,3,7
+ext_diatonicharmonica_079_d57c8680,Free reed,standard,-3.0,10,10,94.18749999999999,213.35416666666652,0,0,2,8
+ext_diatonicharmonica_079_d57c8680,Free reed,prostrong,-3.0,10,10,94.18749999999999,213.35416666666652,0,0,2,8
+ext_diatonicharmonica_079_d57c8680,Free reed,basic,-3.0,10,10,94.18749999999999,213.35416666666652,0,0,2,8
+plk_acc_064_009,Free reed,standard,-5.0,10,10,138.28798185941048,,0,0,4,6
+plk_acc_064_009,Free reed,prostrong,-5.0,10,10,138.28798185941048,,0,0,4,6
+plk_acc_064_009,Free reed,basic,-5.0,10,10,138.28798185941048,,0,0,4,6
+plk_acc_062_008,Free reed,standard,10.0,10,10,88.89583333333334,,0,0,2,8
+plk_acc_062_008,Free reed,prostrong,10.0,10,10,112.7291666666666,,0,0,3,7
+plk_acc_062_008,Free reed,basic,10.0,10,10,112.7291666666666,,0,0,3,7
+ext_diatonicharmonica_076_78726410,Free reed,standard,20.0,10,10,61.55328798185933,180.6009070294784,0,0,1,9
+ext_diatonicharmonica_076_78726410,Free reed,prostrong,20.0,10,10,61.55328798185933,180.6009070294784,0,0,1,9
+ext_diatonicharmonica_076_78726410,Free reed,basic,20.0,10,10,61.55328798185933,180.6009070294784,0,0,1,9
+plk_acc_047_001,Free reed,standard,-0.5,10,10,,,0,1,9,0
+plk_acc_047_001,Free reed,prostrong,-0.5,10,10,,,0,5,5,0
+plk_acc_047_001,Free reed,basic,-0.5,10,10,,,0,5,5,0
+ext_diatonicharmonica_067_16573839,Free reed,standard,-1.0,10,10,127.69841269841264,,0,0,4,6
+ext_diatonicharmonica_067_16573839,Free reed,prostrong,-1.0,10,10,127.69841269841264,,0,0,4,6
+ext_diatonicharmonica_067_16573839,Free reed,basic,-1.0,10,10,127.69841269841264,,0,0,4,6
+orch_organloud_069_loud_dc5ad9,Organ,standard,5.0,10,4,,,0,0,3,1
+orch_organloud_069_loud_dc5ad9,Organ,prostrong,5.0,10,4,,,0,0,3,1
+orch_organloud_069_loud_dc5ad9,Organ,basic,5.0,10,4,,,0,0,3,1
+ext_renaissanceorgan_050_2cc4e60d,Organ,standard,10.0,10,10,77.42630385487526,,0,0,2,8
+ext_renaissanceorgan_050_2cc4e60d,Organ,prostrong,10.0,10,10,77.42630385487526,,0,0,2,8
+ext_renaissanceorgan_050_2cc4e60d,Organ,basic,10.0,10,10,77.42630385487526,,0,0,2,8
+ext_renaissanceorgan_078_84ab7002,Organ,standard,-20.0,10,10,75.6458333333333,194.81249999999983,0,0,2,8
+ext_renaissanceorgan_078_84ab7002,Organ,prostrong,-20.0,10,10,75.6458333333333,194.81249999999983,0,0,2,8
+ext_renaissanceorgan_078_84ab7002,Organ,basic,-20.0,10,10,75.6458333333333,194.81249999999983,0,0,2,8
+orch_organloud_072_loud_9f3b80,Organ,standard,-0.5,10,0,,,0,0,0,0
+orch_organloud_072_loud_9f3b80,Organ,prostrong,-0.5,10,0,,,0,0,0,0
+orch_organloud_072_loud_9f3b80,Organ,basic,-0.5,10,0,,,0,0,0,0
+ext_renaissanceorgan_080_e4afcbce,Organ,standard,1.0,10,10,141.85416666666663,237.1874999999999,0,0,4,6
+ext_renaissanceorgan_080_e4afcbce,Organ,prostrong,1.0,10,10,141.85416666666663,237.1874999999999,0,0,4,6
+ext_renaissanceorgan_080_e4afcbce,Organ,basic,1.0,10,10,141.85416666666663,237.1874999999999,0,0,4,6
+orch_organquiet_063_quiet_fa2784,Organ,standard,3.0,10,10,138.28798185941048,209.7165532879819,0,2,2,6
+orch_organquiet_063_quiet_fa2784,Organ,prostrong,3.0,10,10,138.28798185941048,209.7165532879819,0,2,2,6
+orch_organquiet_063_quiet_fa2784,Organ,basic,3.0,10,10,138.28798185941048,209.7165532879819,0,2,2,6
+ext_renaissanceorgan_082_580ddf92,Organ,standard,5.0,10,10,88.89583333333334,231.8958333333332,0,0,2,8
+ext_renaissanceorgan_082_580ddf92,Organ,prostrong,5.0,10,10,88.89583333333334,231.8958333333332,0,0,2,8
+ext_renaissanceorgan_082_580ddf92,Organ,basic,5.0,10,10,88.89583333333334,231.8958333333332,0,0,2,8
+orch_organquiet_036_quiet_daad4d,Organ,standard,10.0,10,10,61.55328798185933,,0,0,1,9
+orch_organquiet_036_quiet_daad4d,Organ,prostrong,10.0,10,0,,,0,0,0,0
+orch_organquiet_036_quiet_daad4d,Organ,basic,10.0,10,0,,,0,0,0,0
+ext_renaissanceorgan_038_de08c86f,Organ,standard,-20.0,10,10,83.58333333333334,,0,0,2,8
+ext_renaissanceorgan_038_de08c86f,Organ,prostrong,-20.0,10,10,83.58333333333334,,0,0,2,8
+ext_renaissanceorgan_038_de08c86f,Organ,basic,-20.0,10,10,83.58333333333334,,0,0,2,8
+orch_organquiet_078_quiet_e7e199,Organ,standard,-0.5,9,9,199.12698412698404,,0,0,6,3
+orch_organquiet_078_quiet_e7e199,Organ,prostrong,-0.5,9,9,199.12698412698404,,0,0,6,3
+orch_organquiet_078_quiet_e7e199,Organ,basic,-0.5,9,9,199.12698412698404,,0,0,6,3
+ext_renaissanceorgan_036_d425ea69,Organ,standard,1.0,10,7,149.79166666666666,197.45833333333317,0,0,2,5
+ext_renaissanceorgan_036_d425ea69,Organ,prostrong,1.0,10,7,173.62499999999991,,0,0,3,4
+ext_renaissanceorgan_036_d425ea69,Organ,basic,1.0,10,7,173.62499999999991,,0,0,3,4
+orch_organquiet_042_quiet_0a85d5,Organ,standard,3.0,10,10,146.2244897959183,,0,0,5,5
+orch_organquiet_042_quiet_0a85d5,Organ,prostrong,3.0,10,10,146.2244897959183,,0,0,5,5
+orch_organquiet_042_quiet_0a85d5,Organ,basic,3.0,10,10,146.2244897959183,,0,0,5,5
+meta_073_1,Piano,standard,-10.0,10,10,50.986394557823054,,0,0,1,9
+meta_073_1,Piano,prostrong,-10.0,10,10,74.79591836734689,,0,0,2,8
+meta_073_1,Piano,basic,-10.0,10,10,74.79591836734689,,0,0,2,8
+iowa_piano_mf_d7,Piano,standard,-20.0,11,11,,,0,0,11,0
+iowa_piano_mf_d7,Piano,prostrong,-20.0,11,11,,,0,0,11,0
+iowa_piano_mf_d7,Piano,basic,-20.0,11,11,,,0,0,11,0
+kw_021_H,Piano,standard,0.5,10,0,,,0,0,0,0
+kw_021_H,Piano,prostrong,0.5,10,0,,,0,0,0,0
+kw_021_H,Piano,basic,0.5,10,0,,,0,0,0,0
+meta_093_4,Piano,standard,1.0,10,10,115.3749999999999,,0,0,3,7
+meta_093_4,Piano,prostrong,1.0,10,10,115.3749999999999,234.54166666666654,0,0,3,7
+meta_093_4,Piano,basic,1.0,10,10,115.3749999999999,234.54166666666654,0,0,3,7
+iowa_piano_mf_db2,Piano,standard,-3.0,10,10,135.63492063492066,,0,0,4,6
+iowa_piano_mf_db2,Piano,prostrong,-3.0,10,10,111.82539682539682,207.06349206349205,0,0,3,7
+iowa_piano_mf_db2,Piano,basic,-3.0,10,10,111.82539682539682,207.06349206349205,0,0,3,7
+kw_035_H,Piano,standard,-5.0,10,10,,,0,0,9,1
+kw_035_H,Piano,prostrong,-5.0,10,10,110.08333333333326,,0,3,5,2
+kw_035_H,Piano,basic,-5.0,10,10,110.08333333333326,,0,3,5,2
+meta_028_1,Piano,standard,-10.0,10,10,177.97052154195003,,0,1,5,4
+meta_028_1,Piano,prostrong,-10.0,10,10,82.7324263038548,,0,0,2,8
+meta_028_1,Piano,basic,-10.0,10,10,82.7324263038548,,0,0,3,7
+iowa_piano_mf_e3,Piano,standard,-20.0,10,10,80.9375,,0,0,2,8
+iowa_piano_mf_e3,Piano,prostrong,-20.0,10,10,104.77083333333326,,0,0,3,7
+iowa_piano_mf_e3,Piano,basic,-20.0,10,10,104.77083333333326,,0,0,3,7
+kw_087_H,Piano,standard,0.5,9,9,101.2358276643991,,0,0,2,7
+kw_087_H,Piano,prostrong,0.5,9,9,101.2358276643991,,0,0,2,7
+kw_087_H,Piano,basic,0.5,9,9,101.2358276643991,,0,0,2,7
+iowa_piano_ff_g7,Piano,standard,1.0,9,9,,,0,0,9,0
+iowa_piano_ff_g7,Piano,prostrong,1.0,9,9,,,0,0,9,0
+iowa_piano_ff_g7,Piano,basic,1.0,9,9,,,0,0,9,0
+meta_063_1,Piano,standard,-3.0,10,10,143.57142857142858,,0,1,3,6
+meta_063_1,Piano,prostrong,-3.0,10,10,119.76190476190473,,0,0,3,7
+meta_063_1,Piano,basic,-3.0,10,10,119.76190476190473,,0,0,3,7
+kw_033_L,Piano,standard,-5.0,10,10,94.18749999999999,,0,0,2,8
+kw_033_L,Piano,prostrong,-5.0,10,10,94.18749999999999,,0,0,2,8
+kw_033_L,Piano,basic,-5.0,10,10,94.18749999999999,,0,0,2,8
+plk_han_064_013,Pitched percussion,standard,20.0,10,10,117.10884353741503,,0,0,3,7
+plk_han_064_013,Pitched percussion,prostrong,20.0,10,10,164.72789115646248,,0,3,2,5
+plk_han_064_013,Pitched percussion,basic,20.0,10,10,164.72789115646248,,0,3,2,5
+plk_gla_089_058,Pitched percussion,standard,0.5,10,10,91.54166666666663,,0,0,3,7
+plk_gla_089_058,Pitched percussion,prostrong,0.5,10,10,91.54166666666663,,0,0,3,7
+plk_gla_089_058,Pitched percussion,basic,0.5,10,10,91.54166666666663,,0,0,3,7
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,standard,-1.0,10,10,,,0,0,10,0
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,prostrong,-1.0,10,10,,,0,0,10,0
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,basic,-1.0,10,10,,,0,0,10,0
+orch_marimba_079_loud_36f39f,Pitched percussion,standard,-3.0,10,10,133.91666666666669,,0,0,4,6
+orch_marimba_079_loud_36f39f,Pitched percussion,prostrong,-3.0,10,10,,,0,0,10,0
+orch_marimba_079_loud_36f39f,Pitched percussion,basic,-3.0,10,10,,,0,0,10,0
+ext_handchimes_088_937a0622,Pitched percussion,standard,5.0,10,10,58.92290249433096,,0,0,1,9
+ext_handchimes_088_937a0622,Pitched percussion,prostrong,5.0,10,10,58.92290249433096,,0,0,1,9
+ext_handchimes_088_937a0622,Pitched percussion,basic,5.0,10,10,58.92290249433096,,0,0,1,9
+ext_tubularbells_083_a819e69c,Pitched percussion,standard,10.0,10,0,,,0,0,0,0
+ext_tubularbells_083_a819e69c,Pitched percussion,prostrong,10.0,10,0,,,0,0,0,0
+ext_tubularbells_083_a819e69c,Pitched percussion,basic,10.0,10,0,,,0,0,0,0
+plk_han_062_010,Pitched percussion,standard,20.0,10,10,101.2358276643991,,0,0,3,7
+plk_han_062_010,Pitched percussion,prostrong,20.0,10,10,125.04535147392292,,0,0,4,6
+plk_han_062_010,Pitched percussion,basic,20.0,10,10,125.04535147392292,,0,0,4,6
+plk_gla_085_046,Pitched percussion,standard,0.5,9,9,,,0,0,9,0
+plk_gla_085_046,Pitched percussion,prostrong,0.5,9,9,,,0,0,9,0
+plk_gla_085_046,Pitched percussion,basic,0.5,9,9,,,0,0,9,0
+orch_timpani_046_v4_b737b4,Pitched percussion,standard,-1.0,10,0,,,0,0,0,0
+orch_timpani_046_v4_b737b4,Pitched percussion,prostrong,-1.0,10,0,,,0,0,0,0
+orch_timpani_046_v4_b737b4,Pitched percussion,basic,-1.0,10,0,,,0,0,0,0
+ext_handchimes_090_9e0ad1a8,Pitched percussion,standard,-3.0,10,10,94.18749999999999,213.35416666666652,0,0,2,8
+ext_handchimes_090_9e0ad1a8,Pitched percussion,prostrong,-3.0,10,0,,,0,0,0,0
+ext_handchimes_090_9e0ad1a8,Pitched percussion,basic,-3.0,10,0,,,0,0,0,0
+iop_marimba_yarn_pp_c3b3_053,Pitched percussion,standard,5.0,10,10,162.09750566893422,,0,0,5,5
+iop_marimba_yarn_pp_c3b3_053,Pitched percussion,prostrong,5.0,10,10,162.09750566893422,,0,0,5,5
+iop_marimba_yarn_pp_c3b3_053,Pitched percussion,basic,5.0,10,10,162.09750566893422,,0,0,5,5
+ext_tubularbells_089_b676cb3d,Pitched percussion,standard,10.0,10,1,,,0,0,0,1
+ext_tubularbells_089_b676cb3d,Pitched percussion,prostrong,10.0,10,4,88.89583333333334,,0,0,0,4
+ext_tubularbells_089_b676cb3d,Pitched percussion,basic,10.0,10,5,88.89583333333334,,0,0,0,5
+plk_eg_041_014,Plucked,standard,-0.5,10,10,231.8958333333332,,0,0,8,2
+plk_eg_041_014,Plucked,prostrong,-0.5,10,10,184.22916666666666,,0,0,6,4
+plk_eg_041_014,Plucked,basic,-0.5,10,10,184.22916666666666,,0,0,6,4
+orch_harp_035_mf_284034,Plucked,standard,-1.0,10,10,109.172335600907,,0,0,3,7
+orch_harp_035_mf_284034,Plucked,prostrong,-1.0,10,10,109.172335600907,,0,0,3,7
+orch_harp_035_mf_284034,Plucked,basic,-1.0,10,10,109.172335600907,,0,0,3,7
+ext_harpsichord_086_c13f81ea,Plucked,standard,3.0,10,10,,,0,0,10,0
+ext_harpsichord_086_c13f81ea,Plucked,prostrong,3.0,10,10,59.74999999999997,,0,0,1,9
+ext_harpsichord_086_c13f81ea,Plucked,basic,3.0,10,10,59.74999999999997,,0,0,1,9
+plk_cg_058_014,Plucked,standard,5.0,10,10,151.50793650793636,,0,0,5,5
+plk_cg_058_014,Plucked,prostrong,5.0,10,10,103.88888888888886,,0,0,3,7
+plk_cg_058_014,Plucked,basic,5.0,10,10,103.88888888888886,,0,0,3,7
+orch_contrabasspizz_030_v3_4bfdab,Plucked,standard,-10.0,10,10,125.95833333333329,,0,0,4,6
+orch_contrabasspizz_030_v3_4bfdab,Plucked,prostrong,-10.0,10,10,125.95833333333329,,0,0,4,6
+orch_contrabasspizz_030_v3_4bfdab,Plucked,basic,-10.0,10,10,125.95833333333329,,0,0,4,6
+plk_eg_085_111,Plucked,standard,-20.0,10,4,98.60544217687072,,0,0,0,4
+plk_eg_085_111,Plucked,prostrong,-20.0,10,4,98.60544217687072,,0,0,0,4
+plk_eg_085_111,Plucked,basic,-20.0,10,4,98.60544217687072,,0,0,0,4
+ext_dantranh_063_950d24e9,Plucked,standard,-0.5,10,10,120.66666666666659,,0,0,3,7
+ext_dantranh_063_950d24e9,Plucked,prostrong,-0.5,10,10,,,0,0,10,0
+ext_dantranh_063_950d24e9,Plucked,basic,-0.5,10,10,,,0,0,10,0
+plk_bas_031_016,Plucked,standard,-1.0,10,10,140.91836734693874,164.72789115646248,0,1,2,7
+plk_bas_031_016,Plucked,prostrong,-1.0,10,10,140.91836734693874,164.72789115646248,0,1,2,7
+plk_bas_031_016,Plucked,basic,-1.0,10,10,140.91836734693874,164.72789115646248,0,1,2,7
+plk_eg_085_109,Plucked,standard,3.0,10,6,115.3749999999999,,0,1,2,3
+plk_eg_085_109,Plucked,prostrong,3.0,10,6,91.54166666666663,,0,0,2,4
+plk_eg_085_109,Plucked,basic,3.0,10,6,91.54166666666663,,0,0,2,4
+iop_guitar_mf_sulg_g3b3_stereo_058,Plucked,standard,5.0,10,10,135.63492063492066,,0,0,4,6
+iop_guitar_mf_sulg_g3b3_stereo_058,Plucked,prostrong,5.0,10,10,88.015873015873,,0,0,3,7
+iop_guitar_mf_sulg_g3b3_stereo_058,Plucked,basic,5.0,10,10,88.015873015873,,0,0,3,7
+orch_harp_031_mp_f9fa1a,Plucked,standard,-10.0,10,10,110.08333333333326,,0,0,3,7
+orch_harp_031_mp_f9fa1a,Plucked,prostrong,-10.0,10,10,86.25,,0,0,2,8
+orch_harp_031_mp_f9fa1a,Plucked,basic,-10.0,10,10,110.08333333333326,,0,2,1,7
+plk_eg_085_110,Plucked,standard,-20.0,10,7,35.11337868480724,225.5895691609976,0,0,0,7
+plk_eg_085_110,Plucked,prostrong,-20.0,10,7,35.11337868480724,225.5895691609976,0,0,0,7
+plk_eg_085_110,Plucked,basic,-20.0,10,7,35.11337868480724,225.5895691609976,0,0,0,7
+orch_bassoonvib_055_v2_cb6cf2,Woodwind,standard,1.0,10,10,131.24999999999997,,0,0,4,6
+orch_bassoonvib_055_v2_cb6cf2,Woodwind,prostrong,1.0,10,10,131.24999999999997,202.7499999999999,0,0,4,6
+orch_bassoonvib_055_v2_cb6cf2,Woodwind,basic,1.0,10,10,131.24999999999997,202.7499999999999,0,0,4,6
+ext_altorecorder_088_48012492,Woodwind,standard,3.0,10,10,80.07936507936503,175.3174603174603,0,1,1,8
+ext_altorecorder_088_48012492,Woodwind,prostrong,3.0,10,10,80.07936507936503,175.3174603174603,0,1,1,8
+ext_altorecorder_088_48012492,Woodwind,basic,3.0,10,10,80.07936507936503,175.3174603174603,0,1,1,8
+orch_piccolosus_096_single_72a4ef,Woodwind,standard,-5.0,10,10,102.12499999999991,,0,0,3,7
+orch_piccolosus_096_single_72a4ef,Woodwind,prostrong,-5.0,10,10,102.12499999999991,,0,0,3,7
+orch_piccolosus_096_single_72a4ef,Woodwind,basic,-5.0,10,10,102.12499999999991,,0,0,3,7
+iop_sopsax_novib_ff_c5b5_073,Woodwind,standard,-10.0,10,10,74.79591836734689,217.65306122448968,0,0,2,8
+iop_sopsax_novib_ff_c5b5_073,Woodwind,prostrong,-10.0,10,10,74.79591836734689,217.65306122448968,0,0,2,8
+iop_sopsax_novib_ff_c5b5_073,Woodwind,basic,-10.0,10,10,74.79591836734689,217.65306122448968,0,0,2,8
+ext_tenorsaxophone_084_74ed9fd7,Woodwind,standard,20.0,11,11,72.99999999999996,168.33333333333334,0,1,1,9
+ext_tenorsaxophone_084_74ed9fd7,Woodwind,prostrong,20.0,11,11,72.99999999999996,168.33333333333334,0,1,1,9
+ext_tenorsaxophone_084_74ed9fd7,Woodwind,basic,20.0,11,11,72.99999999999996,168.33333333333334,0,1,1,9
+iop_bassclarinet_ff_c3b3_052,Woodwind,standard,0.5,10,10,188.53741496598641,,0,0,6,4
+iop_bassclarinet_ff_c3b3_052,Woodwind,prostrong,0.5,10,10,188.53741496598641,,0,0,6,4
+iop_bassclarinet_ff_c3b3_052,Woodwind,basic,0.5,10,10,188.53741496598641,,0,0,6,4
+orch_oboesusvib_070_v3_2cd7ec,Woodwind,standard,1.0,10,10,91.54166666666663,210.70833333333317,0,1,2,7
+orch_oboesusvib_070_v3_2cd7ec,Woodwind,prostrong,1.0,10,10,91.54166666666663,210.70833333333317,0,1,2,7
+orch_oboesusvib_070_v3_2cd7ec,Woodwind,basic,1.0,10,10,91.54166666666663,210.70833333333317,0,1,2,7
+orch_clarinetsus_089_v3_13355c,Woodwind,standard,3.0,10,10,64.20634920634916,230.8730158730158,0,0,1,9
+orch_clarinetsus_089_v3_13355c,Woodwind,prostrong,3.0,10,10,64.20634920634916,230.8730158730158,0,0,1,9
+orch_clarinetsus_089_v3_13355c,Woodwind,basic,3.0,10,10,64.20634920634916,230.8730158730158,0,0,1,9
+ext_bassrecorder_067_9c3d321e,Woodwind,standard,-5.0,10,10,110.08333333333326,,0,0,2,8
+ext_bassrecorder_067_9c3d321e,Woodwind,prostrong,-5.0,10,10,110.08333333333326,,0,0,3,7
+ext_bassrecorder_067_9c3d321e,Woodwind,basic,-5.0,10,10,110.08333333333326,,0,0,3,7
+ext_altorecorder_086_5c541952,Woodwind,standard,-10.0,10,10,177.97052154195003,,0,3,3,4
+ext_altorecorder_086_5c541952,Woodwind,prostrong,-10.0,10,10,177.97052154195003,,0,3,3,4
+ext_altorecorder_086_5c541952,Woodwind,basic,-10.0,10,10,177.97052154195003,,0,3,3,4
+iop_bassflute_mf_c4b4_065,Woodwind,standard,20.0,10,0,,,0,0,0,0
+iop_bassflute_mf_c4b4_065,Woodwind,prostrong,20.0,10,0,,,0,0,0,0
+iop_bassflute_mf_c4b4_065,Woodwind,basic,20.0,10,0,,,0,0,0,0
+orch_fluteexpvib_093_v1_27e56b,Woodwind,standard,0.5,9,9,148.85487528344666,220.28344671201805,0,0,4,5
+orch_fluteexpvib_093_v1_27e56b,Woodwind,prostrong,0.5,9,9,148.85487528344666,220.28344671201805,0,0,4,5
+orch_fluteexpvib_093_v1_27e56b,Woodwind,basic,0.5,9,9,148.85487528344666,220.28344671201805,0,0,4,5

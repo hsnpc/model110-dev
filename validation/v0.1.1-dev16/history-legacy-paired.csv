@@ -1,0 +1,568 @@
+group,metric,n,removed,added,net,n_sources,fewer_sources,more_sources,leave_one_min,leave_one_max,cluster_lo,cluster_hi
+all,arrived,2880,0,2,2,96,0,2,1,2,0,5
+all,eligible_after,2880,0,1,1,96,0,1,0,1,0,3
+all,departed,2880,9,0,-9,96,3,0,-9,-5,-22,0
+all,over1_run,2880,5,0,-5,96,2,0,-5,-2,-14,0
+all,unresolved,2880,5,0,-5,96,2,0,-5,-2,-14,0
+all,over5_run,2880,0,0,0,96,0,0,0,0,0,0
+all,terminal3,2880,0,7,7,96,0,2,3,7,0,19
+all,hold,2880,0,1,1,96,0,1,0,1,0,4
+all,fixed,2880,9,0,-9,96,3,0,-9,-5,-22,0
+common eligible,arrived,1631,0,0,0,80,0,0,0,0,0,0
+common eligible,eligible_after,1631,0,0,0,80,0,0,0,0,0,0
+common eligible,departed,1631,9,0,-9,80,3,0,-9,-5,-21,0
+common eligible,over1_run,1631,5,0,-5,80,2,0,-5,-2,-14,0
+common eligible,unresolved,1631,5,0,-5,80,2,0,-5,-2,-14,0
+common eligible,over5_run,1631,0,0,0,80,0,0,0,0,0,0
+common eligible,terminal3,1631,0,5,5,80,0,2,2,5,0,14
+common eligible,hold,1631,0,1,1,80,0,1,0,1,0,3
+common eligible,fixed,1631,9,0,-9,80,3,0,-9,-5,-21,0
+family Bowed,arrived,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,departed,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,over1_run,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,unresolved,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,terminal3,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,hold,360,0,0,0,12,0,0,0,0,0,0
+family Bowed,fixed,360,0,0,0,12,0,0,0,0,0,0
+family Brass,arrived,360,0,0,0,12,0,0,0,0,0,0
+family Brass,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Brass,departed,360,0,0,0,12,0,0,0,0,0,0
+family Brass,over1_run,360,0,0,0,12,0,0,0,0,0,0
+family Brass,unresolved,360,0,0,0,12,0,0,0,0,0,0
+family Brass,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Brass,terminal3,360,0,0,0,12,0,0,0,0,0,0
+family Brass,hold,360,0,0,0,12,0,0,0,0,0,0
+family Brass,fixed,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,arrived,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,departed,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,over1_run,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,unresolved,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,terminal3,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,hold,360,0,0,0,12,0,0,0,0,0,0
+family Free reed,fixed,360,0,0,0,12,0,0,0,0,0,0
+family Organ,arrived,360,0,0,0,12,0,0,0,0,0,0
+family Organ,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Organ,departed,360,0,0,0,12,0,0,0,0,0,0
+family Organ,over1_run,360,0,0,0,12,0,0,0,0,0,0
+family Organ,unresolved,360,0,0,0,12,0,0,0,0,0,0
+family Organ,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Organ,terminal3,360,0,0,0,12,0,0,0,0,0,0
+family Organ,hold,360,0,0,0,12,0,0,0,0,0,0
+family Organ,fixed,360,0,0,0,12,0,0,0,0,0,0
+family Piano,arrived,360,0,0,0,12,0,0,0,0,0,0
+family Piano,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Piano,departed,360,0,0,0,12,0,0,0,0,0,0
+family Piano,over1_run,360,0,0,0,12,0,0,0,0,0,0
+family Piano,unresolved,360,0,0,0,12,0,0,0,0,0,0
+family Piano,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Piano,terminal3,360,0,0,0,12,0,0,0,0,0,0
+family Piano,hold,360,0,0,0,12,0,0,0,0,0,0
+family Piano,fixed,360,0,0,0,12,0,0,0,0,0,0
+family Pitched percussion,arrived,360,0,1,1,12,0,1,0,1,0,3
+family Pitched percussion,eligible_after,360,0,1,1,12,0,1,0,1,0,3
+family Pitched percussion,departed,360,2,0,-2,12,1,0,-2,0,-6,0
+family Pitched percussion,over1_run,360,2,0,-2,12,1,0,-2,0,-6,0
+family Pitched percussion,unresolved,360,2,0,-2,12,1,0,-2,0,-6,0
+family Pitched percussion,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Pitched percussion,terminal3,360,0,3,3,12,0,1,0,3,0,9
+family Pitched percussion,hold,360,0,0,0,12,0,0,0,0,0,0
+family Pitched percussion,fixed,360,2,0,-2,12,1,0,-2,0,-6,0
+family Plucked,arrived,360,0,1,1,12,0,1,0,1,0,3
+family Plucked,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Plucked,departed,360,7,0,-7,12,2,0,-7,-3,-17,0
+family Plucked,over1_run,360,3,0,-3,12,1,0,-3,0,-9,0
+family Plucked,unresolved,360,3,0,-3,12,1,0,-3,0,-9,0
+family Plucked,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Plucked,terminal3,360,0,4,4,12,0,1,0,4,0,12
+family Plucked,hold,360,0,1,1,12,0,1,0,1,0,3
+family Plucked,fixed,360,7,0,-7,12,2,0,-7,-3,-17,0
+family Woodwind,arrived,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,eligible_after,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,departed,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,over1_run,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,unresolved,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,over5_run,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,terminal3,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,hold,360,0,0,0,12,0,0,0,0,0,0
+family Woodwind,fixed,360,0,0,0,12,0,0,0,0,0,0
+mode basic,arrived,960,0,0,0,96,0,0,0,0,0,0
+mode basic,eligible_after,960,0,0,0,96,0,0,0,0,0,0
+mode basic,departed,960,3,0,-3,96,2,0,-3,-1,-8,0
+mode basic,over1_run,960,1,0,-1,96,1,0,-1,0,-3,0
+mode basic,unresolved,960,1,0,-1,96,1,0,-1,0,-3,0
+mode basic,over5_run,960,0,0,0,96,0,0,0,0,0,0
+mode basic,terminal3,960,0,1,1,96,0,1,0,1,0,3
+mode basic,hold,960,0,0,0,96,0,0,0,0,0,0
+mode basic,fixed,960,3,0,-3,96,2,0,-3,-1,-8,0
+mode prostrong,arrived,960,0,0,0,96,0,0,0,0,0,0
+mode prostrong,eligible_after,960,0,0,0,96,0,0,0,0,0,0
+mode prostrong,departed,960,3,0,-3,96,2,0,-3,-1,-8,0
+mode prostrong,over1_run,960,1,0,-1,96,1,0,-1,0,-3,0
+mode prostrong,unresolved,960,1,0,-1,96,1,0,-1,0,-3,0
+mode prostrong,over5_run,960,0,0,0,96,0,0,0,0,0,0
+mode prostrong,terminal3,960,0,1,1,96,0,1,0,1,0,3
+mode prostrong,hold,960,0,0,0,96,0,0,0,0,0,0
+mode prostrong,fixed,960,3,0,-3,96,2,0,-3,-1,-8,0
+mode standard,arrived,960,0,2,2,96,0,2,1,2,0,5
+mode standard,eligible_after,960,0,1,1,96,0,1,0,1,0,3
+mode standard,departed,960,3,0,-3,96,1,0,-3,0,-12,0
+mode standard,over1_run,960,3,0,-3,96,1,0,-3,0,-12,0
+mode standard,unresolved,960,3,0,-3,96,1,0,-3,0,-12,0
+mode standard,over5_run,960,0,0,0,96,0,0,0,0,0,0
+mode standard,terminal3,960,0,5,5,96,0,2,1,5,0,16
+mode standard,hold,960,0,1,1,96,0,1,0,1,0,4
+mode standard,fixed,960,3,0,-3,96,1,0,-3,0,-12,0
+path pause,arrived,576,0,2,2,96,0,2,1,2,0,5
+path pause,eligible_after,576,0,1,1,96,0,1,0,1,0,3
+path pause,departed,576,4,0,-4,96,2,0,-4,-2,-10,0
+path pause,over1_run,576,2,0,-2,96,1,0,-2,0,-6,0
+path pause,unresolved,576,2,0,-2,96,1,0,-2,0,-6,0
+path pause,over5_run,576,0,0,0,96,0,0,0,0,0,0
+path pause,terminal3,576,0,4,4,96,0,2,1,4,0,12
+path pause,hold,576,0,0,0,96,0,0,0,0,0,0
+path pause,fixed,576,4,0,-4,96,2,0,-4,-2,-10,0
+path quick,arrived,576,0,0,0,96,0,0,0,0,0,0
+path quick,eligible_after,576,0,0,0,96,0,0,0,0,0,0
+path quick,departed,576,1,0,-1,96,1,0,-1,0,-4,0
+path quick,over1_run,576,1,0,-1,96,1,0,-1,0,-4,0
+path quick,unresolved,576,1,0,-1,96,1,0,-1,0,-4,0
+path quick,over5_run,576,0,0,0,96,0,0,0,0,0,0
+path quick,terminal3,576,0,1,1,96,0,1,0,1,0,4
+path quick,hold,576,0,0,0,96,0,0,0,0,0,0
+path quick,fixed,576,1,0,-1,96,1,0,-1,0,-4,0
+path reverse,arrived,576,0,0,0,96,0,0,0,0,0,0
+path reverse,eligible_after,576,0,0,0,96,0,0,0,0,0,0
+path reverse,departed,576,1,0,-1,96,1,0,-1,0,-4,0
+path reverse,over1_run,576,1,0,-1,96,1,0,-1,0,-4,0
+path reverse,unresolved,576,1,0,-1,96,1,0,-1,0,-4,0
+path reverse,over5_run,576,0,0,0,96,0,0,0,0,0,0
+path reverse,terminal3,576,0,1,1,96,0,1,0,1,0,4
+path reverse,hold,576,0,1,1,96,0,1,0,1,0,4
+path reverse,fixed,576,1,0,-1,96,1,0,-1,0,-4,0
+path slow,arrived,576,0,0,0,96,0,0,0,0,0,0
+path slow,eligible_after,576,0,0,0,96,0,0,0,0,0,0
+path slow,departed,576,3,0,-3,96,2,0,-3,-1,-8,0
+path slow,over1_run,576,1,0,-1,96,1,0,-1,0,-4,0
+path slow,unresolved,576,1,0,-1,96,1,0,-1,0,-4,0
+path slow,over5_run,576,0,0,0,96,0,0,0,0,0,0
+path slow,terminal3,576,0,1,1,96,0,1,0,1,0,4
+path slow,hold,576,0,0,0,96,0,0,0,0,0,0
+path slow,fixed,576,3,0,-3,96,2,0,-3,-1,-8,0
+path through,arrived,576,0,0,0,96,0,0,0,0,0,0
+path through,eligible_after,576,0,0,0,96,0,0,0,0,0,0
+path through,departed,576,0,0,0,96,0,0,0,0,0,0
+path through,over1_run,576,0,0,0,96,0,0,0,0,0,0
+path through,unresolved,576,0,0,0,96,0,0,0,0,0,0
+path through,over5_run,576,0,0,0,96,0,0,0,0,0,0
+path through,terminal3,576,0,0,0,96,0,0,0,0,0,0
+path through,hold,576,0,0,0,96,0,0,0,0,0,0
+path through,fixed,576,0,0,0,96,0,0,0,0,0,0
+split development,arrived,1440,0,2,2,48,0,2,1,2,0,5
+split development,eligible_after,1440,0,1,1,48,0,1,0,1,0,3
+split development,departed,1440,9,0,-9,48,3,0,-9,-5,-21,0
+split development,over1_run,1440,5,0,-5,48,2,0,-5,-2,-13,0
+split development,unresolved,1440,5,0,-5,48,2,0,-5,-2,-13,0
+split development,over5_run,1440,0,0,0,48,0,0,0,0,0,0
+split development,terminal3,1440,0,7,7,48,0,2,3,7,0,18
+split development,hold,1440,0,1,1,48,0,1,0,1,0,3
+split development,fixed,1440,9,0,-9,48,3,0,-9,-5,-21,0
+split reserved,arrived,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,eligible_after,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,departed,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,over1_run,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,unresolved,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,over5_run,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,terminal3,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,hold,1440,0,0,0,48,0,0,0,0,0,0
+split reserved,fixed,1440,0,0,0,48,0,0,0,0,0,0
+pad 0,arrived,300,0,0,0,10,0,0,0,0,0,0
+pad 0,eligible_after,300,0,0,0,10,0,0,0,0,0,0
+pad 0,departed,300,0,0,0,10,0,0,0,0,0,0
+pad 0,over1_run,300,0,0,0,10,0,0,0,0,0,0
+pad 0,unresolved,300,0,0,0,10,0,0,0,0,0,0
+pad 0,over5_run,300,0,0,0,10,0,0,0,0,0,0
+pad 0,terminal3,300,0,0,0,10,0,0,0,0,0,0
+pad 0,hold,300,0,0,0,10,0,0,0,0,0,0
+pad 0,fixed,300,0,0,0,10,0,0,0,0,0,0
+pad 1,arrived,330,0,1,1,11,0,1,0,1,0,3
+pad 1,eligible_after,330,0,1,1,11,0,1,0,1,0,3
+pad 1,departed,330,2,0,-2,11,1,0,-2,0,-6,0
+pad 1,over1_run,330,2,0,-2,11,1,0,-2,0,-6,0
+pad 1,unresolved,330,2,0,-2,11,1,0,-2,0,-6,0
+pad 1,over5_run,330,0,0,0,11,0,0,0,0,0,0
+pad 1,terminal3,330,0,3,3,11,0,1,0,3,0,9
+pad 1,hold,330,0,0,0,11,0,0,0,0,0,0
+pad 1,fixed,330,2,0,-2,11,1,0,-2,0,-6,0
+pad 2,arrived,330,0,0,0,11,0,0,0,0,0,0
+pad 2,eligible_after,330,0,0,0,11,0,0,0,0,0,0
+pad 2,departed,330,0,0,0,11,0,0,0,0,0,0
+pad 2,over1_run,330,0,0,0,11,0,0,0,0,0,0
+pad 2,unresolved,330,0,0,0,11,0,0,0,0,0,0
+pad 2,over5_run,330,0,0,0,11,0,0,0,0,0,0
+pad 2,terminal3,330,0,0,0,11,0,0,0,0,0,0
+pad 2,hold,330,0,0,0,11,0,0,0,0,0,0
+pad 2,fixed,330,0,0,0,11,0,0,0,0,0,0
+pad 3,arrived,330,0,0,0,11,0,0,0,0,0,0
+pad 3,eligible_after,330,0,0,0,11,0,0,0,0,0,0
+pad 3,departed,330,4,0,-4,11,1,0,-4,0,-12,0
+pad 3,over1_run,330,0,0,0,11,0,0,0,0,0,0
+pad 3,unresolved,330,0,0,0,11,0,0,0,0,0,0
+pad 3,over5_run,330,0,0,0,11,0,0,0,0,0,0
+pad 3,terminal3,330,0,0,0,11,0,0,0,0,0,0
+pad 3,hold,330,0,0,0,11,0,0,0,0,0,0
+pad 3,fixed,330,4,0,-4,11,1,0,-4,0,-12,0
+pad 4,arrived,330,0,0,0,11,0,0,0,0,0,0
+pad 4,eligible_after,330,0,0,0,11,0,0,0,0,0,0
+pad 4,departed,330,0,0,0,11,0,0,0,0,0,0
+pad 4,over1_run,330,0,0,0,11,0,0,0,0,0,0
+pad 4,unresolved,330,0,0,0,11,0,0,0,0,0,0
+pad 4,over5_run,330,0,0,0,11,0,0,0,0,0,0
+pad 4,terminal3,330,0,0,0,11,0,0,0,0,0,0
+pad 4,hold,330,0,0,0,11,0,0,0,0,0,0
+pad 4,fixed,330,0,0,0,11,0,0,0,0,0,0
+pad 5,arrived,330,0,0,0,11,0,0,0,0,0,0
+pad 5,eligible_after,330,0,0,0,11,0,0,0,0,0,0
+pad 5,departed,330,0,0,0,11,0,0,0,0,0,0
+pad 5,over1_run,330,0,0,0,11,0,0,0,0,0,0
+pad 5,unresolved,330,0,0,0,11,0,0,0,0,0,0
+pad 5,over5_run,330,0,0,0,11,0,0,0,0,0,0
+pad 5,terminal3,330,0,0,0,11,0,0,0,0,0,0
+pad 5,hold,330,0,0,0,11,0,0,0,0,0,0
+pad 5,fixed,330,0,0,0,11,0,0,0,0,0,0
+pad 6,arrived,330,0,1,1,11,0,1,0,1,0,3
+pad 6,eligible_after,330,0,0,0,11,0,0,0,0,0,0
+pad 6,departed,330,3,0,-3,11,1,0,-3,0,-9,0
+pad 6,over1_run,330,3,0,-3,11,1,0,-3,0,-9,0
+pad 6,unresolved,330,3,0,-3,11,1,0,-3,0,-9,0
+pad 6,over5_run,330,0,0,0,11,0,0,0,0,0,0
+pad 6,terminal3,330,0,4,4,11,0,1,0,4,0,12
+pad 6,hold,330,0,1,1,11,0,1,0,1,0,3
+pad 6,fixed,330,3,0,-3,11,1,0,-3,0,-9,0
+pad 7,arrived,300,0,0,0,10,0,0,0,0,0,0
+pad 7,eligible_after,300,0,0,0,10,0,0,0,0,0,0
+pad 7,departed,300,0,0,0,10,0,0,0,0,0,0
+pad 7,over1_run,300,0,0,0,10,0,0,0,0,0,0
+pad 7,unresolved,300,0,0,0,10,0,0,0,0,0,0
+pad 7,over5_run,300,0,0,0,10,0,0,0,0,0,0
+pad 7,terminal3,300,0,0,0,10,0,0,0,0,0,0
+pad 7,hold,300,0,0,0,10,0,0,0,0,0,0
+pad 7,fixed,300,0,0,0,10,0,0,0,0,0,0
+pad 8,arrived,300,0,0,0,10,0,0,0,0,0,0
+pad 8,eligible_after,300,0,0,0,10,0,0,0,0,0,0
+pad 8,departed,300,0,0,0,10,0,0,0,0,0,0
+pad 8,over1_run,300,0,0,0,10,0,0,0,0,0,0
+pad 8,unresolved,300,0,0,0,10,0,0,0,0,0,0
+pad 8,over5_run,300,0,0,0,10,0,0,0,0,0,0
+pad 8,terminal3,300,0,0,0,10,0,0,0,0,0,0
+pad 8,hold,300,0,0,0,10,0,0,0,0,0,0
+pad 8,fixed,300,0,0,0,10,0,0,0,0,0,0
+amount -20.0,arrived,240,0,1,1,16,0,1,0,1,0,3
+amount -20.0,eligible_after,240,0,1,1,16,0,1,0,1,0,3
+amount -20.0,departed,240,2,0,-2,16,1,0,-2,0,-6,0
+amount -20.0,over1_run,240,2,0,-2,16,1,0,-2,0,-6,0
+amount -20.0,unresolved,240,2,0,-2,16,1,0,-2,0,-6,0
+amount -20.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount -20.0,terminal3,240,0,3,3,16,0,1,0,3,0,9
+amount -20.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount -20.0,fixed,240,2,0,-2,16,1,0,-2,0,-6,0
+amount -10.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount -10.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount -5.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount -5.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount -5.0,departed,240,3,0,-3,16,1,0,-3,0,-9,0
+amount -5.0,over1_run,240,3,0,-3,16,1,0,-3,0,-9,0
+amount -5.0,unresolved,240,3,0,-3,16,1,0,-3,0,-9,0
+amount -5.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount -5.0,terminal3,240,0,3,3,16,0,1,0,3,0,9
+amount -5.0,hold,240,0,1,1,16,0,1,0,1,0,3
+amount -5.0,fixed,240,3,0,-3,16,1,0,-3,0,-9,0
+amount -3.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount -3.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount -1.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,departed,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,hold,240,0,0,0,16,0,0,0,0,0,0
+amount -0.5,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,departed,240,4,0,-4,16,1,0,-4,0,-12,0
+amount 0.5,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,hold,240,0,0,0,16,0,0,0,0,0,0
+amount 0.5,fixed,240,4,0,-4,16,1,0,-4,0,-12,0
+amount 1.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount 1.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount 3.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,arrived,240,0,1,1,16,0,1,0,1,0,3
+amount 5.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,terminal3,240,0,1,1,16,0,1,0,1,0,3
+amount 5.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount 5.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount 10.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,arrived,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,eligible_after,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,departed,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,over1_run,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,unresolved,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,over5_run,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,terminal3,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,hold,240,0,0,0,16,0,0,0,0,0,0
+amount 20.0,fixed,240,0,0,0,16,0,0,0,0,0,0
+fine,arrived,960,0,0,0,32,0,0,0,0,0,0
+fine,eligible_after,960,0,0,0,32,0,0,0,0,0,0
+fine,departed,960,4,0,-4,32,1,0,-4,0,-12,0
+fine,over1_run,960,0,0,0,32,0,0,0,0,0,0
+fine,unresolved,960,0,0,0,32,0,0,0,0,0,0
+fine,over5_run,960,0,0,0,32,0,0,0,0,0,0
+fine,terminal3,960,0,0,0,32,0,0,0,0,0,0
+fine,hold,960,0,0,0,32,0,0,0,0,0,0
+fine,fixed,960,4,0,-4,32,1,0,-4,0,-12,0
+fine up,arrived,480,0,0,0,32,0,0,0,0,0,0
+fine up,eligible_after,480,0,0,0,32,0,0,0,0,0,0
+fine up,departed,480,4,0,-4,32,1,0,-4,0,-12,0
+fine up,over1_run,480,0,0,0,32,0,0,0,0,0,0
+fine up,unresolved,480,0,0,0,32,0,0,0,0,0,0
+fine up,over5_run,480,0,0,0,32,0,0,0,0,0,0
+fine up,terminal3,480,0,0,0,32,0,0,0,0,0,0
+fine up,hold,480,0,0,0,32,0,0,0,0,0,0
+fine up,fixed,480,4,0,-4,32,1,0,-4,0,-12,0
+fine down,arrived,480,0,0,0,32,0,0,0,0,0,0
+fine down,eligible_after,480,0,0,0,32,0,0,0,0,0,0
+fine down,departed,480,0,0,0,32,0,0,0,0,0,0
+fine down,over1_run,480,0,0,0,32,0,0,0,0,0,0
+fine down,unresolved,480,0,0,0,32,0,0,0,0,0,0
+fine down,over5_run,480,0,0,0,32,0,0,0,0,0,0
+fine down,terminal3,480,0,0,0,32,0,0,0,0,0,0
+fine down,hold,480,0,0,0,32,0,0,0,0,0,0
+fine down,fixed,480,0,0,0,32,0,0,0,0,0,0
+large,arrived,1920,0,2,2,64,0,2,1,2,0,5
+large,eligible_after,1920,0,1,1,64,0,1,0,1,0,3
+large,departed,1920,5,0,-5,64,2,0,-5,-2,-13,0
+large,over1_run,1920,5,0,-5,64,2,0,-5,-2,-13,0
+large,unresolved,1920,5,0,-5,64,2,0,-5,-2,-13,0
+large,over5_run,1920,0,0,0,64,0,0,0,0,0,0
+large,terminal3,1920,0,7,7,64,0,2,3,7,0,18
+large,hold,1920,0,1,1,64,0,1,0,1,0,3
+large,fixed,1920,5,0,-5,64,2,0,-5,-2,-13,0
+large up,arrived,960,0,1,1,64,0,1,0,1,0,3
+large up,eligible_after,960,0,0,0,64,0,0,0,0,0,0
+large up,departed,960,0,0,0,64,0,0,0,0,0,0
+large up,over1_run,960,0,0,0,64,0,0,0,0,0,0
+large up,unresolved,960,0,0,0,64,0,0,0,0,0,0
+large up,over5_run,960,0,0,0,64,0,0,0,0,0,0
+large up,terminal3,960,0,1,1,64,0,1,0,1,0,3
+large up,hold,960,0,0,0,64,0,0,0,0,0,0
+large up,fixed,960,0,0,0,64,0,0,0,0,0,0
+large down,arrived,960,0,1,1,64,0,1,0,1,0,3
+large down,eligible_after,960,0,1,1,64,0,1,0,1,0,3
+large down,departed,960,5,0,-5,64,2,0,-5,-2,-13,0
+large down,over1_run,960,5,0,-5,64,2,0,-5,-2,-13,0
+large down,unresolved,960,5,0,-5,64,2,0,-5,-2,-13,0
+large down,over5_run,960,0,0,0,64,0,0,0,0,0,0
+large down,terminal3,960,0,6,6,64,0,2,3,6,0,15
+large down,hold,960,0,1,1,64,0,1,0,1,0,3
+large down,fixed,960,5,0,-5,64,2,0,-5,-2,-13,0
+all sizes up,arrived,1440,0,1,1,96,0,1,0,1,0,4
+all sizes up,eligible_after,1440,0,0,0,96,0,0,0,0,0,0
+all sizes up,departed,1440,4,0,-4,96,1,0,-4,0,-12,0
+all sizes up,over1_run,1440,0,0,0,96,0,0,0,0,0,0
+all sizes up,unresolved,1440,0,0,0,96,0,0,0,0,0,0
+all sizes up,over5_run,1440,0,0,0,96,0,0,0,0,0,0
+all sizes up,terminal3,1440,0,1,1,96,0,1,0,1,0,4
+all sizes up,hold,1440,0,0,0,96,0,0,0,0,0,0
+all sizes up,fixed,1440,4,0,-4,96,1,0,-4,0,-12,0
+all sizes down,arrived,1440,0,1,1,96,0,1,0,1,0,3
+all sizes down,eligible_after,1440,0,1,1,96,0,1,0,1,0,3
+all sizes down,departed,1440,5,0,-5,96,2,0,-5,-2,-14,0
+all sizes down,over1_run,1440,5,0,-5,96,2,0,-5,-2,-14,0
+all sizes down,unresolved,1440,5,0,-5,96,2,0,-5,-2,-14,0
+all sizes down,over5_run,1440,0,0,0,96,0,0,0,0,0,0
+all sizes down,terminal3,1440,0,6,6,96,0,2,3,6,0,15
+all sizes down,hold,1440,0,1,1,96,0,1,0,1,0,4
+all sizes down,fixed,1440,5,0,-5,96,2,0,-5,-2,-14,0
+paired all 1,arrived,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,eligible_after,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,departed,720,4,0,-4,64,1,0,-4,0,-12,0
+paired all 1,over1_run,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,unresolved,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,over5_run,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,terminal3,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,hold,720,0,0,0,64,0,0,0,0,0,0
+paired all 1,fixed,720,4,0,-4,64,1,0,-4,0,-12,0
+paired all -1,arrived,720,0,0,0,64,0,0,0,0,0,0
+paired all -1,eligible_after,720,0,0,0,64,0,0,0,0,0,0
+paired all -1,departed,720,3,0,-3,64,1,0,-3,0,-9,0
+paired all -1,over1_run,720,3,0,-3,64,1,0,-3,0,-9,0
+paired all -1,unresolved,720,3,0,-3,64,1,0,-3,0,-9,0
+paired all -1,over5_run,720,0,0,0,64,0,0,0,0,0,0
+paired all -1,terminal3,720,0,3,3,64,0,1,0,3,0,9
+paired all -1,hold,720,0,1,1,64,0,1,0,1,0,3
+paired all -1,fixed,720,3,0,-3,64,1,0,-3,0,-9,0
+paired 0.5 1,arrived,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,eligible_after,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,departed,97,4,0,-4,8,1,0,-4,0,-12,0
+paired 0.5 1,over1_run,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,unresolved,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,over5_run,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,terminal3,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,hold,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 1,fixed,97,4,0,-4,8,1,0,-4,0,-12,0
+paired 0.5 -1,arrived,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,eligible_after,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,departed,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,over1_run,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,unresolved,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,over5_run,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,terminal3,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,hold,97,0,0,0,8,0,0,0,0,0,0
+paired 0.5 -1,fixed,97,0,0,0,8,0,0,0,0,0,0
+paired 1.0 1,arrived,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,eligible_after,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,departed,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,over1_run,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,unresolved,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,over5_run,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,terminal3,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,hold,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 1,fixed,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,arrived,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,eligible_after,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,departed,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,over1_run,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,unresolved,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,over5_run,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,terminal3,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,hold,159,0,0,0,12,0,0,0,0,0,0
+paired 1.0 -1,fixed,159,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,arrived,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,eligible_after,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,departed,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,over1_run,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,unresolved,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,over5_run,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,terminal3,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,hold,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 1,fixed,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,arrived,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,eligible_after,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,departed,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,over1_run,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,unresolved,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,over5_run,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,terminal3,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,hold,97,0,0,0,12,0,0,0,0,0,0
+paired 3.0 -1,fixed,97,0,0,0,12,0,0,0,0,0,0
+paired 5.0 1,arrived,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,eligible_after,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,departed,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,over1_run,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,unresolved,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,over5_run,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,terminal3,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,hold,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 1,fixed,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 -1,arrived,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 -1,eligible_after,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 -1,departed,156,3,0,-3,13,1,0,-3,0,-9,0
+paired 5.0 -1,over1_run,156,3,0,-3,13,1,0,-3,0,-9,0
+paired 5.0 -1,unresolved,156,3,0,-3,13,1,0,-3,0,-9,0
+paired 5.0 -1,over5_run,156,0,0,0,13,0,0,0,0,0,0
+paired 5.0 -1,terminal3,156,0,3,3,13,0,1,0,3,0,9
+paired 5.0 -1,hold,156,0,1,1,13,0,1,0,1,0,3
+paired 5.0 -1,fixed,156,3,0,-3,13,1,0,-3,0,-9,0
+paired 10.0 1,arrived,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,eligible_after,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,departed,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,over1_run,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,unresolved,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,over5_run,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,terminal3,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,hold,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 1,fixed,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,arrived,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,eligible_after,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,departed,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,over1_run,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,unresolved,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,over5_run,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,terminal3,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,hold,88,0,0,0,10,0,0,0,0,0,0
+paired 10.0 -1,fixed,88,0,0,0,10,0,0,0,0,0,0
+paired 20.0 1,arrived,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,eligible_after,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,departed,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,over1_run,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,unresolved,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,over5_run,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,terminal3,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,hold,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 1,fixed,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,arrived,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,eligible_after,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,departed,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,over1_run,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,unresolved,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,over5_run,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,terminal3,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,hold,123,0,0,0,9,0,0,0,0,0,0
+paired 20.0 -1,fixed,123,0,0,0,9,0,0,0,0,0,0

@@ -1,0 +1,17 @@
+release app-release-unsigned.apk sha256 b05dfff9b4aecd35646fbc0811c20e8e7d15623850664ddc8a8dffa6b51b2645
+package: name='com.model110.tuner' versionCode='19' versionName='0.1.1-dev16' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+ZIP alignment passed
+DEX present. Compressed archive and packaged WebView assets verified
+arm64-v8a tuner110 ELF minimum LOAD alignment 16384
+arm64-v8a JNI exports verified 8
+arm64-v8a c++_shared ELF minimum LOAD alignment 16384
+arm64-v8a oboe ELF minimum LOAD alignment 16384
+armeabi-v7a tuner110 ELF minimum LOAD alignment 16384
+armeabi-v7a JNI exports verified 8
+armeabi-v7a c++_shared ELF minimum LOAD alignment 4096
+armeabi-v7a oboe ELF minimum LOAD alignment 16384
+x86_64 tuner110 ELF minimum LOAD alignment 16384
+x86_64 JNI exports verified 8
+x86_64 c++_shared ELF minimum LOAD alignment 16384
+x86_64 oboe ELF minimum LOAD alignment 16384
+PASS release

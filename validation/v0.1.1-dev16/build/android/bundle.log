@@ -1,0 +1,2 @@
+app-release.aab sha256 d2fac791da95bcb85e0e166e46ae14a133ca92fdcecaef6972a14263547d97bd
+PASS release bundle archive, manifest, DEX, resources, native libraries and WebView assets

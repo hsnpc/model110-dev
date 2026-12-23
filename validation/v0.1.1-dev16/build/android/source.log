@@ -1,0 +1,11 @@
+Checking release labels, UI, build configuration, and non-MONO sources
+Changed app/src/main/cpp/mono/mono_engine.cpp 68e3aa56a8f15ae06bf2231009a699234bd4de37ae103a2ccf42ed5f5e2c5fb5
+Changed app/src/main/cpp/mono/mono_engine.hpp 3832d0a8bc58d277d491ee73ced34d0db660080851e4e8cb6a2de20a8a73c826
+Changed app/src/main/cpp/mono/settling.cpp ba096aa7c5bfe5d325660c776a149a733d28a20e3db2d45b55b70bf0c96a59e4
+Changed app/src/main/cpp/mono/strobe.cpp 7e91ca9ea7fc719bf2b4efd284c81d9eec499dedb4ea267d2279be2338d059c7
+local.properties present. Archived path settings preserved: True
+OK en entries 1 Basic and Pro, open, history, privacy, back, close
+OK ko entries 1 Basic and Pro, open, history, privacy, back, close
+OK unknown entries 1 Basic and Pro, open, history, privacy, back, close
+History height cap and scrolling declarations present
+Verified versionCode 19, dev16 labels, public release 0.1.0, and archived non-MONO files

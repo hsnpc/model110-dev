@@ -1,0 +1,9 @@
+Chromium 158.0.8127.0
+PASS width 1320
+PASS width 980
+PASS width 800
+PASS width 775
+PASS width 620
+PASS width 390
+PASS width 320
+All 2,880 cases across both guides and three builds passed.

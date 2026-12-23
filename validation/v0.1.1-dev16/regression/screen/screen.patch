@@ -1,0 +1,84 @@
+--- a/app/src/main/cpp/mono/mono_engine.hpp
++++ b/app/src/main/cpp/mono/mono_engine.hpp
+@@ -147,7 +147,8 @@
+         std::uint64_t end = 0;
+         double target = 0.0, offset = 0.0;
+         unsigned age = 0;
+-    } sparseRun_{}, rootRun_{};
++    } sparseRun_{}, rootRun_{}, maskedRun_{};
++    double maskedStep_ = 0.0;
+     void reconcileRoot(Pitch& pitch, const HopEvidence& hop) noexcept;
+     struct ReversalRun {
+         std::uint64_t end = 0;
+--- a/app/src/main/cpp/mono/mono_engine.cpp
++++ b/app/src/main/cpp/mono/mono_engine.cpp
+@@ -54,6 +54,8 @@
+     stackRun_ = {};
+     clampRun_ = {};
+     rootRun_ = {};
++    maskedRun_ = {};
++    maskedStep_ = 0.0;
+     sparseRun_ = {};
+     reversalRun_ = {};
+     lastMonoHz_ = 0.0;
+@@ -435,6 +437,7 @@
+     const double establishedHz = hmm_.isVoiced() && hmm_.voicedHops_ >= 24 ? hmm_.activeHz_ : 0.0;
+     upperLockHz_ = 0.0;
+     corroboratedHz_ = 0.0;
++    maskedStep_ = 0.0;
+     Frame published = selectAndPublish(hop, result, hmmEnvRms);
+     recoverPartialSeries(published, hop, nsdf, establishedHz);
+     measureDecay(published, hop);
+@@ -462,6 +465,8 @@
+         published.mono = tracked(fallback, lastTargetHz_);
+     else
+         partialMotion_.residual = {};
++    if (maskedStep_ != 0.0 && published.mono.hz == corroboratedHz_ && !upper)
++        maskedRun_ = {input_.end_, lastTargetHz_, maskedStep_, 0};
+     if (published.mono.detection == Detection::tracked && published.mono.hz == lastMonoHz_ &&
+         published.mono.targetHz == lastTargetHz_ && hop.turnSupported && hop.turnCandidateHz > 0.0 &&
+         hop.chromaticMode && ctx_.config_.inputProfile == InputProfile::mic &&
+--- a/app/src/main/cpp/mono/strobe.cpp
++++ b/app/src/main/cpp/mono/strobe.cpp
+@@ -1439,7 +1439,10 @@
+         const double lag = cents(rawHz, carrier);
+         if (monoKalman_.vel * lag > 0.0 && std::abs(monoKalman_.vel) < 20.0) {
+             const double step = clampedResidual(input_, fletcher_, carrier, baseGate, lag);
+-            if (step != 0.0) corroboratedHz_ = carrier * std::exp2(step / 1200.0);
++            if (step != 0.0) {
++                maskedStep_ = step;
++                corroboratedHz_ = carrier * std::exp2(step / 1200.0);
++            }
+         }
+     }
+     if (supportedLock > 0.0 && std::abs(lockCents - outCents) < 12.0)
+--- a/app/src/main/cpp/mono/settling.cpp
++++ b/app/src/main/cpp/mono/settling.cpp
+@@ -897,6 +897,27 @@
+     const auto continuing = [&](const SparseRun& run) {
+         return run.end + n == end && run.target == pitch.targetHz && run.offset * lag > 0;
+     };
++
++    // A confirmed clamp residual can cross the fallback limit while the
++    // interfering order is still fading. Renew it only on fresh slopes.
++    if (continuing(maskedRun_) && maskedRun_.age < 5 && !partialMotionBlocked_ &&
++        !hop.onsetActive && lag * monoKalman_.vel > 0 && std::abs(monoKalman_.vel) < 20 &&
++        std::abs(lag) > 1.5 && std::abs(lag) < 3.0 && 3 * hz < input_.rate_ * 0.4) {
++        const auto second = localSlope(input_, end, 2 * hz, 2 * n);
++        const auto before = localSlope(input_, end - n, 2 * hz, 2 * n);
++        if (second.level < 5 * gate || second.level >= before.level ||
++            second.offset * lag >= 0 || second.spread < 0.8) return;
++        for (unsigned k : {1u, 3u}) {
++            const auto a = localSlope(input_, end, k * hz, 2 * n);
++            const auto b = localSlope(input_, end, k * hz, 3 * n);
++            const double delta = a.offset - fletcher_.stretchAtOrder(k - 1);
++            if (a.level < 10 * gate || b.level < 10 * gate || a.spread > 1.25 ||
++                std::abs(a.offset - b.offset) >= 1.0 || delta * lag <= 0.0 ||
++                std::abs(delta - lag) > 3.0) return;
++        }
++        publish(maskedRun_, 0.9 * lag, maskedRun_.age + 1);
++        return;
++    }
+ 
+     // The carrier may coast through a resolved fundamental toward an
+     // inharmonic second order. Start close to the crossing and give the

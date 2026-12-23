@@ -1,0 +1,289 @@
+id,family,v,eligible,departed,unresolved,stay_median,stay_p10,stay_p90,stay_all,never_stay,always_depart
+ext_altorecorder_086_5c541952,Woodwind,14,75,66,66,0,0,1,0,21,0
+ext_altorecorder_088_48012492,Woodwind,14,270,25,1,8,7,9,13,0,0
+ext_bassrecorder_067_9c3d321e,Woodwind,14,247,79,65,6,2,9,4,0,0
+ext_chromaticharmonica_052_f6ef8954,Free reed,14,210,40,16,6,2,8.1,3,0,0
+ext_chromaticharmonica_079_60f8bada,Free reed,14,270,50,0,7,5.9,9,9,0,0
+ext_dantranh_063_950d24e9,Plucked,14,111,37,0,2,0,6,0,4,0
+ext_diatonicharmonica_067_16573839,Free reed,14,264,108,0,5,1.8,8.1,3,3,1
+ext_diatonicharmonica_076_78726410,Free reed,14,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_079_d57c8680,Free reed,14,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_084_56e0e396,Free reed,14,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_091_57e37134,Free reed,14,270,0,0,9,9,9,30,0,0
+ext_handchimes_088_937a0622,Pitched percussion,14,270,0,0,9,9,9,30,0,0
+ext_handchimes_090_9e0ad1a8,Pitched percussion,14,90,0,0,0,0,9,10,20,0
+ext_harpsichord_086_c13f81ea,Plucked,14,102,19,7,2,1,4.1,1,1,0
+ext_renaissanceorgan_036_d425ea69,Organ,14,259,38,0,8,6,8.1,3,0,0
+ext_renaissanceorgan_038_de08c86f,Organ,14,181,9,9,7.5,0.9,9,15,3,0
+ext_renaissanceorgan_050_2cc4e60d,Organ,14,270,12,0,9,8.6,9,27,0,0
+ext_renaissanceorgan_078_84ab7002,Organ,14,270,0,0,9,9,9,30,0,0
+ext_renaissanceorgan_080_e4afcbce,Organ,14,270,34,0,9,6,9,16,0,0
+ext_renaissanceorgan_082_580ddf92,Organ,14,270,0,0,9,9,9,30,0,0
+ext_tenorsaxophone_084_74ed9fd7,Woodwind,14,270,0,0,9,9,9,30,0,0
+ext_tubularbells_083_a819e69c,Pitched percussion,14,0,0,0,0,0,0,0,30,0
+ext_tubularbells_089_b676cb3d,Pitched percussion,14,26,0,0,0,0,1,0,16,0
+iop_bassclarinet_ff_c3b3_052,Woodwind,14,270,6,0,9,8,9,24,0,0
+iop_bassflute_mf_c4b4_065,Woodwind,14,0,0,0,0,0,0,0,30,0
+iop_guitar_mf_sulg_g3b3_stereo_058,Plucked,14,187,7,4,6,4,9,5,0,0
+iop_marimba_yarn_pp_c3b3_053,Pitched percussion,14,242,12,7,9,5.5,9,19,1,0
+iop_sopsax_novib_ff_c5b5_073,Woodwind,14,270,0,0,9,9,9,30,0,0
+iop_tuba_mf_c2b2_041,Brass,14,270,24,22,9,6,9,23,1,1
+iowa_piano_ff_g7,Piano,14,1,0,0,0,0,0,0,29,0
+iowa_piano_mf_d7,Piano,14,0,0,0,0,0,0,0,30,0
+iowa_piano_mf_db2,Piano,14,251,10,5,9,6.4,9,24,0,0
+iowa_piano_mf_e3,Piano,14,251,6,0,9,7,9,18,0,0
+iowa_tuba_ff_g1,Brass,14,203,36,32,6,5,6,0,0,0
+iowa_violin_arco_ff_sulg_c4,Bowed,14,270,60,0,7,5.9,8.1,3,0,0
+kw_021_H,Piano,14,0,0,0,0,0,0,0,30,0
+kw_033_L,Piano,14,264,11,0,9,7,9,20,0,0
+kw_035_H,Piano,14,135,5,0,4.5,0,8,2,5,0
+kw_087_H,Piano,14,233,15,0,7,6.9,8,1,0,0
+meta_028_1,Piano,14,268,38,37,8,4.9,9,13,0,0
+meta_063_1,Piano,14,94,3,0,1,0,7,0,12,0
+meta_073_1,Piano,14,104,8,8,1,0,9,6,14,0
+meta_093_4,Piano,14,169,17,13,5,3,7,0,0,0
+orch_bassoonvib_055_v2_cb6cf2,Woodwind,14,269,88,0,6.5,2.9,9,6,0,0
+orch_celloensspic_064_v2_1daf39,Bowed,14,9,0,0,0,0,1,0,21,0
+orch_celloenstrem_050_v2_1bd5cb,Bowed,14,31,24,24,0,0,1,0,23,0
+orch_clarinetsus_089_v3_13355c,Woodwind,14,270,20,0,9,7,9,16,0,0
+orch_contrabasspizz_030_v3_4bfdab,Plucked,14,246,43,10,7,4,9,8,0,0
+orch_contrabassspic_031_v3_239a92,Bowed,14,49,20,18,1,0,2,0,11,0
+orch_contrabasssusnv_030_v3_a6e1d3,Bowed,14,249,6,0,9,6.5,9,24,0,0
+orch_contrabasssusvb_034_v3_f5fca5,Bowed,14,270,45,0,8,6,9,10,0,0
+orch_contrabasstrem_031_v1_1cae60,Bowed,14,55,53,51,0,0,0,0,28,0
+orch_fhornmute_051_v1_399809,Brass,14,225,41,0,7,2.9,8,1,1,0
+orch_fhornmute_053_v1_29d442,Brass,14,252,9,3,9,6.6,9,19,0,0
+orch_fhornstac_033_v1_a34f47,Brass,14,0,0,0,0,0,0,0,30,0
+orch_fhornstac_036_v2_52ecbe,Brass,14,0,0,0,0,0,0,0,30,0
+orch_fluteexpvib_093_v1_27e56b,Woodwind,14,159,66,24,3.5,1,5,0,2,0
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,14,1,0,0,0,0,0,0,29,0
+orch_harp_031_mp_f9fa1a,Plucked,14,39,23,22,0,0,2,0,22,0
+orch_harp_035_mf_284034,Plucked,14,257,46,6,7.5,3.9,9,8,0,0
+orch_marimba_079_loud_36f39f,Pitched percussion,14,0,0,0,0,0,0,0,30,0
+orch_oboesusvib_070_v3_2cd7ec,Woodwind,14,107,55,8,1,0,3.1,0,6,0
+orch_organloud_069_loud_dc5ad9,Organ,14,207,0,0,9,0,9,21,6,0
+orch_organloud_072_loud_9f3b80,Organ,14,0,0,0,0,0,0,0,30,0
+orch_organquiet_036_quiet_daad4d,Organ,14,109,58,53,1.5,0,3.1,0,8,0
+orch_organquiet_042_quiet_0a85d5,Organ,14,88,39,29,1,0,5,0,12,0
+orch_organquiet_063_quiet_fa2784,Organ,14,264,1,0,9,7.9,9,26,0,0
+orch_organquiet_078_quiet_e7e199,Organ,14,220,68,0,5,2.9,7.1,0,0,0
+orch_piccolosus_096_single_72a4ef,Woodwind,14,207,60,60,5.5,0.9,8,0,3,0
+orch_sviolinvib_091_p_eb40e7,Bowed,14,66,26,4,1,0,3,0,10,0
+orch_sviolinvib_096_f_f8223a,Bowed,14,53,26,22,0,0,3,0,17,0
+orch_timpani_046_v4_b737b4,Pitched percussion,14,0,0,0,0,0,0,0,30,0
+orch_trombonesus_034_v2_c81925,Brass,14,265,43,5,7.5,6,9,12,0,0
+orch_trombonesus_037_v2_b95725,Brass,14,270,11,11,9,8.7,9,27,0,0
+orch_trumpetstraightmutesus_067_v1_8c530a,Brass,14,189,52,46,4.5,3,6,0,0,0
+orch_trumpetsusvib_070_v1_9abc3c,Brass,14,266,96,17,6,3,8,0,0,0
+orch_tubasus_029_v1_cfcf17,Brass,14,130,72,60,1.5,0,5,0,10,0
+orch_tubasus_034_v3_13617e,Brass,14,29,11,8,0.5,0,1.1,0,15,0
+orch_violaenssusvib_048_v2_09db4e,Bowed,14,248,34,1,8,4.9,9,8,0,0
+orch_violaenstrem_086_v1_731570,Bowed,14,46,29,26,0,0,2,0,17,0
+orch_violinenstrem_086_v1_76e614,Bowed,14,32,25,25,0,0,1,0,23,0
+plk_acc_047_001,Free reed,14,77,43,1,1,0,2,0,7,0
+plk_acc_057_005,Free reed,14,8,5,2,0,0,0.1,0,27,0
+plk_acc_062_008,Free reed,14,15,12,12,0,0,0.1,0,27,0
+plk_acc_064_009,Free reed,14,49,39,36,0,0,0.3,0,27,0
+plk_acc_071_013,Free reed,14,187,24,6,6,2,8,0,0,0
+plk_bas_031_016,Plucked,14,261,41,2,8,4,9,6,0,0
+plk_cg_058_014,Plucked,14,210,35,35,9,0,9,16,8,3
+plk_eg_041_014,Plucked,14,258,29,14,8,6,9,6,0,0
+plk_eg_085_109,Plucked,14,100,8,4,1,0,9,4,6,0
+plk_eg_085_110,Plucked,14,101,22,13,2,1,5.1,0,2,0
+plk_eg_085_111,Plucked,14,24,20,20,0,0,1,0,26,0
+plk_gla_085_046,Pitched percussion,14,2,0,0,0,0,0,0,28,0
+plk_gla_089_058,Pitched percussion,14,79,11,0,2,0,4.1,0,4,0
+plk_han_062_010,Pitched percussion,14,14,4,4,0,0,2,0,24,0
+plk_han_064_013,Pitched percussion,14,26,26,26,0,0,0,0,30,0
+ext_altorecorder_086_5c541952,Woodwind,15,75,66,66,0,0,1,0,21,0
+ext_altorecorder_088_48012492,Woodwind,15,270,25,1,8,7,9,13,0,0
+ext_bassrecorder_067_9c3d321e,Woodwind,15,247,79,65,6,2,9,4,0,0
+ext_chromaticharmonica_052_f6ef8954,Free reed,15,210,41,16,6,2,8.1,3,0,0
+ext_chromaticharmonica_079_60f8bada,Free reed,15,270,50,0,7,5.9,9,9,0,0
+ext_dantranh_063_950d24e9,Plucked,15,111,37,0,2,0,6,0,4,0
+ext_diatonicharmonica_067_16573839,Free reed,15,264,108,0,5,1.8,8.1,3,3,1
+ext_diatonicharmonica_076_78726410,Free reed,15,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_079_d57c8680,Free reed,15,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_084_56e0e396,Free reed,15,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_091_57e37134,Free reed,15,270,0,0,9,9,9,30,0,0
+ext_handchimes_088_937a0622,Pitched percussion,15,270,0,0,9,9,9,30,0,0
+ext_handchimes_090_9e0ad1a8,Pitched percussion,15,90,0,0,0,0,9,10,20,0
+ext_harpsichord_086_c13f81ea,Plucked,15,102,19,7,2,1,4.1,1,1,0
+ext_renaissanceorgan_036_d425ea69,Organ,15,259,38,0,8,6,8.1,3,0,0
+ext_renaissanceorgan_038_de08c86f,Organ,15,181,9,9,7.5,0.9,9,15,3,0
+ext_renaissanceorgan_050_2cc4e60d,Organ,15,270,12,0,9,8.6,9,27,0,0
+ext_renaissanceorgan_078_84ab7002,Organ,15,270,0,0,9,9,9,30,0,0
+ext_renaissanceorgan_080_e4afcbce,Organ,15,270,34,0,9,6,9,16,0,0
+ext_renaissanceorgan_082_580ddf92,Organ,15,270,0,0,9,9,9,30,0,0
+ext_tenorsaxophone_084_74ed9fd7,Woodwind,15,270,0,0,9,9,9,30,0,0
+ext_tubularbells_083_a819e69c,Pitched percussion,15,0,0,0,0,0,0,0,30,0
+ext_tubularbells_089_b676cb3d,Pitched percussion,15,26,0,0,0,0,1,0,16,0
+iop_bassclarinet_ff_c3b3_052,Woodwind,15,270,6,0,9,8,9,24,0,0
+iop_bassflute_mf_c4b4_065,Woodwind,15,0,0,0,0,0,0,0,30,0
+iop_guitar_mf_sulg_g3b3_stereo_058,Plucked,15,187,7,4,6,4,9,5,0,0
+iop_marimba_yarn_pp_c3b3_053,Pitched percussion,15,242,12,7,9,5.5,9,19,1,0
+iop_sopsax_novib_ff_c5b5_073,Woodwind,15,270,0,0,9,9,9,30,0,0
+iop_tuba_mf_c2b2_041,Brass,15,270,24,22,9,6,9,23,1,1
+iowa_piano_ff_g7,Piano,15,1,0,0,0,0,0,0,29,0
+iowa_piano_mf_d7,Piano,15,0,0,0,0,0,0,0,30,0
+iowa_piano_mf_db2,Piano,15,265,21,11,9,6.5,9,24,0,0
+iowa_piano_mf_e3,Piano,15,251,6,0,9,7,9,18,0,0
+iowa_tuba_ff_g1,Brass,15,203,36,32,6,5,6,0,0,0
+iowa_violin_arco_ff_sulg_c4,Bowed,15,270,60,0,7,5.9,8.1,3,0,0
+kw_021_H,Piano,15,0,0,0,0,0,0,0,30,0
+kw_033_L,Piano,15,264,11,0,9,7,9,20,0,0
+kw_035_H,Piano,15,135,5,0,4.5,0,8,2,5,0
+kw_087_H,Piano,15,233,15,0,7,6.9,8,1,0,0
+meta_028_1,Piano,15,268,38,37,8,4.9,9,13,0,0
+meta_063_1,Piano,15,94,3,0,1,0,7,0,12,0
+meta_073_1,Piano,15,104,8,8,1,0,9,6,14,0
+meta_093_4,Piano,15,169,17,13,5,3,7,0,0,0
+orch_bassoonvib_055_v2_cb6cf2,Woodwind,15,269,88,0,6.5,2.9,9,6,0,0
+orch_celloensspic_064_v2_1daf39,Bowed,15,9,0,0,0,0,1,0,21,0
+orch_celloenstrem_050_v2_1bd5cb,Bowed,15,31,24,24,0,0,1,0,23,0
+orch_clarinetsus_089_v3_13355c,Woodwind,15,270,20,0,9,7,9,16,0,0
+orch_contrabasspizz_030_v3_4bfdab,Plucked,15,246,43,10,7,4,9,8,0,0
+orch_contrabassspic_031_v3_239a92,Bowed,15,49,20,18,1,0,2,0,11,0
+orch_contrabasssusnv_030_v3_a6e1d3,Bowed,15,249,6,0,9,6.5,9,24,0,0
+orch_contrabasssusvb_034_v3_f5fca5,Bowed,15,270,45,0,8,6,9,10,0,0
+orch_contrabasstrem_031_v1_1cae60,Bowed,15,55,53,51,0,0,0,0,28,0
+orch_fhornmute_051_v1_399809,Brass,15,225,41,0,7,2.9,8,1,1,0
+orch_fhornmute_053_v1_29d442,Brass,15,252,9,3,9,6.6,9,19,0,0
+orch_fhornstac_033_v1_a34f47,Brass,15,0,0,0,0,0,0,0,30,0
+orch_fhornstac_036_v2_52ecbe,Brass,15,0,0,0,0,0,0,0,30,0
+orch_fluteexpvib_093_v1_27e56b,Woodwind,15,159,66,24,3.5,1,5,0,2,0
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,15,1,0,0,0,0,0,0,29,0
+orch_harp_031_mp_f9fa1a,Plucked,15,39,23,22,0,0,2,0,22,0
+orch_harp_035_mf_284034,Plucked,15,257,46,6,7.5,3.9,9,8,0,0
+orch_marimba_079_loud_36f39f,Pitched percussion,15,0,0,0,0,0,0,0,30,0
+orch_oboesusvib_070_v3_2cd7ec,Woodwind,15,107,55,8,1,0,3.1,0,6,0
+orch_organloud_069_loud_dc5ad9,Organ,15,207,0,0,9,0,9,21,6,0
+orch_organloud_072_loud_9f3b80,Organ,15,0,0,0,0,0,0,0,30,0
+orch_organquiet_036_quiet_daad4d,Organ,15,109,58,53,1.5,0,3.1,0,8,0
+orch_organquiet_042_quiet_0a85d5,Organ,15,88,39,29,1,0,5,0,12,0
+orch_organquiet_063_quiet_fa2784,Organ,15,264,1,0,9,7.9,9,26,0,0
+orch_organquiet_078_quiet_e7e199,Organ,15,220,68,0,5,2.9,7.1,0,0,0
+orch_piccolosus_096_single_72a4ef,Woodwind,15,207,60,60,5.5,0.9,8,0,3,0
+orch_sviolinvib_091_p_eb40e7,Bowed,15,66,26,4,1,0,3,0,10,0
+orch_sviolinvib_096_f_f8223a,Bowed,15,53,26,22,0,0,3,0,17,0
+orch_timpani_046_v4_b737b4,Pitched percussion,15,0,0,0,0,0,0,0,30,0
+orch_trombonesus_034_v2_c81925,Brass,15,265,43,5,7.5,6,9,12,0,0
+orch_trombonesus_037_v2_b95725,Brass,15,270,11,11,9,8.7,9,27,0,0
+orch_trumpetstraightmutesus_067_v1_8c530a,Brass,15,189,49,43,5,3,6,0,0,0
+orch_trumpetsusvib_070_v1_9abc3c,Brass,15,266,96,17,6,3,8,0,0,0
+orch_tubasus_029_v1_cfcf17,Brass,15,130,72,60,1.5,0,5,0,10,0
+orch_tubasus_034_v3_13617e,Brass,15,29,11,8,0.5,0,1.1,0,15,0
+orch_violaenssusvib_048_v2_09db4e,Bowed,15,248,34,1,8,4.9,9,8,0,0
+orch_violaenstrem_086_v1_731570,Bowed,15,46,29,26,0,0,2,0,17,0
+orch_violinenstrem_086_v1_76e614,Bowed,15,32,25,25,0,0,1,0,23,0
+plk_acc_047_001,Free reed,15,77,43,1,1,0,2,0,7,0
+plk_acc_057_005,Free reed,15,8,5,2,0,0,0.1,0,27,0
+plk_acc_062_008,Free reed,15,15,12,12,0,0,0.1,0,27,0
+plk_acc_064_009,Free reed,15,49,39,36,0,0,0.3,0,27,0
+plk_acc_071_013,Free reed,15,187,24,6,6,2,8,0,0,0
+plk_bas_031_016,Plucked,15,261,41,2,8,4,9,6,0,0
+plk_cg_058_014,Plucked,15,210,35,35,9,0,9,16,8,3
+plk_eg_041_014,Plucked,15,258,31,12,8,6,9,6,0,0
+plk_eg_085_109,Plucked,15,100,8,4,1,0,9,4,6,0
+plk_eg_085_110,Plucked,15,101,22,13,2,1,5.1,0,2,0
+plk_eg_085_111,Plucked,15,24,20,20,0,0,1,0,26,0
+plk_gla_085_046,Pitched percussion,15,2,0,0,0,0,0,0,28,0
+plk_gla_089_058,Pitched percussion,15,79,11,0,2,0,4.1,0,4,0
+plk_han_062_010,Pitched percussion,15,14,4,4,0,0,2,0,24,0
+plk_han_064_013,Pitched percussion,15,26,26,26,0,0,0,0,30,0
+ext_altorecorder_086_5c541952,Woodwind,16,75,66,66,0,0,1,0,21,0
+ext_altorecorder_088_48012492,Woodwind,16,270,25,1,8,7,9,13,0,0
+ext_bassrecorder_067_9c3d321e,Woodwind,16,247,79,65,6,2,9,4,0,0
+ext_chromaticharmonica_052_f6ef8954,Free reed,16,210,41,16,6,2,8.1,3,0,0
+ext_chromaticharmonica_079_60f8bada,Free reed,16,270,50,0,7,5.9,9,9,0,0
+ext_dantranh_063_950d24e9,Plucked,16,111,37,0,2,0,6,0,4,0
+ext_diatonicharmonica_067_16573839,Free reed,16,264,108,0,5,1.8,8.1,3,3,1
+ext_diatonicharmonica_076_78726410,Free reed,16,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_079_d57c8680,Free reed,16,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_084_56e0e396,Free reed,16,270,0,0,9,9,9,30,0,0
+ext_diatonicharmonica_091_57e37134,Free reed,16,270,0,0,9,9,9,30,0,0
+ext_handchimes_088_937a0622,Pitched percussion,16,270,0,0,9,9,9,30,0,0
+ext_handchimes_090_9e0ad1a8,Pitched percussion,16,90,0,0,0,0,9,10,20,0
+ext_harpsichord_086_c13f81ea,Plucked,16,102,19,7,2,1,4.1,1,1,0
+ext_renaissanceorgan_036_d425ea69,Organ,16,259,38,0,8,6,8.1,3,0,0
+ext_renaissanceorgan_038_de08c86f,Organ,16,181,9,9,7.5,0.9,9,15,3,0
+ext_renaissanceorgan_050_2cc4e60d,Organ,16,270,12,0,9,8.6,9,27,0,0
+ext_renaissanceorgan_078_84ab7002,Organ,16,270,0,0,9,9,9,30,0,0
+ext_renaissanceorgan_080_e4afcbce,Organ,16,270,34,0,9,6,9,16,0,0
+ext_renaissanceorgan_082_580ddf92,Organ,16,270,0,0,9,9,9,30,0,0
+ext_tenorsaxophone_084_74ed9fd7,Woodwind,16,270,0,0,9,9,9,30,0,0
+ext_tubularbells_083_a819e69c,Pitched percussion,16,0,0,0,0,0,0,0,30,0
+ext_tubularbells_089_b676cb3d,Pitched percussion,16,26,0,0,0,0,1,0,16,0
+iop_bassclarinet_ff_c3b3_052,Woodwind,16,270,6,0,9,8,9,24,0,0
+iop_bassflute_mf_c4b4_065,Woodwind,16,0,0,0,0,0,0,0,30,0
+iop_guitar_mf_sulg_g3b3_stereo_058,Plucked,16,187,7,4,6,4,9,5,0,0
+iop_marimba_yarn_pp_c3b3_053,Pitched percussion,16,242,12,7,9,5.5,9,19,1,0
+iop_sopsax_novib_ff_c5b5_073,Woodwind,16,270,0,0,9,9,9,30,0,0
+iop_tuba_mf_c2b2_041,Brass,16,270,24,22,9,6,9,23,1,1
+iowa_piano_ff_g7,Piano,16,1,0,0,0,0,0,0,29,0
+iowa_piano_mf_d7,Piano,16,0,0,0,0,0,0,0,30,0
+iowa_piano_mf_db2,Piano,16,265,21,11,9,6.5,9,24,0,0
+iowa_piano_mf_e3,Piano,16,251,6,0,9,7,9,18,0,0
+iowa_tuba_ff_g1,Brass,16,203,36,32,6,5,6,0,0,0
+iowa_violin_arco_ff_sulg_c4,Bowed,16,270,60,0,7,5.9,8.1,3,0,0
+kw_021_H,Piano,16,0,0,0,0,0,0,0,30,0
+kw_033_L,Piano,16,264,11,0,9,7,9,20,0,0
+kw_035_H,Piano,16,135,5,0,4.5,0,8,2,5,0
+kw_087_H,Piano,16,233,15,0,7,6.9,8,1,0,0
+meta_028_1,Piano,16,268,38,37,8,4.9,9,13,0,0
+meta_063_1,Piano,16,94,3,0,1,0,7,0,12,0
+meta_073_1,Piano,16,104,8,8,1,0,9,6,14,0
+meta_093_4,Piano,16,169,17,13,5,3,7,0,0,0
+orch_bassoonvib_055_v2_cb6cf2,Woodwind,16,269,88,0,6.5,2.9,9,6,0,0
+orch_celloensspic_064_v2_1daf39,Bowed,16,9,0,0,0,0,1,0,21,0
+orch_celloenstrem_050_v2_1bd5cb,Bowed,16,31,24,24,0,0,1,0,23,0
+orch_clarinetsus_089_v3_13355c,Woodwind,16,270,20,0,9,7,9,16,0,0
+orch_contrabasspizz_030_v3_4bfdab,Plucked,16,246,43,10,7,4,9,8,0,0
+orch_contrabassspic_031_v3_239a92,Bowed,16,49,20,18,1,0,2,0,11,0
+orch_contrabasssusnv_030_v3_a6e1d3,Bowed,16,249,6,0,9,6.5,9,24,0,0
+orch_contrabasssusvb_034_v3_f5fca5,Bowed,16,270,45,0,8,6,9,10,0,0
+orch_contrabasstrem_031_v1_1cae60,Bowed,16,55,53,51,0,0,0,0,28,0
+orch_fhornmute_051_v1_399809,Brass,16,225,41,0,7,2.9,8,1,1,0
+orch_fhornmute_053_v1_29d442,Brass,16,252,9,3,9,6.6,9,19,0,0
+orch_fhornstac_033_v1_a34f47,Brass,16,0,0,0,0,0,0,0,30,0
+orch_fhornstac_036_v2_52ecbe,Brass,16,0,0,0,0,0,0,0,30,0
+orch_fluteexpvib_093_v1_27e56b,Woodwind,16,159,66,24,3.5,1,5,0,2,0
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,16,1,0,0,0,0,0,0,29,0
+orch_harp_031_mp_f9fa1a,Plucked,16,39,23,22,0,0,2,0,22,0
+orch_harp_035_mf_284034,Plucked,16,257,46,6,7.5,3.9,9,8,0,0
+orch_marimba_079_loud_36f39f,Pitched percussion,16,0,0,0,0,0,0,0,30,0
+orch_oboesusvib_070_v3_2cd7ec,Woodwind,16,107,55,8,1,0,3.1,0,6,0
+orch_organloud_069_loud_dc5ad9,Organ,16,207,0,0,9,0,9,21,6,0
+orch_organloud_072_loud_9f3b80,Organ,16,0,0,0,0,0,0,0,30,0
+orch_organquiet_036_quiet_daad4d,Organ,16,109,58,53,1.5,0,3.1,0,8,0
+orch_organquiet_042_quiet_0a85d5,Organ,16,88,39,29,1,0,5,0,12,0
+orch_organquiet_063_quiet_fa2784,Organ,16,264,1,0,9,7.9,9,26,0,0
+orch_organquiet_078_quiet_e7e199,Organ,16,220,68,0,5,2.9,7.1,0,0,0
+orch_piccolosus_096_single_72a4ef,Woodwind,16,207,60,60,5.5,0.9,8,0,3,0
+orch_sviolinvib_091_p_eb40e7,Bowed,16,66,26,4,1,0,3,0,10,0
+orch_sviolinvib_096_f_f8223a,Bowed,16,53,26,22,0,0,3,0,17,0
+orch_timpani_046_v4_b737b4,Pitched percussion,16,0,0,0,0,0,0,0,30,0
+orch_trombonesus_034_v2_c81925,Brass,16,265,43,5,7.5,6,9,12,0,0
+orch_trombonesus_037_v2_b95725,Brass,16,270,11,11,9,8.7,9,27,0,0
+orch_trumpetstraightmutesus_067_v1_8c530a,Brass,16,189,49,43,5,3,6,0,0,0
+orch_trumpetsusvib_070_v1_9abc3c,Brass,16,266,96,17,6,3,8,0,0,0
+orch_tubasus_029_v1_cfcf17,Brass,16,130,72,60,1.5,0,5,0,10,0
+orch_tubasus_034_v3_13617e,Brass,16,29,11,8,0.5,0,1.1,0,15,0
+orch_violaenssusvib_048_v2_09db4e,Bowed,16,248,34,1,8,4.9,9,8,0,0
+orch_violaenstrem_086_v1_731570,Bowed,16,46,29,26,0,0,2,0,17,0
+orch_violinenstrem_086_v1_76e614,Bowed,16,32,25,25,0,0,1,0,23,0
+plk_acc_047_001,Free reed,16,77,43,1,1,0,2,0,7,0
+plk_acc_057_005,Free reed,16,8,5,2,0,0,0.1,0,27,0
+plk_acc_062_008,Free reed,16,15,12,12,0,0,0.1,0,27,0
+plk_acc_064_009,Free reed,16,49,39,36,0,0,0.3,0,27,0
+plk_acc_071_013,Free reed,16,187,24,6,6,2,8,0,0,0
+plk_bas_031_016,Plucked,16,261,41,2,8,4,9,6,0,0
+plk_cg_058_014,Plucked,16,212,0,0,9,0.9,9,19,3,0
+plk_eg_041_014,Plucked,16,258,27,12,8,6,9,6,0,0
+plk_eg_085_109,Plucked,16,100,8,4,1,0,9,4,6,0
+plk_eg_085_110,Plucked,16,101,22,13,2,1,5.1,0,2,0
+plk_eg_085_111,Plucked,16,24,20,20,0,0,1,0,26,0
+plk_gla_085_046,Pitched percussion,16,2,0,0,0,0,0,0,28,0
+plk_gla_089_058,Pitched percussion,16,79,11,0,2,0,4.1,0,4,0
+plk_han_062_010,Pitched percussion,16,14,4,4,0,0,2,0,24,0
+plk_han_064_013,Pitched percussion,16,36,6,6,0,0,3.4,1,24,0
