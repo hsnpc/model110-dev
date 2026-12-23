@@ -1,0 +1,77 @@
+panel,axis,value,runs,frames,changed_streams,changed_labels,changed_onsets,changed_ticks,lost_good,gained_good,new_blank,new_wrong
+all,total,all,69390,3416735,645,0,0,0,0,0,0,0
+balanced,band,A0-B1,1368,67952,6,0,0,0,0,0,0,0
+balanced,band,C2-B5,19408,949183,217,0,0,0,0,0,0,0
+balanced,band,C6-B6,2656,126756,2,0,0,0,0,0,0,0
+balanced,band,C7-C8,1328,63804,0,0,0,0,0,0,0,0
+balanced,family,Bowed,3688,180833,4,0,0,0,0,0,0,0
+balanced,family,Brass,3432,168450,8,0,0,0,0,0,0,0
+balanced,family,Free reed,464,23343,0,0,0,0,0,0,0,0
+balanced,family,Organ,528,26565,0,0,0,0,0,0,0,0
+balanced,family,Piano,4464,222640,98,0,0,0,0,0,0,0
+balanced,family,Pitched percussion,2696,134560,68,0,0,0,0,0,0,0
+balanced,family,Plucked,3656,176938,36,0,0,0,0,0,0,0
+balanced,family,Woodwind,5832,274366,11,0,0,0,0,0,0,0
+balanced,mode,prostrong,4952,241633,11,0,0,0,0,0,0,0
+balanced,mode,standard,9904,482577,111,0,0,0,0,0,0,0
+balanced,mode,strong,9904,483485,103,0,0,0,0,0,0,0
+balanced,rate,44100,12360,602780,115,0,0,0,0,0,0,0
+balanced,rate,48000,12400,604915,110,0,0,0,0,0,0,0
+balanced,route,direct,9904,482286,161,0,0,0,0,0,0,0
+balanced,route,mic,14856,725409,64,0,0,0,0,0,0,0
+balanced,source,FreePats,3184,157960,90,0,0,0,0,0,0,0
+balanced,source,Iowa,7560,378188,50,0,0,0,0,0,0,0
+balanced,source,MetaPiano,2744,138058,54,0,0,0,0,0,0,0
+balanced,source,VCSL,2304,114919,5,0,0,0,0,0,0,0
+balanced,source,VSCO2,8968,418570,26,0,0,0,0,0,0,0
+balanced,total,all,24760,1207695,225,0,0,0,0,0,0,0
+native,band,A0-B1,1750,88140,5,0,0,0,0,0,0,0
+native,band,C2-B5,25520,1266115,301,0,0,0,0,0,0,0
+native,band,C6-B6,3430,165935,8,0,0,0,0,0,0,0
+native,band,C7-C8,1770,86465,0,0,0,0,0,0,0,0
+native,family,Bowed,5000,248740,14,0,0,0,0,0,0,0
+native,family,Brass,4360,216890,8,0,0,0,0,0,0,0
+native,family,Free reed,610,31110,2,0,0,0,0,0,0,0
+native,family,Organ,690,35190,0,0,0,0,0,0,0,0
+native,family,Piano,5740,290270,142,0,0,0,0,0,0,0
+native,family,Pitched percussion,3630,183690,88,0,0,0,0,0,0,0
+native,family,Plucked,4930,242235,48,0,0,0,0,0,0,0
+native,family,Woodwind,7510,358530,12,0,0,0,0,0,0,0
+native,mode,prostrong,6494,321331,29,0,0,0,0,0,0,0
+native,mode,standard,12988,642662,170,0,0,0,0,0,0,0
+native,mode,strong,12988,642662,115,0,0,0,0,0,0,0
+native,rate,44100,16235,803390,150,0,0,0,0,0,0,0
+native,rate,48000,16235,803265,164,0,0,0,0,0,0,0
+native,route,direct,12988,642662,201,0,0,0,0,0,0,0
+native,route,mic,19482,963993,113,0,0,0,0,0,0,0
+native,source,FreePats,4200,211380,130,0,0,0,0,0,0,0
+native,source,Iowa,9780,495880,58,0,0,0,0,0,0,0
+native,source,MetaPiano,3520,179520,91,0,0,0,0,0,0,0
+native,source,VCSL,3140,158810,4,0,0,0,0,0,0,0
+native,source,VSCO2,11830,561065,31,0,0,0,0,0,0,0
+native,total,all,32470,1606655,314,0,0,0,0,0,0,0
+offset,band,A0-B1,320,16100,0,0,0,0,0,0,0,0
+offset,band,C2-B5,10080,500190,106,0,0,0,0,0,0,0
+offset,band,C6-B6,880,41820,0,0,0,0,0,0,0,0
+offset,band,C7-C8,880,44275,0,0,0,0,0,0,0,0
+offset,family,Bowed,3120,154960,7,0,0,0,0,0,0,0
+offset,family,Brass,560,27285,0,0,0,0,0,0,0,0
+offset,family,Free reed,240,12075,0,0,0,0,0,0,0,0
+offset,family,Organ,240,12075,0,0,0,0,0,0,0,0
+offset,family,Piano,1280,64400,14,0,0,0,0,0,0,0
+offset,family,Pitched percussion,2080,104210,30,0,0,0,0,0,0,0
+offset,family,Plucked,2880,142290,55,0,0,0,0,0,0,0
+offset,family,Woodwind,1760,85090,0,0,0,0,0,0,0,0
+offset,mode,prostrong,2432,120477,4,0,0,0,0,0,0,0
+offset,mode,standard,4864,240954,80,0,0,0,0,0,0,0
+offset,mode,strong,4864,240954,22,0,0,0,0,0,0,0
+offset,rate,44100,6080,301565,58,0,0,0,0,0,0,0
+offset,rate,48000,6080,300820,48,0,0,0,0,0,0,0
+offset,route,direct,4864,240954,75,0,0,0,0,0,0,0
+offset,route,mic,7296,361431,31,0,0,0,0,0,0,0
+offset,source,FreePats,1760,88550,48,0,0,0,0,0,0,0
+offset,source,Iowa,2640,131455,4,0,0,0,0,0,0,0
+offset,source,MetaPiano,720,36225,14,0,0,0,0,0,0,0
+offset,source,VCSL,2080,104210,22,0,0,0,0,0,0,0
+offset,source,VSCO2,4960,241945,18,0,0,0,0,0,0,0
+offset,total,all,12160,602385,106,0,0,0,0,0,0,0

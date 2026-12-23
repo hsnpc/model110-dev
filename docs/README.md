@@ -6,6 +6,7 @@ Each report describes the tested release, including its limitations. The plan re
 
 | Release | Engineering record | Results | Replay guide | Offline viewer |
 |---|---|---|---|---|
+| 0.1.1-dev15 | [MONO pitch stability and competing corrections](v0.1.1-dev15/DEVELOPMENT.md) · [Plan](v0.1.1-dev15/PLAN.md) | [Report](../validation/v0.1.1-dev15/README.md) | [Replay](../tests/v0.1.1-dev15/README.md) | [Trajectory viewer](../validation/v0.1.1-dev15/index.html) |
 | 0.1.1-dev14 | [MONO reversals, settling and beat stability](v0.1.1-dev14/DEVELOPMENT.md) · [Plan](v0.1.1-dev14/PLAN.md) | [Report](../validation/v0.1.1-dev14/README.md) | [Replay](../tests/v0.1.1-dev14/README.md) | [Trajectory viewer](../validation/v0.1.1-dev14/index.html) |
 | 0.1.1-dev13 | [MONO direction and post-turn stability](v0.1.1-dev13/DEVELOPMENT.md) · [Plan](v0.1.1-dev13/PLAN.md) | [Report](../validation/v0.1.1-dev13/README.md) | [Replay](../tests/v0.1.1-dev13/README.md) | [Trajectory viewer](../validation/v0.1.1-dev13/index.html) |
 | 0.1.1-dev12 | [MONO partial motion and pitch continuity](v0.1.1-dev12/DEVELOPMENT.md) · [Plan](v0.1.1-dev12/PLAN.md) | [Report](../validation/v0.1.1-dev12/README.md) | [Replay](../tests/v0.1.1-dev12/README.md) | [Trajectory viewer](../validation/v0.1.1-dev12/index.html) |

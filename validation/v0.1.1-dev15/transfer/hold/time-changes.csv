@@ -1,0 +1,17 @@
+previous,build,id,mode,arm,metric,before,after,delta_ms
+dev13,dev14,orch_fhornmute_051_v1_399809,standard,paired,correct,,209.7165532879819,
+dev13,dev14,orch_fhornmute_051_v1_399809,prostrong,paired,correct,,209.7165532879819,
+dev13,dev14,orch_fhornmute_051_v1_399809,basic,paired,correct,,209.7165532879819,
+dev13,dev14,ext_chromaticharmonica_052_f6ef8954,basic,paired,net_correct,,223.9374999999999,
+dev13,dev14,ext_chromaticharmonica_052_f6ef8954,basic,primary,net_correct,,223.9374999999999,
+dev13,dev14,ext_chromaticharmonica_052_f6ef8954,basic,mirror,net_correct,,223.9374999999999,
+dev13,dev14,plk_bas_031_016,prostrong,mirror,halfway,140.91836734693874,164.72789115646248,23.80952380952374
+dev13,dev14,plk_bas_031_016,basic,mirror,halfway,140.91836734693874,164.72789115646248,23.80952380952374
+dev14,dev15,ext_chromaticharmonica_052_f6ef8954,basic,primary,net_correct,223.9374999999999,,
+dev13,dev15,orch_fhornmute_051_v1_399809,standard,paired,correct,,209.7165532879819,
+dev13,dev15,orch_fhornmute_051_v1_399809,prostrong,paired,correct,,209.7165532879819,
+dev13,dev15,orch_fhornmute_051_v1_399809,basic,paired,correct,,209.7165532879819,
+dev13,dev15,ext_chromaticharmonica_052_f6ef8954,basic,paired,net_correct,,223.9374999999999,
+dev13,dev15,ext_chromaticharmonica_052_f6ef8954,basic,mirror,net_correct,,223.9374999999999,
+dev13,dev15,plk_bas_031_016,prostrong,mirror,halfway,140.91836734693874,164.72789115646248,23.80952380952374
+dev13,dev15,plk_bas_031_016,basic,mirror,halfway,140.91836734693874,164.72789115646248,23.80952380952374

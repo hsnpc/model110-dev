@@ -1,0 +1,3 @@
+panel,id,rate,route,mode,pad,family,instrument,note,sample,ms,dev13_hz,dev14_hz,dev15_hz,change_vs_dev13,change_vs_dev14
+extra,plk_han_062_011,44100,direct,standard,233,Pitched percussion,Hang,D4,64050,947.0975056689341,295.748250231017,295.69904246904315,295.69904246904315,-0.2880735249124836,0.0
+extra,plk_han_062_011,44100,direct,standard,350,Pitched percussion,Hang,D4,63000,920.6349206349207,295.74726462853,295.7000314764559,295.7000314764559,-0.2765137040199547,0.0

@@ -1,0 +1,12 @@
+table,axis,value,ticks,lower_error,higher_error,dev9_mae,dev15_mae,gained_1,lost_1,gained_5,lost_5
+errors.csv.gz,band,C2-B5,171,140,31,1.2505,1.11069,4,5,0,0
+errors.csv.gz,band,C6-B6,5,5,0,12.92264,12.69016,0,0,0,0
+errors.csv.gz,family,Bowed,5,5,0,12.92264,12.69016,0,0,0,0
+errors.csv.gz,family,Piano,79,64,15,1.39201,1.26565,0,0,0,0
+errors.csv.gz,family,Pitched percussion,58,51,7,1.0073,0.86581,2,0,0,0
+errors.csv.gz,family,Plucked,27,18,9,0.9156,0.917,2,5,0,0
+errors.csv.gz,family,Woodwind,7,7,0,2.96033,2.1378,0,0,0,0
+errors.csv.gz,mode,prostrong,16,13,3,2.09441,1.93867,0,1,0,0
+errors.csv.gz,mode,standard,98,81,17,1.53467,1.39205,2,2,0,0
+errors.csv.gz,mode,strong,62,51,11,1.52485,1.38611,2,2,0,0
+errors.csv.gz,total,all,176,145,31,1.5821,1.43965,4,5,0,0

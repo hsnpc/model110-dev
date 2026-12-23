@@ -1,0 +1,14 @@
+dev13 strobe sample 500 of 6494
+dev13 strobe sample 1000 of 6494
+dev13 strobe sample 1500 of 6494
+dev13 strobe sample 2000 of 6494
+dev13 strobe sample 2500 of 6494
+dev13 strobe sample 3000 of 6494
+dev13 strobe sample 3500 of 6494
+dev13 strobe sample 4000 of 6494
+dev13 strobe sample 4500 of 6494
+dev13 strobe sample 5000 of 6494
+dev13 strobe sample 5500 of 6494
+dev13 strobe sample 6000 of 6494
+Strobe baseline 6494 starts 451213 callbacks
+Counter({('direct', '44100', 'strong'): 833, ('direct', '44100', 'standard'): 813, ('direct', '48000', 'standard'): 802, ('direct', '48000', 'strong'): 799, ('mic', '48000', 'prostrong'): 566, ('mic', '48000', 'standard'): 559, ('mic', '44100', 'standard'): 546, ('mic', '44100', 'prostrong'): 530, ('mic', '44100', 'strong'): 525, ('mic', '48000', 'strong'): 521})

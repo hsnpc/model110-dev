@@ -1,0 +1,9 @@
+before,after,edits,raw_limited,blend_limited,agreed,null,following,onset,max_change_c
+all,all,264,227,0,25,0,6,196,10.735171530038885
+baseline,clamped_residual,62,50,0,0,0,0,0,1.4910549888676132
+baseline,plateau_continuation,2,2,0,0,0,2,2,10.735171530038885
+plateau_continuation,plateau_continuation,2,0,0,2,0,2,2,0.154928578580517
+plateau_start,plateau_continuation,2,2,0,0,0,2,2,0.44087196342586576
+retire,baseline,104,81,0,23,0,0,100,3.5000000000002665
+reversal,baseline,90,90,0,0,0,0,88,4.500000000000138
+reversal,plateau_start,2,2,0,0,0,0,2,5.289468677903911

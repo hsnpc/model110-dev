@@ -1,0 +1,44 @@
+Primary capture 69390 starts, 4841472 callbacks, 12,988 matched PCM hashes.
+changed-labels 0
+changed-arrivals 0
+control-changes 0
+dev13 lock, empty, wrong, octave, continuous 60126 5880 4906 2116 45813
+dev14 lock, empty, wrong, octave, continuous 60126 5880 4906 2116 45813
+dev15 lock, empty, wrong, octave, continuous 60126 5880 4906 2116 45813
+Primary changes against dev13 416 starts, 519 callbacks
+Primary changes against dev14 102 starts, 264 callbacks
+three 1002 four-channel matches, 71175 callbacks per build
+levels 39 four-channel matches, 2769 callbacks per build
+extra 2 four-channel matches, 142 callbacks per build
+Matched diagnostic pitch, direct edits and four source estimates on 264 revised readings.
+Verified all 3402 per-sample step and reversal threshold changes.
+Matched 54 direction, 8 movement and 360 threshold records to the frozen dev13 and dev14 baselines.
+Matched natural-direction regressions and recoveries by interval, family and instrument.
+Lag 0 dev13 correct, opposite, flat 59757 61782 52714 still flat 35820
+Lag 0 dev14 correct, opposite, flat 59756 61758 52739 still flat 35822
+Lag 0 dev15 correct, opposite, flat 59757 61758 52738 still flat 35822
+Lag 1.5 dev13 correct, opposite, flat 69779 52469 53171 still flat 37749
+Lag 1.5 dev14 correct, opposite, flat 69784 52427 53208 still flat 37749
+Lag 1.5 dev15 correct, opposite, flat 69769 52447 53203 still flat 37749
+muted vs dev13 7 changed streams out of 864 all four strobe channels matched
+muted vs dev14 2 changed streams out of 864 all four strobe channels matched
+ocarina vs dev13 0 changed streams out of 324 all four strobe channels matched
+ocarina vs dev14 7 changed streams out of 324 all four strobe channels matched
+Plateau offset 233 dev14 and dev15 starts 45150 43050
+Plateau offset 350 dev14 and dev15 starts 45150 43050
+Plateau offset 817 dev14 and dev15 starts 45150 45150
+Matched three start offsets on the trombone excerpt to their original callbacks.
+ocarina excursions over 1 cent(s) 26 28 26
+ocarina excursions over 3 cent(s) 0 0 0
+muted excursions over 1 cent(s) 204 206 204
+muted excursions over 3 cent(s) 9 9 9
+Validated strobe digest coverage for 69,390 starts and all earlier-build recaptures.
+Direct dev13, dev14 and dev15 strobe matches 6494 starts 451213 callbacks, 9 also changed MONO vs dev14
+Upper support natural controls 30 starts, 21 inspections, 0 publications.
+Upper support other affected 0 starts, 0 inspections, 0 publications.
+Upper support mirrored reverse 3 starts, 28 inspections, 28 publications.
+Verified span 2800 threshold rows and 4518 paired windows.
+Verified alignments 1120 threshold rows and 206 paired windows.
+Excursions above 1.0 cent(s) {'restored': 23, 'new': 1}
+Excursions above 3.0 cent(s) {'restored': 3}
+Verified all bank comparisons.

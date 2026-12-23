@@ -1,0 +1,7 @@
+kind,version,n,sources,changed,arrived,departed,unresolved,supported600,returned600,beyond1_600,supported900,returned900,beyond1_900,supported1200,returned1200,beyond1_1200
+real,13,192,96,4,123,22,12,166,98,52,160,104,41,162,95,44
+real,14,192,96,0,123,22,12,166,98,52,160,104,41,162,95,44
+real,15,192,96,1,123,22,12,166,98,52,160,104,41,162,95,44
+oscillator,13,72,36,0,70,0,0,72,70,0,72,71,0,72,71,0
+oscillator,14,72,36,0,70,0,0,72,70,0,72,71,0,72,71,0
+oscillator,15,72,36,0,70,0,0,72,70,0,72,71,0,72,71,0

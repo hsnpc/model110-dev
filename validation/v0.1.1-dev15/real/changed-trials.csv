@@ -1,0 +1,13 @@
+arm,id,mode,path,amount,changes,arrived14,arrived15,arrival_ms14,arrival_ms15,eligible_after14,eligible_after15,departed14,departed15,terminal314,terminal315,over1_run14,over1_run15,unresolved14,unresolved15,hold14,hold15,last_over114,last_over115
+mirror,iowa_piano_mf_db2,standard,reverse,3.0,arrived eligible_after terminal3 arrival_ms last_over1,0,1,,506.82539683,0,1,0,0,0,1,0,0,0,0,0,0,1,0
+mirror,iowa_piano_mf_db2,prostrong,reverse,3.0,departed terminal3 over1_run unresolved last_over1,1,1,173.49206349,173.49206349,1,1,1,0,0,1,1,0,1,0,0,0,1,0
+mirror,iowa_piano_mf_db2,basic,reverse,3.0,departed terminal3 over1_run unresolved last_over1,1,1,459.20634921,459.20634921,1,1,1,0,0,1,1,0,1,0,0,0,1,0
+mirror,orch_trumpetstraightmutesus_067_v1_8c530a,standard,slow,5.0,departed over1_run unresolved over5_run,1,1,242.2675737,242.2675737,1,1,1,0,0,0,1,0,1,0,0,0,0,0
+mirror,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,slow,5.0,departed over1_run unresolved over5_run,1,1,242.2675737,242.2675737,1,1,1,0,0,0,1,0,1,0,0,0,0,0
+mirror,orch_trumpetstraightmutesus_067_v1_8c530a,basic,slow,5.0,departed over1_run unresolved over5_run,1,1,242.2675737,242.2675737,1,1,1,0,0,0,1,0,1,0,0,0,0,0
+mirror,orch_trumpetstraightmutesus_067_v1_8c530a,standard,pause,5.0,arrival_ms,1,1,432.74376417,266.07709751,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+mirror,orch_trumpetstraightmutesus_067_v1_8c530a,basic,pause,5.0,arrival_ms,1,1,432.74376417,266.07709751,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+mirror,plk_eg_041_014,prostrong,slow,0.5,over1_run unresolved last_over1,1,1,150.72916667,150.72916667,1,1,1,1,0,0,1,0,1,0,0,0,1,0
+mirror,plk_eg_041_014,basic,slow,0.5,over1_run unresolved last_over1,1,1,150.72916667,150.72916667,1,1,1,1,0,0,1,0,1,0,0,0,1,0
+mirror,plk_eg_041_014,prostrong,pause,0.5,over1_run unresolved last_over1,1,1,150.72916667,150.72916667,1,1,1,1,0,0,1,0,1,0,0,0,1,0
+mirror,plk_eg_041_014,basic,pause,0.5,over1_run unresolved last_over1,1,1,150.72916667,150.72916667,1,1,1,1,0,0,1,0,1,0,0,0,1,0

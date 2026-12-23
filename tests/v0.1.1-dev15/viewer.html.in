@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Instrument Tuner 110 · MONO trajectories</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1c343f;background:#f3f5f3;font:15px/1.55 system-ui,-apple-system,sans-serif}main{width:min(1100px,94vw);margin:auto;padding:36px 0}
+header,nav,.buttons,.row,.foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding-bottom:16px;border-bottom:1px solid #ccd6d5}header b,small{font-size:12px;font-weight:750;letter-spacing:.11em;text-transform:uppercase}a{color:#066968;text-decoration-thickness:1px;text-underline-offset:4px}
+h1{font-size:clamp(27px,4vw,42px);letter-spacing:-.04em;margin:21px 0 2px;line-height:1.25}p{margin:0 0 18px;color:#47626a}.card{background:white;border:1px solid #d7dfde;border-radius:12px;padding:clamp(12px,2.3vw,28px);margin:16px 0}
+nav{display:grid;grid-template-columns:1.5fr 3fr auto}label{display:block;font-size:13px;color:#415862;font-weight:650;min-width:0}
+select,button{color:inherit;font:inherit;font-size:14px;padding:10px;border:1px solid #b9cbcc;background:white;border-radius:6px;cursor:pointer}
+select{margin-top:6px;width:100%;text-overflow:ellipsis;height:44px}.buttons{align-self:end;flex-wrap:nowrap;gap:6px}.buttons button{width:44px;height:44px}
+button:hover,select:hover{background:#f4faf8}.row{margin-top:24px;align-items:flex-start}.row b{overflow-wrap:anywhere}#count{color:#4b666d;font-variant-numeric:tabular-nums}
+#plot{display:block;width:100%;touch-action:pan-y;overflow:visible}#toggles{display:flex;gap:10px 20px;flex-wrap:wrap;margin:9px 0 0}
+#toggles label{cursor:pointer;display:flex;align-items:center;gap:6px}#toggles span{font-weight:650;font-variant-numeric:tabular-nums}input{margin:0}#desc{font-size:14px;margin:12px 0 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:9px;text-align:right;border-bottom:1px solid #dbe3e1}td:first-child,th:first-child{text-align:left;padding-left:0}td:last-child{font-weight:700;color:#006964}th{font-size:13px;color:#52696d}h2{font-size:18px;margin:0 0 8px}
+.foot{font-size:13px;color:#46616a;margin-top:16px}#clock{font-variant-numeric:tabular-nums;color:#28545f}#timeline{width:100%;accent-color:#006964;cursor:pointer}small{color:#61737c}svg text{fill:#607580;font:12px system-ui}
+@media(max-width:720px){main{padding:15px 0}nav{grid-template-columns:1fr auto}nav label:nth-child(2){grid-row:2;grid-column:1/3}td,th{font-size:12px;padding:6px}#toggles{display:grid;grid-template-columns:1fr 1fr}.row{margin-top:16px}.buttons{grid-column:2;grid-row:1}}
+</style>
+<main><header><b>Instrument Tuner 110 &nbsp; / &nbsp; MONO</b><a href="README.md">Validation report ↗</a></header>
+<h1>Tuning and beat stability</h1>
+<p>Compare dev13, dev14 and dev15 on the same input. Toggle overlapping traces or move the time cursor to inspect a reading.</p>
+<section class="card"><nav><label>Scenario<select id="group"></select></label><label>Recording and treatment<select id="trial"></select></label>
+<div class="buttons"><button id="prev" aria-label="Previous trial">←</button><button id="next" aria-label="Next trial">→</button></div></nav>
+<div class="row"><b id="title"></b><span id="count"></span></div>
+<div id="toggles"></div>
+<svg id="plot" role="img" aria-label="Cents by time in milliseconds"></svg>
+<input id="timeline" aria-label="Callback index" type="range" min="0" step="1">
+<div class="foot"><b id="clock"></b><span id="event"></span></div>
+<p id="desc"></p></section>
+<section class="card"><h2>What changed</h2>
+<table><thead><tr><th>Measure</th><th>dev13</th><th>dev14</th><th>dev15</th></tr></thead><tbody>
+@@ROWS@@
+</tbody></table><p style="margin:14px 0 0;font-size:14px">The first eight rows cover all 2,880 trials. The reflected arm reverses the applied motion on those same recordings. Each record identifies one source, movement and mode. Multiple records may share an audio source. The dotted guide for those traces combines an unmodified control with the applied pitch movement. The comparison measures response relative to a control. Absolute tuning remains uncertain.</p></section>
+<div class="foot"><small>Development build &nbsp; 0.1.1-dev15</small><a href="real/summary.csv">Eight families</a><a href="real/remaining.csv">Remaining cases</a><a href="safety/mirror/signed-response.csv">Signed response</a></div>
+</main>
+<script>
+const data=@@TRACES@@;
+const controls={avoided:'Departure prevented',shortened:'Run beyond 1 c prevented',causal:'Reversal · matched hold',net:'Reversal · net movement',priority:'Over 1 c · final return unconfirmed',other:'Other departures',origins:'Effect of the analysis start',stress:'Electric guitar · reference sensitivity',mirror:'Muted horn · opposite changes',beat:'Two stationary tones',common:'Both tones moving',solo:'Lower tone moving',upper:'Upper tone moving'};
+const $=id=>document.getElementById(id),colors=['#627aaa','#cf601d','#007569','#5a5960'],labels=['dev13','dev14','dev15','Guide'];
+let series=[],cur,pts,idx=0,w=980,tx,ty;
+for(const [id,name] of Object.entries(controls))if(data.some(d=>d.group===id))$('group').add(new Option(name+' ('+data.filter(d=>d.group===id).length+')',id));
+for(let j=0;j<4;j++){
+ const el=document.createElement('label');el.style.color=colors[j];el.id='key'+j;
+ el.innerHTML='<input type="checkbox" checked id="on'+j+'" style="accent-color:'+colors[j]+'">'+labels[j]+' <span id="v'+j+'"></span>';
+ $('toggles').append(el);$('on'+j).onchange=draw;
+}
+function update(){
+ $('timeline').value=idx;const row=pts[idx];
+ for(let i=0;i<4;i++)$('v'+i).textContent=row[i+1]==null?'—':row[i+1].toFixed(2)+' c';
+ $('clock').textContent=row[0].toFixed(1)+' ms';
+ $('pointer').setAttribute('transform','translate('+tx(row[0])+',0)');
+}
+function draw(){
+ let svg=$('plot');w=Math.max(280,svg.clientWidth);
+ const h=w<600?265:320,margin=48,b=w-12,u=32,d=h-32;
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);
+ const vals=pts.flatMap(row=>row.slice(1)).filter(Number.isFinite);
+ const x0=pts[0][0],x1=pts.at(-1)[0],lo=Math.floor(Math.min(...vals)-.6),hi=Math.ceil(Math.max(...vals)+.6);
+ tx=x=>margin+(b-margin)*(x-x0)/(x1-x0);ty=y=>d-(d-u)*(y-lo)/(hi-lo);
+ let layer='<text x="2" y="18">cents</text>';
+ for(let j=0;j<=4;j++){
+   const v=lo+(hi-lo)*j/4,y=ty(v);
+   layer+='<path d="M'+margin+' '+y+' H'+b+'" stroke="#dce6e6"/><text x="40" y="'+(y+4)+'" text-anchor="end">'+v.toFixed(1)+'</text>';
+ }
+ const step=([25,50,100,200,250,500,1000].find(t=>(x1-x0)/t<(b-margin)/55)||1000);
+ for(let v=Math.ceil(x0/step)*step;v<=x1;v+=step){
+   layer+='<path d="M'+tx(v)+' '+u+' V'+d+'" stroke="'+(v===0?'#688388':'#eaf0ee')+'"/><text text-anchor="middle" x="'+tx(v)+'" y="'+(d+19)+'">'+v+'</text>';
+ }
+ for(const [t,v] of cur.marks)if(t>=x0&&t<=x1)layer+='<path d="M'+tx(t)+' '+(v===11?5:v===12?15:25)+' v9" stroke="'+colors[v-11]+'" stroke-width="3"/>';
+ for(let i=0;i<pts.length;i++)if(pts[i][1]===null){const a=tx(i?(pts[i-1][0]+pts[i][0])/2:x0),e=tx(i<pts.length-1?(pts[i+1][0]+pts[i][0])/2:x1);layer+='<rect x="'+a+'" y="'+u+'" width="'+(e-a)+'" height="'+(d-u)+'" fill="#f1f4f4"/>'}
+ for(const j of [3,0,1,2]){
+   if(!$('on'+j).checked)continue;
+   let gap=true,path='';
+   for(let r of pts){if(r[j+1]==null){gap=true;continue}path+=(gap?'M':'L')+tx(r[0])+' '+ty(r[j+1])+' ';gap=false}
+   if(path)layer+='<path d="'+path+'" fill="none" stroke-linejoin="round" stroke="'+colors[j]+'" stroke-dasharray="'+['none','7 4','none','2 4'][j]+'" stroke-width="'+[4.8,3.6,2.25,1.6][j]+'"/>';
+ }
+ svg.innerHTML=layer+'<g id="pointer"><path d="M0 '+u+' V'+d+'" stroke="#254455" stroke-dasharray="4 3"/><circle cy="'+u+'" r="3.7" fill="#254455"/></g>';update();
+}
+function show(){
+ const n=$('trial').selectedIndex;
+ cur=series[n];pts=cur.data;
+ $('title').textContent=cur.id;$('count').textContent=(n+1)+' of '+series.length;
+ $('event').textContent=cur.event+' · 0 ms';$('desc').textContent=cur.note;
+ for(let j=0;j<4;j++)$('key'+j).style.display=pts.some(r=>r[j+1]!=null)?'flex':'none';
+ $('timeline').max=pts.length-1;
+ let best=-1;idx=0;
+ for(let i=1;i<pts.length;i++){
+   if([i,i-1].some(k=>pts[k][2]==null||pts[k][3]==null))continue;
+   const diff=Math.abs(pts[i][2]-pts[i-1][2])-Math.abs(pts[i][3]-pts[i-1][3]);
+   if(diff>best){idx=i;best=diff}
+ }
+ if(cur.group==='mirror'||['avoided','net','causal','stress','origins'].includes(cur.group)){idx=pts.reduce((a,b,i)=>Math.abs(b[2]-b[3])>Math.abs(pts[a][2]-pts[a][3])?i:a,0)}
+ else if(best<.01)idx=pts.findIndex(row=>row[0]>200);
+ if(idx<0)idx=0;draw();
+}
+function filter(){
+ series=data.filter(r=>r.group===$('group').value);
+ $('trial').replaceChildren(...series.map((r,i)=>new Option(r.caption,i)));
+ show()
+}
+$('group').onchange=filter;$('trial').onchange=show;
+for(let [id,delta]of [['prev',-1],['next',1]])$(id).onclick=()=>{$('trial').selectedIndex=($('trial').selectedIndex+delta+series.length)%series.length;show()};
+$('timeline').oninput=()=>{idx=+$('timeline').value;update()};
+$('plot').onpointermove=e=>{const x=e.clientX-$('plot').getBoundingClientRect().left;idx=pts.reduce((a,b,i)=>Math.abs(tx(b[0])-x)<Math.abs(tx(pts[a][0])-x)?i:a,0);update()};
+window.addEventListener('resize',draw);filter()
+</script>
+</html>

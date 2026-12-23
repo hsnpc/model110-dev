@@ -1,0 +1,7 @@
+panel,id,rate,route,mode,pad,instrument,note,tick,sample,windows,guide,guide_hz,dev9_c,dev15_c
+native,orch_contrabassspic_038_v1_2a529c,44100,direct,standard,0,DoubleBassArco,D2,900,61950,100/160,root,73.47759794266118,3.980914033618518,3.5493883784830116
+native,orch_contrabassspic_038_v1_2a529c,44100,direct,standard,0,DoubleBassArco,D2,900,61950,360/500,root,73.35817421415373,6.796991718352862,6.365466063217484
+balanced,orch_contrabassspic_038_v1_2a529c,44100,direct,standard,817,DoubleBassArco,D2,900,63000,100/160,root,73.47759794266118,2.8654575710434473,2.6002221866499613
+balanced,orch_contrabassspic_038_v1_2a529c,44100,direct,standard,817,DoubleBassArco,D2,900,63000,360/500,root,73.35817421415373,5.681535255778107,5.4162998713843855
+balanced,orch_contrabassspic_038_v1_2a529c,44100,direct,standard,933,DoubleBassArco,D2,900,63000,100/160,root,73.47759794266118,3.6457382879463376,3.2473631162684007
+balanced,orch_contrabassspic_038_v1_2a529c,44100,direct,standard,933,DoubleBassArco,D2,900,63000,360/500,root,73.35817421415373,6.461815972681147,6.063440801002967

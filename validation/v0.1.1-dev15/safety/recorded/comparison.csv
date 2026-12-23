@@ -1,0 +1,10 @@
+previous,current,panel,n,stream,labels,rings,missing_higher,missing_lower,dip_step1_higher,dip_step1_lower,dip_step5_higher,dip_step5_lower,dip_vs_solo5_higher,dip_vs_solo5_lower,reverse1_higher,reverse1_lower,reverse5_higher,reverse5_lower,tail_loss_higher,tail_loss_lower,matched_tail_higher,matched_tail_lower,arrivals_higher,arrivals_lower
+dev13,dev14,all,864,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,6,0,0,1,0
+dev13,dev14,solo,288,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+dev13,dev14,weighted,576,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,6,0,0,0,0
+dev13,dev15,all,864,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,6,0,0,1,0
+dev13,dev15,solo,288,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+dev13,dev15,weighted,576,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,6,0,0,0,0
+dev14,dev15,all,864,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+dev14,dev15,solo,288,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dev14,dev15,weighted,576,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0

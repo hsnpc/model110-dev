@@ -1,0 +1,13 @@
+scope,reference,version,trials,valid,eligible_after,departed,unresolved,terminal3,absolute_c
+all_altered,fixed,14,336,7056,334,61,19,273,6952.58587625
+all_altered,fixed,15,336,7056,336,81,31,252,6828.96752376
+all_altered,own,14,336,7056,334,61,19,273,6952.58587625
+all_altered,own,15,336,7056,336,57,7,276,6682.99117484
+changed_dry,fixed,14,24,504,24,0,0,24,15.27063268
+changed_dry,fixed,15,24,504,24,24,24,0,162.22321716
+changed_dry,own,14,24,504,24,0,0,24,15.27063268
+changed_dry,own,15,24,504,24,0,0,24,16.24686824
+unchanged_dry,fixed,14,312,6552,310,61,19,249,6937.31524357
+unchanged_dry,fixed,15,312,6552,312,57,7,252,6666.7443066
+unchanged_dry,own,14,312,6552,310,61,19,249,6937.31524357
+unchanged_dry,own,15,312,6552,312,57,7,252,6666.7443066
