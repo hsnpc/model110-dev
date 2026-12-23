@@ -1,0 +1,5 @@
+id,path,route,field,dev12,dev13
+kw_033_H,dip,auto,midpoint_ms,504.812,481.002
+kw_033_H,dip,auto,hit1_ms,404.812,381.002
+plk_han_064_014,slow,auto,abs_med,1.28246,1.28118
+plk_han_064_014,slow,auto,signed_med,-1.28246,-1.28118

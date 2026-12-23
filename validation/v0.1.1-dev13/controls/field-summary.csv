@@ -1,0 +1,3 @@
+version,present,opposite,gap10,group,name,trial_n,crossed,timely,reversal,both,consensus,paired,within5,midpoint_p50_ms,midpoint_p90_ms,move_error_median_c,move_abs_error_p90_c,endpoint_n,held,first3,hit3_not_held,final3,after_testable3,lost3,back,after_ahead,after_blank,grid,usable,close,blank,lag,ahead,hit,err_median_c,vs_1f_median_c,first_c,middle_c,last_c
+dev12,971914,40692,156925,all,all,675,623,485,19,613,324,308,190,226.167,729.667,0.318,29.284,351,190,212,22,184,201,4,5,0,4,4212,4131,3996,219,1435,55,2368,-2.869,,-3.717,-2.323,-2.386
+dev13,971914,40705,156926,all,all,675,623,485,19,613,324,308,190,226.167,729.667,0.318,29.284,351,190,212,22,184,201,4,5,0,4,4212,4131,3996,219,1435,55,2368,-2.869,,-3.717,-2.323,-2.386

@@ -1,0 +1,13 @@
+Matching tables vs dev11 paired-hashes.csv 5 of 9
+Matching tables vs dev11 control-hashes.csv 12 of 16
+Matching four-channel strobe sets vs dev11 ocarina-streams.csv 324
+Matching four-channel strobe sets vs dev11 muted-streams.csv 864
+Matching tables vs dev12 paired-hashes.csv 5 of 9
+Matching tables vs dev12 control-hashes.csv 12 of 16
+Matching four-channel strobe sets vs dev12 ocarina-streams.csv 324
+Matching four-channel strobe sets vs dev12 muted-streams.csv 864
+Changes vs dev11 streams 889 readings 1882
+Changes vs dev12 streams 898 readings 1895
+Confirmed 69,390 starts, 24,693 auxiliary trials, 71 instruments and three-engine motion data.
+Paired natural pitch scores, per-clip source errors and fine steps checked against dev12.
+Publication paths, transformed recordings and extra strobe captures checked.

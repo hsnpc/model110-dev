@@ -1,0 +1,14 @@
+Final core 389d14d715ecd465b58ddaaeafc2e57a61c96a7fa41f26eb17fbfd397de95b1c
+AppOnly verified against the 97-file inventory
+dev11 departures, runs over one, unresolved and terminal 84 32 19 753
+dev12 departures, runs over one, unresolved and terminal 78 32 19 753
+dev13 departures, runs over one, unresolved and terminal 74 24 16 754
+Matched arrivals, nine origins, persistence and branch checks passed
+Motion, polarity and late stationary checks passed
+Bass, timbre, off-grid, legacy recordings, reset and sanitizer checks passed
+Private captures checked 81 165 frequency edits
+Final host pass, optional test inventory and native receipts checked
+Checked bank
+Checked transfer
+Checked safety
+All offline report checks passed

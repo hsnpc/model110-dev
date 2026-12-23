@@ -1,0 +1,9 @@
+metric,dev11,dev12,dev13,exited,entered
+arrived,207,207,207,0,0
+eligible_after,196,196,196,0,0
+departed,92,92,90,2,0
+terminal3,111,111,113,0,2
+over1_run,76,76,72,6,2
+unresolved,70,70,66,4,0
+over5_run,17,17,17,0,0
+hold,14,14,14,0,0

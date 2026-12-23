@@ -1,0 +1,236 @@
+family,instrument,id,note,changed_starts,frames,max_c,branches,runs,supported,dev9_max_run_excursion_c,dev13_max_run_excursion_c,net_step_005,net_step_01,net_step_025,net_step_1,net_step_3,net_step_5,net_excursion_005,net_excursion_01,net_excursion_025,net_excursion_1,net_excursion_3,net_excursion_5
+Woodwind,AltoRecorder,ext_altorecorder_080_6b8bd153,G#5,4,5,0.24658,resolved_root,5,5,0.0,0.11758096821782135,3,2,1,0,0,0,6,4,0,0,0,0
+Free reed,ChromaticHarmonica,ext_chromaticharmonica_052_f6ef8954,E3,1,2,0.21445,resolved_root,1,1,0.00021455166909528187,0.21458188236256245,2,2,0,0,0,0,0,0,0,0,0,0
+Plucked,DanTranh,ext_dantranh_063_c2f30a2c,D#4,3,22,0.16932,resolved_root,3,3,0.002796006115450784,0.16691342766888886,5,4,0,0,0,0,0,0,0,0,0,0
+Plucked,Harpsichord,ext_harpsichord_050_2987d89f,D3,3,9,0.10479,resolved_root,5,5,0.0,0.10460166127316942,9,2,0,0,0,0,1,1,0,0,0,0
+Plucked,Harpsichord,ext_harpsichord_076_1d64b4b2,E5,4,7,0.08633,resolved_root,4,4,0.0001925935757153493,0.08652005421552987,5,0,0,0,0,0,1,0,0,0,0,0
+Plucked,Strumstick,ext_strumstick_054_6e78fc72,F#3,12,12,0.2573,resolved_root,12,12,0.0,0.25361630656896006,24,24,22,0,0,0,12,12,10,0,0,0
+Pitched percussion,TubularBells,ext_tubularbells_076_b03894bf,E5,8,21,0.07876,resolved_root,8,8,0.0,0.07852375068914809,5,0,0,0,0,0,0,0,0,0,0,0
+Woodwind,AltoSaxVibrato,iop_altosax_vib_ff_c4b4_061,C#4,1,1,0.0554,median_handoff,1,1,0.009469243168930379,0.06487379748765479,2,1,0,0,0,0,3,1,0,0,0,0
+Woodwind,AltoSaxVibrato,iop_altosax_vib_ff_c4b4_068,G#4,1,1,0.2482,median_handoff,1,1,0.0,0.19202581198778423,1,2,1,0,0,0,0,1,0,0,0,0
+Woodwind,AltoSaxVibrato,iop_altosax_vib_mf_c4b4_066,F#4,10,10,1.0,masked_motion,10,10,0.3351223665452407,0.7539152133613278,0,0,3,9,0,0,18,16,11,9,0,0
+Woodwind,BassFlute,iop_bassflute_pp_c4b4_061,C#4,1,1,0.41044,median_handoff,1,1,0.022613696867861303,0.34638473276219756,1,2,2,0,0,0,3,3,1,0,0,0
+Plucked,CelloPizz,iop_cello_pizz_mf_suld_d3b3_057,A3,2,6,0.20582,resolved_root,2,2,0.0,0.20283014928764903,6,3,0,0,0,0,2,0,0,0,0,0
+Plucked,CelloPizz,iop_cello_pizz_pp_suld_d3b3_057,A3,2,3,0.25857,resolved_root,2,2,0.0,0.2565439234020554,4,4,2,0,0,0,1,1,0,0,0,0
+Plucked,CelloPizz,iop_cello_pizz_pp_suld_d3b3_058,A#3,1,1,0.26373,resolved_root,1,1,0.0,0.2621553459744079,2,2,2,0,0,0,1,1,1,0,0,0
+Woodwind,FluteVibrato,iop_flute_vib_pp_c5b5_077,F5,1,1,0.61585,masked_motion,1,1,0.0,0.29000860919975596,0,0,0,0,0,0,2,2,1,0,0,0
+Woodwind,FluteVibrato,iop_flute_vib_pp_c5b5_079,G5,1,1,0.09709,median_handoff,1,1,0.001967527516245254,0.09905657820478685,2,1,0,0,0,0,1,0,0,0,0,0
+Plucked,Guitar,iop_guitar_ff_sulg_g3b3_stereo_058,A#3,2,11,0.26563,resolved_root,2,2,0.0,0.2656213750159593,9,4,2,0,0,0,0,0,0,0,0,0
+Plucked,Guitar,iop_guitar_mf_sulg_g3b3_stereo_057,A3,4,4,0.06836,resolved_root,4,4,0.0,0.06819673749885896,6,0,0,0,0,0,3,0,0,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_ff_c3b3_056,G#3,2,2,0.2605,resolved_root,2,2,0.0,0.2530790369965864,4,4,4,0,0,0,2,2,2,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_ff_c3b3_057,A3,3,3,0.25991,resolved_root,3,3,0.0,0.25195491235746303,6,6,4,0,0,0,3,3,1,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_ff_c3b3_059,B3,9,9,0.255,resolved_root,9,9,0.0,0.24922469373123662,18,18,2,0,0,0,9,9,0,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_mf_c3b3_056,G#3,2,2,0.25944,resolved_root,2,2,0.0,0.254317935751823,4,4,4,0,0,0,2,2,2,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_mf_c3b3_057,A3,7,26,0.26476,resolved_root,7,7,0.0,0.26320085154186046,14,14,14,0,0,0,0,0,0,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_mf_c3b3_058,A#3,9,10,0.26142,resolved_root,9,9,0.0,0.25515433670897,18,18,12,0,0,0,8,8,3,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_mf_c3b3_059,B3,14,33,0.15939,resolved_root,14,14,0.0,0.15692506199190354,28,11,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_pp_c3b3_055,G3,2,2,0.25592,resolved_root,2,2,0.0,0.2498343684340793,4,4,1,0,0,0,2,2,0,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_pp_c3b3_057,A3,4,9,0.26885,resolved_root,4,4,0.0,0.2657098141751529,8,6,4,0,0,0,1,0,0,0,0,0
+Pitched percussion,MarimbaYarn,iop_marimba_yarn_pp_c3b3_059,B3,4,11,0.22387,resolved_root,4,4,0.0,0.22052432477885242,8,6,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,VibraphoneSustain,iop_vibraphone_sustain_ff_c4b4_068,G#4,2,2,0.35532,median_handoff,2,2,0.04304417798713654,0.0,2,1,0,0,0,0,2,0,0,0,0,0
+Plucked,ViolinPizz,iop_violin_pizz_mf_sulg_g3b3_055,G3,2,2,0.18734,median_handoff,2,2,0.0,0.1780642274402248,4,4,0,0,0,0,2,2,0,0,0,0
+Plucked,DoubleBassPizz,iowa_bass_pizz_ff_sulc_c1,C1,3,3,0.21241,median_handoff,3,3,0.009854693121014568,0.20328183011675083,6,6,0,0,0,0,3,3,0,0,0,0
+Plucked,CelloPizz,iowa_cello_pizz_ff_sulc_g2,G2,1,1,0.33257,median_handoff,1,1,0.002313197073395756,0.3298643627313238,2,2,2,0,0,0,2,2,2,0,0,0
+Woodwind,FluteVibrato,iowa_flute_vib_ff_e6,E6,5,5,0.24551,median_handoff,5,5,0.0,0.19161179841011583,0,5,0,0,0,0,5,5,0,0,0,0
+Piano,Piano,iowa_piano_mf_b4,B4,3,20,0.17788,resolved_root,3,3,0.0,0.1778710409487684,4,3,0,0,0,0,0,0,0,0,0,0
+Piano,Piano,iowa_piano_mf_c5,C5,11,29,0.26588,resolved_root,11,11,0.0,0.2658563788677009,22,22,22,0,0,0,0,0,0,0,0,0
+Piano,Piano,iowa_piano_mf_d5,D5,1,1,0.11066,resolved_root,1,1,0.0,0.10996439762866454,2,2,0,0,0,0,1,1,0,0,0,0
+Piano,Piano,iowa_piano_mf_f4,F4,3,3,0.1674,resolved_root,3,3,0.0,0.1644079773277976,6,6,0,0,0,0,3,3,0,0,0,0
+Piano,Piano,iowa_piano_mf_f5,F5,1,1,0.26931,resolved_root,1,1,0.0,0.2675768383396352,2,2,2,0,0,0,1,1,1,0,0,0
+Piano,Piano,iowa_piano_mf_g4,G4,4,8,0.10314,resolved_root,4,4,0.0,0.1028601517378597,4,0,0,0,0,0,0,0,0,0,0,0
+Piano,Piano,iowa_piano_mf_gb4,F#4,2,2,0.0509,resolved_root,2,2,0.0,0.05065057121717352,2,0,0,0,0,0,1,0,0,0,0,0
+Brass,Tuba,iowa_tuba_ff_e1,E1,3,3,0.37773,median_handoff,3,3,0.004208304773073849,0.3672811197703549,6,6,2,0,0,0,3,3,1,0,0,0
+Bowed,ViolinArco,iowa_violin_arco_ff_sule_b6,B6,6,6,0.35138,median_handoff,6,6,0.0038387486088529072,0.05514145024168576,4,1,-3,0,0,0,6,1,0,0,0,0
+Piano,KawaiUpright,kw_024_H,C1,1,1,0.18143,median_handoff,1,1,0.0,0.0,0,1,0,0,0,0,0,0,0,0,0,0
+Piano,KawaiUpright,kw_033_L,A1,2,2,0.26345,median_handoff,2,2,0.07755789412116133,0.0,0,2,-2,0,0,0,-2,0,0,0,0,0
+Piano,KawaiUpright,kw_035_H,B1,3,3,0.21522,median_handoff,3,3,0.0,0.20851051514648128,6,3,0,0,0,0,3,1,0,0,0,0
+Piano,KawaiUpright,kw_039_L,D#2,2,2,0.21713,median_handoff,2,2,0.05935341728245412,0.08937694922484851,1,0,0,0,0,0,5,2,0,0,0,0
+Piano,KawaiUpright,kw_042_L,F#2,1,1,0.28124,median_handoff,1,1,0.0,0.26146347656449825,2,2,2,0,0,0,1,1,1,0,0,0
+Piano,KawaiUpright,kw_045_L,A2,2,2,0.44234,median_handoff,2,2,0.019340823413422876,0.4616837183202303,2,3,4,0,0,0,2,3,2,0,0,0
+Piano,KawaiUpright,kw_047_H,B2,5,5,0.34076,median_handoff,5,5,7.820745419740326e-05,0.3406734976443175,10,10,10,0,0,0,5,5,5,0,0,0
+Piano,KawaiUpright,kw_066_H,F#4,7,25,0.20828,resolved_root,8,8,0.001167515584144501,0.19904605568172215,10,9,0,0,0,0,3,2,0,0,0,0
+Piano,KawaiUpright,kw_066_L,F#4,15,99,0.26586,resolved_root,15,15,0.0,0.2656238456734425,47,30,15,0,0,0,0,0,0,0,0,0
+Piano,KawaiUpright,kw_069_H,A4,1,1,0.12028,resolved_root,1,1,0.0,0.12025149679251841,2,2,0,0,0,0,1,1,0,0,0,0
+Piano,KawaiUpright,kw_069_L,A4,3,3,0.17315,median_handoff,3,3,0.0,0.17313585639721044,6,6,0,0,0,0,3,3,0,0,0,0
+Piano,KawaiUpright,kw_071_H,B4,15,124,0.26595,resolved_root,15,15,0.00018782065667593016,0.265982528837045,30,30,15,0,0,0,0,0,0,0,0,0
+Piano,KawaiUpright,kw_072_L,C5,3,3,0.23787,median_handoff,3,3,0.004349467072151796,0.03952537836294504,0,0,1,0,0,0,0,0,0,0,0,0
+Piano,KawaiUpright,kw_075_H,D#5,4,14,0.24373,resolved_root,4,4,5.536071117799631e-05,0.2432057603039775,10,6,0,0,0,0,4,2,0,0,0,0
+Piano,KawaiUpright,kw_075_L,D#5,4,4,0.24117,resolved_root,4,4,0.0,0.24108101859736286,8,8,0,0,0,0,4,4,0,0,0,0
+Piano,KawaiUpright,kw_078_H,F#5,2,2,0.26529,resolved_root,2,2,0.0,0.26106028765302003,4,4,4,0,0,0,2,2,2,0,0,0
+Piano,KawaiUpright,kw_078_L,F#5,3,9,0.26484,resolved_root,3,3,0.0,0.24288869934850418,6,6,3,0,0,0,1,1,0,0,0,0
+Piano,KawaiUpright,kw_081_H,A5,8,10,0.21268,resolved_root,8,8,4.7484498434384927e-05,0.21261408590702469,17,8,0,0,0,0,8,3,0,0,0,0
+Piano,KawaiUpright,kw_081_L,A5,8,11,0.26596,resolved_root,8,8,0.0,0.26592149750477057,16,14,14,0,0,0,5,5,5,0,0,0
+Piano,KawaiUpright,kw_084_L,C6,10,10,0.26274,resolved_root,10,10,0.008780717711974336,0.27027151577364994,18,18,15,0,0,0,9,9,6,0,0,0
+Piano,FeltUpright,meta_026_3,D1,1,1,0.50657,consensus_loss,1,1,0.27629384341027236,0.0,0,0,-2,0,0,0,-2,-2,-2,0,0,0
+Piano,FeltUpright,meta_028_2,E1,1,1,0.06881,median_handoff,1,1,0.0,0.009616056187219136,-1,1,0,0,0,0,0,1,0,0,0,0
+Piano,FeltUpright,meta_030_2,F#1,7,7,0.29698,median_handoff,7,7,0.06340271041952426,0.10974983260722357,6,3,0,0,0,0,14,10,0,0,0,0
+Piano,FeltUpright,meta_030_3,F#1,3,3,0.20678,median_handoff,3,3,0.06043529262691874,0.023765268919652333,-4,0,0,0,0,0,-1,1,0,0,0,0
+Piano,FeltUpright,meta_030_4,F#1,3,3,0.21667,median_handoff,3,3,0.014132275064078418,0.0,3,3,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_032_3,G#1,1,1,0.305,median_handoff,1,1,0.0,0.243494638857458,1,2,1,0,0,0,1,1,0,0,0,0
+Piano,FeltUpright,meta_032_4,G#1,1,1,0.35507,median_handoff,1,1,0.018457204942180214,0.3250037554899593,2,2,2,0,0,0,2,2,2,0,0,0
+Piano,FeltUpright,meta_034_3,A#1,2,2,0.13264,median_handoff,2,2,0.06285715336895126,0.0,-2,-2,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_040_2,E2,1,1,0.38002,median_handoff,1,1,0.0,0.0,1,1,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_044_1,G#2,1,1,0.0653,median_handoff,1,1,0.0027626897874118354,0.0680591740511278,1,0,0,0,0,0,1,0,0,0,0,0
+Piano,FeltUpright,meta_048_4,C3,2,4,0.26582,resolved_root,3,3,0.0,0.26560803230097857,6,4,2,0,0,0,2,1,0,0,0,0
+Piano,FeltUpright,meta_055_4,G3,1,1,0.17056,resolved_root,1,1,0.0,0.17037210334328548,2,2,0,0,0,0,1,1,0,0,0,0
+Piano,FeltUpright,meta_060_1,C4,5,8,0.07546,resolved_root,5,5,0.0014172319696943044,0.07623157605089222,4,0,0,0,0,0,1,0,0,0,0,0
+Piano,FeltUpright,meta_060_2,C4,11,33,0.18678,resolved_root,12,12,0.0,0.1804095889418709,24,23,0,0,0,0,1,1,0,0,0,0
+Piano,FeltUpright,meta_060_3,C4,10,32,0.24994,resolved_root,10,10,0.0,0.24916503202260962,20,20,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_060_4,C4,9,30,0.25193,resolved_root,9,9,0.0,0.2509838926668304,18,18,4,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_066_3,F#4,5,11,0.26599,resolved_root,9,9,0.0,0.2659804226104598,18,16,8,0,0,0,7,7,4,0,0,0
+Piano,FeltUpright,meta_066_4,F#4,8,15,0.14964,resolved_root,8,8,0.0,0.14951960854847418,16,16,0,0,0,0,1,1,0,0,0,0
+Piano,FeltUpright,meta_070_2,A#4,1,4,0.06702,resolved_root,1,1,0.0,0.06655862771078379,1,0,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_072_2,C5,1,1,0.3581,median_handoff,1,1,0.0,0.3567081877248346,2,2,2,0,0,0,1,1,1,0,0,0
+Piano,FeltUpright,meta_072_3,C5,11,11,0.33708,median_handoff resolved_root,11,11,0.0004351328828789175,0.3368882090198415,22,22,14,0,0,0,11,11,7,0,0,0
+Piano,FeltUpright,meta_072_4,C5,7,7,0.32421,median_handoff,7,7,0.00020576549249231083,0.32364399711653513,14,14,8,0,0,0,7,7,4,0,0,0
+Piano,FeltUpright,meta_073_1,C#5,1,2,0.08152,resolved_root,1,1,0.0,0.08026108061336434,2,0,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_073_2,C#5,2,3,0.2076,resolved_root,2,2,0.0,0.20709653835581066,4,4,0,0,0,0,1,1,0,0,0,0
+Piano,FeltUpright,meta_073_4,C#5,5,7,0.16217,resolved_root,5,5,0.0,0.16146947910175077,10,10,0,0,0,0,3,3,0,0,0,0
+Piano,FeltUpright,meta_074_3,D5,10,10,0.17455,median_handoff,10,10,0.014811884220488783,0.15067998950054282,16,18,0,0,0,0,12,8,0,0,0,0
+Piano,FeltUpright,meta_075_1,D#5,2,2,0.23632,median_handoff,2,2,0.05670201915510114,0.18417236927789774,-1,2,0,0,0,0,2,1,0,0,0,0
+Piano,FeltUpright,meta_076_4,E5,3,3,0.22737,resolved_root,3,3,0.0,0.22701406522958886,5,2,0,0,0,0,2,1,0,0,0,0
+Piano,FeltUpright,meta_078_1,F#5,3,15,0.10985,resolved_root,6,6,0.0,0.10824118493478133,11,1,0,0,0,0,3,0,0,0,0,0
+Piano,FeltUpright,meta_078_2,F#5,15,36,0.09304,resolved_root,21,21,0.0,0.09302569768626762,18,0,0,0,0,0,3,0,0,0,0,0
+Piano,FeltUpright,meta_078_3,F#5,12,39,0.1085,resolved_root,20,20,0.0,0.10707974944003147,30,2,0,0,0,0,8,0,0,0,0,0
+Piano,FeltUpright,meta_078_4,F#5,18,56,0.0666,resolved_root,28,28,0.0,0.06658482260711347,16,0,0,0,0,0,1,0,0,0,0,0
+Piano,FeltUpright,meta_079_1,G5,16,58,0.11375,resolved_root,20,20,0.0,0.11336668431264943,32,4,0,0,0,0,8,2,0,0,0,0
+Piano,FeltUpright,meta_079_2,G5,2,2,0.07584,resolved_root,2,2,0.0,0.07583133773020131,2,0,0,0,0,0,1,0,0,0,0,0
+Piano,FeltUpright,meta_079_3,G5,4,8,0.13603,resolved_root,6,6,0.0,0.13602891544108578,10,4,0,0,0,0,4,2,0,0,0,0
+Piano,FeltUpright,meta_079_4,G5,3,12,0.17933,resolved_root,3,3,0.0,0.1792215637245206,8,2,0,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_081_2,A5,1,4,0.20359,resolved_root,1,1,0.0,0.2031229889408661,5,1,0,0,0,0,1,0,0,0,0,0
+Piano,FeltUpright,meta_081_3,A5,1,3,0.15485,resolved_root,1,1,0.0,0.1547355440753064,4,1,0,0,0,0,1,0,0,0,0,0
+Piano,FeltUpright,meta_081_4,A5,3,4,0.11279,resolved_root,3,3,0.0,0.11262939630537097,4,1,0,0,0,0,2,0,0,0,0,0
+Piano,FeltUpright,meta_082_2,A#5,2,12,0.26572,resolved_root,2,2,0.0,0.2633219999168102,4,4,4,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_082_3,A#5,3,18,0.26567,resolved_root,3,3,0.0,0.2633597812886903,6,6,6,0,0,0,0,0,0,0,0,0
+Piano,FeltUpright,meta_082_4,A#5,11,46,0.26569,resolved_root,12,12,9.922370401797102e-05,0.2655212124286633,24,24,24,0,0,0,4,4,4,0,0,0
+Piano,FeltUpright,meta_084_2,C6,5,6,0.26543,resolved_root,5,5,0.0,0.26227859592261116,10,10,10,0,0,0,4,4,4,0,0,0
+Piano,FeltUpright,meta_084_3,C6,3,3,0.26578,resolved_root,3,3,0.0,0.2641191447692265,6,6,6,0,0,0,3,3,3,0,0,0
+Piano,FeltUpright,meta_084_4,C6,3,4,0.26562,resolved_root,3,3,0.0,0.2637457097644695,6,6,6,0,0,0,2,2,2,0,0,0
+Woodwind,Bassoon,orch_bassoonstac_072_v2_f433f2,C5,1,1,0.2551,resolved_root,1,1,0.0,0.2550939605931226,2,2,2,0,0,0,1,1,1,0,0,0
+Woodwind,Bassoon,orch_bassoonvib_064_v2_e834b2,E4,1,1,0.84555,masked_motion,1,1,0.0,0.6333283569594538,1,1,2,0,0,0,3,2,1,0,0,0
+Plucked,CelloPizz,orch_celloenspizz_043_v1_4bfedd,G2,1,1,0.38222,median_handoff,1,1,0.09714444988806023,0.0,0,1,0,0,0,0,0,1,1,0,0,0
+Bowed,CelloArco,orch_celloenssusvib_040_v1_de31a6,E2,1,1,0.42291,median_handoff,1,1,0.05739347778399762,0.0,0,1,0,0,0,0,-1,0,0,0,0,0
+Bowed,CelloArco,orch_celloenssusvib_040_v3_ee190b,E2,1,1,0.26373,median_handoff,1,1,0.03529133067084392,0.0,1,1,0,0,0,0,1,1,0,0,0,0
+Bowed,CelloArco,orch_celloenssusvib_047_v3_8331a0,B2,1,1,0.22619,median_handoff,1,1,0.007944722500720607,0.2341331202889254,2,2,1,0,0,0,1,1,0,0,0,0
+Bowed,CelloArco,orch_celloenssusvib_064_v3_24a7ff,E4,1,1,0.19405,median_handoff,1,1,0.0010770133034329514,0.14881392651688083,2,2,0,0,0,0,2,1,0,0,0,0
+Bowed,CelloArco,orch_celloenstrem_040_v2_1f43cb,E2,1,1,0.42551,median_handoff,1,1,0.0,0.3258580721712145,0,1,1,0,0,0,0,1,1,0,0,0
+Bowed,CelloArco,orch_celloenstrem_043_v1_e92088,G2,1,1,0.33409,median_handoff,1,1,0.0,0.27370115632105446,0,2,2,0,0,0,2,3,2,0,0,0
+Bowed,CelloArco,orch_celloenstrem_053_v1_4dc64f,F3,1,1,0.43441,median_handoff,1,0,,,1,1,1,0,0,0,0,0,0,0,0,0
+Bowed,CelloArco,orch_celloenstrem_059_v2_2ce55b,B3,1,1,0.32357,median_handoff,1,1,0.00015551861144981252,0.32372277250283477,1,1,2,0,0,0,1,1,1,0,0,0
+Bowed,CelloArco,orch_celloenstrem_067_v1_e7cd5c,G4,1,1,0.24391,median_handoff,1,1,0.010381393800562945,0.0,1,1,0,-1,0,0,1,1,0,0,0,0
+Bowed,CelloArco,orch_celloenstrem_077_v2_96d8c3,F5,4,4,0.20718,resolved_root,4,4,0.0,0.1790110387835643,8,8,0,0,0,0,4,4,0,0,0,0
+Bowed,DoubleBassArco,orch_contrabassspic_038_v1_2a529c,D2,6,6,0.43153,median_handoff,6,6,0.0016837157962752776,0.4236910692358809,12,12,9,0,0,0,7,6,4,0,0,0
+Bowed,DoubleBassArco,orch_contrabasssusvb_056_v1_ddde6d,G#3,1,1,0.37363,median_handoff,1,1,0.0,0.0,0,1,1,0,0,0,0,1,0,0,0,0
+Bowed,DoubleBassArco,orch_contrabasssusvb_059_v3_31b343,B3,2,2,0.91926,masked_motion,2,2,0.0,0.5443453392652793,0,0,0,2,0,0,4,4,4,0,0,0
+Bowed,DoubleBassArco,orch_contrabasstrem_056_v1_fa3d5b,G#3,2,2,0.18861,median_handoff,2,2,0.006801617806673139,0.12228442406755681,2,4,0,0,0,0,4,4,0,0,0,0
+Brass,Horn,orch_fhornmute_046_v2_9ae0d7,A#2,3,3,0.26438,median_handoff,3,3,0.013172248593308686,0.17371979906533214,3,4,2,0,0,0,6,6,0,0,0,0
+Brass,Horn,orch_fhornmute_051_v1_399809,D#3,1,3,1.24844,consensus_loss residual,1,1,0.7887269256737041,1.2398531235982764,0,0,1,2,0,0,-2,-2,0,0,0,0
+Brass,Horn,orch_fhornstac_060_v3_7ea5a4,C4,2,2,0.266,resolved_root,2,2,0.0,0.2659902306809283,4,4,4,0,0,0,2,2,2,0,0,0
+Brass,Horn,orch_fhornstac_077_v2_a8abc3,F5,1,1,0.05205,resolved_root,1,1,0.0,0.05204305967385562,2,0,0,0,0,0,1,0,0,0,0,0
+Brass,Horn,orch_fhornsus_039_v3_cab995,D#2,2,2,0.14892,median_handoff,2,2,0.0,0.0,2,2,0,0,0,0,2,2,0,0,0,0
+Brass,Horn,orch_fhornsus_050_v3_0ed065,D3,4,4,1.0,masked_motion,4,4,0.29663112767955085,0.7342381246617609,0,0,1,0,0,0,1,1,1,1,0,0
+Woodwind,Flute,orch_flutesusvib_064_v1_831386,E4,1,1,0.06176,median_handoff,1,1,0.015277531758813547,0.07703733639251664,2,0,0,0,0,0,2,0,0,0,0,0
+Woodwind,Flute,orch_flutesusvib_088_v1_6eab0a,E6,6,6,0.4246,median_handoff,6,6,0.03608946187813628,0.37469808145324535,7,12,2,0,0,0,18,12,2,0,0,0
+Woodwind,Flute,orch_flutesusvib_088_v1_87aa10,E6,1,1,0.444,median_handoff,1,1,0.03683018301219369,0.38573850821658906,1,2,2,0,0,0,3,2,1,0,0,0
+Plucked,Harp,orch_harp_076_mf_95dd9d,E5,3,5,0.04346,resolved_root,3,3,0.0,0.04341885775948501,0,0,0,0,0,0,0,0,0,0,0,0
+Plucked,Harp,orch_harp_086_mf_b040b6,D6,1,1,0.04945,resolved_root,1,1,0.0,0.04940279029335407,0,0,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,Marimba,orch_marimba_072_loud_4af539,C5,11,17,0.18775,resolved_root,11,11,0.0,0.18593039397115502,18,4,0,0,0,0,6,2,0,0,0,0
+Pitched percussion,Marimba,orch_marimba_079_loud_36f39f,G5,2,14,0.12834,resolved_root,2,2,0.0,0.12830959687385932,3,1,0,0,0,0,0,0,0,0,0,0
+Woodwind,Oboe,orch_oboesusvib_062_v1_c978e5,D4,3,3,0.82639,masked_motion,3,0,,,0,0,0,0,0,0,3,2,2,0,0,0
+Woodwind,Oboe,orch_oboesusvib_074_v3_3d45ff,D5,2,2,0.6134,consensus_loss,2,2,0.04505703259140968,0.3732324762693535,2,2,4,0,0,0,2,2,2,0,0,0
+Woodwind,Oboe,orch_oboesusvib_086_v3_1edd84,D6,5,5,0.40006,median_handoff,5,5,0.020644257210397334,0.33628275441966365,8,9,7,0,0,0,12,9,6,0,0,0
+Woodwind,Oboe,orch_oboesusvib_089_v3_7251e5,F6,13,13,0.41831,median_handoff,13,12,0.08547274301128101,0.31988073038830894,19,21,10,0,0,0,23,22,8,0,0,0
+Woodwind,Piccolo,orch_piccolosus_091_single_1d1202,G6,1,1,0.29762,median_handoff,1,1,0.03660996237202137,0.0,1,1,0,0,0,0,1,1,1,0,0,0
+Woodwind,Piccolo,orch_piccolosus_096_single_72a4ef,C7,2,2,0.31905,median_handoff,2,2,0.08123321015444035,0.2196012778314671,0,4,0,0,0,0,1,2,0,0,0,0
+Plucked,ViolinPizz,orch_sviolinpizz_076_f_5704be,E5,1,1,0.26007,resolved_root,1,1,0.0,0.25556674426348486,2,2,2,0,0,0,1,1,1,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_055_v1_b924e2,G3,1,1,0.43909,median_handoff,1,1,0.002465101119502587,0.36456672119561295,1,2,2,0,0,0,2,2,2,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_057_v1_fe0107,A3,1,1,0.26069,median_handoff,1,1,0.0,0.19180801572781497,1,2,1,0,0,0,1,1,0,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_076_v1_20dca8,E5,1,1,0.24201,median_handoff,1,1,0.06373494067759052,0.17638412867151063,0,2,0,0,0,0,2,2,0,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_079_v1_82460e,G5,5,5,0.34636,median_handoff,5,5,0.007998456162618187,0.3383509573320967,10,10,4,0,0,0,5,5,2,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_084_v1_c6d2bf,C6,1,1,0.23013,resolved_root,1,1,0.0,0.22976272142363366,2,2,0,0,0,0,1,1,0,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_084_v2_cad953,C6,12,13,0.25184,resolved_root,13,13,0.0,0.25183707815168377,26,26,21,0,0,0,13,13,10,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_088_v1_403072,E6,1,1,0.18876,median_handoff,1,1,0.0,0.062336034189412436,0,0,1,0,0,0,2,1,1,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_091_v2_4bad7f,G6,4,4,0.27303,median_handoff,4,4,0.02698310755834435,0.27246179657679537,8,8,2,0,0,0,6,6,1,0,0,0
+Bowed,ViolinArco,orch_sviolintrem_096_v2_53faf1,C7,1,1,0.20677,median_handoff,1,1,0.0011371316862343972,0.059541790112517035,1,0,0,0,0,0,2,0,0,0,0,0
+Bowed,ViolinArco,orch_sviolinvib_060_f_416960,C4,1,1,0.38494,median_handoff,1,1,0.0,0.0,1,1,0,0,0,0,0,0,0,0,0,0
+Bowed,ViolinArco,orch_sviolinvib_088_f_8d1712,E6,3,3,0.26371,resolved_root,3,3,0.0,0.2611576371613886,6,6,6,0,0,0,4,3,3,0,0,0
+Bowed,ViolinArco,orch_sviolinvib_091_f_68c49e,G6,2,2,0.25839,resolved_root,2,2,0.0,0.25753362425052795,4,4,4,0,0,0,2,2,2,0,0,0
+Bowed,ViolinArco,orch_sviolinvib_091_p_eb40e7,G6,2,2,0.26592,resolved_root,2,2,0.0,0.26586486764358,4,4,4,0,0,0,2,2,2,0,0,0
+Bowed,ViolinArco,orch_sviolinvib_093_f_37f6cc,A6,3,3,0.26256,resolved_root,3,3,0.0007230287575421748,0.2632864071330727,2,2,2,0,0,0,0,0,1,0,0,0
+Brass,Trombone,orch_trombonesus_053_v3_675abd,F3,1,1,1.0,masked_motion,1,0,,,0,0,1,0,0,0,0,0,0,0,0,0
+Brass,Trumpet,orch_trumpetstac_065_v2_2c134b,F4,1,1,0.33188,median_handoff,1,1,1.5264274815327994e-05,0.3318589909996586,2,2,2,0,0,0,2,2,2,0,0,0
+Brass,Trumpet,orch_trumpetstac_084_v3_9a66e3,C6,1,1,0.266,resolved_root,1,1,0.0,0.2659889856064318,2,2,2,0,0,0,1,1,1,0,0,0
+Brass,Trumpet,orch_trumpetstraightmutesus_070_v1_d0ac21,A#4,2,2,1.0,masked_motion,2,2,0.37738678854688285,0.6639572349721673,0,0,0,1,0,0,0,0,0,1,0,0
+Brass,Trumpet,orch_trumpetstraightmutesus_070_v3_0f4617,A#4,5,5,0.3822,median_handoff,5,5,0.06298172393216458,0.0,-5,0,0,0,0,0,-5,-5,-5,0,0,0
+Brass,Trumpet,orch_trumpetstraightmutesus_074_v1_96a6b6,D5,1,1,1.0,masked_motion,1,1,0.0,0.8131461246169741,0,0,2,1,0,0,1,1,2,1,0,0
+Brass,Trumpet,orch_trumpetsus_067_v3_e91663,G4,1,1,1.0,masked_motion,1,1,0.0,0.6216780408603271,0,0,0,1,0,0,2,2,2,1,0,0
+Brass,Trumpet,orch_trumpetsusvib_070_v1_9abc3c,A#4,1,3,1.0,masked_motion,2,2,0.010705674675487685,0.7910523575332888,1,2,3,1,0,0,5,6,5,0,0,0
+Brass,Trumpet,orch_trumpetsusvib_074_v2_f0de02,D5,1,1,1.0,masked_motion,1,1,0.11011809940516468,0.613354234325173,0,0,1,0,0,0,0,0,1,0,0,0
+Brass,Trumpet,orch_trumpetsusvib_077_v2_5e48da,F5,2,2,1.0,masked_motion median_handoff,2,2,4.4869285815640896e-05,0.6454559675498991,2,2,0,1,0,0,3,2,1,0,0,0
+Brass,Tuba,orch_tubastac_039_v2_624507,D#2,1,1,0.29516,median_handoff,1,1,1.5684718389616712e-05,0.29514668461058025,2,2,2,0,0,0,1,1,1,0,0,0
+Brass,Tuba,orch_tubasus_046_v1_cee95c,A#2,1,1,0.43166,median_handoff,1,1,0.09292540909407011,0.0,0,1,1,0,0,0,0,1,0,0,0,0
+Bowed,ViolaArco,orch_violaensspic_059_v2_1d9b8a,B3,7,34,0.26599,resolved_root,12,12,0.0,0.26597807361899783,24,24,24,0,0,0,2,2,2,0,0,0
+Bowed,ViolaArco,orch_violaenssusvib_086_v2_d3c5d0,D6,1,1,0.43199,median_handoff,1,1,0.005918938513728156,0.22842337852387218,1,1,1,0,0,0,2,2,0,0,0,0
+Bowed,ViolaArco,orch_violaenstrem_052_v2_fa69e0,E3,1,1,0.18328,median_handoff,1,1,0.0,0.0,1,1,0,0,0,0,1,1,0,0,0,0
+Plucked,ViolinPizz,orch_violinenspizz_055_v2_8de544,G3,2,2,0.39245,median_handoff,2,2,0.0026798504983726657,0.384803409434824,4,4,4,0,0,0,2,2,2,0,0,0
+Bowed,ViolinArco,orch_violinenssusvib_086_v1_f8d870,D6,1,1,0.06713,median_handoff,1,1,0.0,0.017956734684558915,0,1,0,0,0,0,0,0,0,0,0,0
+Bowed,ViolinArco,orch_violinenssusvib_086_v2_0c2ca9,D6,3,3,0.35244,median_handoff,3,3,0.0860772245538064,0.26190808663735377,0,4,3,-1,0,0,2,6,4,0,0,0
+Bowed,ViolinArco,orch_violinenstrem_057_v2_846f4b,A3,4,4,0.28375,median_handoff,4,4,0.002057107845458932,0.23610156129578005,8,8,1,0,0,0,5,4,0,0,0,0
+Bowed,ViolinArco,orch_violinenstrem_072_v2_fb63b0,C5,2,2,0.18265,median_handoff,2,2,0.051070669413282824,0.23372454347888502,0,1,0,0,0,0,2,2,0,0,0,0
+Bowed,ViolinArco,orch_violinenstrem_079_v2_e20f6d,G5,4,4,0.25485,resolved_root,4,4,0.0,0.25110761318147234,8,8,6,0,0,0,4,4,2,0,0,0
+Bowed,ViolinArco,orch_violinenstrem_086_v2_e1d0fb,D6,6,6,0.26119,median_handoff,6,6,0.03927921650980685,0.2206416574273263,11,12,2,0,0,0,7,6,0,0,0,0
+Pitched percussion,Xylophone,orch_xylophone_079_ff_f7e72d,G5,13,20,0.26575,resolved_root,13,13,0.0,0.26555618088851196,26,26,8,0,0,0,11,11,4,0,0,0
+Free reed,ButtonAccordion,plk_acc_060_007,C4,1,1,0.20575,median_handoff,1,1,0.0,0.1999289846680771,1,1,0,0,0,0,2,2,0,0,0,0
+Free reed,ButtonAccordion,plk_acc_067_011,G4,2,2,0.08757,median_handoff,2,2,0.0015728902682805412,0.08913155229755623,4,0,0,0,0,0,6,0,0,0,0,0
+Woodwind,Bagpipe,plk_bag_074_016,D5,3,3,0.39675,median_handoff,3,3,0.030066340370552808,0.31070346117509257,1,2,2,0,0,0,3,3,3,0,0,0
+Woodwind,Bagpipe,plk_bag_074_017,D5,1,1,0.0661,median_handoff,1,1,0.0,0.0426720527932455,0,1,0,0,0,0,0,0,0,0,0,0
+Woodwind,Bagpipe,plk_bag_076_021,E5,1,1,0.44178,median_handoff,1,1,0.061179697423863415,0.0,0,1,0,0,0,0,0,0,0,0,0,0
+Plucked,ElectricBass,plk_bas_033_018,A1,11,11,0.44884,median_handoff,11,11,0.09816341092059393,0.373666953908406,2,9,8,0,0,0,12,16,8,0,0,0
+Plucked,ClassicalGuitar,plk_cg_076_031,E5,1,1,0.06145,resolved_root,1,1,0.0,0.0611852628214307,2,0,0,0,0,0,1,0,0,0,0,0
+Plucked,ClassicalGuitar,plk_cg_077_032,F5,8,8,0.08825,resolved_root,8,8,0.0,0.08730673896976793,16,0,0,0,0,0,8,0,0,0,0,0
+Plucked,ClassicalGuitar,plk_cg_078_033,F#5,3,8,0.21096,resolved_root,4,4,0.0,0.21085908046914578,10,3,0,0,0,0,2,1,0,0,0,0
+Plucked,ClassicalGuitar,plk_cg_080_035,G#5,1,1,0.03852,resolved_root,1,1,0.0,0.03833448644699506,0,0,0,0,0,0,0,0,0,0,0,0
+Plucked,ClassicalGuitar,plk_cg_083_038,B5,7,35,0.27893,resolved_root,8,8,1.6664992261763327e-05,0.27887791023729863,17,17,3,0,0,0,2,2,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_052_041,E3,6,6,0.44837,median_handoff,6,6,0.08729379211822325,0.3106229431153294,0,2,4,0,0,0,7,8,4,0,0,0
+Plucked,ElectricGuitar,plk_eg_055_056,G3,4,6,0.26574,resolved_root,4,4,0.0,0.2608258107216087,5,7,3,0,0,0,5,4,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_061_066,C#4,3,3,1.0,masked_motion,3,3,0.38203046139845154,0.0,0,0,0,0,0,0,0,0,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_064_074,E4,3,8,0.26483,resolved_root,5,5,0.0,0.25693670441012706,10,10,7,0,0,0,2,2,2,0,0,0
+Plucked,ElectricGuitar,plk_eg_064_075,E4,3,3,0.17924,resolved_root,3,3,0.0,0.0,3,3,-3,0,0,0,0,0,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_071_086,B4,1,1,0.13643,median_handoff,1,1,0.00035606667770891117,0.12075860679145127,2,2,0,0,0,0,2,1,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_071_088,B4,4,4,0.12753,median_handoff,4,4,0.0,0.11899359475305687,8,7,0,0,0,0,4,3,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_074_093,D5,2,3,0.12312,resolved_root,2,2,0.0,0.11660940148545468,4,2,0,0,0,0,1,0,0,0,0,0
+Plucked,ElectricGuitar,plk_eg_077_097,F5,3,5,0.36868,median_handoff,5,5,0.008946704193692142,0.34341177252061467,8,9,8,0,0,0,8,6,3,0,0,0
+Plucked,ElectricGuitar,plk_eg_080_101,G#5,3,3,0.39274,median_handoff,3,3,0.016140022743074956,0.34937753654619264,6,6,6,0,0,0,6,4,3,0,0,0
+Plucked,ElectricGuitar,plk_eg_080_104,G#5,2,2,0.19881,median_handoff,2,2,0.0,0.16754979661318417,4,4,0,0,0,0,2,2,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_070_001,A#4,2,3,0.26381,resolved_root,2,2,0.0,0.2629365652103317,4,4,1,0,0,0,1,1,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_070_002,A#4,4,4,0.26162,resolved_root,4,4,0.0,0.2600595418878513,8,8,4,0,0,0,4,4,2,0,0,0
+Pitched percussion,WaterGlass,plk_gla_070_003,A#4,2,2,0.10183,resolved_root,2,2,0.0,0.10092427345137088,2,2,0,0,0,0,1,1,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_071_006,B4,3,6,0.1882,resolved_root,3,3,0.0,0.15350183451029145,6,6,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_072_008,C5,2,3,0.16681,resolved_root,2,2,0.0,0.15167296596419746,4,4,0,0,0,0,1,1,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_073_010,C#5,1,1,0.26266,resolved_root,1,1,0.0,0.21079193459267964,1,2,1,0,0,0,1,1,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_074_014,D5,2,2,0.26554,resolved_root,2,2,0.0,0.26533781856530064,4,4,2,0,0,0,2,2,1,0,0,0
+Pitched percussion,WaterGlass,plk_gla_074_015,D5,1,1,0.2758,resolved_root,1,1,0.0,0.2754431243612598,2,2,2,0,0,0,1,1,1,0,0,0
+Pitched percussion,WaterGlass,plk_gla_075_018,D#5,2,16,0.26598,resolved_root,2,2,0.0,0.2659713982431482,4,4,2,0,0,0,0,0,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_076_021,E5,1,1,0.2641,resolved_root,1,1,0.0,0.26397430625417506,2,2,2,0,0,0,1,1,1,0,0,0
+Pitched percussion,WaterGlass,plk_gla_077_022,F5,6,17,0.14392,resolved_root,7,7,0.0,0.14379999943581043,11,3,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_078_025,F#5,10,61,0.26596,resolved_root,12,12,0.0,0.2659172342896777,27,17,8,0,0,0,5,3,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_078_027,F#5,1,2,0.06396,resolved_root,1,1,0.0,0.05589052631271274,2,0,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,WaterGlass,plk_gla_080_031,G#5,12,24,0.26544,resolved_root,12,12,0.0,0.2638558317063866,24,24,17,0,0,0,6,6,2,0,0,0
+Pitched percussion,WaterGlass,plk_gla_080_032,G#5,4,12,0.26545,resolved_root,4,4,0.0,0.2649543577075058,8,8,8,0,0,0,0,0,0,0,0,0
+Pitched percussion,Hang,plk_han_062_011,D4,2,2,0.28757,median_handoff,2,2,0.0016775109949105152,0.28464951451113213,4,4,4,0,0,0,2,2,2,0,0,0
+Pitched percussion,Hang,plk_han_062_012,D4,3,3,0.0403,resolved_root,3,3,0.0,0.040299476248138705,0,0,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,Hang,plk_han_064_014,E4,2,2,0.04351,resolved_root,2,2,0.0,0.038877427185546216,0,0,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,Hang,plk_han_064_015,E4,1,2,0.1801,resolved_root,1,1,0.0,0.17684639470264615,2,2,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,Hang,plk_han_064_017,E4,2,2,0.0947,resolved_root,2,2,0.0,0.08975068989732722,4,0,0,0,0,0,2,0,0,0,0,0
+Pitched percussion,Hang,plk_han_065_021,F4,3,9,0.18151,resolved_root,3,3,0.0,0.17915942973732726,6,6,0,0,0,0,0,0,0,0,0,0
+Pitched percussion,Hang,plk_han_069_032,A4,1,1,0.23343,median_handoff,1,1,0.016660283122957437,0.201689810763984,2,2,0,0,0,0,1,1,0,0,0,0
+Pitched percussion,Hang,plk_han_070_039,A#4,5,7,0.2658,resolved_root,6,6,0.0,0.2656080999527325,12,12,8,0,0,0,6,6,4,0,0,0
+Pitched percussion,Hang,plk_han_070_040,A#4,8,11,0.26581,resolved_root,9,9,0.0,0.2656668111621024,18,18,10,0,0,0,8,8,4,0,0,0
+Pitched percussion,Hang,plk_han_074_047,D5,1,1,0.26517,resolved_root,1,1,0.0,0.26222910128083254,2,2,2,0,0,0,1,1,1,0,0,0
+Pitched percussion,Hang,plk_han_074_049,D5,11,35,0.26465,resolved_root,11,11,0.0,0.2624382715774787,27,22,14,0,0,0,2,0,0,0,0,0
+Pitched percussion,Hang,plk_han_074_050,D5,11,29,0.26473,resolved_root,11,11,0.0,0.2625900168862253,22,22,6,0,0,0,2,2,1,0,0,0
+Pitched percussion,Hang,plk_han_074_051,D5,2,2,0.26683,resolved_root,2,2,0.0,0.25997936641296965,4,4,3,0,0,0,2,2,1,0,0,0
+Plucked,Ukulele,plk_uke_060_001,C4,3,17,0.27847,resolved_root,3,3,0.0,0.2775844431480409,6,3,2,0,0,0,0,0,0,0,0,0
+Plucked,Ukulele,plk_uke_067_005,G4,2,2,0.22558,resolved_root,2,2,0.0,0.22421022810995037,4,4,0,0,0,0,2,2,0,0,0,0
+Plucked,Ukulele,plk_uke_073_008,C#5,1,4,0.07271,resolved_root,1,1,0.0,0.0673755783614978,2,0,0,0,0,0,0,0,0,0,0,0
+Plucked,Ukulele,plk_uke_077_010,F5,30,58,0.17621,resolved_root,30,30,0.0,0.17592860975475783,60,60,0,0,0,0,11,11,0,0,0,0

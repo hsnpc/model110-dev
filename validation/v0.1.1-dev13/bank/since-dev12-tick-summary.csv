@@ -1,0 +1,3 @@
+tolerance,ticks,missing,changed,dev11_within,dev12_within,dev13_within,closer,farther,gained,lost,segments,dev11_arrived,dev12_arrived,dev11_departure,dev12_departure,dev11_continuous,dev12_continuous,dev13_arrived,dev13_departure,dev13_continuous
+1,493614,72651,418,157800,157798,157808,321,97,15,5,44982,17314,17314,1307,1307,6465,6465,17319,1307,6465
+5,493614,72651,418,322505,322505,322506,321,97,1,0,44982,34169,34169,973,973,24416,24416,34169,973,24416

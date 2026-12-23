@@ -1,0 +1,13 @@
+input,rows,sha256
+validation/v0.1.1-dev12/controls/neighbors.csv,270,db83aadab290b9cb60d3e13abb44a1d839c4f8198f8897739af410f7f44bc16d
+validation/v0.1.1-dev12/safety/inventory.csv,22,4a16c1ee434ddb4e0358ff4f12a1fd683daff8d4f3eece59f8d76ca678bf0da7
+validation/v0.1.1-dev12/safety/builds.csv,9,a0b92c8a6f5b793046d2d38796c4559c85b351b8e69b84b00c0a7c2553731113
+validation/v0.1.1-dev12/safety/beat-tables.csv,5,50eeb662ce4cfc38c310c2d31dbd8d40bbb81eeea423e80867b7142789a5800e
+validation/v0.1.1-dev12/safety/late/dev11.csv,120,7a77e2ba7ef7611d62f0c5d1fa7f1896c4624904f299dee9375ff068b4012b22
+validation/v0.1.1-dev12/safety/late/dev12.csv,120,7a77e2ba7ef7611d62f0c5d1fa7f1896c4624904f299dee9375ff068b4012b22
+validation/v0.1.1-dev12/safety/recorded/dev11.csv,864,a98d64d39b43df8b371c5c81fcdaee3403aef323851cae1ba2a5beae9f2a42d2
+validation/v0.1.1-dev12/safety/recorded/dev12.csv,864,e715c97d1c9c0969a83eac6c4420b2b8e1afa3db09c96a4085ec1b1101cbd1fd
+validation/v0.1.1-dev12/safety/turns/dev11.csv,136,af6ceb40d5d20a01fcd2a7f5c9850d0441105553fddedf4a9dcac00675b471f6
+validation/v0.1.1-dev12/safety/turns/dev12.csv,136,00aad1d9338fbfea37bf2428688d8e0025948c3ed875cc0071325471d7d62f33
+validation/v0.1.1-dev12/safety/unisons/dev11.csv,864,d24398361c0832a74b3551ae5bdee2c01b25a9f3cbf41aceadfceef69c9d8fef
+validation/v0.1.1-dev12/safety/unisons/dev12.csv,864,e2ff0036e6b0c4bd157a82af4aef63eb667a428c88efd71213b8165ededfbe88
