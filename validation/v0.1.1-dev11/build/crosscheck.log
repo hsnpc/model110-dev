@@ -1,0 +1,15 @@
+Final core 2acc23409770dfa868740e20909822fc911664ed115b24d3f35ca593aaf4ee12
+AppOnly verified against the 95-file inventory
+Primary and offset checks passed. Departures 88 / 84 / 84. Two offset delays.
+Matched turns, active returns, releases and artificial continuation checks passed
+Recorded field panel, off-grid inputs, stationary neighbors and synthetic controls passed
+Build and host checks passed
+Bank report verified. 69,390 starts, 24,693 controls, 324 ocarina starts, 864 muted trumpet starts and 22,008 same-target boundary pairs.
+Verified series 1728 streams per build including controls
+Verified boundary 1296 streams per build including controls
+Verified transfer panel, additional alignments and matched native build records.
+864 controlled recording comparisons passed
+120 late movement checks and all paired changes passed
+Native comparisons 22 panels, 21338 trial slots
+Stationary pair, expanded windows and channel hashes passed
+Final delivery cross-check passed

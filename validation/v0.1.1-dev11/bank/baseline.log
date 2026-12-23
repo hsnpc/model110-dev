@@ -1,0 +1,11 @@
+All 12,988 PCM buffers match their source and transform.
+12,988 source buffers agree with both historical manifests.
+Confirmed 9 paired-hashes records in both archives.
+Confirmed 16 control-hashes records in both archives.
+dev9 7449233704fa8d453c921a565550adb60520e7fee7ed590c45eff9a4a1875d87 {'streams': 69390, 'callbacks': 4841472} All archived native outputs match.
+dev10 3fcc3a601e746994f1e99265342880e37a5f792c2303e9b0dbb4ae26538cfba7 {'streams': 69390, 'callbacks': 4841472} All archived native outputs match.
+ocarina 324 Historical input, MONO and strobe recordings match.
+muted 864 Historical input, MONO and strobe recordings match.
+{'axis': 'all', 'value': 'all', 'kind': 'same', 'starts': 69390, 'tracked': 2499686, 'edge_starts': 2412, 'edge_readings': 21750, 'pairs': 22008, 'edited': 0, 'baseline_over1': 4254, 'baseline_over3': 2383, 'baseline_over5': 1802}
+{'axis': 'all', 'value': 'all', 'kind': 'adjacent', 'starts': 69390, 'tracked': 2499686, 'edge_starts': 2412, 'edge_readings': 21750, 'pairs': 666, 'edited': 0, 'baseline_over1': 591, 'baseline_over3': 465, 'baseline_over5': 431}
+{'axis': 'all', 'value': 'all', 'kind': 'leap', 'starts': 69390, 'tracked': 2499686, 'edge_starts': 2412, 'edge_readings': 21750, 'pairs': 236, 'edited': 0, 'baseline_over1': 236, 'baseline_over3': 236, 'baseline_over5': 236}

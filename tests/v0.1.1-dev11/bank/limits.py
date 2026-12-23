@@ -1,0 +1,168 @@
+"""Trace amplitude limits, pitch clamps and estimator selection on changed native streams."""
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+import math
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+from reference import CORE, DEV, ident, read, rings, write
+
+
+def instrument(app, core, tmp, candidate):
+    src = app/'app/src/main/cpp'
+    tmp.mkdir(exist_ok=True,parents=True)
+    strobe = (src/'mono/strobe.cpp').read_text()
+
+    def mark(text, anchor, extra):
+        assert text.count(anchor)==1
+        return text.replace(anchor, extra+'\n    '+anchor)
+
+    strobe = mark(strobe, 'const double liMaxConf = lockIn_.maxConfidence();',
+                  'const double beforeLimits = fusedCents;')
+    strobe = mark(strobe, 'if (landing != 0.0) fusedCents =', 'const double limited = fusedCents;')
+    tag = '''    const char* branch = "baseline";'''
+    additional = []
+    if candidate:
+        # A handoff may publish a measurement with no proposal on this callback.
+        # Read the final decision, independently of the estimator's raw proposal.
+        mono = (src/'mono/mono_engine.cpp').read_text()
+        mono = mark(mono, 'double separation = 0.0;', """
+        const char* selection = partialEstimate_.split ? "split" : "low";""")
+        mono = mark(mono, 'hz = next;', 'selection = "split_follow";')
+        mono = mark(mono, 'split = remaining > 0.0;', 'selection = "split_handoff";')
+        mono = mark(mono, 'hz = lastMonoHz_ * std::exp2(residual / 1200.0);',
+                    'selection = "low_handoff";')
+        mono = mark(mono, 'pitch = tracked(hz, lastTargetHz_);', r"""
+        std::fprintf(stderr, "P,%llu,%s\n", (unsigned long long)input_.inputSamples_, selection);""")
+        diagnostic = tmp/'publication.cpp'
+        diagnostic.write_text('#include <cstdio>\n'+mono)
+        additional.append(diagnostic)
+    tag += r'''
+    std::fprintf(stderr, "S,%llu,%s", (unsigned long long)input_.inputSamples_, branch);
+    for (const double v : {prelimTarget, cents(rawHz, prelimTarget), detCents, medCents,
+            hasValidLock ? lockCents : -9999.0, beforeLimits, limited, fusedCents, prevKalX,
+            outCents, landing, double(phaseAgrees), double(commonNull), double(pegActiveOrCatchingUp),
+            double(onsetActive), double(repluckClampHops_)}) std::fprintf(stderr, ",%.17g", v);
+    std::fputc('\n', stderr);'''
+    strobe = mark(strobe, 'return prelimTarget * std::exp2(outCents / 1200.0);', tag)
+    (tmp/'diagnostic.cpp').write_text('#include <cstdio>\n'+strobe)
+
+    driver = (DEV/'tests/real/play.cpp').read_text()
+    driver = driver.replace('suppression != "strong"', 'suppression != "strong" && suppression != "prostrong"')
+    driver = driver.replace('strong = suppression == "strong";', 'strong = suppression != "standard";')
+    driver = driver.replace('strong ? -68.0 : -66.0;', 'suppression == "strong" ? -68.0 : -66.0;')
+    driver = mark(driver, 'inline float applySmoothPreGainBlock(',
+                  'unsigned softKnee=0, reduced=0, rawRail=0, outRail=0, total=0;')
+    driver = mark(driver, 'const float ex = ay - 0.78f;', '++softKnee;')
+    driver = mark(driver, 'g = std::max(1.0f, 0.88f / std::abs(s));', '++reduced;')
+    driver = mark(driver, 'if (mic) {', '''
+        total += n;
+        for (std::size_t i = 0; i < n; ++i) rawRail += std::abs(pcm[i]) >= 1.f;''')
+    driver = mark(driver, 'engine.push(pcm.data(), n, emit, nullptr);', '''
+        for (std::size_t i = 0; i < n; ++i) outRail += std::abs(pcm[i]) >= 1.f;''')
+    driver = mark(driver, 'if (!any) throw', r'''
+    std::fprintf(stderr, "A,%u,%u,%u,%u,%u\n", total, rawRail, outRail, softKnee, reduced);''')
+    (tmp/'driver.cpp').write_text(driver)
+    exe = tmp/'trace'
+    subprocess.run(['g++','-std=c++17','-O3','-I'+str(src),tmp/'driver.cpp',tmp/'diagnostic.cpp',
+                    *additional,core,'-pthread','-o',exe],check=True)
+    return exe
+
+
+FIELDS = 'target_hz raw_c limited_c median_c phase_c blend_c clipped_c fused_c previous_c filtered_c landing_c agreed null following onset clamp_hops'.split()
+
+
+def trace(exe, pcm, ref, digest):
+    out = subprocess.run([exe,ref['rate'],ref['mode'],pcm,ref['route']],capture_output=True,check=True)
+    assert rings.sha(out.stdout.strip())==digest
+    audio, rows, paths = {}, {}, {}
+    for line in out.stderr.decode().splitlines():
+        cells = line.split(',')
+        if cells[0]=='P':
+            sample = int(cells[1])
+            assert paths[sample] == 'baseline'
+            paths[sample] = cells[2]
+        elif cells[0]=='A':
+            audio = dict(zip('samples raw_rail input_rail soft_knee reduced'.split(),map(int,cells[1:]),strict=True))
+        else:
+            assert cells[0]=='S'
+            sample = int(cells[1])
+            assert sample not in rows
+            values = dict(zip(FIELDS,map(float,cells[3:]),strict=True))
+            if values['phase_c']==-9999.0:
+                values['phase_c']=''
+            rows[sample],paths[sample] = values,cells[2]
+    assert audio
+    return rows,paths,audio
+
+
+def analyze(job):
+    row,edits,players,root = job
+    path = root/'lab/pcm'/'{id}-{rate}-{route}'.format(**row)
+    with tempfile.TemporaryDirectory(dir=root) as tmp:
+        if int(row['pad']):
+            source = path
+            path = Path(tmp)/'padded.f32'
+            path.write_bytes(bytes(4*int(row['pad']))+source.read_bytes())
+        x,_,a = trace(players[0],path,row,row['dev9'])
+        y,branch,b = trace(players[1],path,row,row['dev11'])
+    assert x==y and a==b
+    meta = {k:row[k] for k in (*rings.KEY,'family','band','note')}
+    info = meta | a | dict(steps=len(x),edits=len(edits))
+    details=[]
+    for z in edits:
+        n = int(z['sample'])
+        p = x[n]
+        assert float(z['target_hz'])==p['target_hz']
+        assert branch[n]!='baseline'
+        old, new = (1200*math.log2(float(z[k])/p['target_hz']) for k in ('dev9_hz','dev11_hz'))
+        assert abs(new)<=56.000001
+        details.append(meta | dict(sample=n, ms=z['ms'], branch=branch[n], dev9_c=old, dev11_c=new,
+                     raw_limited=int(p['raw_c']!=p['limited_c']),
+                     blend_limited=int(p['blend_c']!=p['clipped_c'])) | p)
+    return info, details
+
+
+def assess(root, dest, jobs):
+    if not next(read(dest/'changed.csv'), None):
+        print('No altered starts in the primary bank.')
+        return
+    previous = root.parent/'base/native/core.a'
+    current = root/'native/core.a'
+    assert rings.sha(previous.read_bytes())==CORE
+    players = [instrument(Path(os.environ[v]), lib, root/'limits'/v, candidate)
+               for v,lib,candidate in [('APP9',previous,False),('APP11',current,True)]]
+    edits = defaultdict(list)
+    for r in read(dest/'changed.csv'):
+        edits[ident(r)].append(r)
+    checks = [(r,edits.pop(ident(r)),players,root) for r in read(dest/'rings.csv')]
+    assert not edits
+    info, details = [], []
+    with ThreadPoolExecutor(jobs) as ex:
+        for row, data in ex.map(analyze, checks):
+            info.append(row)
+            details.extend(data)
+    if not details:
+        print('No changed streams for the limits check.')
+        return
+    write(dest/'limits-streams.csv',info)
+    write(dest/'limits-frames.csv',details)
+    paths = defaultdict(Counter)
+    for row in details:
+        for branch in [row['branch'],'all']:
+            c = paths[branch]
+            c['edits'] += 1
+            for k in ['raw_limited','blend_limited','agreed','null','following','onset']:
+                c[k] += int(row[k])
+            c['max_change_c'] = max(c['max_change_c'],abs(row['dev9_c']-row['dev11_c']))
+            c['max_target_distance_c'] = max(c['max_target_distance_c'],abs(row['dev11_c']))
+    write(dest/'limits-summary.csv',[dict(branch=k,**v)for k,v in sorted(paths.items())])
+    print('Compared pre-publication measurements',sum(r['steps'] for r in info),'steps',
+          len(info),'edited streams',dict(paths['all']),flush=True)
+
+
+if __name__=='__main__':
+    root=Path(os.environ['SCRATCH'])/'next'
+    assess(root,root/'compact',int(os.getenv('JOBS',2)))

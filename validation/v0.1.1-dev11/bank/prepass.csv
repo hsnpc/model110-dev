@@ -1,0 +1,18 @@
+axis,value,starts,checked,split_proposed,low_proposed,split_checked,low_checked,split_used,low_used
+family,Bowed,3494,2799,0,0,992,1,0,0
+family,Brass,3052,2556,0,0,964,0,0,0
+family,Free reed,383,329,0,0,144,0,0,0
+family,Organ,456,441,0,0,157,0,0,0
+family,Piano,4018,3358,0,0,823,0,0,0
+family,Pitched percussion,2442,1341,0,0,669,0,0,0
+family,Plucked,3398,2597,0,0,834,0,0,0
+family,Woodwind,5139,4799,0,0,2188,0,0,0
+mode,prostrong,3247,2272,0,0,864,0,0,0
+mode,standard,9741,8265,0,0,3084,0,0,0
+mode,strong,9394,7683,0,0,2823,1,0,0
+panel,native,22382,18220,0,0,6771,1,0,0
+rate,44100,16235,12791,0,0,4871,1,0,0
+rate,48000,6147,5429,0,0,1900,0,0,0
+route,direct,12641,11118,0,0,4058,0,0,0
+route,mic,9741,7102,0,0,2713,1,0,0
+total,all,22382,18220,0,0,6771,1,0,0

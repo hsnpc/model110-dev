@@ -1,0 +1,5 @@
+Fetching distribution.
+Downloading https://services.gradle.org/distributions/gradle-9.6.0-bin.zip
+
+Attempt 1/1 failed. Reason: Network is unreachable
+Exception in thread "main" java.net.SocketException: Network is unreachable

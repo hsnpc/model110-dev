@@ -1,0 +1,6 @@
+120 5128
+{'pre_lost': 90, 'pre_arrived': 120, 'pre_touched': 16, 'recovered_lost': 90, 'recovered_arrived': 120, 'recovered_touched': 16, 'follow_lost': 90, 'follow_arrived': 120, 'follow_touched': 16, 'base_lost': 90, 'base_arrived': 120, 'base_touched': 16, 'filtered_lost': 90, 'filtered_arrived': 120, 'filtered_touched': 16, 'fused_lost': 50, 'fused_arrived': 77, 'fused_touched': 120, 'blend_lost': 50, 'blend_arrived': 76, 'blend_touched': 120, 'median_lost': 57, 'median_arrived': 75, 'median_touched': 120, 'pll_lost': 36, 'pll_arrived': 61, 'pll_touched': 114, 'raw_lost': 32, 'raw_arrived': 55, 'raw_touched': 120, 'public_lost': 84, 'public_arrived': 120, 'public_touched': 0}
+Observer comparison 120 traces 5128 hops 53 edited published pitches, all other logged fields identical
+control 32 dev9 stage losses {'raw': 9, 'median': 12, 'pll': 9, 'blend': 11, 'fused': 11, 'filtered': 2, 'base': 2, 'follow': 2, 'recovered': 2, 'pre': 2, 'public': 0}
+departure 88 dev9 stage losses {'raw': 23, 'median': 45, 'pll': 27, 'blend': 39, 'fused': 39, 'filtered': 88, 'base': 88, 'follow': 88, 'recovered': 88, 'pre': 88, 'public': 88}
+priority 23 dev9 stage losses {'raw': 6, 'median': 17, 'pll': 7, 'blend': 14, 'fused': 14, 'filtered': 23, 'base': 23, 'follow': 23, 'recovered': 23, 'pre': 23, 'public': 23}

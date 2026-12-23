@@ -1,0 +1,13 @@
+id,family,path,mode,amount,first,last,departed,arrived,eligible_after,over1_run,over5_run,hold,terminal3,valid,over5,outside_after_ms,absolute_c
+plk_acc_064_009,Free reed,through,standard,-5.0,dev9,dev10,-1.0,0.0,0.0,-1.0,0.0,1.0,1.0,0.0,-2.0,-380.95238095,-66.32724745
+plk_acc_064_009,Free reed,through,standard,-5.0,dev9,dev11,-1.0,0.0,0.0,-1.0,0.0,1.0,1.0,0.0,-2.0,-380.95238095,-66.32724745
+plk_acc_064_009,Free reed,through,prostrong,-5.0,dev9,dev10,-1.0,0.0,0.0,-1.0,0.0,1.0,1.0,0.0,0.0,-357.14285714,-60.96838365
+plk_acc_064_009,Free reed,through,prostrong,-5.0,dev9,dev11,-1.0,0.0,0.0,-1.0,0.0,1.0,1.0,0.0,0.0,-357.14285714,-60.96838365
+plk_acc_064_009,Free reed,through,basic,-5.0,dev9,dev10,-1.0,0.0,0.0,-1.0,0.0,1.0,1.0,0.0,0.0,-357.14285714,-60.96838365
+plk_acc_064_009,Free reed,through,basic,-5.0,dev9,dev11,-1.0,0.0,0.0,-1.0,0.0,1.0,1.0,0.0,0.0,-357.14285714,-60.96838365
+orch_harp_031_mp_f9fa1a,Plucked,slow,standard,-10.0,dev9,dev10,-1.0,0.0,0.0,-1.0,0.0,0.0,0.0,0.0,-1.0,-23.83333333,-6.33493979
+orch_harp_031_mp_f9fa1a,Plucked,slow,standard,-10.0,dev10,dev11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,0.0,-2.0
+orch_harp_031_mp_f9fa1a,Plucked,slow,standard,-10.0,dev9,dev11,-1.0,0.0,0.0,-1.0,0.0,0.0,0.0,0.0,-2.0,-23.83333333,-8.33493979
+orch_harp_031_mp_f9fa1a,Plucked,pause,standard,-10.0,dev9,dev10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,0.0,-6.85282691
+orch_harp_031_mp_f9fa1a,Plucked,pause,standard,-10.0,dev10,dev11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-1.0,0.0,-2.0
+orch_harp_031_mp_f9fa1a,Plucked,pause,standard,-10.0,dev9,dev11,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-2.0,0.0,-8.85282691

@@ -1,0 +1,9 @@
+family,trials,dev9_arrived,dev11_arrived,dev9_eligible_after,dev11_eligible_after,dev9_departed,dev11_departed,dev9_over1_run,dev11_over1_run,dev9_over5_run,dev11_over5_run,dev9_terminal3,dev11_terminal3,dev9_hold,dev11_hold,avoided,new
+Bowed,180,70,70,69,69,10,10,3,3,2,2,54,54,22,22,0,0
+Brass,180,111,111,110,110,16,16,8,8,0,0,79,79,6,6,0,0
+Free reed,180,136,136,113,113,22,19,7,4,0,0,128,131,53,56,3,0
+Organ,180,129,129,128,128,3,3,1,1,0,0,128,128,39,39,0,0
+Piano,180,117,117,114,114,2,2,2,2,0,0,104,104,25,25,0,0
+Pitched percussion,180,33,33,33,33,0,0,0,0,0,0,32,32,19,19,0,0
+Plucked,180,112,112,103,103,8,7,3,2,0,0,100,100,22,22,1,0
+Woodwind,180,148,148,141,141,27,27,12,12,3,3,125,125,58,58,0,0

@@ -6,6 +6,7 @@ Each report describes the tested release, including its limitations. The plan re
 
 | Release | Engineering record | Results | Replay guide | Offline viewer |
 |---|---|---|---|---|
+| 0.1.1-dev11 | [MONO repeat turns and estimate handoff](v0.1.1-dev11/DEVELOPMENT.md) · [Plan](v0.1.1-dev11/PLAN.md) | [Report](../validation/v0.1.1-dev11/README.md) | [Replay](../tests/v0.1.1-dev11/README.md) | [Trajectory viewer](../validation/v0.1.1-dev11/index.html) |
 | 0.1.1-dev10 | [MONO pitch estimates and conflicting partials](v0.1.1-dev10/DEVELOPMENT.md) · [Plan](v0.1.1-dev10/PLAN.md) | [Report](../validation/v0.1.1-dev10/README.md) | [Replay](../tests/v0.1.1-dev10/README.md) | [Stage explorer](../validation/v0.1.1-dev10/index.html) |
 | 0.1.1-dev9 | [MONO brief pitch jumps and reversals](v0.1.1-dev9/DEVELOPMENT.md) · [Plan](v0.1.1-dev9/PLAN.md) | [Report](../validation/v0.1.1-dev9/README.md) | [Replay](../tests/v0.1.1-dev9/README.md) | [Callback explorer](../validation/v0.1.1-dev9/index.html) |
 | 0.1.1-dev8 | [MONO tuning response and stability](v0.1.1-dev8/DEVELOPMENT.md) · [Plan](v0.1.1-dev8/PLAN.md) | [Report](../validation/v0.1.1-dev8/README.md) | [Replay](../tests/v0.1.1-dev8/README.md) | [Callback explorer](../validation/v0.1.1-dev8/index.html) |

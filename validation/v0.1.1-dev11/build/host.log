@@ -1,0 +1,122 @@
+Portable debug observer and core -std=c++17 -O3 -Wall -Wextra -Werror -DMODEL110_DEVICE_TRACE -fno-math-errno
+Compiled 31 translations.
+Debug observer linked and transition checks passed.
+Reusing <scratch>/run11/native/core.a
+PASS 36 treble transitions
+PASS MONO range, POLY isolation and guide tone
+status group         mode      trials noHit hadErr | correct missing wrong   -1   -2   +1 | firstOK p50/max ms
+PASS   weak_start    standard    100     0      0 |     843     182     0    0    0    0 | 60.4/84.8
+PASS   quiet_room    standard      6     0      0 |      52      11     0    0    0    0 | 48.2/72.0
+OBS    parallel      standard      4     2      2 |      18      10    14    8    6    0 | 48.2/48.2
+PASS   phase         standard      2     0      0 |     112       6     0    0    0    0 | 81.4/81.8
+PASS   phase_motion  standard      4     0      0 |     224      12     0    0    0    0 | 81.4/81.8
+PASS   boundary      standard      9     0      0 |      88      20     0    0    0    0 | 62.2/86.0
+PASS   lower_root    standard      1     0      0 |       9       3     0    0    0    0 | 86.0/86.0
+PASS   upper_root    standard      1     0      0 |      11       1     0    0    0    0 | 38.3/38.3
+OBS    mixed         standard      2     0      1 |      16       2     6    6    0    0 | 38.3/38.3
+OBS    thump         standard      4     0      0 |     113      23     0    0    0    0 | 119.7/143.5
+OBS    knock         standard      8     2      6 |      90      64   118   48   38    0 | 119.7/548.7
+PASS   hold          standard      1     0      0 |      87       5     0    0    0    0 | 129.5/129.5
+PASS   turn          standard      1     0      0 |      87       5     0    0    0    0 | 129.5/129.5
+OBS    sparse_hold   standard      1     0      0 |      87       5     0    0    0    0 | 129.5/129.5
+OBS    sparse_turn   standard      2     0      0 |     175       9     0    0    0    0 | 117.6/129.5
+OBS    two_strings   standard      1     0      0 |      87       5     0    0    0    0 | 129.5/129.5
+PASS   weak_start    strong      100     0      0 |     834     191     0    0    0    0 | 60.4/84.8
+PASS   quiet_room    strong        6     0      0 |      48      15     0    0    0    0 | 71.7/95.8
+OBS    parallel      strong        4     2      2 |      18      10    14    8    6    0 | 48.2/48.2
+PASS   phase         strong        2     0      0 |     110       8     0    0    0    0 | 105.2/105.7
+PASS   phase_motion  strong        4     0      0 |     221      15     0    0    0    0 | 105.2/105.7
+PASS   boundary      strong        9     0      0 |      88      20     0    0    0    0 | 62.2/86.0
+PASS   lower_root    strong        1     0      0 |       9       3     0    0    0    0 | 86.0/86.0
+PASS   upper_root    strong        1     0      0 |      10       2     0    0    0    0 | 62.2/62.2
+OBS    mixed         strong        2     1      2 |       4       5    15   15    0    0 | 62.2/62.2
+OBS    thump         strong        4     0      0 |     114      22     0    0    0    0 | 119.7/143.5
+OBS    knock         strong        8     3      5 |     104      67   101   44   19    0 | 119.7/453.3
+PASS   hold          strong        1     0      0 |      88       4     0    0    0    0 | 105.7/105.7
+PASS   turn          strong        1     0      0 |      88       4     0    0    0    0 | 105.7/105.7
+OBS    sparse_hold   strong        1     0      0 |      87       5     0    0    0    0 | 129.5/129.5
+OBS    sparse_turn   strong        2     0      0 |     175       9     0    0    0    0 | 117.6/129.5
+OBS    two_strings   strong        1     0      0 |      87       5     0    0    0    0 | 129.5/129.5
+PASS   subbass       standard      1     0      0 |      47      12     0    0    0    0 | 296.3/296.3
+OBS    sparse_bass   standard      4     2      0 |     108     128     0    0    0    0 | 129.5/129.5
+PASS   bass_control  standard      2     0      0 |     108      10     0    0    0    0 | 129.5/129.5
+PASS   subbass       strong        1     0      0 |      47      12     0    0    0    0 | 296.3/296.3
+OBS    sparse_bass   strong        4     2      1 |     108      92    36    0    0   36 | 129.5/129.5
+PASS   bass_control  strong        2     0      0 |     108      10     0    0    0    0 | 129.5/129.5
+PASS   subbass       pickup        1     0      1 |      37       8    14    0    0    0 | 344.0/344.0
+OBS    sparse_bass   pickup        4     0      0 |     219      17     0    0    0    0 | 105.7/129.5
+PASS   bass_control  pickup        2     0      0 |     109       9     0    0    0    0 | 117.6/129.5
+OBS groups have no acceptance threshold. Counts include acquisition and decay.
+The pickup C0 attack is diagnostic. Its steady pitch is guarded.
+PASS   A4                 standard 44100 max_phase_step_rad=0.000003
+PASS   A4_minus3          standard 44100 max_phase_error_rad=0.006515
+PASS   A4_plus3           standard 44100 max_phase_error_rad=0.006523
+PASS   A4                 standard 48000 max_phase_step_rad=0.000001
+PASS   A4_minus3          standard 48000 max_phase_error_rad=0.006384
+PASS   A4_plus3           standard 48000 max_phase_error_rad=0.006394
+PASS   A2_h1-7            standard 48000 peak_abs_c=0.006377
+PASS   A2_h1-7_down3      standard 48000 upper_median_abs_c=0.170999 settled_ms=99.7
+OBS    A2_h1-2            standard 48000 peak_abs_c=4.844832
+OBS    A2_h1-2_down3      standard 48000 upper_median_abs_c=1.912180 settled_ms=-
+OBS    A3_h1-2_up3        standard 48000 upper_median_abs_c=0.448037 settled_ms=361.8
+OBS    A2_pm0.47Hz        standard 48000 peak_abs_c=1.926990
+PASS   A4                 strong   44100 max_phase_step_rad=0.000003
+PASS   A4_minus3          strong   44100 max_phase_error_rad=0.006515
+PASS   A4_plus3           strong   44100 max_phase_error_rad=0.006523
+PASS   A4                 strong   48000 max_phase_step_rad=0.000001
+PASS   A4_minus3          strong   48000 max_phase_error_rad=0.006384
+PASS   A4_plus3           strong   48000 max_phase_error_rad=0.006394
+PASS   A2_h1-7            strong   48000 peak_abs_c=0.059532
+PASS   A2_h1-7_down3      strong   48000 upper_median_abs_c=0.111871 settled_ms=99.7
+OBS    A2_h1-2            strong   48000 peak_abs_c=11.031875
+OBS    A2_h1-2_down3      strong   48000 upper_median_abs_c=1.122267 settled_ms=-
+OBS    A3_h1-2_up3        strong   48000 upper_median_abs_c=0.494087 settled_ms=266.5
+OBS    A2_pm0.47Hz        strong   48000 peak_abs_c=2.180971
+315 trials, 259 guarded, 56 diagnostic, 0 failed (13.2 s)
+PASS daily MONO
+[HYGIENE OK] ASCII, public constants and media-name checks (30 sources)
+[PREBUILT] <scratch>/run11/native/core.a (core compilation skipped)
+[JNI PORTABLE OK] pre-gain and frame JSON (697B)
+[PASS] test_advanced_dsp_v3.cpp                      1.17s  pass=4 skip=0 fail=0
+[PASS] test_four_layer_architecture.cpp              3.19s  pass=4 skip=0 fail=0
+[PASS] test_low_bass_and_peg_sustain.cpp             3.06s  pass=10 skip=0 fail=0
+[PASS] test_stability_kalman.cpp                     1.00s  pass=1 skip=0 fail=0
+[PASS] test_subbass_and_hard_pluck.cpp               4.61s  pass=8 skip=0 fail=0
+[PASS] test_tone_synth.cpp                           0.10s  pass=2 skip=0 fail=0
+[PASS] test_torture_cases.cpp                        1.43s  pass=4 skip=0 fail=0
+[PASS] test_tuner_dsp.cpp                            3.45s  pass=7 skip=0 fail=0
+[PASS] test_v004_field_and_peg.cpp                  15.78s  pass=12 skip=9 fail=0
+       [SKIP] [FIELD] 5. cb_2031_48k.f32 (disabled)
+       [SKIP] [FIELD] 6. fp30x_48k.f32 (disabled)
+       [SKIP] [FIELD] 8b. v32047_48k.f32 (disabled)
+       [SKIP] [FIELD] 9b. fp30x_48k.f32 (disabled)
+       [SKIP] [FIELD] 12a. v32058_48k.f32 (disabled)
+       [SKIP] [FIELD] 12b. v32060_48k.f32 (disabled)
+       [SKIP] [FIELD] 13. v32066_48k.f32 (disabled)
+       [SKIP] [FIELD] 14b. v32068_48k.f32 (disabled)
+       [SKIP] [FIELD] 16. v32077_48k.f32 (disabled)
+[PASS] test_v005_harp_buzz_and_noise.cpp             6.00s  pass=6 skip=4 fail=0
+       [SKIP] [FIELD] 1b. repro_buzz_real.f32 (disabled)
+       [SKIP] [FIELD] 2b. repro_cs6_real.f32 (disabled)
+       [SKIP] [FIELD] 6b. v32058_48k.f32 (disabled)
+       [SKIP] [FIELD] 6c. v32060_48k.f32 (disabled)
+[PASS] test_v005_legato_all_registers.cpp           14.78s  pass=153 skip=0 fail=0
+[PASS] test_v005_mono_crossval_and_octave.cpp        2.27s  pass=5 skip=0 fail=0
+[PASS] test_v005_piano_repeat_and_semitone.cpp      17.40s  pass=7 skip=0 fail=0
+[PASS] test_video_1838_regressions.cpp               4.48s  pass=6 skip=0 fail=0
+[PASS] test_video_1840_bright_e2.cpp                 1.47s  pass=2 skip=1 fail=0
+       [SKIP] [FIELD] 3. video_1840_48k.f32 (disabled)
+[PASS] test_video_1841_e2_sustain_stiffness_peg.cpp   2.88s  pass=6 skip=0 fail=0
+[PASS] test_video_1842_real_audio.cpp                1.86s  pass=2 skip=1 fail=0
+       [SKIP] [FIELD] 3. video_1842_48k.f32 (disabled)
+[PASS] test_video_1844_mic_strong_sustain.cpp        2.52s  pass=2 skip=1 fail=0
+       [SKIP] [FIELD] 3. video_1844_48k.f32 (disabled)
+[PASS] test_video_1845_e2_consistency_and_modes.cpp   5.70s  pass=4 skip=0 fail=0
+[PASS] test_v005_treble_sidecar_48k.cpp              9.24s  pass=5 skip=3 fail=0
+       [SKIP] [FIELD] 3a. v32047_48k.f32 (disabled)
+       [SKIP] [FIELD] 3b. fp30x_48k.f32 (disabled)
+       [SKIP] [FIELD] 4a. v32058_48k.f32 (disabled)
+
+=== SUMMARY: 20/20 suites PASSED | checks: 250 passed (including 0 field), 19 fixture-skipped, 0 failed | 122.402s ===
+PASS Gemini
+Results: <scratch>/run11/host
