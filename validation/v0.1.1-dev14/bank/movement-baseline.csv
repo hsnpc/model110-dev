@@ -1,0 +1,9 @@
+before,after,lag_hops,group,changed,clips,added,removed,fewer_on,more_on,lower_error_on,higher_error_on,correct_to_correct,correct_to_flat,correct_to_opposite,correct_to_motion,flat_to_correct,flat_to_flat,flat_to_opposite,flat_to_motion,opposite_to_correct,opposite_to_flat,opposite_to_opposite,opposite_to_motion,motion_to_correct,motion_to_flat,motion_to_opposite,motion_to_motion
+dev12,dev13,0,up,107,28,20,13,4,6,14,14,4,0,0,,8,50,20,,1,12,12,,,,,
+dev12,dev13,0,down,164,39,32,9,2,9,17,22,7,4,0,,25,68,32,,0,9,19,,,,,
+dev12,dev13,0,moving,271,50,52,22,4,13,23,27,11,4,0,,33,118,52,,1,21,31,,,,,
+dev12,dev13,0,still,153,28,33,0,0,9,7,21,,,,,,120,,33,,,,,,0,,0
+dev12,dev13,1.5,up,118,33,25,0,0,9,17,16,8,0,0,,8,66,25,,0,0,11,,,,,
+dev12,dev13,1.5,down,147,39,39,1,1,12,20,19,1,0,0,,30,65,39,,0,1,11,,,,,
+dev12,dev13,1.5,moving,265,59,64,1,1,18,31,28,9,0,0,,38,131,64,,0,1,22,,,,,
+dev12,dev13,1.5,still,132,27,34,1,1,8,3,24,,,,,,93,,34,,,,,,1,,4

@@ -1,0 +1,49 @@
+study 321 n hold 247
+24 45
+48 162
+72 207
+96 321
+lost 74 changed,labels,strobe,still loss on original clock,less coverage 48 0 32 74 0
+arrived 74 67
+eligible_after 74 65
+departed 74 65
+unresolved 16 15
+over1_run 24 25
+over5_run 5 3
+hold 0 0
+valid 1553 1553
+terminal3 39 36
+severe 16 changed,labels,strobe,still loss on original clock,less coverage 14 0 13 16 0
+arrived 16 14
+eligible_after 16 14
+departed 16 14
+unresolved 16 13
+over1_run 16 14
+over5_run 5 3
+hold 0 0
+valid 336 336
+terminal3 0 1
+hold 247 changed,labels,strobe,still loss on original clock,less coverage 54 0 22 8 0
+arrived 247 247
+eligible_after 247 243
+departed 0 2
+unresolved 0 2
+over1_run 0 2
+over5_run 0 0
+hold 247 225
+valid 5187 5187
+terminal3 247 231
+orch_sviolinvib_096_f_f8223a prostrong pause -8.4023 -8.4023 24.77049289  0 0 0 0 1 0 0 10
+orch_sviolinvib_096_f_f8223a basic pause -16.0931 -16.0931 24.77041556  0 0 0 0 1 0 0 10
+iowa_tuba_ff_g1 standard through 2.4175 0.1567 5.11374984 4.90808129 1 1 1 0 1 1 0 17
+ext_chromaticharmonica_052_f6ef8954 basic through 2.4144 2.4141 2.5592304 2.55876616 1 1 1 1 1 0 0 12
+ext_bassrecorder_067_9c3d321e standard through -7.2851 -4.4885 7.28505296 4.48849139 1 1 1 1 1 0 0 0
+ext_altorecorder_086_5c541952 standard slow -0.837 -0.837 5.36403467 5.36403467 1 1 1 1 1 0 0 6
+ext_altorecorder_086_5c541952 prostrong slow -0.837 -0.837 5.36480522 5.36480522 1 1 1 1 1 0 0 5
+ext_altorecorder_086_5c541952 basic slow -0.837 -0.837 5.36480522 5.36480522 1 1 1 1 1 0 0 5
+ext_altorecorder_086_5c541952 standard pause -0.9026 -0.9026 4.78843769 4.78843769 1 1 1 1 1 0 0 7
+ext_altorecorder_086_5c541952 prostrong pause -0.9027 -0.9027 4.78853145 4.78853145 1 1 1 1 1 0 0 6
+ext_altorecorder_086_5c541952 basic pause -0.9027 -0.9027 4.78853145 4.78853145 1 1 1 1 1 0 0 6
+ext_altorecorder_086_5c541952 standard reverse 6.4918 6.8888 7.1125085 9.63141471 1 1 1 1 1 0 0 26
+ext_altorecorder_086_5c541952 prostrong reverse 6.4915 6.8884 7.11243346 9.63098711 1 1 1 1 1 0 0 26
+ext_altorecorder_086_5c541952 basic reverse 6.4915 6.8885 7.11221069 9.63098018 1 1 1 1 1 0 0 26

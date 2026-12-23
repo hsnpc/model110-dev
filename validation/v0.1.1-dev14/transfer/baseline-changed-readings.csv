@@ -1,0 +1,27 @@
+previous,build,metric,window,id,mode,ms,family,amount,before,after,old,new,change
+dev12,dev13,old,early,orch_marimba_079_loud_36f39f,standard,86.25,Pitched percussion,-3.0,weak,wrong,-0.043651000541167884,-0.17424109429867485,-0.13059009375750696
+dev12,dev13,old,turn,orch_marimba_079_loud_36f39f,standard,110.083,Pitched percussion,-3.0,weak,weak,-0.044448505834465246,-0.045844774307463254,-0.001396268472998008
+dev12,dev13,delta,early,orch_marimba_079_loud_36f39f,standard,86.25,Pitched percussion,-3.0,weak,weak,-0.00044039303811160835,-0.001140717204657471,-0.0007003241665458626
+dev12,dev13,delta,turn,orch_marimba_079_loud_36f39f,standard,110.083,Pitched percussion,-3.0,weak,right,-0.0005472065935525627,0.1306877884023403,0.13123499499589286
+dev12,dev13,delta,turn,orch_marimba_079_loud_36f39f,standard,133.917,Pitched percussion,-3.0,weak,right,-0.0005979295727778222,0.13225205869905987,0.1328499882718377
+dev12,dev13,delta,turn,orch_marimba_079_loud_36f39f,standard,157.75,Pitched percussion,-3.0,weak,right,-0.0006167077686487499,0.13231858510562078,0.13293529287426953
+dev12,dev13,delta,turn,orch_marimba_079_loud_36f39f,standard,181.583,Pitched percussion,-3.0,weak,right,-0.0006247524363038881,0.13234763488128842,0.1329723873175923
+dev12,dev13,delta,turn,orch_marimba_079_loud_36f39f,standard,205.417,Pitched percussion,-3.0,weak,right,-0.0006281266587890855,0.13235925136136295,0.13298737802015204
+dev12,dev13,delta,turn,orch_marimba_079_loud_36f39f,standard,229.25,Pitched percussion,-3.0,weak,right,-0.0006296309724937998,0.1323645954085204,0.1329942263810142
+dev12,dev13,primary,early,orch_marimba_079_loud_36f39f,standard,86.25,Pitched percussion,-3.0,weak,weak,0.00017550281246170307,-0.0012251455206300221,-0.0014006483330917252
+dev12,dev13,primary,turn,orch_marimba_079_loud_36f39f,standard,110.083,Pitched percussion,-3.0,weak,right,0.0002886659488723353,0.26275865594065806,0.2624699899917857
+dev12,dev13,primary,turn,orch_marimba_079_loud_36f39f,standard,133.917,Pitched percussion,-3.0,weak,right,0.00037231300991802385,0.2660722895535934,0.2656999765436754
+dev12,dev13,primary,turn,orch_marimba_079_loud_36f39f,standard,157.75,Pitched percussion,-3.0,weak,right,0.0004183545472895567,0.2662889402958286,0.26587058574853906
+dev12,dev13,primary,turn,orch_marimba_079_loud_36f39f,standard,181.583,Pitched percussion,-3.0,weak,right,0.00044261976412540704,0.26638739439931003,0.2659447746351846
+dev12,dev13,primary,turn,orch_marimba_079_loud_36f39f,standard,205.417,Pitched percussion,-3.0,weak,right,0.00045432217706276035,0.26642907821736683,0.2659747560403041
+dev12,dev13,primary,turn,orch_marimba_079_loud_36f39f,standard,229.25,Pitched percussion,-3.0,weak,right,0.0004601274847719772,0.2664485802468004,0.2659884527620284
+dev12,dev13,direct,early,orch_marimba_079_loud_36f39f,standard,86.25,Pitched percussion,-3.0,weak,weak,-0.000434714630366706,-0.000459105815927896,-2.439118556119002e-05
+dev12,dev13,direct,turn,orch_marimba_079_loud_36f39f,standard,110.083,Pitched percussion,-3.0,weak,right,-0.0005438543022722175,0.1320965270443799,0.13264038134665213
+dev12,dev13,direct,turn,orch_marimba_079_loud_36f39f,standard,133.917,Pitched percussion,-3.0,weak,right,-0.0005960464060326132,0.13225835583628753,0.13285440224232015
+dev12,dev13,direct,turn,orch_marimba_079_loud_36f39f,standard,157.75,Pitched percussion,-3.0,weak,right,-0.0006158534477871402,0.13232128911818108,0.13293714256596822
+dev12,dev13,direct,turn,orch_marimba_079_loud_36f39f,standard,181.583,Pitched percussion,-3.0,weak,right,-0.0006243103023968466,0.13234894689944787,0.13297325720184472
+dev12,dev13,direct,turn,orch_marimba_079_loud_36f39f,standard,205.417,Pitched percussion,-3.0,weak,right,-0.0006279293490225601,0.13235982290613635,0.1329877522551589
+dev12,dev13,direct,turn,orch_marimba_079_loud_36f39f,standard,229.25,Pitched percussion,-3.0,weak,right,-0.0006295297544047784,0.1323648800383489,0.13299440979275368
+dev12,dev13,net_step,early,orch_marimba_079_loud_36f39f,standard,86.25,Pitched percussion,-3.0,weak,wrong,-0.001806905121104374,-0.13239699887861134,-0.13059009375750696
+dev12,dev13,net_step,turn,orch_marimba_079_loud_36f39f,standard,110.083,Pitched percussion,-3.0,weak,right,-0.0007975052932973625,0.1283963199912116,0.12919382528450896
+dev12,dev13,net_step,turn,orch_marimba_079_loud_36f39f,standard,133.917,Pitched percussion,-3.0,weak,weak,-0.000355125440587134,0.001041143032410874,0.001396268472998008

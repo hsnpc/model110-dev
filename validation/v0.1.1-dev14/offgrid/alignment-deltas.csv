@@ -1,0 +1,5 @@
+id,align,orig,path,route,field,dev13,dev14
+kw_033_H,2,1,dip,auto,midpoint_ms,481.002,504.812
+kw_033_H,2,1,dip,auto,hit1_ms,381.002,404.812
+orch_sviolintrem_091_v1_f3299b,5,0,slow,auto,abs_med,3.14337,3.12744
+orch_sviolintrem_091_v1_f3299b,5,0,slow,auto,signed_med,-3.14337,-3.12744

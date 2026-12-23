@@ -1,0 +1,9 @@
+previous,build,panel,id,key,family,mode,direction,sign,octaves,gap,size,valid,missing,coarse,half,opposite1,opposite5,adjusted_opposite1,arrived,eligible,departed,terminal,late,late_sum,own_sum,halfway_delta_ms
+dev12,dev13,series,ext_diatonicharmonica_091_e039c35a,48,Free reed,standard,continue,1,0,110,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1953489242725368,0.1953489242725368,0.0
+dev12,dev13,series,ext_diatonicharmonica_091_e039c35a,48,Free reed,prostrong,continue,1,0,110,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1954339366639939,0.1954339366639939,0.0
+dev12,dev13,series,ext_diatonicharmonica_091_e039c35a,48,Free reed,basic,continue,1,0,110,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1950388432500585,0.1950388432500585,0.0
+dev12,dev13,series,ext_chromaticharmonica_060_535427ff,69,Free reed,standard,reverse,-1,-1,380,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.597906655274528,0.597906655274528,0.0
+dev12,dev13,series,ext_chromaticharmonica_060_535427ff,69,Free reed,prostrong,reverse,-1,-1,380,10.0,0.0,0.0,0.0,0.0,-1.0,0.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.7084467331908897,0.7084467331908897,0.0
+dev12,dev13,series,ext_chromaticharmonica_060_535427ff,69,Free reed,basic,reverse,-1,-1,380,10.0,0.0,0.0,0.0,0.0,-1.0,0.0,-1.0,0.0,0.0,0.0,0.0,0.0,0.7084466314467761,0.7084466314467761,0.0
+dev12,dev13,series,plk_uke_077_010,166,Plucked,standard,reverse,-1,0,75,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,-0.06397237581209936,
+dev12,dev13,series,plk_uke_077_010,166,Plucked,standard,continue,1,0,75,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.06323756602969866,

@@ -1,0 +1,10 @@
+arm,index,path,mode,field,dev12,value
+dev13,1869,fixed,standard,near_any5,19,20
+dev13,1870,fixed,prostrong,near_any5,19,20
+dev13,1871,fixed,basic,near_any5,19,20
+dev14,415,one,prostrong,step5,2,1
+dev14,416,one,basic,step5,2,1
+dev14,750,one,standard,outside5,13,9
+dev14,750,one,standard,near_any5,1,5
+dev14,750,one,standard,end_outside5,13,9
+dev14,1902,fixed,standard,near_any5,31,30

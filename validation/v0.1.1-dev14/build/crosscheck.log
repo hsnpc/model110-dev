@@ -1,0 +1,14 @@
+Exploratory tables verified
+Final core 5d6569caf4236cf5d85892c98bd7dae6a239d67ba3dab00ca5f11df0ae469286
+AppOnly verified against the 97-file inventory
+dev12 arrivals, eligible, losses, unresolved, terminal [1710, 1629, 256, 89, 1438]
+dev13 arrivals, eligible, losses, unresolved, terminal [1710, 1629, 252, 86, 1439]
+dev14 arrivals, eligible, losses, unresolved, terminal [1712, 1630, 246, 81, 1444]
+Checked 2,880 movements, 540 synthetic movements and 2,592 alignment trials per version
+Bass, timbre, off-grid, legacy recordings, reset and sanitizer checks passed
+Private captures checked 81 112 frequency edits
+Build receipts checked
+Checked bank
+Checked transfer
+Checked safety
+All offline report checks passed

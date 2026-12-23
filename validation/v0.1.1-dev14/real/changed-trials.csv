@@ -1,0 +1,13 @@
+arm,id,mode,path,amount,changes,arrived13,arrived14,arrival_ms13,arrival_ms14,eligible_after13,eligible_after14,departed13,departed14,terminal313,terminal314,over1_run13,over1_run14,unresolved13,unresolved14,hold13,hold14,last_over113,last_over114
+primary,iowa_piano_mf_db2,standard,reverse,-3.0,departed over1_run,1,1,197.3015873,197.3015873,1,1,1,0,1,1,1,0,0,0,0,0,0,0
+primary,iowa_piano_mf_db2,prostrong,through,-3.0,arrival_ms,1,1,244.92063492,221.11111111,1,1,0,0,1,1,0,0,0,0,0,0,0,0
+primary,iowa_piano_mf_db2,basic,through,-3.0,arrival_ms,1,1,244.92063492,221.11111111,1,1,0,0,1,1,0,0,0,0,0,0,0,0
+primary,iowa_tuba_ff_g1,standard,slow,3.0,arrived arrival_ms,0,1,,563.83333333,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+primary,iowa_tuba_ff_g1,standard,pause,3.0,arrived eligible_after arrival_ms,0,1,,516.16666667,0,1,0,0,0,0,0,0,0,0,0,0,1,1
+primary,iowa_tuba_ff_g1,standard,through,3.0,departed terminal3 over1_run unresolved last_over1,1,1,230.16666667,230.16666667,1,1,1,0,0,1,1,0,1,0,0,0,1,0
+mirror,iop_tuba_mf_c2b2_041,standard,quick,-20.0,departed terminal3 over1_run unresolved,1,1,241.98412698,241.98412698,1,1,1,0,0,1,1,0,1,0,0,0,0,0
+mirror,iop_tuba_mf_c2b2_041,basic,quick,-20.0,departed terminal3 over1_run unresolved,1,1,241.98412698,241.98412698,1,1,1,0,0,1,1,0,1,0,0,0,0,0
+mirror,iop_tuba_mf_c2b2_041,standard,reverse,-20.0,departed terminal3 over1_run unresolved,1,1,284.6031746,284.6031746,1,1,1,0,0,1,1,0,1,0,0,0,0,0
+mirror,iop_tuba_mf_c2b2_041,basic,reverse,-20.0,departed terminal3 over1_run unresolved,1,1,284.6031746,284.6031746,1,1,1,0,0,1,1,0,1,0,0,0,0,0
+mirror,plk_bas_031_016,prostrong,reverse,1.0,arrival_ms,1,1,297.82312925,202.58503401,1,1,0,0,1,1,0,0,0,0,0,0,0,0
+mirror,plk_bas_031_016,basic,reverse,1.0,arrival_ms,1,1,297.82312925,202.58503401,1,1,0,0,1,1,0,0,0,0,0,0,0,0

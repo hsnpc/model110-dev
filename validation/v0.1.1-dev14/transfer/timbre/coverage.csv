@@ -1,0 +1,28 @@
+build,family,streams,frames,changed_streams,changed_detection_streams,changed_ring_streams,changed_callbacks
+dev12,all,864,49428,0,0,0,0
+dev12,Bowed,108,6174,0,0,0,0
+dev12,Brass,108,6192,0,0,0,0
+dev12,Free reed,108,6156,0,0,0,0
+dev12,Organ,108,6192,0,0,0,0
+dev12,Piano,108,6174,0,0,0,0
+dev12,Pitched percussion,108,6192,0,0,0,0
+dev12,Plucked,108,6174,0,0,0,0
+dev12,Woodwind,108,6174,0,0,0,0
+dev13,all,864,49428,5,0,0,11
+dev13,Bowed,108,6174,0,0,0,0
+dev13,Brass,108,6192,2,0,0,2
+dev13,Free reed,108,6156,0,0,0,0
+dev13,Organ,108,6192,0,0,0,0
+dev13,Piano,108,6174,0,0,0,0
+dev13,Pitched percussion,108,6192,3,0,0,9
+dev13,Plucked,108,6174,0,0,0,0
+dev13,Woodwind,108,6174,0,0,0,0
+dev14,all,864,49428,5,0,0,11
+dev14,Bowed,108,6174,0,0,0,0
+dev14,Brass,108,6192,2,0,0,2
+dev14,Free reed,108,6156,0,0,0,0
+dev14,Organ,108,6192,0,0,0,0
+dev14,Piano,108,6174,0,0,0,0
+dev14,Pitched percussion,108,6192,3,0,0,9
+dev14,Plucked,108,6174,0,0,0,0
+dev14,Woodwind,108,6174,0,0,0,0

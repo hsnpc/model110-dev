@@ -1,0 +1,8 @@
+dev12 f45cd4bae178eb0ec03843d6ba015dd22549cc3f08b25eaeff61e1debb416a2e {'streams': 69390, 'callbacks': 4841472} All input digests, 9 primary tables, 16 control tables and every native stream verified.
+dev12 ocarina 324 Input and strobe hashes verified. Changes in MONO against dev9 0
+dev12 muted 864 Input and strobe hashes verified. Changes in MONO against dev9 1
+dev13 389d14d715ecd465b58ddaaeafc2e57a61c96a7fa41f26eb17fbfd397de95b1c {'streams': 69390, 'callbacks': 4841472, 'changed': 898} All input digests, 9 primary tables, 16 control tables and every native stream verified.
+dev13 ocarina 324 Input and strobe hashes verified. Changes in MONO against dev9 0
+dev13 muted 864 Input and strobe hashes verified. Changes in MONO against dev9 13
+Microsteps f45cd4bae178eb0ec03843d6ba015dd22549cc3f08b25eaeff61e1debb416a2e {'axis': 'total', 'family': 'All', 'value': 'all', 'pairs': 2421436, 'triples': 2350058, 'step_005': 1428736, 'step_01': 1174669, 'step_025': 796962, 'step_1': 275309, 'excursion_005': 189558, 'excursion_01': 142239, 'excursion_025': 81521, 'excursion_1': 16481, 'starts': 69390}
+Microsteps 389d14d715ecd465b58ddaaeafc2e57a61c96a7fa41f26eb17fbfd397de95b1c {'axis': 'total', 'family': 'All', 'value': 'all', 'pairs': 2421436, 'triples': 2350058, 'step_005': 1430227, 'step_01': 1175907, 'step_025': 797547, 'step_1': 275327, 'excursion_005': 190179, 'excursion_01': 142753, 'excursion_025': 81751, 'excursion_1': 16499, 'starts': 69390}

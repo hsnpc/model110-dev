@@ -1,0 +1,9 @@
+before,after,edits,raw_limited,blend_limited,agreed,null,following,onset,max_change_c
+all,all,659,321,0,29,0,6,257,10.735171530038885
+baseline,baseline,6,4,0,2,0,6,6,10.735171530038885
+baseline,bass_reversal,7,0,0,4,0,0,0,1.4000000000000918
+baseline,retire,104,81,0,23,0,0,100,3.5000000000002665
+baseline,reversal,92,92,0,0,0,0,90,5.289468677903911
+baseline,stretched_bass,5,0,0,0,0,0,0,0.9062029721376348
+median_handoff,baseline,189,2,0,0,0,0,0,0.4488402911809981
+resolved_root,baseline,256,142,0,0,0,0,61,0.27893038180638496

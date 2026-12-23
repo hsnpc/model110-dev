@@ -1,0 +1,17 @@
+panel,n,metric,dev12,dev13,dev14,exited,entered
+legacy,324,arrived,207,207,207,0,0
+legacy,324,eligible_after,196,196,196,0,0
+legacy,324,departed,92,90,89,1,0
+legacy,324,terminal3,111,113,114,0,1
+legacy,324,over1_run,76,72,71,1,0
+legacy,324,unresolved,70,66,65,1,0
+legacy,324,over5_run,17,17,17,0,0
+legacy,324,hold,14,14,14,0,0
+current,666,arrived,487,487,487,0,0
+current,666,eligible_after,479,479,479,0,0
+current,666,departed,254,255,253,2,0
+current,666,terminal3,313,313,314,0,1
+current,666,over1_run,92,86,84,2,0
+current,666,unresolved,76,74,73,1,0
+current,666,over5_run,28,28,28,0,0
+current,666,hold,66,67,67,0,0

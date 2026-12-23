@@ -1,0 +1,32 @@
+Primary capture 69390 starts, 4841472 callbacks, 12,988 matched PCM hashes.
+changed-labels 0
+changed-arrivals 0
+control-changes 0
+dev12 lock, empty, wrong, octave, continuous 60126 5880 4906 2116 45813
+dev13 lock, empty, wrong, octave, continuous 60126 5880 4906 2116 45813
+dev14 lock, empty, wrong, octave, continuous 60126 5880 4906 2116 45813
+Primary changes against dev12 703 starts, 1664 callbacks
+Primary changes against dev13 466 starts, 659 callbacks
+three 989 four-channel matches, 70252 callbacks per build
+levels 43 four-channel matches, 3053 callbacks per build
+extra 7 four-channel matches, 500 callbacks per build
+Matched diagnostic pitch, direct edits and four source estimates on 659 revised readings.
+Verified all 6082 per-sample step and reversal threshold changes.
+Matched 54 direction, 8 movement and 360 threshold records to the frozen dev12 and dev13 baselines.
+Matched natural-direction regressions and recoveries by interval, family and instrument.
+Lag 0 dev12 correct, opposite, flat 59727 61752 52774 still flat 35853
+Lag 0 dev13 correct, opposite, flat 59757 61782 52714 still flat 35820
+Lag 0 dev14 correct, opposite, flat 59756 61758 52739 still flat 35822
+Lag 1.5 dev12 correct, opposite, flat 69741 52406 53272 still flat 37782
+Lag 1.5 dev13 correct, opposite, flat 69779 52469 53171 still flat 37749
+Lag 1.5 dev14 correct, opposite, flat 69784 52427 53208 still flat 37749
+muted vs dev12 9 changed streams out of 864 all four strobe channels matched
+muted vs dev13 9 changed streams out of 864 all four strobe channels matched
+ocarina vs dev12 7 changed streams out of 324 all four strobe channels matched
+ocarina vs dev13 7 changed streams out of 324 all four strobe channels matched
+Matched the two delayed plateau starts to the original pitched callbacks.
+ocarina excursions over 1 cent(s) 26 26 28
+ocarina excursions over 3 cent(s) 0 0 0
+muted excursions over 1 cent(s) 203 204 206
+muted excursions over 3 cent(s) 9 9 9
+Verified all bank comparisons.
