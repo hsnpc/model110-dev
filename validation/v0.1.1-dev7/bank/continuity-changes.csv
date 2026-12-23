@@ -1,0 +1,13 @@
+id,rate,route,mode,start,stop,band,dev6_arrived,dev7_arrived,earlier,later,lost,new,followup,dev6_missing,dev6_departure,dev6_continuous,dev6_hits,dev7_missing,dev7_departure,dev7_continuous,dev7_hits,samples
+plk_oca_073_002,48000,direct,standard,150,1050,1,1,1,1,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,direct,standard,150,1050,5,1,1,0,0,0,0,,,,,,,,,,
+ext_bassrecorder_067_9c3d321e,48000,direct,standard,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+ext_bassrecorder_067_9c3d321e,48000,direct,standard,150,1050,5,1,1,0,0,0,0,1,0,0,0,4,0,0,0,4,5
+plk_oca_073_002,48000,direct,strong,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,direct,strong,150,1050,5,1,1,0,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,mic,prostrong,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,mic,prostrong,150,1050,5,1,1,0,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,mic,standard,150,1050,1,1,1,1,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,mic,standard,150,1050,5,1,1,0,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,mic,strong,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+plk_oca_073_002,48000,mic,strong,150,1050,5,1,1,0,0,0,0,,,,,,,,,,

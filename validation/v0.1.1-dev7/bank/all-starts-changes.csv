@@ -1,0 +1,8 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tick,sample,dev6_c,dev7_c
+native,plk_oca_073_002,48000,direct,standard,0,Woodwind,Ocarina,C#5,650,54912,-1.9997,0.7474
+native,ext_bassrecorder_067_9c3d321e,48000,direct,standard,0,Woodwind,BassRecorder,G4,1050,74360,-7.1243,-6.3167
+native,plk_oca_073_002,48000,direct,strong,0,Woodwind,Ocarina,C#5,650,54912,-1.8827,1.3461
+native,plk_oca_073_002,48000,mic,prostrong,0,Woodwind,Ocarina,C#5,650,54912,-1.8832,1.3458
+native,plk_oca_073_002,48000,mic,standard,0,Woodwind,Ocarina,C#5,650,54912,-1.9999,0.7474
+native,plk_oca_073_002,48000,mic,strong,0,Woodwind,Ocarina,C#5,650,54912,-1.8832,1.3458
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,583,Woodwind,AltoRecorder,F#5,850,59850,-1.4734,-0.5734

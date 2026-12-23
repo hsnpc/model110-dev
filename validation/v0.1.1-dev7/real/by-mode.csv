@@ -1,0 +1,4 @@
+mode,trials,dev6_arrived,dev7_arrived,dev6_eligible_after,dev7_eligible_after,dev6_departed,dev7_departed,dev6_over1_run,dev7_over1_run,dev6_over5_run,dev7_over5_run,dev6_terminal3,dev7_terminal3,dev6_hold,dev7_hold,avoided,new
+basic,480,281,281,268,268,36,32,17,13,2,2,245,245,81,81,4,0
+prostrong,480,283,283,268,268,33,30,16,13,2,2,249,249,81,81,3,0
+standard,480,292,292,275,275,33,32,17,16,1,1,248,248,80,80,1,0

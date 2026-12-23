@@ -1,0 +1,45 @@
+dev5 856 shared, earlier/later 4 0
+dev6 856 shared, earlier/later 0 0
+{'panel': 'up_down', 'mode': 'all', 'n': 114, 'limit_c': 5, 'dev5_over': 88, 'dev5_mae': 10.538671, 'dev6_over': 97, 'dev6_mae': 11.0164, 'dev7_over': 88, 'dev7_mae': 10.196566}
+{'panel': 'down_up', 'mode': 'all', 'n': 114, 'limit_c': 5, 'dev5_over': 96, 'dev5_mae': 11.09128, 'dev6_over': 108, 'dev6_mae': 11.900263, 'dev7_over': 96, 'dev7_mae': 10.77549}
+{'panel': 'sax', 'mode': 'all', 'n': 228, 'limit_c': 5, 'dev5_over': 184, 'dev5_mae': 10.814976, 'dev6_over': 205, 'dev6_mae': 11.458332, 'dev7_over': 184, 'dev7_mae': 10.486028}
+{'panel': 'oca', 'mode': 'all', 'n': 54, 'limit_c': 1, 'dev5_over': 44, 'dev5_mae': 2.342402, 'dev6_over': 42, 'dev6_mae': 1.874601, 'dev7_over': 40, 'dev7_mae': 1.788443}
+orch_fhornmute_053_v1_29d442 1 0 3
+orch_fhornmute_053_v1_29d442 1 1 6
+orch_fhornmute_053_v1_29d442 1 2 9
+orch_fhornmute_053_v1_29d442 1 3 12
+orch_fhornmute_053_v1_29d442 1 4 15
+orch_fhornmute_053_v1_29d442 1 5 18
+orch_fhornmute_053_v1_29d442 1 6 21
+orch_fhornmute_053_v1_29d442 1 7 24
+orch_fhornmute_053_v1_29d442 1 8 27
+orch_fhornmute_053_v1_29d442 -1 0 30
+orch_fhornmute_053_v1_29d442 -1 1 33
+orch_fhornmute_053_v1_29d442 -1 2 36
+orch_fhornmute_053_v1_29d442 -1 3 39
+orch_fhornmute_053_v1_29d442 -1 4 42
+orch_fhornmute_053_v1_29d442 -1 5 45
+orch_fhornmute_053_v1_29d442 -1 6 48
+orch_fhornmute_053_v1_29d442 -1 7 51
+orch_fhornmute_053_v1_29d442 -1 8 54
+ext_bassrecorder_067_9c3d321e 1 0 66
+ext_bassrecorder_067_9c3d321e 1 1 78
+ext_bassrecorder_067_9c3d321e 1 2 90
+ext_bassrecorder_067_9c3d321e 1 3 102
+ext_bassrecorder_067_9c3d321e 1 4 114
+ext_bassrecorder_067_9c3d321e 1 5 126
+ext_bassrecorder_067_9c3d321e 1 6 138
+ext_bassrecorder_067_9c3d321e 1 7 150
+ext_bassrecorder_067_9c3d321e 1 8 162
+ext_bassrecorder_067_9c3d321e -1 0 174
+ext_bassrecorder_067_9c3d321e -1 1 186
+ext_bassrecorder_067_9c3d321e -1 2 198
+ext_bassrecorder_067_9c3d321e -1 3 210
+ext_bassrecorder_067_9c3d321e -1 4 222
+ext_bassrecorder_067_9c3d321e -1 5 234
+ext_bassrecorder_067_9c3d321e -1 6 246
+ext_bassrecorder_067_9c3d321e -1 7 258
+ext_bassrecorder_067_9c3d321e -1 8 270
+156 trials 3552 callback positions
+Verified the six focused examples and five large departures.
+Passed 312 two-width SVG checks across all 156 trials. Callback navigation and profile filters exercised.

@@ -1,0 +1,2 @@
+id,path,mode,family,amount,run,first_ms,last_ms,changed,matched,max_abs_change,last_change,dev6_abs_sum,dev7_abs_sum,improved,worse,dev6_over5,dev7_over5,raw_hops,raw_first,raw_max,prior_raw_max,observed_hops,recoil1,recoil5,first_recoil,recoil_max,error_growth_max
+ext_bassrecorder_067_9c3d321e,slow,standard,Woodwind,5.0,1,100.41667,100.41667,1,1,0.88055,0.88055,0.08323,0.96378,0,1,0,0,4,-0.52216,0.62839,-0.25216,4,0,0,,0.62839,-0.40132

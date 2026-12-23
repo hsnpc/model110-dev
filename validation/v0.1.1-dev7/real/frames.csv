@@ -1,0 +1,12 @@
+id,path,mode,family,amount,ms,move,fixed,spectrum,dev6,dev7,delta_fixed,delta_spectrum
+orch_fhornmute_053_v1_29d442,reverse,standard,Brass,-5.0,559.72789116,-5.0,-2.81401016,-2.6628607,-5.99513197,-3.72937376,-2.26575821,-2.26575821
+orch_fhornmute_053_v1_29d442,reverse,prostrong,Brass,-5.0,559.72789116,-5.0,-2.80654166,-2.6628607,-5.99513637,-3.72924822,-2.26588814,-2.26588814
+orch_fhornmute_053_v1_29d442,reverse,basic,Brass,-5.0,559.72789116,-5.0,-2.80212813,-2.6628607,-5.99513637,-3.72924822,-2.26588814,-2.26588814
+ext_bassrecorder_067_9c3d321e,slow,prostrong,Woodwind,-5.0,529.41666667,-5.0,-4.92280807,,-6.53855174,-5.63855174,-0.9,
+ext_bassrecorder_067_9c3d321e,slow,basic,Woodwind,-5.0,529.41666667,-5.0,-4.926465,,-6.53856268,-5.63856268,-0.9,
+ext_bassrecorder_067_9c3d321e,quick,prostrong,Woodwind,-5.0,534.41666667,-5.0,-4.90765246,,-6.54237336,-5.64237336,-0.9,
+ext_bassrecorder_067_9c3d321e,quick,basic,Woodwind,-5.0,534.41666667,-5.0,-4.91131427,,-6.54237822,-5.64237822,-0.9,
+ext_bassrecorder_067_9c3d321e,pause,prostrong,Woodwind,-5.0,529.41666667,-5.0,-4.92691427,,-6.539163,-5.639163,-0.9,
+ext_bassrecorder_067_9c3d321e,pause,basic,Woodwind,-5.0,529.41666667,-5.0,-4.93056989,,-6.53916363,-5.63916363,-0.9,
+ext_bassrecorder_067_9c3d321e,reverse,prostrong,Woodwind,-5.0,529.41666667,-5.0,-4.87475129,,-6.52997989,-5.62997989,-0.9,
+ext_bassrecorder_067_9c3d321e,reverse,basic,Woodwind,-5.0,529.41666667,-5.0,-4.87842365,,-6.51912405,-5.61912405,-0.9,

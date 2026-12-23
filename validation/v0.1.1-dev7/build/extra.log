@@ -1,0 +1,46 @@
+Affected recordings 28 remaining 28
+Remaining trajectories 48
+Avoided 8 new 0
+Remaining by independent classification at dev6 peak Counter({'between_1_and_5c': 36, 'within_1c': 22, 'insufficient': 18, 'over_5c': 18})
+11 changed over extended playback, 17 additional callbacks.
+slow hold 3
+slow up 6
+slow down 9
+slow decay 12
+slow mute 15
+quick hold 18
+quick up 21
+quick down 24
+quick decay 27
+quick mute 30
+pause hold 33
+pause up 36
+pause down 39
+pause decay 42
+pause mute 45
+reverse hold 48
+reverse up 51
+reverse down 54
+reverse decay 57
+reverse mute 60
+through hold 63
+through up 66
+through down 69
+through decay 72
+through mute 75
+Travel 16 / 192
+Travel 32 / 192
+Travel 48 / 192
+Travel 64 / 192
+Travel 80 / 192
+Travel 96 / 192
+Travel 112 / 192
+Travel 128 / 192
+Travel 144 / 192
+Travel 160 / 192
+Travel 176 / 192
+Travel 192 / 192
+Changed control pitches: 0
+own [{'axis': 'all', 'value': 'all', 'window': 'regular', 'trials': 1536, 'supported': 1034, 'strict': 198, 'hold1': 298, 'hold5': 609, 'end_n': 24172, 'missed': 4084, 'wrong': 2009, 'arrived': 799, 'losses': 174, 'p50': 232.69, 'p90': 404.96}, {'axis': 'all', 'value': 'all', 'window': 'late', 'trials': 384, 'supported': 181, 'strict': 38, 'hold1': 70, 'hold5': 103, 'end_n': 1620, 'missed': 300, 'wrong': 263, 'arrived': 92, 'losses': 4, 'p50': 111.89, 'p90': 182.42}]
+fixed [{'axis': 'all', 'value': 'all', 'window': 'regular', 'trials': 1536, 'supported': 1034, 'strict': 198, 'hold1': 298, 'hold5': 609, 'end_n': 24172, 'missed': 4084, 'wrong': 2009, 'arrived': 799, 'losses': 174, 'p50': 232.69, 'p90': 404.96}, {'axis': 'all', 'value': 'all', 'window': 'late', 'trials': 384, 'supported': 181, 'strict': 38, 'hold1': 70, 'hold5': 103, 'end_n': 1620, 'missed': 300, 'wrong': 263, 'arrived': 92, 'losses': 4, 'p50': 111.89, 'p90': 182.42}]
+2688 streams, changed 0

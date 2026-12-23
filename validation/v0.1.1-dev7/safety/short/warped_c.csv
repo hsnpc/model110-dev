@@ -1,0 +1,15 @@
+id,mode,path,t_s,dev6,dev7
+ext_psalteryarco_088_4cfc6773,standard,reverse,0.88095,7.17944,13.98747
+ext_psalteryarco_088_4cfc6773,standard,reverse,0.90476,11.77092,14.05682
+ext_psalteryarco_088_4cfc6773,strong,reverse,0.88095,7.17944,13.98747
+ext_psalteryarco_088_4cfc6773,strong,reverse,0.90476,11.77092,14.05682
+ext_chromaticharmonica_084_1d8652cf,standard,reverse,0.52381,-4.95744,-19.61434
+ext_chromaticharmonica_084_1d8652cf,standard,reverse,0.54762,-7.95744,-19.54512
+ext_chromaticharmonica_084_1d8652cf,standard,reverse,0.57143,-19.4295,-19.41908
+ext_chromaticharmonica_084_1d8652cf,strong,reverse,0.52381,-4.95747,-19.61434
+ext_chromaticharmonica_084_1d8652cf,strong,reverse,0.54762,-7.95747,-19.54512
+ext_chromaticharmonica_084_1d8652cf,strong,reverse,0.57143,-19.4295,-19.41908
+iop_bassclarinet_pp_c4b4_065,standard,medium,0.59524,13.53488,17.00531
+iop_bassclarinet_pp_c4b4_065,standard,medium,0.61905,15.8934,17.05924
+iop_bassclarinet_pp_c4b4_065,strong,medium,0.59524,13.6363,17.00531
+iop_bassclarinet_pp_c4b4_065,strong,medium,0.61905,16.09644,17.05924

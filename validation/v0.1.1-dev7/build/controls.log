@@ -1,0 +1,20 @@
+Captured 216 streams
+Starting synthetic at 04:26:58
+Finished synthetic at 04:33:35
+Starting beat-holdout at 04:33:36
+Finished beat-holdout at 04:34:25
+Starting sweep at 04:34:25
+Finished sweep at 04:36:26
+Starting shapes at 04:36:26
+Finished shapes at 04:39:05
+Paired 216 streams with 0 changed readings
+full {'total': 8100.0, 'missing': 265.0, 'changed': 0.0, 'pairs': 7775.0, 'over1_dev6': 627.0, 'outside1_dev6': 432.0, 'over5_dev6': 113.0, 'outside5_dev6': 180.0, 'sum_step_dev6': 2878.2483, 'over1_dev7': 627.0, 'outside1_dev7': 432.0, 'over5_dev7': 113.0, 'outside5_dev7': 180.0, 'sum_step_dev7': 2878.2483}
+late {'total': 6420.0, 'missing': 0.0, 'changed': 0.0, 'pairs': 6420.0, 'over1_dev6': 437.0, 'outside1_dev6': 368.0, 'over5_dev6': 87.0, 'outside5_dev6': 163.0, 'sum_step_dev6': 1905.9778, 'over1_dev7': 437.0, 'outside1_dev7': 368.0, 'over5_dev7': 87.0, 'outside5_dev7': 163.0, 'sum_step_dev7': 1905.9778}
+full {'frames': 6840.0, 'missing': 350.0, 'changed': 0.0, 'pairs': 6382.0, 'step1_dev6': 458.0, 'outside1_dev6': 190.0, 'step5_dev6': 111.0, 'outside5_dev6': 79.0, 'sum_step_dev6': 3979.2098, 'step1_dev7': 458.0, 'outside1_dev7': 190.0, 'step5_dev7': 111.0, 'outside5_dev7': 79.0, 'sum_step_dev7': 3979.2098}
+late {'frames': 2268.0, 'missing': 0.0, 'changed': 0.0, 'pairs': 2268.0, 'step1_dev6': 73.0, 'outside1_dev6': 44.0, 'step5_dev6': 20.0, 'outside5_dev6': 32.0, 'sum_step_dev6': 482.6162, 'step1_dev7': 73.0, 'outside1_dev7': 44.0, 'step5_dev7': 20.0, 'outside5_dev7': 32.0, 'sum_step_dev7': 482.6162}
+dip {'frames': 1686.0, 'missing': 4.0, 'changed': 0.0, 'pairs': 1668.0, 'step1_dev6': 120.0, 'outside1_dev6': 15.0, 'step5_dev6': 18.0, 'outside5_dev6': 8.0, 'sum_step_dev6': 552.8484, 'step1_dev7': 120.0, 'outside1_dev7': 15.0, 'step5_dev7': 18.0, 'outside5_dev7': 8.0, 'sum_step_dev7': 552.8484}
+synthetic frames.csv.gz 73710 0
+synthetic trials.csv 546 0
+synthetic rings.csv 2184 0
+shapes hops.csv.gz 37080 0
+shapes trials.csv 360 0

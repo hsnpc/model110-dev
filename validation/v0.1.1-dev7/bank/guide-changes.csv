@@ -1,0 +1,7 @@
+id,tick,ms,rate,route,mode,family,note,band,source,dev6_c,dev7_c
+plk_oca_073_002,650,644.0,48000,direct,standard,Woodwind,C#5,C2-B5,spectral,-1.9997,0.7474
+ext_bassrecorder_067_9c3d321e,1050,1049.1667,48000,direct,standard,Woodwind,G4,C2-B5,spectral,-7.1243,-6.3167
+plk_oca_073_002,650,644.0,48000,direct,strong,Woodwind,C#5,C2-B5,spectral,-1.8827,1.3461
+plk_oca_073_002,650,644.0,48000,mic,prostrong,Woodwind,C#5,C2-B5,spectral,-1.8832,1.3458
+plk_oca_073_002,650,644.0,48000,mic,standard,Woodwind,C#5,C2-B5,spectral,-1.9999,0.7474
+plk_oca_073_002,650,644.0,48000,mic,strong,Woodwind,C#5,C2-B5,spectral,-1.8832,1.3458

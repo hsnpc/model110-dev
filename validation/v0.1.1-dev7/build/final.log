@@ -1,0 +1,49 @@
+4 132
+8 132
+12 132
+16 132
+20 132
+24 132
+28 132
+32 132
+36 132
+40 132
+44 132
+48 132
+52 132
+56 132
+60 132
+64 132
+68 132
+72 132
+76 132
+80 132
+84 132
+88 132
+92 132
+96 132
+100 132
+104 132
+108 132
+112 132
+116 132
+120 132
+124 132
+128 132
+132 132
+dev6 0da81f1c2a172e75c8b07f9e31ec3a9ddf6fb1da19388f16f0a0c4291a04e682
+dev7 08d69ba82d1087c1bc56c6455ca9dadea73f4a9ddab6714adf2d9067acb43bdd
+{'version': 'dev6', 'family': 'Recorded', 'guide': 'fixed', 'n': 1440, 'arrived': 856, 'eligible_after': 811, 'departed': 102, 'over1_run': 50, 'over5_run': 5, 'terminal3': 742, 'hold': 242, 'hold1': 494, 'hold5': 879, 'valid': np.int64(25504), 'inside': np.int64(12786), 'outside': np.int64(12718), 'over5': np.int64(3633), 'departures_without_terminal': 51, 'over1_without_terminal': 34, 'abs_c_sum': 67049.27007518}
+{'version': 'dev6', 'family': 'Generated', 'guide': 'fixed', 'n': 540, 'arrived': 531, 'eligible_after': 523, 'departed': 1, 'over1_run': 1, 'over5_run': 0, 'terminal3': 531, 'hold': 341, 'hold1': 435, 'hold5': 514, 'valid': np.int64(11340), 'inside': np.int64(9740), 'outside': np.int64(1600), 'over5': np.int64(153), 'departures_without_terminal': 0, 'over1_without_terminal': 0, 'abs_c_sum': 4560.67477446}
+{'version': 'dev6', 'family': 'Recorded', 'guide': 'own', 'n': 1440, 'arrived': 856, 'eligible_after': 811, 'departed': 101, 'over1_run': 50, 'over5_run': 5, 'terminal3': 743, 'hold': 237, 'hold1': 494, 'hold5': 881, 'valid': np.int64(25534), 'inside': np.int64(12781), 'outside': np.int64(12753), 'over5': np.int64(3635), 'departures_without_terminal': 50, 'over1_without_terminal': 34, 'abs_c_sum': 67123.55427156}
+{'version': 'dev6', 'family': 'Recorded', 'guide': 'spectrum', 'n': 1440, 'arrived': 343, 'eligible_after': 318, 'departed': 156, 'over1_run': 151, 'over5_run': 7, 'terminal3': 74, 'hold': 6, 'hold1': 9, 'hold5': 177, 'valid': np.int64(20716), 'inside': np.int64(4694), 'outside': np.int64(16022), 'over5': np.int64(5509), 'departures_without_terminal': 125, 'over1_without_terminal': 120, 'abs_c_sum': 94600.19781184}
+{'version': 'dev6', 'family': 'Generated', 'guide': 'spectrum', 'n': 540, 'arrived': 531, 'eligible_after': 523, 'departed': 1, 'over1_run': 1, 'over5_run': 0, 'terminal3': 531, 'hold': 341, 'hold1': 435, 'hold5': 514, 'valid': np.int64(11340), 'inside': np.int64(9740), 'outside': np.int64(1600), 'over5': np.int64(153), 'departures_without_terminal': 0, 'over1_without_terminal': 0, 'abs_c_sum': 4560.67477446}
+{'version': 'dev7', 'family': 'Recorded', 'guide': 'fixed', 'n': 1440, 'arrived': 856, 'eligible_after': 811, 'departed': 94, 'over1_run': 42, 'over5_run': 5, 'terminal3': 742, 'hold': 242, 'hold1': 494, 'hold5': 879, 'valid': np.int64(25504), 'inside': np.int64(12797), 'outside': np.int64(12707), 'over5': np.int64(3633), 'departures_without_terminal': 43, 'over1_without_terminal': 26, 'abs_c_sum': 67035.27254067}
+{'version': 'dev7', 'family': 'Generated', 'guide': 'fixed', 'n': 540, 'arrived': 531, 'eligible_after': 523, 'departed': 1, 'over1_run': 1, 'over5_run': 0, 'terminal3': 531, 'hold': 341, 'hold1': 435, 'hold5': 514, 'valid': np.int64(11340), 'inside': np.int64(9740), 'outside': np.int64(1600), 'over5': np.int64(153), 'departures_without_terminal': 0, 'over1_without_terminal': 0, 'abs_c_sum': 4560.67477446}
+{'version': 'dev7', 'family': 'Recorded', 'guide': 'own', 'n': 1440, 'arrived': 856, 'eligible_after': 811, 'departed': 93, 'over1_run': 42, 'over5_run': 5, 'terminal3': 743, 'hold': 237, 'hold1': 494, 'hold5': 881, 'valid': np.int64(25534), 'inside': np.int64(12792), 'outside': np.int64(12742), 'over5': np.int64(3635), 'departures_without_terminal': 42, 'over1_without_terminal': 26, 'abs_c_sum': 67109.55673705}
+{'version': 'dev7', 'family': 'Recorded', 'guide': 'spectrum', 'n': 1440, 'arrived': 343, 'eligible_after': 318, 'departed': 156, 'over1_run': 151, 'over5_run': 7, 'terminal3': 74, 'hold': 6, 'hold1': 9, 'hold5': 177, 'valid': np.int64(20716), 'inside': np.int64(4694), 'outside': np.int64(16022), 'over5': np.int64(5509), 'departures_without_terminal': 125, 'over1_without_terminal': 120, 'abs_c_sum': 94593.40027735}
+{'version': 'dev7', 'family': 'Generated', 'guide': 'spectrum', 'n': 540, 'arrived': 531, 'eligible_after': 523, 'departed': 1, 'over1_run': 1, 'over5_run': 0, 'terminal3': 531, 'hold': 341, 'hold1': 435, 'hold5': 514, 'valid': np.int64(11340), 'inside': np.int64(9740), 'outside': np.int64(1600), 'over5': np.int64(153), 'departures_without_terminal': 0, 'over1_without_terminal': 0, 'abs_c_sum': 4560.67477446}
+dev6 between_1_and_5c 39 sources 14
+dev6 insufficient 23 sources 8
+dev6 over_5c 18 sources 6
+dev6 within_1c 22 sources 10

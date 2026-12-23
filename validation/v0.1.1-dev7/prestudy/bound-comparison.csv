@@ -1,0 +1,11 @@
+measure,n,dev6,disabled,gained,lost
+arrived,1440,856,869,41,28
+eligible_after,1440,811,822,34,23
+departed,1440,102,137,44,9
+over1_run,1440,50,79,32,3
+over5_run,1440,5,13,10,2
+terminal3,1440,742,710,23,55
+hold,1440,242,239,17,20
+hold1,1440,494,448,19,65
+hold5,1440,879,874,30,35
+fixed,811,102,133,31,0

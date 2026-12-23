@@ -1,0 +1,19 @@
+--- a/app/src/main/cpp/mono/settling.cpp
++++ b/app/src/main/cpp/mono/settling.cpp
+@@ -629,14 +629,8 @@
+                 cents(carrierRun_.hz, hz) * lag <= 0.0) return false;
+         }
+         // A fast reversal can finish during either step of this run.
+-        // Accept the plateau only if the latest half-width fit agrees.
+-        // A lagging full window can still be on the preceding leg.
+-        if (std::abs(lag) > 4.0) {
+-            const auto half = 2 * ((n + 2) / 4);
+-            const auto fresh = localSlope(input_, end, hz, half);
+-            if (std::abs(fresh.offset - root.offset) < 0.75 &&
+-                followPlateau(pitch, guide, gate)) return true;
+-        }
++        // Prefer a verified ramp ending at a stable frequency.
++        if (std::abs(lag) > 4.0 && followPlateau(pitch, guide, gate)) return true;
+         if (recent) {
+             // The long phase window can still describe the previous leg.
+             // Stop extrapolating when a resolved upper partial has turned

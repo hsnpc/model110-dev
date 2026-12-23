@@ -6,6 +6,7 @@ Each report describes the tested release, including its limitations. The plan re
 
 | Release | Engineering record | Results | Replay guide | Offline viewer |
 |---|---|---|---|---|
+| 0.1.1-dev7 | [MONO reversal response and settling](v0.1.1-dev7/DEVELOPMENT.md) · [Plan](v0.1.1-dev7/PLAN.md) | [Report](../validation/v0.1.1-dev7/README.md) | [Replay](../tests/v0.1.1-dev7/README.md) | [Callback explorer](../validation/v0.1.1-dev7/index.html) |
 | 0.1.1-dev6 | [MONO settling and beat rejection](v0.1.1-dev6/DEVELOPMENT.md) · [Plan](v0.1.1-dev6/PLAN.md) | [Report](../validation/v0.1.1-dev6/README.md) | [Replay](../tests/v0.1.1-dev6/README.md) | [Callback explorer](../validation/v0.1.1-dev6/index.html) |
 | 0.1.1-dev5 | [MONO settling and partial conflicts](v0.1.1-dev5/DEVELOPMENT.md) · [Plan](v0.1.1-dev5/PLAN.md) | [Report](../validation/v0.1.1-dev5/README.md) | [Replay](../tests/v0.1.1-dev5/README.md) | [Callback explorer](../validation/v0.1.1-dev5/index.html) |
 | 0.1.1-dev4 | [MONO handoff and bass tracking](v0.1.1-dev4/DEVELOPMENT.md) · [Plan](v0.1.1-dev4/PLAN.md) | [Report](../validation/v0.1.1-dev4/README.md) | [Replay](../tests/v0.1.1-dev4/README.md) | [Callback explorer](../validation/v0.1.1-dev4/index.html) |

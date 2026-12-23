@@ -1,9 +1,9 @@
-# Instrument Tuner 110 · 0.1.1-dev6 development kit
+# Instrument Tuner 110 · 0.1.1-dev7 development kit
 
-[Engineering notes](docs/v0.1.1-dev6/DEVELOPMENT.md) · [Validation](validation/v0.1.1-dev6/README.md) · [Offline explorer](validation/v0.1.1-dev6/index.html) · [Replay guide](tests/v0.1.1-dev6/README.md) · [Earlier versions](docs/README.md)
+[Engineering notes](docs/v0.1.1-dev7/DEVELOPMENT.md) · [Validation](validation/v0.1.1-dev7/README.md) · [Offline explorer](validation/v0.1.1-dev7/index.html) · [Replay guide](tests/v0.1.1-dev7/README.md) · [Earlier versions](docs/README.md)
 
-This archive accompanies the [Android source](https://github.com/hsnpc/model110). Keep it outside the Android project. The waveform bank and private recordings are separate inputs.
+Extract the entire directory to read the historical comparisons. Open the offline explorer locally to inspect the 102 prior departures and selected rapid reversals. Raw recordings are separate inputs. Keep this directory outside the [Android project](https://github.com/hsnpc/model110).
 
-Dev6 revises how MONO follows a tuning change while the note decays. The paired comparison found five fewer departures on three source recordings. The 2,640 beat replays match dev4 again. Open the local explorer to compare each of the 107 previous departures and 729 generated trials.
+Dev7 refines the MONO estimate when tuning changes direction or the fundamental and upper harmonics suggest different motion. The primary panel shows eight fewer departures on two recordings. Terminal agreement and strict holds are unchanged. The report covers the response comparison with dev5, additional timing and vibrato checks, and limitations.
 
-The Android source keeps version code 19 and the original closed-test history.
+The Android source package retains version code 19 and the closed-test history.

@@ -1,0 +1,6 @@
+path,trials,dev6_arrived,dev7_arrived,dev6_eligible_after,dev7_eligible_after,dev6_departed,dev7_departed,dev6_over1_run,dev7_over1_run,dev6_over5_run,dev7_over5_run,dev6_terminal3,dev7_terminal3,dev6_hold,dev7_hold,avoided,new
+pause,288,177,177,170,170,25,25,13,13,2,2,155,155,62,62,0,0
+quick,288,177,177,169,169,8,6,2,0,0,0,161,161,47,47,2,0
+reverse,288,161,161,145,145,22,17,11,6,3,3,132,132,25,25,5,0
+slow,288,182,182,174,174,24,23,10,9,0,0,162,162,68,68,1,0
+through,288,159,159,153,153,23,23,14,14,0,0,132,132,40,40,0,0
