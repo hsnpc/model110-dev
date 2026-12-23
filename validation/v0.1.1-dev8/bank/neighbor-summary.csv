@@ -1,0 +1,12 @@
+axis,value,streams,edits,step_supported,excursion_supported,excursion_1_avoided,excursion_1_added,excursion_3_avoided,excursion_3_added,excursion_5_avoided,excursion_5_added,step_1_avoided,step_1_added,step_3_avoided,step_3_added,step_5_avoided,step_5_added
+family,Brass,5,5,10,15,5,0,0,0,0,0,9,0,1,0,0,0
+family,Woodwind,18,21,40,59,0,0,0,0,0,0,3,5,0,0,0,0
+instrument,AltoRecorder,15,15,30,45,0,0,0,0,0,0,1,2,0,0,0,0
+instrument,AltoSaxVibrato,2,2,4,6,0,0,0,0,0,0,2,0,0,0,0,0
+instrument,BassRecorder,1,4,6,8,0,0,0,0,0,0,0,3,0,0,0,0
+instrument,Trumpet,5,5,10,15,5,0,0,0,0,0,9,0,1,0,0,0
+mode,standard,18,21,40,59,5,0,0,0,0,0,11,5,1,0,0,0
+mode,strong,5,5,10,15,0,0,0,0,0,0,1,0,0,0,0,0
+rate,44100,11,11,22,33,0,0,0,0,0,0,1,1,0,0,0,0
+rate,48000,12,15,28,41,5,0,0,0,0,0,11,4,1,0,0,0
+total,all,23,26,50,74,5,0,0,0,0,0,12,5,1,0,0,0

@@ -1,0 +1,5 @@
+table,axis,value,ticks,lower_error,higher_error,dev7_mae,dev8_mae,gained_1,lost_1,gained_5,lost_5
+errors.csv.gz,band,C2-B5,1,0,1,3.7789,3.9306,0,0,0,0
+errors.csv.gz,family,Woodwind,1,0,1,3.7789,3.9306,0,0,0,0
+errors.csv.gz,mode,standard,1,0,1,3.7789,3.9306,0,0,0,0
+errors.csv.gz,total,all,1,0,1,3.7789,3.9306,0,0,0,0

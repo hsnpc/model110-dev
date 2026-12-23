@@ -1,0 +1,4 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tick,sample,dev7_c,dev8_c
+native,ext_bassrecorder_067_9c3d321e,48000,direct,standard,0,Woodwind,BassRecorder,G4,850,65208,-3.7789,-3.9306
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,350,Woodwind,AltoRecorder,F#5,850,59850,-1.1299,-0.643
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,933,Woodwind,AltoRecorder,F#5,850,60900,-0.5335,-0.2279

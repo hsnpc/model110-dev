@@ -1,0 +1,3 @@
+id,rate,route,mode,start,stop,band,dev7_arrived,dev8_arrived,earlier,later,lost,new,followup,dev7_missing,dev7_departure,dev7_continuous,dev7_hits,dev8_missing,dev8_departure,dev8_continuous,dev8_hits,samples
+ext_bassrecorder_067_9c3d321e,48000,direct,standard,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+ext_bassrecorder_067_9c3d321e,48000,direct,standard,150,1050,5,1,1,0,0,0,0,1,0,0,0,4,0,0,0,4,5

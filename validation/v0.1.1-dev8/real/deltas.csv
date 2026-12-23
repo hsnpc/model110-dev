@@ -1,0 +1,17 @@
+id,path,mode,amount,family,guide,dev7_ms,dev8_ms,arrived,eligible_after,departed,over1_run,over5_run,terminal3,hold,hold1,hold5,valid,inside,outside,over5,abs_c
+ext_bassrecorder_067_9c3d321e,slow,prostrong,-5.0,Woodwind,fixed,195.75,195.75,0,0,-1,-1,0,1,0,0,0,0,3,-3,0,-7.65204716
+ext_bassrecorder_067_9c3d321e,slow,prostrong,-5.0,Woodwind,own,195.75,195.75,0,0,-1,-1,0,1,0,0,0,0,3,-3,0,-7.65204716
+ext_bassrecorder_067_9c3d321e,slow,basic,-5.0,Woodwind,fixed,195.75,195.75,0,0,0,0,0,1,0,0,0,0,3,-3,0,-7.65237199
+ext_bassrecorder_067_9c3d321e,slow,basic,-5.0,Woodwind,own,195.75,195.75,0,0,0,0,0,1,0,0,0,0,3,-3,0,-7.65237199
+ext_bassrecorder_067_9c3d321e,quick,prostrong,-5.0,Woodwind,fixed,153.08333333,153.08333333,0,0,0,0,0,1,1,1,0,0,2,-2,0,-7.42292147
+ext_bassrecorder_067_9c3d321e,quick,prostrong,-5.0,Woodwind,own,153.08333333,153.08333333,0,0,0,0,0,1,1,1,0,0,2,-2,0,-7.42292147
+ext_bassrecorder_067_9c3d321e,quick,basic,-5.0,Woodwind,fixed,153.08333333,153.08333333,0,0,0,0,0,1,1,1,0,0,2,-2,0,-7.42302979
+ext_bassrecorder_067_9c3d321e,quick,basic,-5.0,Woodwind,own,153.08333333,153.08333333,0,0,0,0,0,1,1,1,0,0,2,-2,0,-7.42302979
+ext_bassrecorder_067_9c3d321e,pause,prostrong,-5.0,Woodwind,fixed,148.08333333,148.08333333,0,0,-1,-1,0,1,0,0,0,0,3,-3,0,-7.773283
+ext_bassrecorder_067_9c3d321e,pause,prostrong,-5.0,Woodwind,own,148.08333333,148.08333333,0,0,-1,-1,0,1,0,0,0,0,3,-3,0,-7.773283
+ext_bassrecorder_067_9c3d321e,pause,basic,-5.0,Woodwind,fixed,148.08333333,148.08333333,0,0,-1,-1,0,1,0,0,0,0,3,-3,0,-7.77339049
+ext_bassrecorder_067_9c3d321e,pause,basic,-5.0,Woodwind,own,148.08333333,148.08333333,0,0,-1,-1,0,1,0,0,0,0,3,-3,0,-7.77339049
+ext_bassrecorder_067_9c3d321e,reverse,prostrong,-5.0,Woodwind,fixed,267.25,267.25,0,0,0,0,0,1,0,0,0,0,2,-2,0,-7.45988628
+ext_bassrecorder_067_9c3d321e,reverse,prostrong,-5.0,Woodwind,own,267.25,267.25,0,0,0,0,0,1,0,0,0,0,2,-2,0,-7.45988628
+ext_bassrecorder_067_9c3d321e,reverse,basic,-5.0,Woodwind,fixed,243.41666667,243.41666667,0,0,0,0,0,1,0,0,0,0,2,-2,0,-7.44154819
+ext_bassrecorder_067_9c3d321e,reverse,basic,-5.0,Woodwind,own,243.41666667,243.41666667,0,0,0,0,0,1,0,0,0,0,2,-2,0,-7.44154819

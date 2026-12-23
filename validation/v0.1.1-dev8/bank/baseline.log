@@ -1,0 +1,3 @@
+Verified 9 dev7 bank tables and 16 auxiliary tables.
+All 25 restored dev7 table contents match the original host outputs by digest.
+All 69390 dev7 streams match the dev7 host cache.

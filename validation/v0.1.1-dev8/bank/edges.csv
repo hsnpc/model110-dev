@@ -1,0 +1,3 @@
+panel,id,rate,route,mode,pad,family,band,note,sample,ms,target_hz,delta_cents,dev7_hz,dev8_hz,left_ms,right_ms,order2,order3,order4,order5,count,guide_hz,dev7_c,dev8_c
+native,ext_bassrecorder_067_9c3d321e,48000,direct,standard,0,Woodwind,C2-B5,G4,77792,1120.6667,391.99543598174927,1.84658,391.8649230821619,392.2831193619978,12,16,,,394.2984263257968,,1,,,
+native,ext_bassrecorder_067_9c3d321e,48000,direct,standard,0,Woodwind,C2-B5,G4,77792,1120.6667,391.99543598174927,1.84658,391.8649230821619,392.2831193619978,16,18,,392.30461365725574,394.1054609146553,,2,,,

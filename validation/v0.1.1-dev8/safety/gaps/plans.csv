@@ -1,0 +1,25 @@
+id,family,instrument,upstream,earlier,split,ref,rate,off,midi,band,size,notch,gap,length,shift
+orch_celloenssusvib_043_v1_9e5d24,Bowed,CelloArco,9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba,0,diagnostic8,390.0,44100,-13.9,43,C2-B5,10.0,0.35,0.033,0.137,0
+iowa_violin_arco_ff_sule_ab6,Bowed,ViolinArco,418d0b32b08bf179b65e7f727c2147bb6ffc4f6f229886625034308bf7e7f877,0,diagnostic8,437.6,48000,-7.2,92,C6-B6,20.0,0.35,0.091,0.269,5
+orch_contrabasstrem_031_v2_534b53,Bowed,DoubleBassArco,534b5368cba904eb190df6af73dce73095652635ebd4ff3ad5a8d98e2afc9db9,0,diagnostic8,463.3,44100,-23.1,31,A0-B1,30.0,0.35,0.173,0.193,10
+orch_fhornsus_039_v2_da8b40,Brass,Horn,da8b40f36b165fcc1f97d174ef6334acdc1e505cba9d966c7af8fb91563ab8a7,0,diagnostic8,415.0,48000,11.6,39,C2-B5,20.0,0.35,0.033,0.193,7
+orch_trombonesus_034_v1_44a231,Brass,Trombone,44a23123a24d683e9423d5982157ffdc8b1bfb80bd9b4e4523bdff6d47adf461,0,diagnostic8,440.0,44100,18.3,34,A0-B1,30.0,0.35,0.091,0.137,12
+orch_trumpetsusvib_084_v1_f02e24,Brass,Trumpet,f02e2469b5310499232a0a677ed3bf9438b39ae52213ee3b7cbe52306f37e3f0,0,diagnostic8,490.0,48000,8.7,84,C6-B6,10.0,0.35,0.173,0.269,17
+ext_chromaticharmonica_084_1d8652cf,Free reed,ChromaticHarmonica,813acfad76990cc03a93d3055e23b1cdb5787cbb4fd1cc97393463f25eb9ef46,1,diagnostic8,432.0,44100,-23.1,84,C6-B6,30.0,0.35,0.033,0.269,14
+ext_diatonicharmonica_096_c5b9ed3f,Free reed,DiatonicHarmonica,c78ac714f64549b4132e570d0b05f774e7ce6e7723eb8089934c609c296a5ef7,1,diagnostic8,442.0,48000,-17.3,96,C7-C8,10.0,0.35,0.091,0.193,19
+ext_chromaticharmonica_060_535427ff,Free reed,ChromaticHarmonica,7167088fa849bfa52928232373cbb7b0b600e11ac76d7ea92f7071fd0c1e0840,1,diagnostic8,390.0,44100,25.6,60,C2-B5,20.0,0.35,0.173,0.137,24
+ext_renaissanceorgan_044_a2e1c38f,Organ,RenaissanceOrgan,8a63983124b6269104a67b5291f5cbcd0de3f8ec6aa4481e45f849e1b48a703e,0,diagnostic8,437.6,48000,8.7,44,C2-B5,10.0,0.35,0.033,0.137,21
+orch_organloud_039_loud_7ce6ac,Organ,PipeOrgan,7ce6ac35c8f951d36a1ebe66043f5a3e1ae3ca6bb3c45c1e74d1a3f64834fa5c,0,diagnostic8,463.3,44100,-13.9,39,C2-B5,20.0,0.35,0.091,0.269,26
+orch_organquiet_090_quiet_7dc91d,Organ,PipeOrgan,7dc91dd5dfec81db6e17bea27ef6da160fe46b250353e96754157fcb7bc805b0,1,diagnostic8,415.0,48000,-7.2,90,C6-B6,30.0,0.35,0.173,0.193,4
+iowa_piano_ff_f7,Piano,Piano,8571c14ef2e98c8167ba3ea69ef96690b9187f74c331e1ae5dec5506e07d8284,0,diagnostic8,440.0,44100,25.6,101,C7-C8,20.0,0.35,0.033,0.193,1
+meta_057_3,Piano,FeltUpright,5f86e89e0e4b91ca936cb678e5a2fab42b0276c399a3f264c47cf11959c558ca,0,diagnostic8,490.0,48000,11.6,57,C2-B5,30.0,0.35,0.091,0.137,6
+kw_093_H,Piano,KawaiUpright,16a8249a8f42efe1102b9f852efc4c0376c9a742f7ba1b7bd63516f79184bc84,0,diagnostic8,432.0,44100,18.3,93,C6-B6,10.0,0.35,0.173,0.269,11
+iop_marimba_yarn_ff_c3b3_055,Pitched percussion,MarimbaYarn,4756f9420c1758ef71b7d4671939b66318d93c0c7c3148afda9fa11e8cc2d30a,0,diagnostic8,442.0,48000,-7.2,55,C2-B5,30.0,0.35,0.033,0.269,8
+iop_bells_plastic_pp_c7b7_102,Pitched percussion,BellsPlastic,b9df47b0f9ae3ad845233ef8637d2267d331ae870023a793d8f4995646711015,0,diagnostic8,390.0,44100,-23.1,102,C7-C8,10.0,0.35,0.091,0.193,13
+orch_glockenspiel_091_single_7045c0,Pitched percussion,Glockenspiel,7045c0ef7260e2f1ad11a64406cf7575ed898d1207a91104d33d78caefac63e4,0,diagnostic8,437.6,48000,-17.3,91,C6-B6,20.0,0.35,0.173,0.137,18
+iowa_cello_pizz_ff_sulc_e2,Plucked,CelloPizz,9f79f2e2334d0c4a48ddc0aef0fc680910602b70ab3bdf1993dec909cf12cf71,0,diagnostic8,463.3,44100,18.3,40,C2-B5,10.0,0.35,0.033,0.137,15
+iowa_bass_pizz_ff_sulc_c1,Plucked,DoubleBassPizz,42b0ce57ad0a551595e2bfb253f9b67c04458babd1e0935652383adf277f9258,0,diagnostic8,415.0,48000,8.7,24,A0-B1,20.0,0.35,0.091,0.269,20
+orch_harp_089_mf_7cf4c0,Plucked,Harp,7cf4c012542df737be39900af262fdd980681956e734f43af106718184f34213,0,diagnostic8,440.0,44100,-13.9,89,C6-B6,30.0,0.35,0.173,0.193,25
+ext_bassrecorder_060_4703ff73,Woodwind,BassRecorder,688091d0e49e972ae0462c81aa89035c34c448f40c445cdef0ca0551a8bf8cf2,0,diagnostic8,490.0,48000,-17.3,60,C2-B5,20.0,0.35,0.033,0.193,22
+iowa_flute_nonvib_ff_a6,Woodwind,FluteNonVibrato,19ffa86afd17fbaeefd315eb3ad90774d11353f1e6e0ac8a6fd7783ffe003a63,0,diagnostic8,432.0,44100,25.6,93,C6-B6,30.0,0.35,0.091,0.137,0
+orch_bassoonsus_034_v1_266347,Woodwind,Bassoon,266347f2ffdd2c6efbda0a1067520c630b906e70a572a82c02569b78327128a1,0,diagnostic8,442.0,48000,11.6,34,A0-B1,10.0,0.35,0.173,0.269,5

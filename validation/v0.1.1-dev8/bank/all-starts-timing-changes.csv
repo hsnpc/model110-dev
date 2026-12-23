@@ -1,0 +1,7 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tolerance,start,stop,dev7_first,dev8_first,dev7_departure,dev8_departure
+native,ext_bassrecorder_067_9c3d321e,48000,direct,standard,0,Woodwind,BassRecorder,G4,1,150,1050,,,,
+native,ext_bassrecorder_067_9c3d321e,48000,direct,standard,0,Woodwind,BassRecorder,G4,5,150,1050,550,550,0,0
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,350,Woodwind,AltoRecorder,F#5,1,150,1050,,,,
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,350,Woodwind,AltoRecorder,F#5,5,150,1050,650,650,0,0
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,933,Woodwind,AltoRecorder,F#5,1,150,1050,,,,
+balanced,ext_altorecorder_078_e51bf3d4,44100,direct,standard,933,Woodwind,AltoRecorder,F#5,5,150,1050,650,650,0,0
