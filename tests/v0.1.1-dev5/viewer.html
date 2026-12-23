@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return to pitch · Instrument Tuner 110</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#172927;font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;margin:auto;padding:26px}header,.row,nav,.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #c5cecb;padding-bottom:18px}header strong{letter-spacing:.09em;font-size:.86rem}
+a{color:#136157;text-underline-offset:4px}a:hover{color:#8a4308}h1,h2{margin:0;line-height:1.15}h1{font-size:clamp(2.15rem,5vw,3.4rem);letter-spacing:-.048em;font-weight:650;margin-top:36px}h2{font-size:1.2rem;overflow-wrap:anywhere}
+p{max-width:85ch;margin:12px 0 22px}small,.sub{color:#4f625f}.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px;margin-bottom:26px}
+.summary div{padding:9px 0;border-top:2px solid #9fb0a7}.summary b{display:block;font-size:1.74rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+label{display:grid;gap:6px;font-size:.79rem;color:#415753;font-weight:610}select,button{font:inherit;font-size:.94rem;color:#203530;background:white;border-radius:6px;border:1px solid #a1b3ad;padding:9px 10px;min-width:0;min-height:42px}button{cursor:pointer}button:hover{background:#d9f4ea}
+:focus-visible{outline:3px solid #8a4900;outline-offset:3px}.filters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}.filters label,.choice{min-width:0}
+.choice{flex:1}.picker{gap:10px;align-items:end;margin:12px 0 18px}.picker button{font-size:18px;line-height:1}
+figure{background:white;border:1px solid #d0d9d5;margin:0;padding:20px 24px 12px;border-radius:12px}
+.legend{font-size:.8rem;gap:12px;margin-top:16px}.legend span:before{content:"";display:inline-block;width:20px;border-top:3px solid var(--line);vertical-align:middle;margin-right:6px}
+.legend .ref:before{border-top-style:dashed}.legend .band:before{border:0;height:10px;background:#d7ede1}
+svg{display:block;width:100%;height:auto;overflow:visible;cursor:crosshair;touch-action:pan-y}svg text{fill:#405854;font:12px system-ui,sans-serif;font-variant-numeric:tabular-nums}
+input{width:100%;accent-color:#007466;margin:0}output{display:block;font-variant-numeric:tabular-nums;font-size:.94rem;font-weight:550;min-height:30px;padding:6px 0}figcaption{font-size:.87rem;color:#465b56;margin:6px 0 4px}
+#setup{margin:4px 0;font-size:.92rem}.footer{font-size:.88rem;margin:20px 0}.options{margin-left:auto}
+@media(max-width:620px){main{padding:16px}figure{padding:16px 11px}.summary,.filters{grid-template-columns:1fr 1fr}.summary b{font-size:1.46rem}.summary div{font-size:.8rem}.filters label:first-child{grid-column:span 2}nav{gap:14px}header{gap:8px}.legend{gap:8px}h2{font-size:1rem}.choice{max-width:calc(100% - 102px)}}
+</style>
+</head>
+<body><main>
+<header><strong>INSTRUMENT TUNER 110 &nbsp; / &nbsp; DEV5</strong>
+<nav><a href="../../validation/v0.1.1-dev5/README.md">Validation</a><a href="../../validation/v0.1.1-dev5/real/README.md">Recorded turns</a><a href="../../validation/v0.1.1-dev5/curves/README.md">Generated signals</a></nav></header>
+<h1>Return to pitch</h1>
+<p>Follow each reading after a tuning adjustment. Compare all 110 recorded trials that left the strict band in dev4, or explore 729 generated transitions from vibrato to a new pitch.</p>
+<div class="summary">
+<div>Strict departures <b>110 → 107</b><small>811 recorded follow-ups</small></div>
+<div>More than 1 cent <b>58 → 55</b><small>After strict arrival</small></div>
+<div>±1 cent holds <b>692 → 700</b><small>729 generated transitions</small></div>
+<div>Re-exits over 1 cent <b>6 → 1</b><small>729 generated transitions</small></div>
+</div>
+<div class="row" style="gap:7px;margin:0 0 18px"><small>Inspect</small>
+<button id="recovered">Piano · E1</button><button id="unresolved">Harp · G1</button>
+<button id="accordion">Accordion · 5 cent threshold</button>
+<button id="severe">9 over 5 cents in dev4</button>
+<button id="expiry">Converged handoff</button><button id="drift">No-turn drift</button>
+<button id="plateau">Rechecked at 209 ms</button></div>
+<section class="filters" aria-label="Trial filters">
+<label>Panel<select id="group"><option value="Recorded">Recorded departures</option><option value="Generated">After vibrato</option></select></label>
+<label>Outcome<select id="bucket"></select></label>
+<label>Profile<select id="mode"><option value="">All profiles</option><option value="standard">Pro Standard</option><option value="prostrong">Pro Strong</option><option value="basic">Basic</option></select></label>
+</section>
+<div class="row picker"><label class="choice">Trial<select id="trial"></select></label>
+<button id="prev" aria-label="Previous trial">←</button><button id="next" aria-label="Next trial">→</button></div>
+<figure>
+<div class="row"><h2 id="title"></h2><small id="position"></small><button class="options" id="view" aria-pressed="false">Show error</button></div>
+<div class="sub" id="setup"></div>
+<div class="legend"><span class="ref" style="--line:#30453d" id="ref"></span><span style="--line:#c66219">dev4</span><span style="--line:#0068b7">dev5</span><span class="band" id="band"></span></div>
+<svg id="plot" role="img" aria-label="Pitch in cents over milliseconds from the end of the commanded movement"></svg>
+<label>Inspect a callback<input type="range" id="cursor" min="0" max="30" value="0" step="1"></label>
+<output id="reading" for="cursor"></output>
+<figcaption id="caption"></figcaption>
+</figure>
+<p id="help" class="footer"></p>
+<small>Local report · No audio or network connection required. Trials using different profiles can share the same source.</small>
+</main>
+<script>
+const data=__DATA__;
+const get=id=>document.getElementById(id);
+const group=get('group'),bucket=get('bucket'),mode=get('mode'),trial=get('trial'),plot=get('plot'),cursor=get('cursor');
+const modes={standard:'Pro Standard',prostrong:'Pro Strong',basic:'Basic'};
+let list=[],active,errors=false,screen;
+function updateGroups(){
+ const items=data.filter(a=>a.group===group.value&&(!mode.value||mode.value===a.mode));
+ const kinds=[...new Set(items.map(a=>a.bucket))];
+ const was=bucket.value;
+ bucket.replaceChildren(new Option('All outcomes',''),...kinds.map(k=>new Option(k+' ('+items.filter(a=>a.bucket===k).length+')',k)));
+ bucket.value=kinds.includes(was)?was:'';
+ selectList();
+}
+function selectList(){
+ list=data.filter(a=>a.group===group.value&&(!bucket.value||bucket.value===a.bucket)&&(!mode.value||mode.value===a.mode));
+ trial.replaceChildren(...list.map((r,i)=>new Option(r.title+' · '+modes[r.mode]+' · '+r.bucket,i)));
+ trial.selectedIndex=0; loadTrial();
+}
+function loadTrial(){
+ active=list[trial.selectedIndex];
+ const gen=active.group==='Generated',rows=active.data;
+ get('title').textContent=active.title;
+ get('position').textContent=(trial.selectedIndex+1)+' / '+list.length;
+ get('setup').textContent=active.setup+' · '+modes[active.mode]+' · '+active.bucket;
+ get('ref').textContent=gen?'Imposed pitch':'Paired guide';
+ get('band').textContent='±'+active.tolerance+' c · 100–600 ms';
+ get('caption').textContent=gen?'The imposed pitch is known. A hold requires every callback within the band from 100 ms to just before 600 ms.':'The guide comes from an unturned recording mapped to the same source time. A departure requires three consecutive misses after three hits. A missing value breaks the run.';
+ get('help').textContent=gen?(active.comment||'243 waveforms, three profiles each. A large error remains on signal 5 in Standard. Signals 15 and 139 show the handoff after sustained modulation.'):(active.comment||'The three avoided departures share an E1 piano, a trajectory and different profiles. The guide can drift. The separate spectrum estimate in the readout provides another imperfect reference.');
+ cursor.max=rows.length-1;
+ cursor.value=rows.reduce((a,r,i)=>Math.abs(r[0]-active.focus)<Math.abs(rows[a][0]-active.focus)?i:a,0);
+ draw();
+}
+function draw(){
+ const rows=active.data.map(row=>row.map((v,i)=>i===0||!errors?v:v===null||row[1]===null?null:v-row[1]));
+ const width=Math.max(310,plot.clientWidth),h=width<520?295:342,l=57,r=14,t=32,b=h-43;
+ plot.setAttribute('viewBox','0 0 '+width+' '+h);
+ const min=rows[0][0],max=rows[rows.length-1][0],band=active.tolerance;
+ const x=v=>l+(v-min)*(width-l-r)/(max-min);
+ const values=rows.flatMap(a=>a.slice(1,4)).filter(Number.isFinite);
+ const spread=Math.max(.75,Math.max(...values)-Math.min(...values),2*band);
+ const lo=Math.min(...values)-spread*.15,hi=Math.max(...values)+spread*.15;
+ const y=v=>b-(v-lo)*(b-t)/(hi-lo);
+ let html='';
+ const label=(u,v,z,a='middle')=>'<text x="'+u+'" y="'+v+'" text-anchor="'+a+'">'+z+'</text>';
+ const line=(u,v,w,j,c)=>'<line x1="'+u+'" y1="'+v+'" x2="'+w+'" y2="'+j+'" stroke="'+c+'"/>';
+ html+=label(3,14,errors?'Error (cents)':'Pitch offset (cents)','start');
+ for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4;html+=line(l,y(v),width-r,y(v),'#dbe4df')+label(l-8,y(v)+4,v.toFixed(spread<6?2:1),'end')}
+ for(let i=Math.ceil(min/100)*100;i<max;i+=100){
+  html+=line(x(i),t,x(i),b,i===0?'#809688':'#e5eae8');
+  if(width>550||i%200===0)html+=label(x(i),b+16,i);
+ }
+ html+=label((width+l-r)/2,h-4,'Time from stop (ms)');
+ const points=(v,offset=0)=>x(v[0])+','+y(Math.min(hi,Math.max(lo,v[1]+offset)));
+ for(let i=1;i<rows.length;i++){
+  const a=rows[i-1],q=rows[i];
+  if(a[0]<100||q[0]>600||a[1]===null||q[1]===null)continue;
+  html+='<polygon fill="#d7ede1" points="'+[points(a,band),points(q,band),points(q,-band),points(a,-band)].join(' ')+'"/>';
+ }
+ const idx=Number(cursor.value),pos=rows[idx];
+ html+=line(x(pos[0]),t,x(pos[0]),b,'#3a534d');
+ for(const [k,c] of [[2,'#c66219'],[3,'#0068b7'],[1,'#30453d']]){
+  let path='',move=true;
+  for(const v of rows){if(v[k]===null){move=true;continue}path+=(move?'M':'L')+x(v[0])+' '+y(v[k])+' ';move=false}
+  html+='<path fill="none" stroke="'+c+'" stroke-width="'+(k===1?1.7:k===2?3.8:2.15)+'" '+(k===1?'stroke-dasharray="5 4"':'')+' d="'+path+'"/>';
+  if(pos[k]!==null)html+='<circle cx="'+x(pos[0])+'" cy="'+y(pos[k])+'" r="'+(k===2?5:3.5)+'" fill="'+c+'" stroke="white"/>';
+ }
+ plot.innerHTML=html;
+ const fmt=v=>Number.isFinite(v)?v.toFixed(3)+' c':'—';
+ get('reading').textContent=pos[0].toFixed(1)+' ms  ·  Guide '+fmt(active.data[idx][1])+(errors?'  ·  Errors':'')+'  ·  dev4 '+fmt(pos[2])+'  ·  dev5 '+fmt(pos[3])+(pos.length>4?'  ·  Spectrum '+fmt(pos[4]):'');
+ screen={rows,x};
+}
+function move(dir){trial.selectedIndex=(trial.selectedIndex+dir+list.length)%list.length;loadTrial()}
+group.onchange=mode.onchange=updateGroups;
+bucket.onchange=selectList;trial.onchange=loadTrial;
+get('prev').onclick=()=>move(-1);get('next').onclick=()=>move(1);
+get('view').onclick=()=>{errors=!errors;get('view').textContent=errors?'Show pitch':'Show error';get('view').setAttribute('aria-pressed',String(errors));draw()};
+cursor.oninput=draw;window.onresize=draw;
+plot.onpointerdown=e=>{const s=screen,p=e.clientX-plot.getBoundingClientRect().left;cursor.value=s.rows.reduce((i,v,j)=>Math.abs(s.x(v[0])-p)<Math.abs(s.x(s.rows[i][0])-p)?j:i,0);draw()};
+function inspect(where){
+ const r=data.find(where);
+ group.value=r.group;mode.value=r.mode;bucket.value='';updateGroups();
+ trial.selectedIndex=list.indexOf(r);loadTrial();
+}
+get('recovered').onclick=()=>inspect(r=>r.bucket==='Departure avoided'&&r.mode==='standard');
+get('unresolved').onclick=()=>inspect(r=>r.title.startsWith('orch_harp_031_mp_f9fa1a · slow')&&r.mode==='standard');
+get('accordion').onclick=()=>inspect(r=>r.title.startsWith('plk_acc_064_009 · through')&&r.mode==='standard');
+get('severe').onclick=()=>{
+ group.value='Recorded';mode.value='';updateGroups();bucket.value='Over 5 c in dev4';selectList();
+};
+get('expiry').onclick=()=>inspect(r=>r.seed===104&&r.mode==='standard');
+get('drift').onclick=()=>inspect(r=>r.seed===139&&r.mode==='prostrong');
+get('plateau').onclick=()=>inspect(r=>r.seed===15&&r.mode==='basic');
+updateGroups();
+</script></body></html>

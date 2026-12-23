@@ -1,0 +1,10 @@
+confirmed_ms 727 [54147.818 53718.818] lower 3 higher 0 gain 0 lost 0
+final_confirmation 723 [55617.006 54330.863] lower 5 higher 0 gain 3 lost 0
+three1 729 [6. 1.] lower 5 higher 0 gain 0 lost 0
+three5 729 [0. 0.] lower 0 higher 0 gain 0 lost 0
+dev4_anchor_@_three1 727 [6. 1.] lower 5 higher 0 gain 0 lost 0
+dev5_anchor_@_three1 727 [9. 1.] lower 8 higher 0 gain 0 lost 0
+dev4_anchor_@_three5 727 [0. 0.] lower 0 higher 0 gain 0 lost 0
+dev5_anchor_@_three5 727 [0. 0.] lower 0 higher 0 gain 0 lost 0
+dev4_anchor_@_max 727 [164.591 152.794] lower 8 higher 0 gain 0 lost 0
+dev5_anchor_@_max 727 [170.589 153.927] lower 11 higher 0 gain 0 lost 0

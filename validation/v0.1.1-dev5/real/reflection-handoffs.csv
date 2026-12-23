@@ -1,0 +1,6 @@
+id,path,mode,family,amount,run,first_ms,last_ms,changed,matched,max_abs_change,last_change,dev4_abs_sum,dev5_abs_sum,improved,worse,dev4_over5,dev5_over5,raw_hops,raw_first,raw_max,prior_raw_max,observed_hops,recoil1,recoil5,first_recoil,recoil_max,error_growth_max
+orch_harp_031_mp_f9fa1a,quick,prostrong,Plucked,10.0,1,224.58333,224.58333,1,1,0.50978,0.50978,7.79512,7.28534,1,0,1,1,4,0.47133,0.59554,0.08576,4,0,0,,0.59554,0.5043
+orch_harp_031_mp_f9fa1a,pause,basic,Plucked,10.0,1,219.58333,219.58333,1,1,0.59596,0.59596,2.11039,1.51443,1,0,0,0,4,0.51842,0.54321,-0.05276,4,0,0,,0.54321,0.49929
+iop_sopsax_novib_ff_c5b5_073,reverse,standard,Woodwind,10.0,1,445.98639,445.98639,1,1,2.0,2.0,1.28622,0.71378,1,0,0,0,4,0.99518,0.99518,-1.00482,4,0,0,,0.99518,-0.38144
+iop_sopsax_novib_ff_c5b5_073,reverse,prostrong,Woodwind,10.0,1,445.98639,445.98639,1,1,2.0,2.0,1.28539,0.71461,1,0,0,0,4,0.99518,0.99518,-1.00482,4,0,0,,0.99518,-0.38314
+iop_sopsax_novib_ff_c5b5_073,reverse,basic,Woodwind,10.0,1,445.98639,445.98639,1,1,2.0,2.0,1.28539,0.71461,1,0,0,0,4,0.99518,0.99518,-1.00482,4,0,0,,0.99518,-0.38314

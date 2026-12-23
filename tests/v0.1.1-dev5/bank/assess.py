@@ -1,0 +1,251 @@
+"""Compare dev5 frequency, labels, onset and all four harmonic tracks with dev4."""
+from argparse import ArgumentParser
+from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
+from pathlib import Path
+import gzip
+import json
+import math
+import shutil
+
+import numpy as np
+from reference import CORE, OLD, REF, baseline, batches, check_base, content_hash, ident, read, write
+import compare
+import contextual
+import stiffness
+import natural
+import boundary
+from statistics import median
+import rings
+from displacements import score
+from peaks import partials
+
+
+def relabel(root, dest, names):
+    # Legacy pairing tools write dev1 and dev2 for the two input columns.
+    for name in names:
+        header, body = (root/name).read_bytes().split(b'\n',1)
+        header=header.replace(b'dev2',b'dev5').replace(b'dev1',b'dev4')
+        (dest/name).write_bytes(header+b'\n'+body)
+
+
+def controls(out, dest):
+    mapping={r['candidate']:r['baseline'] for r in read(baseline.REF/'control-hashes.csv')}
+    hashes, diffs = [], []
+    for r in read(REF/'control-hashes.csv'):
+        table=r['table']
+        left=out.parent/'base'/mapping[table]
+        right=out/table
+        assert content_hash(left)==r['dev4']
+        sha=content_hash(right)
+        changes=0
+        if sha!=r['dev4']:
+            for i,(a,b) in enumerate(zip(read(left),read(right),strict=True)):
+                assert list(a)==list(b)
+                changes+=int(a!=b)
+                for name in a:
+                    if a[name]!=b[name]:
+                        diffs.append(dict(table=table,row=i,column=name,dev4=a[name],dev5=b[name]))
+        hashes.append(dict(table=table,dev4=r['dev4'],dev5=sha,exact=int(r['dev4']==sha),changed_rows=changes))
+    write(dest/'control-hashes.csv',hashes)
+    write(dest/'control-differences.csv',diffs,'table row column dev4 dev5'.split())
+    compare.BASE = out.parent/'base'
+    compare.controls(out)
+    relabel(out,dest,['control-groups.csv','control-changes.csv','controls.csv'])
+    n=sum({r['test']:int(r['trials']) for r in read(out/'controls.csv')}.values())
+    assert n==24693
+
+
+def pitch_guides(folder, dest, edits, observed):
+    @lru_cache(maxsize=10)
+    def signal(clip):
+        return np.fromfile(folder/(clip+'-48000-direct'),dtype='<f4')[24000:].astype(float)
+
+    @lru_cache(maxsize=4096)
+    def guides(clip, t):
+        nominal=440*2**((int(compare.suite.catalog[clip]['midi'])-69)/12)
+        long=score.reference(clip,round(t,4),nominal,signal(clip))['guide']
+        short=partials(signal(clip),t,nominal)
+        root=short.get(1)
+        count=sum(abs(natural.cents(v,root))<=5 for v in short.values()) if root else 0
+        return long, root if count>=2 else None, count
+
+    contextual.review(dest, edits, observed, signal, guides)
+    stiffness.audit(dest, signal, contextual.spectrum)
+    at=defaultdict(dict)
+    rows=[]
+    edges=[]
+    for e in edits:
+        at[ident(e)][int(e['sample'])]=e
+        clip=e['id']
+        t=1000*((int(e['sample'])-int(e['pad']))/int(e['rate'])-.5)
+        hop=1000*(1050/44100 if e['rate']=='44100' else 1144/48000)
+        detail=e.copy()
+        for prefix,dt in [('',0),('center_',1.5*hop)]:
+            long,short,count=guides(clip,t-dt)
+            detail[prefix+'orders']=count
+            for src,f in [('long',long),('short',short)]:
+                detail[prefix+src+'_hz']=f or ''
+                for version in ('dev4','dev5'):
+                    detail[prefix+src+'_'+version]=natural.cents(e[version+'_hz'],f) if f else ''
+        rows.append(detail)
+        # Only for clip boundaries. Check consistency of three or more upper
+        # orders across each pair of shorter analysis widths.
+        if t<80 or t>float(compare.suite.catalog[clip]['available_ms'])-80:
+            center=round(48*t)
+            nominal=440*2**((int(compare.suite.catalog[clip]['midi'])-69)/12)
+            spectra={n:boundary.spectrum(signal(clip),center,n,nominal) for n in (12,16,18)}
+            for a,b in [(12,16),(16,18)]:
+                l,r=spectra[a],spectra[b]
+                vals={i:math.sqrt(l[i]*r[i]) for i in l.keys() & r.keys()
+                      if abs(natural.cents(l[i],r[i]))<=5}
+                if not vals:
+                    continue
+                f=median(vals.values())
+                paired=[v for v in vals.values() if abs(natural.cents(v,f))<=5]
+                ref=median(paired) if len(paired)>=3 else None
+                edges.append(dict(**e,left_ms=a,right_ms=b,
+                               **{f'order{k}':vals.get(k,'') for k in range(2,6)},
+                               count=len(paired),guide_hz=ref or '',
+                               dev4_c=natural.cents(e['dev4_hz'],ref) if ref else '',
+                               dev5_c=natural.cents(e['dev5_hz'],ref) if ref else ''))
+    if edges:
+        write(dest/'edges.csv',edges)
+
+    summary=[]
+    if rows:
+        write(dest/'local.csv',rows)
+    groups=defaultdict(list)
+    for e in rows:
+        groups['all','all'].append(e)
+        for key in ('family','id','mode','rate','route','band'):
+            groups[key,e[key]].append(e)
+    for (axis,value),items in groups.items():
+        for prefix in ['long','short','center_long','center_short']:
+            group=[r for r in items if r[prefix+'_hz']]
+            stats=natural.statistics(group,prefix+'_dev4',prefix+'_dev5')
+            summary.append(dict(axis=axis,value=value,guide=prefix,changed=len(items),
+                        **{k.replace('dev3','dev5').replace('dev2','dev4'):v for k,v in stats.items()}))
+    if summary:
+        write(dest/'local-summary.csv',summary)
+        print('Guide checks',summary[:4])
+    events=[]
+    for key,items in at.items():
+        data=observed[key]
+        x,y=data[:,2].copy(),data[:,2]
+        for i,n in enumerate(data[:,0].astype(int)):
+            if n in items:
+                assert items[n]['dev5_hz']==y[i]
+                x[i]=items[n]['dev4_hz']
+        for seq in natural.contiguous(np.flatnonzero(x!=y)):
+            lo,hi=seq[0]-1,seq[-1]+1
+            valid=lo>=0 and hi<len(data) and min(y[lo:hi+1])>0 and len(np.unique(data[lo:hi+1,3]))==1
+            def excursion(f):
+                if not valid:
+                    return ''
+                a,b=sorted((f[lo],f[hi]))
+                return max(natural.cents(max(f[lo:hi+1]),b),natural.cents(a,min(f[lo:hi+1])))
+            events.append(dict(zip(rings.KEY,key))|dict(first=int(data[lo+1,0]),last=int(data[hi-1,0]),
+                        frames=len(seq),supported=int(valid),dev4_c=excursion(x),dev5_c=excursion(y)))
+    if events:
+        write(dest/'excursions.csv',events)
+
+
+def inspect(a,out,dest,core):
+    cache=a.root/'lab/cache'/core
+    changes={ident(r):r for r in read(out/'changed-streams.csv')}
+    jobs=[]
+    observed={}
+    count=0
+    pcm=a.root/'lab/pcm'
+    assert rings.sha(a.base_core.read_bytes())==CORE
+    players=[rings.player(a.base_app,a.base_core,a.root/'reference'),
+             rings.player(a.app,a.root/'native/core.a',a.root/'candidate')]
+    for name,rows in batches(out/'runs.csv.gz'):
+        f=cache/name
+        assert not f.is_symlink() and f.stat().st_nlink==1
+        chunks=gzip.decompress(f.read_bytes()).strip().split(b'\n\n')
+        for r,raw in zip(rows,chunks,strict=True):
+            assert rings.sha(raw)==r['sha']
+            count+=1
+            k=ident(r)
+            if k in changes:
+                assert changes[k]['dev2']==r['sha']
+                jobs.append((dict(r,sha=changes[k]['dev1']),r['sha'],pcm,players))
+                observed[k]=np.loadtxt(raw.splitlines(),delimiter=',',skiprows=1,ndmin=2)
+    assert count==69390 and len(jobs)==len(changes)
+    checks,edits=[],[]
+    with ThreadPoolExecutor(a.jobs) as pool:
+        for status,deltas in pool.map(rings.check,jobs):
+            assert status['rings1']==status['rings2']
+            status.update(dev4=status.pop('dev1'),dev5=status.pop('dev2'),
+                          rings_dev4=status.pop('rings1'),rings_dev5=status.pop('rings2'))
+            checks.append(status)
+            for e in deltas:
+                e.update(dev4_hz=e.pop('dev1_hz'),dev5_hz=e.pop('dev2_hz'))
+                edits.append(e)
+    write(dest/'rings.csv',checks,list(rings.KEY)+'family band note dev4 dev5 hops rings_dev4 rings_dev5 ring_changed changes'.split())
+    write(dest/'changed.csv',edits,list(rings.KEY)+'family band note sample ms dev4_hz dev5_hz target_hz delta_cents'.split())
+    print('Pitch changes',len(edits),'streams',len(checks),'ring callbacks',sum(r['hops'] for r in checks),flush=True)
+    pitch_guides(pcm,dest,edits,observed)
+    groups=[]
+    left={r['value']:r for r in read(REF/'summary.csv') if r['panel']=='all' and r['axis']=='family'}
+    pairs=list(read(dest/'bank-pairs.csv'))
+    for r in read(dest/'summary.csv'):
+        if r['panel']!='all' or r['axis']!='family':
+            continue
+        family=r['value']
+        v=left[family]
+        part=[p for p in pairs if p['axis']=='family' and p['value']==family]
+        item=dict(family=family,trials=r['trials'],clips=r['clips'],upstream=r['upstream'],frames=r['frames'])
+        for k in ('lock','empty','bad_run','oct_run','blank','off'):
+            item['dev4_'+k],item['dev5_'+k]=v[k],r[k]
+        for k in ('changed_streams','changed_labels','changed_ticks','changed_onsets'):
+            item[k]=sum(int(p[k]) for p in part)
+        item['pitch_edits']=sum(e['family']==family for e in edits)
+        groups.append(item)
+    assert len(groups)==8 and sum(int(r['trials']) for r in groups)==69390
+    write(dest/'families.csv',groups)
+
+
+def audit(a):
+    out=a.root/'results'
+    dest=a.root/'compact'
+    dest.mkdir(exist_ok=True)
+    core=rings.sha((a.root/'native/core.a').read_bytes())
+    assert core==json.loads((out/'probes/run.json').read_text())['core_sha256']
+    assert core==json.loads((out/'acoustic/v018.json').read_text())['core']
+    assert core==rings.sha((a.root/'tailbin/core.a').read_bytes())
+    assert content_hash(out/'inputs.csv.gz')==content_hash(REF/'inputs.csv.gz')
+    check_base(a.root/'base/bank')
+    receipt=[]
+    for r in read(REF/'paired-hashes.csv'):
+        v=content_hash(out/r['table'])
+        receipt.append(dict(table=r['table'],dev4=r['dev4'],dev5=v,exact=int(v==r['dev4'])))
+    write(dest/'paired-hashes.csv',receipt)
+    for name in ('inputs.csv.gz','probes/run.json','acoustic/v018.json','paired-change.csv',
+                 'summary.csv','decay.csv','bass-summary.csv','level-summary.csv','error-summary.csv'):
+        (dest/name).parent.mkdir(exist_ok=True)
+        shutil.copyfile(out/name,dest/name)
+    compare.BASE=a.root/'base'
+    compare.bank(out)
+    compare.precision(out)
+    relabel(out,dest,['changed-streams.csv','changed-arrivals.csv','changed-labels.csv',
+                      'bank-pairs.csv','guide-changes.csv','guide-summary.csv'])
+    controls(out,dest)
+    inspect(a,out,dest,core)
+    contextual.acoustic(a,out,dest)
+    import returns
+    returns.compare(a.root,dest,core)
+    import instruments
+    instruments.compare(a.root/"base/bank",out,dest)
+    print('Verified 69,390 primary and 24,693 auxiliary trials. Native core',core,flush=True)
+
+
+if __name__=='__main__':
+    p=ArgumentParser(description=__doc__)
+    for arg in ['root','app','base-app','base-core']:
+        p.add_argument('--'+arg,type=Path,required=True)
+    p.add_argument('--jobs',type=int,default=2)
+    audit(p.parse_args())

@@ -1,0 +1,5 @@
+table,axis,value,ticks,lower_error,higher_error,dev4_mae,dev5_mae,gained_1,lost_1,gained_5,lost_5
+bass-errors.csv.gz,band,A0-B1,1,1,0,4.2409,3.8899,0,0,0,0
+bass-errors.csv.gz,family,Piano,1,1,0,4.2409,3.8899,0,0,0,0
+bass-errors.csv.gz,mode,standard,1,1,0,4.2409,3.8899,0,0,0,0
+bass-errors.csv.gz,total,all,1,1,0,4.2409,3.8899,0,0,0,0

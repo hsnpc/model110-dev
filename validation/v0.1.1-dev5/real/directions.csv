@@ -1,0 +1,163 @@
+version,family,metric,eligible_on_both_required,pairs,rising,falling,both,rising_only,falling_only,neither
+dev4,All,arrived,0,1440,836,874,760,76,114,490
+dev4,All,eligible_after,0,1440,799,830,718,81,112,529
+dev4,All,departed,1,718,108,110,26,82,84,526
+dev4,All,over1_run,1,718,49,53,5,44,48,621
+dev4,All,over5_run,1,718,3,8,0,3,8,707
+dev4,All,terminal3,0,1440,702,722,577,125,145,593
+dev4,All,hold,0,1440,186,263,118,68,145,1109
+dev4,All,hold1,0,1440,452,544,388,64,156,832
+dev4,All,hold5,0,1440,848,890,786,62,104,488
+dev4,Bowed,arrived,0,180,75,71,58,17,13,92
+dev4,Bowed,eligible_after,0,180,74,70,58,16,12,94
+dev4,Bowed,departed,1,58,21,9,4,17,5,32
+dev4,Bowed,over1_run,1,58,0,3,0,0,3,55
+dev4,Bowed,over5_run,1,58,0,0,0,0,0,58
+dev4,Bowed,terminal3,0,180,41,50,30,11,20,119
+dev4,Bowed,hold,0,180,9,22,6,3,16,155
+dev4,Bowed,hold1,0,180,56,57,54,2,3,121
+dev4,Bowed,hold5,0,180,73,82,71,2,11,96
+dev4,Brass,arrived,0,180,112,119,108,4,11,57
+dev4,Brass,eligible_after,0,180,112,114,103,9,11,57
+dev4,Brass,departed,1,103,20,23,2,18,21,62
+dev4,Brass,over1_run,1,103,12,21,0,12,21,70
+dev4,Brass,over5_run,1,103,3,5,0,3,5,95
+dev4,Brass,terminal3,0,180,86,74,62,24,12,82
+dev4,Brass,hold,0,180,9,27,6,3,21,150
+dev4,Brass,hold1,0,180,31,36,22,9,14,135
+dev4,Brass,hold5,0,180,84,81,69,15,12,84
+dev4,Free reed,arrived,0,180,120,136,112,8,24,36
+dev4,Free reed,eligible_after,0,180,115,113,103,12,10,55
+dev4,Free reed,departed,1,103,13,16,11,2,5,85
+dev4,Free reed,over1_run,1,103,2,3,0,2,3,98
+dev4,Free reed,over5_run,1,103,0,0,0,0,0,103
+dev4,Free reed,terminal3,0,180,107,125,101,6,24,49
+dev4,Free reed,hold,0,180,44,61,36,8,25,111
+dev4,Free reed,hold1,0,180,83,103,71,12,32,65
+dev4,Free reed,hold5,0,180,129,148,122,7,26,25
+dev4,Organ,arrived,0,180,129,135,124,5,11,40
+dev4,Organ,eligible_after,0,180,125,132,119,6,13,42
+dev4,Organ,departed,1,119,2,4,2,0,2,115
+dev4,Organ,over1_run,1,119,0,0,0,0,0,119
+dev4,Organ,over5_run,1,119,0,0,0,0,0,119
+dev4,Organ,terminal3,0,180,128,125,118,10,7,45
+dev4,Organ,hold,0,180,38,39,18,20,21,121
+dev4,Organ,hold1,0,180,62,77,54,8,23,95
+dev4,Organ,hold5,0,180,126,124,112,14,12,42
+dev4,Piano,arrived,0,180,101,117,95,6,22,57
+dev4,Piano,eligible_after,0,180,101,114,92,9,22,57
+dev4,Piano,departed,1,92,15,6,0,15,6,71
+dev4,Piano,over1_run,1,92,15,6,0,15,6,71
+dev4,Piano,over5_run,1,92,0,0,0,0,0,92
+dev4,Piano,terminal3,0,180,85,102,76,9,26,69
+dev4,Piano,hold,0,180,6,30,6,0,24,150
+dev4,Piano,hold1,0,180,45,60,37,8,23,112
+dev4,Piano,hold5,0,180,105,129,105,0,24,51
+dev4,Pitched percussion,arrived,0,180,33,41,33,0,8,139
+dev4,Pitched percussion,eligible_after,0,180,33,41,33,0,8,139
+dev4,Pitched percussion,departed,1,33,0,0,0,0,0,33
+dev4,Pitched percussion,over1_run,1,33,0,0,0,0,0,33
+dev4,Pitched percussion,over5_run,1,33,0,0,0,0,0,33
+dev4,Pitched percussion,terminal3,0,180,32,38,32,0,6,142
+dev4,Pitched percussion,hold,0,180,19,17,17,2,0,161
+dev4,Pitched percussion,hold1,0,180,50,58,47,3,11,119
+dev4,Pitched percussion,hold5,0,180,76,79,69,7,10,94
+dev4,Plucked,arrived,0,180,119,110,92,27,18,43
+dev4,Plucked,eligible_after,0,180,106,104,84,22,20,54
+dev4,Plucked,departed,1,84,11,8,1,10,7,66
+dev4,Plucked,over1_run,1,84,6,3,0,6,3,75
+dev4,Plucked,over5_run,1,84,0,0,0,0,0,84
+dev4,Plucked,terminal3,0,180,108,96,76,32,20,52
+dev4,Plucked,hold,0,180,7,31,4,3,27,146
+dev4,Plucked,hold1,0,180,47,73,45,2,28,105
+dev4,Plucked,hold5,0,180,113,110,107,6,3,64
+dev4,Woodwind,arrived,0,180,147,145,138,9,7,26
+dev4,Woodwind,eligible_after,0,180,133,142,126,7,16,31
+dev4,Woodwind,departed,1,126,26,44,6,20,38,62
+dev4,Woodwind,over1_run,1,126,14,17,5,9,12,100
+dev4,Woodwind,over5_run,1,126,0,3,0,0,3,123
+dev4,Woodwind,terminal3,0,180,115,112,82,33,30,35
+dev4,Woodwind,hold,0,180,54,36,25,29,11,115
+dev4,Woodwind,hold1,0,180,78,80,58,20,22,80
+dev4,Woodwind,hold5,0,180,142,137,131,11,6,32
+dev5,All,arrived,0,1440,836,874,760,76,114,490
+dev5,All,eligible_after,0,1440,799,830,718,81,112,529
+dev5,All,departed,1,718,108,107,26,82,81,529
+dev5,All,over1_run,1,718,49,50,5,44,45,624
+dev5,All,over5_run,1,718,3,8,0,3,8,707
+dev5,All,terminal3,0,1440,702,722,577,125,145,593
+dev5,All,hold,0,1440,186,263,118,68,145,1109
+dev5,All,hold1,0,1440,452,544,388,64,156,832
+dev5,All,hold5,0,1440,848,892,787,61,105,487
+dev5,Bowed,arrived,0,180,75,71,58,17,13,92
+dev5,Bowed,eligible_after,0,180,74,70,58,16,12,94
+dev5,Bowed,departed,1,58,21,9,4,17,5,32
+dev5,Bowed,over1_run,1,58,0,3,0,0,3,55
+dev5,Bowed,over5_run,1,58,0,0,0,0,0,58
+dev5,Bowed,terminal3,0,180,41,50,30,11,20,119
+dev5,Bowed,hold,0,180,9,22,6,3,16,155
+dev5,Bowed,hold1,0,180,56,57,54,2,3,121
+dev5,Bowed,hold5,0,180,73,82,71,2,11,96
+dev5,Brass,arrived,0,180,112,119,108,4,11,57
+dev5,Brass,eligible_after,0,180,112,114,103,9,11,57
+dev5,Brass,departed,1,103,20,23,2,18,21,62
+dev5,Brass,over1_run,1,103,12,21,0,12,21,70
+dev5,Brass,over5_run,1,103,3,5,0,3,5,95
+dev5,Brass,terminal3,0,180,86,74,62,24,12,82
+dev5,Brass,hold,0,180,9,27,6,3,21,150
+dev5,Brass,hold1,0,180,31,36,22,9,14,135
+dev5,Brass,hold5,0,180,84,81,69,15,12,84
+dev5,Free reed,arrived,0,180,120,136,112,8,24,36
+dev5,Free reed,eligible_after,0,180,115,113,103,12,10,55
+dev5,Free reed,departed,1,103,13,16,11,2,5,85
+dev5,Free reed,over1_run,1,103,2,3,0,2,3,98
+dev5,Free reed,over5_run,1,103,0,0,0,0,0,103
+dev5,Free reed,terminal3,0,180,107,125,101,6,24,49
+dev5,Free reed,hold,0,180,44,61,36,8,25,111
+dev5,Free reed,hold1,0,180,83,103,71,12,32,65
+dev5,Free reed,hold5,0,180,129,149,122,7,27,24
+dev5,Organ,arrived,0,180,129,135,124,5,11,40
+dev5,Organ,eligible_after,0,180,125,132,119,6,13,42
+dev5,Organ,departed,1,119,2,4,2,0,2,115
+dev5,Organ,over1_run,1,119,0,0,0,0,0,119
+dev5,Organ,over5_run,1,119,0,0,0,0,0,119
+dev5,Organ,terminal3,0,180,128,125,118,10,7,45
+dev5,Organ,hold,0,180,38,39,18,20,21,121
+dev5,Organ,hold1,0,180,62,77,54,8,23,95
+dev5,Organ,hold5,0,180,126,124,112,14,12,42
+dev5,Piano,arrived,0,180,101,117,95,6,22,57
+dev5,Piano,eligible_after,0,180,101,114,92,9,22,57
+dev5,Piano,departed,1,92,15,3,0,15,3,74
+dev5,Piano,over1_run,1,92,15,3,0,15,3,74
+dev5,Piano,over5_run,1,92,0,0,0,0,0,92
+dev5,Piano,terminal3,0,180,85,102,76,9,26,69
+dev5,Piano,hold,0,180,6,30,6,0,24,150
+dev5,Piano,hold1,0,180,45,60,37,8,23,112
+dev5,Piano,hold5,0,180,105,129,105,0,24,51
+dev5,Pitched percussion,arrived,0,180,33,41,33,0,8,139
+dev5,Pitched percussion,eligible_after,0,180,33,41,33,0,8,139
+dev5,Pitched percussion,departed,1,33,0,0,0,0,0,33
+dev5,Pitched percussion,over1_run,1,33,0,0,0,0,0,33
+dev5,Pitched percussion,over5_run,1,33,0,0,0,0,0,33
+dev5,Pitched percussion,terminal3,0,180,32,38,32,0,6,142
+dev5,Pitched percussion,hold,0,180,19,17,17,2,0,161
+dev5,Pitched percussion,hold1,0,180,50,58,47,3,11,119
+dev5,Pitched percussion,hold5,0,180,76,79,69,7,10,94
+dev5,Plucked,arrived,0,180,119,110,92,27,18,43
+dev5,Plucked,eligible_after,0,180,106,104,84,22,20,54
+dev5,Plucked,departed,1,84,11,8,1,10,7,66
+dev5,Plucked,over1_run,1,84,6,3,0,6,3,75
+dev5,Plucked,over5_run,1,84,0,0,0,0,0,84
+dev5,Plucked,terminal3,0,180,108,96,76,32,20,52
+dev5,Plucked,hold,0,180,7,31,4,3,27,146
+dev5,Plucked,hold1,0,180,47,73,45,2,28,105
+dev5,Plucked,hold5,0,180,113,111,108,5,3,64
+dev5,Woodwind,arrived,0,180,147,145,138,9,7,26
+dev5,Woodwind,eligible_after,0,180,133,142,126,7,16,31
+dev5,Woodwind,departed,1,126,26,44,6,20,38,62
+dev5,Woodwind,over1_run,1,126,14,17,5,9,12,100
+dev5,Woodwind,over5_run,1,126,0,3,0,0,3,123
+dev5,Woodwind,terminal3,0,180,115,112,82,33,30,35
+dev5,Woodwind,hold,0,180,54,36,25,29,11,115
+dev5,Woodwind,hold1,0,180,78,80,58,20,22,80
+dev5,Woodwind,hold5,0,180,142,137,131,11,6,32

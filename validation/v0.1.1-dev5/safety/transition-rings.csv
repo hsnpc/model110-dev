@@ -1,0 +1,7 @@
+refresh_hz,group,mode,streams,ring_updates,tracked,fallback,changed_tracked,changed_fallback,changed_first,peak_speed_delta
+60,post-vibrato,standard,149,85344,85187,157,45,30,0,1.399304754771335
+60,post-vibrato,prostrong,150,85956,85807,149,16,14,0,0.687323396354504
+60,post-vibrato,basic,150,42978,42978,0,0,0,0,0
+120,post-vibrato,standard,149,170488,170175,313,26,50,0,1.4533016518878208
+120,post-vibrato,prostrong,150,171708,171401,307,8,21,0,0.7002960425926688
+120,post-vibrato,basic,150,85854,85854,0,0,0,0,0

@@ -1,0 +1,49 @@
+--- a/app/src/main/cpp/mono/settling.cpp
++++ b/app/src/main/cpp/mono/settling.cpp
+@@ -188,10 +188,7 @@
+     }
+     // A single unstable fundamental can dominate even with a high
+     // confidence score. The de-stretched group must oppose it.
+-    // A second reliable low order can expose a biased stretch fit.
+-    // Leave fast re-centering to the ordinary tracker.
+-    if (root > 0.60 && !hop.hardPluckOnset && std::abs(lag) < 3.0 &&
+-        bank.trackOnSlewCrest(0) && bank.trackConfidence(1) < 0.50) {
++    if (root > 0.60 && !hop.hardPluckOnset) {
+         const double low = bank.trackCentsRelativeTo(0, hz);
+         double group;
+         if (std::abs(low) > 8.0 &&
+@@ -207,8 +204,7 @@
+ // applying any weight to it. An amplitude trough invalidates the fit.
+ double splitDrift(const FrontEnd& input, const LockInStrobeBank& bank,
+                   double hz, double gate, double lag) noexcept {
+-    if (bank.trackConfidence(0) <= 0.60 || !bank.trackOnSlewCrest(0) ||
+-        6.0 * hz >= 0.40 * input.rate_) return 0.0;
++    if (bank.trackConfidence(0) <= 0.60 || 6.0 * hz >= 0.40 * input.rate_) return 0.0;
+     const double low = bank.trackCentsRelativeTo(0, hz);
+     double group;
+     if (low * lag <= 0.0 || !upperGroup(bank, hz, 3, 3, 0.0, 0.60, 3, 3.0, 20.0, group) ||
+@@ -217,10 +213,10 @@
+     const double gap = std::abs(group - root.offset);
+     if (root.level <= 4.0 * gate || root.spread >= 1.0 ||
+         std::abs(root.offset) <= 3.0 || std::abs(root.offset) >= 15.0 ||
+-        root.offset * low <= 0.0 || std::abs(root.offset - lag) >= 2.0 ||
++        root.offset * low <= 0.0 || std::abs(root.offset - lag) >= 4.0 ||
+         std::abs(root.offset - low) >= 4.0 || gap <= 6.0 || gap >= 20.0) return 0.0;
+     const auto previous = localSlope(input, input.end_ - 2 * input.hop_, hz);
+-    if (previous.spread >= 1.5 || std::abs(previous.offset - root.offset) >= 0.50 ||
++    if (previous.spread >= 1.5 || std::abs(previous.offset - root.offset) >= 2.0 ||
+         root.level <= 0.80 * previous.level || previous.level <= 0.65 * root.level) return 0.0;
+     return 0.20 * root.offset;
+ }
+@@ -418,11 +414,8 @@
+     const double gate = hop.baseGate;
+     if (!hop.hardPluckOnset && noteTrackHops_ >= 24 && std::abs(lag) <= 35.0 &&
+         followCycle(pitch, guide, gate, continuing)) return;
+-    // Intervening in nearly stationary beating can add a step of
+-    // its own. Only check a clear filter drift away from the guide.
+     if (!continuing && motionOutputHz_ <= 0.0 && hop.turnSupported &&
+         noteTrackHops_ >= 12 && guide * n >= 5.0 * input_.rate_ &&
+-        lag * monoKalman_.vel < 0.0 && std::abs(monoKalman_.vel) > 10.0 &&
+         std::abs(monoKalman_.vel) < 50.0 &&
+         apply(splitDrift(input_, lockIn_, pitch.hz, gate, lag))) return;
+     // The slower multi-partial follower may take over after the correction.

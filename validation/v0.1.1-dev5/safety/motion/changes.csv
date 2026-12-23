@@ -1,0 +1,246 @@
+panel,id,mode,route,path,turn,pad,order,job,clip,ring,rule,family,split,motion,protocol,subset,group,vib,start_shift_ms,end_shift_ms,metric,dev4,dev5
+long-recorded-legacy,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,held_5,0,1
+long-recorded-legacy,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,4,2
+long-recorded-legacy,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,76.992838,75.192838
+long-recorded-legacy,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.834742,276.034742
+long-recorded-legacy,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,2,0
+long-recorded-legacy,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,71.361305,69.561305
+long-recorded-legacy,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.633433,275.833433
+long-recorded-legacy,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,2,0
+long-recorded-legacy,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,71.361305,69.561305
+long-recorded-legacy,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.633433,275.833433
+long-recorded-legacy,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,end_error,37.062116,37.981386
+long-recorded-legacy,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,8
+long-recorded-legacy,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,source_error,91.231223,90.311953
+long-recorded-legacy,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,25.208266,25.938509
+long-recorded-legacy,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,78.652119,76.605166
+long-recorded-legacy,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,29.084984,28.872187
+long-recorded-legacy,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,7
+long-recorded-legacy,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,91.107097,88.99476
+long-recorded-legacy,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,29.416184,29.50062
+long-recorded-legacy,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,7
+long-recorded-legacy,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,91.316432,88.922276
+long-recorded-legacy,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,9,13
+long-recorded-legacy,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,34.332003,32.182978
+long-recorded-legacy,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-legacy,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,84.214536,82.065511
+long-recorded-legacy,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,8,12
+long-recorded-legacy,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,25.475972,23.332593
+long-recorded-legacy,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-legacy,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,78.510641,76.367261
+long-recorded-legacy,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,5,9
+long-recorded-legacy,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,27.862169,25.705285
+long-recorded-legacy,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-legacy,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,79.796433,77.63955
+long-recorded-legacy,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,end_error,49.63973,49.963478
+long-recorded-legacy,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,source_error,34.387835,34.064087
+long-recorded-legacy,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,end_error,49.372457,49.696204
+long-recorded-legacy,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,source_error,34.387835,34.064087
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,4,3
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,39.353421,38.749352
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,185.191185,184.587116
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,held_5,0,1
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,3,2
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,100.973357,100.517559
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,54.242034,53.786237
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,6,5
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,103.759484,103.155576
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,58.556532,57.952625
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,end_error,166.636161,165.736161
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,source_error,116.374056,115.474056
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,end_error,41.09819,40.611874
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,source_error,191.65607,191.169754
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,end_error,87.241895,86.756059
+long-recorded-legacy,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,source_error,43.231557,42.745721
+long-recorded-fixed,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,held_5,0,1
+long-recorded-fixed,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,4,2
+long-recorded-fixed,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,76.992838,75.192838
+long-recorded-fixed,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.834742,276.034742
+long-recorded-fixed,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,2,0
+long-recorded-fixed,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,71.361305,69.561305
+long-recorded-fixed,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.633433,275.833433
+long-recorded-fixed,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,2,0
+long-recorded-fixed,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,71.361305,69.561305
+long-recorded-fixed,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.633433,275.833433
+long-recorded-fixed,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,end_error,37.062116,37.981386
+long-recorded-fixed,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,8
+long-recorded-fixed,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,source_error,91.231223,90.311953
+long-recorded-fixed,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,25.208266,25.938509
+long-recorded-fixed,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,78.652119,76.605166
+long-recorded-fixed,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,29.084984,28.872187
+long-recorded-fixed,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,7
+long-recorded-fixed,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,91.107097,88.99476
+long-recorded-fixed,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,29.416184,29.50062
+long-recorded-fixed,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,7
+long-recorded-fixed,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,91.316432,88.922276
+long-recorded-fixed,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,9,13
+long-recorded-fixed,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,34.332003,32.182978
+long-recorded-fixed,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-fixed,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,84.214536,82.065511
+long-recorded-fixed,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,8,12
+long-recorded-fixed,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,25.475972,23.332593
+long-recorded-fixed,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-fixed,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,78.510641,76.367261
+long-recorded-fixed,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,5,9
+long-recorded-fixed,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,27.862169,25.705285
+long-recorded-fixed,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-fixed,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,79.796433,77.63955
+long-recorded-fixed,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,end_error,49.63973,49.963478
+long-recorded-fixed,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,source_error,34.387835,34.064087
+long-recorded-fixed,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,end_error,49.372457,49.696204
+long-recorded-fixed,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,source_error,34.387835,34.064087
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,4,3
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,39.353421,38.749352
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,185.191185,184.587116
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,held_5,0,1
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,3,2
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,100.973357,100.517559
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,54.242034,53.786237
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,6,5
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,103.759484,103.155576
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,58.556532,57.952625
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,end_error,166.636161,165.736161
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,source_error,116.374056,115.474056
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,end_error,41.09819,40.611874
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,source_error,191.65607,191.169754
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,end_error,87.241895,86.756059
+long-recorded-fixed,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,source_error,43.231557,42.745721
+long-recorded-own,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,held_5,0,1
+long-recorded-own,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,4,2
+long-recorded-own,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,76.992838,75.192838
+long-recorded-own,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.834742,276.034742
+long-recorded-own,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,2,0
+long-recorded-own,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,71.361305,69.561305
+long-recorded-own,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.633433,275.833433
+long-recorded-own,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,end_over5,2,0
+long-recorded-own,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,end_error,71.361305,69.561305
+long-recorded-own,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,source_error,277.633433,275.833433
+long-recorded-own,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,end_error,37.062116,37.981386
+long-recorded-own,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,8
+long-recorded-own,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,source_error,91.231223,90.311953
+long-recorded-own,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,25.208266,25.938509
+long-recorded-own,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,78.652119,76.605166
+long-recorded-own,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,29.084984,28.872187
+long-recorded-own,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,7
+long-recorded-own,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,91.107097,88.99476
+long-recorded-own,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,end_error,29.416184,29.50062
+long-recorded-own,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_ok5,6,7
+long-recorded-own,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,source_error,91.316432,88.922276
+long-recorded-own,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,9,13
+long-recorded-own,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,34.332003,32.182978
+long-recorded-own,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-own,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,84.214536,82.065511
+long-recorded-own,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,8,12
+long-recorded-own,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,25.475972,23.332593
+long-recorded-own,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-own,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,78.510641,76.367261
+long-recorded-own,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,end_ok,5,9
+long-recorded-own,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,end_error,27.862169,25.705285
+long-recorded-own,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,later_loss,1,0
+long-recorded-own,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,source_error,79.796433,77.63955
+long-recorded-own,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,end_error,49.63973,49.963478
+long-recorded-own,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,source_error,34.387835,34.064087
+long-recorded-own,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,end_error,49.372457,49.696204
+long-recorded-own,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,source_error,34.387835,34.064087
+long-recorded-own,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,4,3
+long-recorded-own,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,39.353421,38.749352
+long-recorded-own,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,185.191185,184.587116
+long-recorded-own,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,held_5,0,1
+long-recorded-own,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,3,2
+long-recorded-own,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,100.973357,100.517559
+long-recorded-own,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,54.242034,53.786237
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_over5,6,5
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,end_error,103.759484,103.155576
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,source_error,58.556532,57.952625
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,end_error,166.636161,165.736161
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,source_error,116.374056,115.474056
+long-recorded-own,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,end_error,41.09819,40.611874
+long-recorded-own,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,source_error,191.65607,191.169754
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,end_error,87.241895,86.756059
+long-recorded-own,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,source_error,43.231557,42.745721
+final-held,meta_028_1,standard,,through,,,,,,,held,Piano,reserved,,,,,,,,departed,1,0
+final-held,meta_028_1,standard,,through,,,,,,,held,Piano,reserved,,,,,,,,suffix_confirm_ms,572.971,358.685
+final-held,meta_028_1,prostrong,,through,,,,,,,held,Piano,reserved,,,,,,,,departed,1,0
+final-held,meta_028_1,basic,,through,,,,,,,held,Piano,reserved,,,,,,,,departed,1,0
+final-held,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,held,Plucked,reserved,,,,,,,,early_over5,4,3
+final-held_1,meta_028_1,standard,,through,,,,,,,held_1,Piano,reserved,,,,,,,,departed,1,0
+final-held_1,meta_028_1,standard,,through,,,,,,,held_1,Piano,reserved,,,,,,,,suffix_confirm_ms,572.971,358.685
+final-held_1,meta_028_1,prostrong,,through,,,,,,,held_1,Piano,reserved,,,,,,,,departed,1,0
+final-held_1,meta_028_1,basic,,through,,,,,,,held_1,Piano,reserved,,,,,,,,departed,1,0
+final-held_1,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,held_1,Plucked,reserved,,,,,,,,early_over5,4,3
+final-held_5,plk_acc_064_009,standard,,through,,,,,,,held_5,Free reed,reserved,,,,,,,,held,0,1
+final-held_5,plk_acc_064_009,standard,,through,,,,,,,held_5,Free reed,reserved,,,,,,,,departed,1,0
+final-held_5,plk_acc_064_009,standard,,through,,,,,,,held_5,Free reed,reserved,,,,,,,,late_or_recovered,1,0
+final-held_5,plk_acc_064_009,prostrong,,through,,,,,,,held_5,Free reed,reserved,,,,,,,,suffix_confirm_ms,414.24,152.336
+final-held_5,plk_acc_064_009,basic,,through,,,,,,,held_5,Free reed,reserved,,,,,,,,suffix_confirm_ms,414.24,152.336
+final-held_5,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,held_5,Plucked,reserved,,,,,,,,early_over5,4,3
+final-held_5,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,held_5,Plucked,reserved,,,,,,,,held,0,1
+final-held_5,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,held_5,Plucked,reserved,,,,,,,,late_or_recovered,1,0
+continuity-recorded-first100,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,23.40631,22.943
+continuity-recorded-first100,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,4,3
+continuity-recorded-first100,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,23.00635,22.59752
+continuity-recorded-first100,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,4,3
+continuity-recorded-first100,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,23.39676,22.9336
+continuity-recorded-first100,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,abs_total,36.97904,36.07904
+continuity-recorded-held,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,over5,4,2
+continuity-recorded-held,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,sustained,1,0
+continuity-recorded-held,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,abs_total,76.99284,75.19284
+continuity-recorded-held,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,behind5,4,2
+continuity-recorded-held,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,over5,2,0
+continuity-recorded-held,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,abs_total,71.3613,69.5613
+continuity-recorded-held,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,behind5,2,0
+continuity-recorded-held,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,over5,2,0
+continuity-recorded-held,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,abs_total,71.3613,69.5613
+continuity-recorded-held,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,behind5,2,0
+continuity-recorded-held,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,abs_total,37.06212,37.98139
+continuity-recorded-held,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,abs_total,25.20827,25.93851
+continuity-recorded-held,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,abs_total,29.08498,28.87219
+continuity-recorded-held,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,abs_total,29.41618,29.50062
+continuity-recorded-held,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,abs_total,34.332,32.18298
+continuity-recorded-held,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,abs_total,25.47597,23.33259
+continuity-recorded-held,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,abs_total,27.86217,25.70529
+continuity-recorded-held,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,abs_total,49.63973,49.96348
+continuity-recorded-held,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,abs_total,49.37246,49.6962
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,4,3
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,39.35342,38.74935
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,2,1
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,3,2
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,sustained,1,0
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,100.97336,100.51756
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,3,2
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,6,5
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,103.75948,103.15558
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,6,5
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,abs_total,166.63616,165.73616
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,abs_total,41.09819,40.61187
+continuity-recorded-held,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,abs_total,87.24189,86.75606
+continuity-recorded-full,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,over5,7,5
+continuity-recorded-full,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,abs_total,100.28979,98.48979
+continuity-recorded-full,plk_acc_064_009,standard,,through,,,,,,,,Free reed,reserved,,,,,,,,behind5,7,5
+continuity-recorded-full,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,over5,5,3
+continuity-recorded-full,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,abs_total,93.12546,91.32546
+continuity-recorded-full,plk_acc_064_009,prostrong,,through,,,,,,,,Free reed,reserved,,,,,,,,behind5,5,3
+continuity-recorded-full,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,over5,5,3
+continuity-recorded-full,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,abs_total,93.12546,91.32546
+continuity-recorded-full,plk_acc_064_009,basic,,through,,,,,,,,Free reed,reserved,,,,,,,,behind5,5,3
+continuity-recorded-full,meta_028_1,standard,,quick,,,,,,,,Piano,reserved,,,,,,,,abs_total,77.33152,78.25079
+continuity-recorded-full,meta_028_1,standard,,reverse,,,,,,,,Piano,reserved,,,,,,,,abs_total,116.44162,117.17186
+continuity-recorded-full,meta_028_1,prostrong,,reverse,,,,,,,,Piano,reserved,,,,,,,,abs_total,103.20066,102.98787
+continuity-recorded-full,meta_028_1,basic,,reverse,,,,,,,,Piano,reserved,,,,,,,,abs_total,104.11277,104.19721
+continuity-recorded-full,meta_028_1,standard,,through,,,,,,,,Piano,reserved,,,,,,,,abs_total,75.28716,73.13813
+continuity-recorded-full,meta_028_1,prostrong,,through,,,,,,,,Piano,reserved,,,,,,,,abs_total,67.59101,65.44764
+continuity-recorded-full,meta_028_1,basic,,through,,,,,,,,Piano,reserved,,,,,,,,abs_total,73.9992,71.84232
+continuity-recorded-full,orch_contrabasspizz_030_v3_4bfdab,prostrong,,quick,,,,,,,,Plucked,development,,,,,,,,abs_total,93.63234,93.95609
+continuity-recorded-full,orch_contrabasspizz_030_v3_4bfdab,basic,,quick,,,,,,,,Plucked,development,,,,,,,,abs_total,93.36507,93.68881
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,8,7
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,62.75973,61.69235
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,standard,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,6,5
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,7,5
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,123.97971,123.11508
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,prostrong,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,7,5
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,over5,10,9
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,abs_total,127.15624,126.08918
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,basic,,slow,,,,,,,,Plucked,reserved,,,,,,,,behind5,10,9
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,basic,,quick,,,,,,,,Plucked,reserved,,,,,,,,abs_total,203.6152,201.8152
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,standard,,pause,,,,,,,,Plucked,reserved,,,,,,,,abs_total,59.28262,58.7963
+continuity-recorded-full,orch_harp_031_mp_f9fa1a,basic,,pause,,,,,,,,Plucked,reserved,,,,,,,,abs_total,105.42198,104.93615

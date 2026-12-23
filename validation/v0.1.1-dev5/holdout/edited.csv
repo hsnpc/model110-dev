@@ -1,0 +1,17 @@
+pool,panel,path,trials,changed,edited,sources
+new,baseline,dry,96,0,0,0
+new,baseline,shaped,96,6,9,2
+new,baseline,shapedturn,96,6,12,2
+new,baseline,turn,96,0,0,0
+new,confirm,dry,96,0,0,0
+new,confirm,shaped,96,0,0,0
+new,confirm,shapedturn,96,0,0,0
+new,confirm,turn,96,0,0,0
+prior,baseline,dry,96,0,0,0
+prior,baseline,shaped,96,0,0,0
+prior,baseline,shapedturn,96,0,0,0
+prior,baseline,turn,96,0,0,0
+prior,confirm,dry,96,0,0,0
+prior,confirm,shaped,96,0,0,0
+prior,confirm,shapedturn,96,0,0,0
+prior,confirm,turn,96,0,0,0

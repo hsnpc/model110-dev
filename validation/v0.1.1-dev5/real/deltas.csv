@@ -1,0 +1,55 @@
+id,path,mode,amount,family,guide,dev4_ms,dev5_ms,arrived,eligible_after,departed,over1_run,over5_run,terminal3,hold,hold1,hold5,valid,inside,outside,over5,abs_c
+plk_acc_064_009,through,standard,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,0,0,-1,0,0,0,1,0,0,0,-2,-1.8
+plk_acc_064_009,through,standard,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-1.8
+plk_acc_064_009,through,standard,-5.0,Free reed,own,176.14512472,176.14512472,0,0,0,0,-1,0,0,0,1,0,0,0,-2,-1.8
+plk_acc_064_009,through,prostrong,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,0,0,0,0,0,0,0,0,0,0,-2,-1.8
+plk_acc_064_009,through,prostrong,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-1.8
+plk_acc_064_009,through,prostrong,-5.0,Free reed,own,176.14512472,176.14512472,0,0,0,0,0,0,0,0,0,0,0,0,-2,-1.8
+plk_acc_064_009,through,basic,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,0,0,0,0,0,0,0,0,0,0,-2,-1.8
+plk_acc_064_009,through,basic,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-1.8
+plk_acc_064_009,through,basic,-5.0,Free reed,own,176.14512472,176.14512472,0,0,0,0,0,0,0,0,0,0,0,0,-2,-1.8
+meta_028_1,quick,standard,-10.0,Piano,fixed,363.68480726,363.68480726,0,0,0,0,0,0,0,0,0,0,0,0,0,0.91926973
+meta_028_1,quick,standard,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,-2,-0.91926973
+meta_028_1,quick,standard,-10.0,Piano,own,363.68480726,363.68480726,0,0,0,0,0,0,0,0,0,0,0,0,0,0.91926973
+meta_028_1,reverse,standard,-10.0,Piano,fixed,287.25623583,287.25623583,0,0,0,0,0,0,0,0,0,0,0,0,0,0.73024302
+meta_028_1,reverse,standard,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.04695301
+meta_028_1,reverse,standard,-10.0,Piano,own,287.25623583,287.25623583,0,0,0,0,0,0,0,0,0,0,0,0,0,0.73024302
+meta_028_1,reverse,prostrong,-10.0,Piano,fixed,453.92290249,453.92290249,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.21279643
+meta_028_1,reverse,prostrong,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,-1,-2.11233756
+meta_028_1,reverse,prostrong,-10.0,Piano,own,453.92290249,453.92290249,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.21279643
+meta_028_1,reverse,basic,-10.0,Piano,fixed,453.92290249,453.92290249,0,0,0,0,0,0,0,0,0,0,0,0,0,0.08443654
+meta_028_1,reverse,basic,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,-1,-2.39415641
+meta_028_1,reverse,basic,-10.0,Piano,own,453.92290249,453.92290249,0,0,0,0,0,0,0,0,0,0,0,0,0,0.08443654
+meta_028_1,through,standard,-10.0,Piano,fixed,358.68480726,358.68480726,0,0,-1,-1,0,0,0,0,0,0,4,-4,0,-2.14902502
+meta_028_1,through,standard,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.14902502
+meta_028_1,through,standard,-10.0,Piano,own,358.68480726,358.68480726,0,0,-1,-1,0,0,0,0,0,0,4,-4,0,-2.14902502
+meta_028_1,through,prostrong,-10.0,Piano,fixed,311.06575964,311.06575964,0,0,-1,-1,0,0,0,0,0,0,4,-4,0,-2.14337902
+meta_028_1,through,prostrong,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.14337901
+meta_028_1,through,prostrong,-10.0,Piano,own,311.06575964,311.06575964,0,0,-1,-1,0,0,0,0,0,0,4,-4,0,-2.14337902
+meta_028_1,through,basic,-10.0,Piano,fixed,382.49433107,382.49433107,0,0,-1,-1,0,0,0,0,0,0,4,-4,0,-2.15688384
+meta_028_1,through,basic,-10.0,Piano,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-2.15688384
+meta_028_1,through,basic,-10.0,Piano,own,382.49433107,382.49433107,0,0,-1,-1,0,0,0,0,0,0,4,-4,0,-2.15688384
+orch_contrabasspizz_030_v3_4bfdab,quick,prostrong,-10.0,Plucked,fixed,431.125,431.125,0,0,0,0,0,0,0,0,0,0,0,0,0,0.3237473
+orch_contrabasspizz_030_v3_4bfdab,quick,prostrong,-10.0,Plucked,spectrum,311.95833333,311.95833333,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.32374729
+orch_contrabasspizz_030_v3_4bfdab,quick,prostrong,-10.0,Plucked,own,431.125,431.125,0,0,0,0,0,0,0,0,0,0,0,0,0,0.3237473
+orch_contrabasspizz_030_v3_4bfdab,quick,basic,-10.0,Plucked,fixed,407.29166667,407.29166667,0,0,0,0,0,0,0,0,0,0,0,0,0,0.32374729
+orch_contrabasspizz_030_v3_4bfdab,quick,basic,-10.0,Plucked,spectrum,311.95833333,311.95833333,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.32374729
+orch_contrabasspizz_030_v3_4bfdab,quick,basic,-10.0,Plucked,own,407.29166667,407.29166667,0,0,0,0,0,0,0,0,0,0,0,0,0,0.32374729
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,fixed,243.41666667,243.41666667,0,0,0,0,0,0,0,0,0,0,0,0,-1,-0.60406902
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,spectrum,219.58333333,219.58333333,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.60406901
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,own,243.41666667,243.41666667,0,0,0,0,0,0,0,0,0,0,0,0,-1,-0.60406902
+orch_harp_031_mp_f9fa1a,slow,prostrong,-10.0,Plucked,fixed,,,0,0,0,0,0,0,0,0,1,0,0,0,-1,-0.45579764
+orch_harp_031_mp_f9fa1a,slow,prostrong,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.45579764
+orch_harp_031_mp_f9fa1a,slow,prostrong,-10.0,Plucked,own,,,0,0,0,0,0,0,0,0,1,0,0,0,-1,-0.45579764
+orch_harp_031_mp_f9fa1a,slow,basic,-10.0,Plucked,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,-1,-0.6039077
+orch_harp_031_mp_f9fa1a,slow,basic,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.6039077
+orch_harp_031_mp_f9fa1a,slow,basic,-10.0,Plucked,own,,,0,0,0,0,0,0,0,0,0,0,0,0,-1,-0.6039077
+orch_harp_031_mp_f9fa1a,quick,basic,-10.0,Plucked,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.9
+orch_harp_031_mp_f9fa1a,quick,basic,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.9
+orch_harp_031_mp_f9fa1a,quick,basic,-10.0,Plucked,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.9
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,fixed,434.08333333,434.08333333,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.48631608
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.48631608
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,own,434.08333333,434.08333333,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.48631608
+orch_harp_031_mp_f9fa1a,pause,basic,-10.0,Plucked,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.48583612
+orch_harp_031_mp_f9fa1a,pause,basic,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.48583612
+orch_harp_031_mp_f9fa1a,pause,basic,-10.0,Plucked,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.48583612
