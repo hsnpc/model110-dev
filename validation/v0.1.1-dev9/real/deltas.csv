@@ -1,0 +1,10 @@
+id,path,mode,amount,family,guide,dev8_ms,dev9_ms,arrived,eligible_after,departed,over1_run,over5_run,terminal3,hold,hold1,hold5,valid,inside,outside,over5,abs_c
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,-20.0,Bowed,fixed,248.70833333,248.70833333,0,0,-1,-1,0,0,0,0,0,0,2,-2,0,-0.46604201
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,-20.0,Bowed,spectrum,201.04166667,201.04166667,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.46604202
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,-20.0,Bowed,own,248.70833333,248.70833333,0,0,-1,-1,0,0,0,0,0,0,2,-2,0,-0.46604201
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,-20.0,Bowed,fixed,248.70833333,248.70833333,0,0,-1,-1,0,0,0,0,0,0,2,-2,0,-0.46599524
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,-20.0,Bowed,spectrum,201.04166667,201.04166667,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.46599524
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,-20.0,Bowed,own,248.70833333,248.70833333,0,0,-1,-1,0,0,0,0,0,0,2,-2,0,-0.46599524
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,-20.0,Bowed,fixed,248.70833333,248.70833333,0,0,-1,-1,0,0,0,0,0,0,2,-2,0,-0.46599524
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,-20.0,Bowed,spectrum,201.04166667,201.04166667,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.46599524
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,-20.0,Bowed,own,248.70833333,248.70833333,0,0,-1,-1,0,0,0,0,0,0,2,-2,0,-0.46599524

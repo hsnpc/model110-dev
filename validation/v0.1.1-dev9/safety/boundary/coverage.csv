@@ -1,0 +1,5 @@
+bracket,visits,trials,extra,changed,worse,better
+0.99_to_1.01,30,30,11,11,0,11
+above_1.01_below_sqrt2,36,36,0,0,0,0
+below_0.99,76,76,0,0,0,0
+sqrt2_and_above,124,121,0,0,0,0

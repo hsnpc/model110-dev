@@ -1,0 +1,6 @@
+id,tick,ms,rate,route,mode,family,note,band,source,dev8_c,dev9_c
+plk_oca_073_002,650,644.0,48000,direct,standard,Woodwind,C#5,C2-B5,spectral,0.7474,-0.4402
+plk_oca_073_002,650,644.0,48000,direct,strong,Woodwind,C#5,C2-B5,spectral,1.3461,-0.1553
+plk_oca_073_002,650,644.0,48000,mic,prostrong,Woodwind,C#5,C2-B5,spectral,1.3458,-0.153
+plk_oca_073_002,650,644.0,48000,mic,standard,Woodwind,C#5,C2-B5,spectral,0.7474,-0.4417
+plk_oca_073_002,650,644.0,48000,mic,strong,Woodwind,C#5,C2-B5,spectral,1.3458,-0.153

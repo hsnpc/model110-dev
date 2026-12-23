@@ -1,0 +1,3 @@
+panel,id,mode,path,metric,dev8,dev9
+trials,iowa_bass_arco_ff_sule_f1,standard,wide,late_abs_error_max_c,4.32618,4.25769
+trials,iowa_bass_arco_ff_sule_f1,strong,wide,late_abs_error_max_c,4.32625,4.25775

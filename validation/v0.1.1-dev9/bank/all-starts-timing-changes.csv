@@ -1,0 +1,11 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tolerance,start,stop,dev8_first,dev9_first,dev8_departure,dev9_departure
+native,plk_oca_073_002,48000,direct,standard,0,Woodwind,Ocarina,C#5,1,150,1050,850,850,,
+native,plk_oca_073_002,48000,direct,standard,0,Woodwind,Ocarina,C#5,5,150,1050,850,850,,
+native,plk_oca_073_002,48000,direct,strong,0,Woodwind,Ocarina,C#5,1,150,1050,,850,,
+native,plk_oca_073_002,48000,direct,strong,0,Woodwind,Ocarina,C#5,5,150,1050,850,850,,
+native,plk_oca_073_002,48000,mic,prostrong,0,Woodwind,Ocarina,C#5,1,150,1050,,850,,
+native,plk_oca_073_002,48000,mic,prostrong,0,Woodwind,Ocarina,C#5,5,150,1050,850,850,,
+native,plk_oca_073_002,48000,mic,standard,0,Woodwind,Ocarina,C#5,1,150,1050,850,850,,
+native,plk_oca_073_002,48000,mic,standard,0,Woodwind,Ocarina,C#5,5,150,1050,850,850,,
+native,plk_oca_073_002,48000,mic,strong,0,Woodwind,Ocarina,C#5,1,150,1050,,850,,
+native,plk_oca_073_002,48000,mic,strong,0,Woodwind,Ocarina,C#5,5,150,1050,850,850,,

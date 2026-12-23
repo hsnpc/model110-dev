@@ -1,0 +1,13 @@
+Source and build records agree 7449233704fa8d453c921a565550adb60520e7fee7ed590c45eff9a4a1875d87
+All paired arrivals, residual cases, callback alignment and reset checks verified.
+Independent ocarina excursion counts and paired harmonica crossings agree.
+Field, detuned input, weak fundamental, companion and partial controls verified.
+Transfer replay coverage and source hashes verified.
+Matched rows 35 source identity.csv
+Matched rows 43 source extra-identity.csv
+Controlled waveforms 1044 changed 11 changed supported errors 94
+Native bank, register, onset, strobe and auxiliary comparisons verified.
+Portable suite counts and optional inputs agree.
+Verified the focused examples and five large departures.
+Passed 276 SVG checks across 138 trials with callback navigation and profile filters.
+All report integrity checks passed.

@@ -1,0 +1,6 @@
+Replayed 4 streams with a late upper run.
+Verified 9 dev8 bank tables and 16 auxiliary tables.
+Verified 69390 dev8 MONO stream digests with no mismatches.
+All 12,988 PCM buffers match their source and transform.
+All decoded input manifest rows agree.
+All 864 dev8 muted trumpet playback fingerprints, metrics and harmonic capture hashes agree with the earlier study.

@@ -1,0 +1,7 @@
+id,path,mode,pad,amount,polarity,ms,dev8,dev9,control,spectral
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,2,-20.0,original,272.54166667,-17.03466582,-17.28466582,-18.10650006,-17.55550972
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,2,-20.0,original,296.375,-16.98779474,-17.20383676,-18.04224,-17.80626998
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,2,-20.0,original,272.54166667,-17.03487609,-17.28487609,-18.10660287,-17.55550972
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,2,-20.0,original,296.375,-16.9879844,-17.20397964,-18.04232252,-17.80626998
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,2,-20.0,original,272.54166667,-17.03487609,-17.28487609,-18.10660287,-17.55550972
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,2,-20.0,original,296.375,-16.9879844,-17.20397964,-18.04232252,-17.80626998

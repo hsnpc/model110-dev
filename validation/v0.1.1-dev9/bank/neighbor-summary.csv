@@ -1,0 +1,15 @@
+axis,value,streams,edits,step_supported,excursion_supported,excursion_1_avoided,excursion_1_added,excursion_3_avoided,excursion_3_added,excursion_5_avoided,excursion_5_added,step_1_avoided,step_1_added,step_3_avoided,step_3_added,step_5_avoided,step_5_added
+family,Bowed,17,28,52,76,0,0,0,0,0,0,0,0,0,0,0,0
+family,Brass,7,7,14,21,0,0,0,0,0,0,0,0,0,0,0,0
+family,Plucked,5,8,13,18,0,0,0,0,0,0,0,0,0,0,0,0
+family,Woodwind,5,5,10,15,7,0,0,0,0,0,7,0,0,0,0,0
+instrument,DoubleBassArco,17,28,52,76,0,0,0,0,0,0,0,0,0,0,0,0
+instrument,Harpsichord,5,8,13,18,0,0,0,0,0,0,0,0,0,0,0,0
+instrument,Horn,7,7,14,21,0,0,0,0,0,0,0,0,0,0,0,0
+instrument,Ocarina,5,5,10,15,7,0,0,0,0,0,7,0,0,0,0,0
+mode,prostrong,4,5,10,15,1,0,0,0,0,0,1,0,0,0,0,0
+mode,standard,16,24,44,64,4,0,0,0,0,0,4,0,0,0,0,0
+mode,strong,14,19,35,51,2,0,0,0,0,0,2,0,0,0,0,0
+rate,44100,5,5,10,15,0,0,0,0,0,0,0,0,0,0,0,0
+rate,48000,29,43,79,115,7,0,0,0,0,0,7,0,0,0,0,0
+total,all,34,48,89,130,7,0,0,0,0,0,7,0,0,0,0,0

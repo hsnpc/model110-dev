@@ -1,0 +1,6 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tick,sample,dev8_c,dev9_c
+native,plk_oca_073_002,48000,direct,standard,0,Woodwind,Ocarina,C#5,650,54912,0.7474,-0.4402
+native,plk_oca_073_002,48000,direct,strong,0,Woodwind,Ocarina,C#5,650,54912,1.3461,-0.1553
+native,plk_oca_073_002,48000,mic,prostrong,0,Woodwind,Ocarina,C#5,650,54912,1.3458,-0.153
+native,plk_oca_073_002,48000,mic,standard,0,Woodwind,Ocarina,C#5,650,54912,0.7474,-0.4417
+native,plk_oca_073_002,48000,mic,strong,0,Woodwind,Ocarina,C#5,650,54912,1.3458,-0.153

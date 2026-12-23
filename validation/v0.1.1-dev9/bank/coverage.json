@@ -1,0 +1,21 @@
+{
+  "dev8_core": "d803af839e5f26b1c838cf8e1bdd5e8feece9b227fa0d8e9cb41ab993b225f1a",
+  "dev9_core": "7449233704fa8d453c921a565550adb60520e7fee7ed590c45eff9a4a1875d87",
+  "dev8_settling": "4b9abcbb5b83f7fa72c567c2f45b62cf99b8f802503af0d089e8779f9aee418f",
+  "dev9_settling": "45143cde7d6d4f6a40f6b969849bfc9dc5f312c0fc841d15f2974df34574e280",
+  "common_objects": 29,
+  "changed_streams": 34,
+  "dev8_observed": 28236,
+  "observed_batches": 1417,
+  "dev9_first_pass": 47176,
+  "dev9_deferred": 22214,
+  "deferred_mismatches": 0,
+  "dev9_native_driver": "1260a6723376cca12bbf392de64fdbb120306d70b7a83eb842712463ec206d51",
+  "dev9_native_total": 69390,
+  "full_stream_callbacks": 4841472,
+  "dev9_auxiliary_total": 24693,
+  "ocarina_total": 324,
+  "ocarina_callbacks": 23112,
+  "muted_total": 864,
+  "muted_callbacks": 61584
+}

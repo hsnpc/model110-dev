@@ -1,0 +1,7 @@
+id,path,mode,family,amount,ms,move,fixed,spectrum,dev8,dev9,delta_fixed,delta_spectrum
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,Bowed,-20.0,272.54166667,-20.0,-18.10650006,-17.55550972,-17.03466582,-17.28466582,-0.25,-0.25
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,Bowed,-20.0,296.375,-20.0,-18.04224,-17.80626998,-16.98779474,-17.20383676,-0.21604202,-0.21604202
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,Bowed,-20.0,272.54166667,-20.0,-18.10660287,-17.55550972,-17.03487609,-17.28487609,-0.25,-0.25
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,Bowed,-20.0,296.375,-20.0,-18.04232252,-17.80626998,-16.9879844,-17.20397964,-0.21599524,-0.21599524
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,Bowed,-20.0,272.54166667,-20.0,-18.10660287,-17.55550972,-17.03487609,-17.28487609,-0.25,-0.25
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,Bowed,-20.0,296.375,-20.0,-18.04232252,-17.80626998,-16.9879844,-17.20397964,-0.21599524,-0.21599524

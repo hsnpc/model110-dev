@@ -1,0 +1,15 @@
+suite,file,data_row,field,dev8,dev9
+synthetic,frames.csv.gz,10551,measured_c,-3.576277,-3.6707344
+synthetic,frames.csv.gz,10686,measured_c,-3.5783478,-3.67242
+synthetic,frames.csv.gz,31882,measured_c,0.2502988,0.1883287
+synthetic,frames.csv.gz,32017,measured_c,0.2551866,0.1920069
+synthetic,frames.csv.gz,32152,measured_c,0.2502988,0.1883287
+synthetic,frames.csv.gz,32287,measured_c,0.2551866,0.1920069
+synthetic,frames.csv.gz,32422,measured_c,0.2502988,0.1883287
+synthetic,frames.csv.gz,32557,measured_c,0.2551866,0.1920069
+synthetic,frames.csv.gz,32692,measured_c,-3.7527942,-3.8139909
+synthetic,frames.csv.gz,32827,measured_c,-3.7521271,-3.8134888
+synthetic,frames.csv.gz,71708,measured_c,-3.5373237,-3.6415012
+synthetic,frames.csv.gz,71709,measured_c,-3.6704729,-3.7473263
+synthetic,frames.csv.gz,71978,measured_c,-3.555349,-3.6555683
+synthetic,frames.csv.gz,71979,measured_c,-3.6831853,-3.7571924
