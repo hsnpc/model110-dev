@@ -1,0 +1,61 @@
+id,path,mode,amount,family,guide,dev9_ms,dev10_ms,arrived,eligible_after,departed,over1_run,over5_run,terminal3,hold,hold1,hold5,valid,inside,outside,over5,abs_c
+orch_trumpetsusvib_070_v1_9abc3c,slow,prostrong,1.0,Brass,fixed,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09550916
+orch_trumpetsusvib_070_v1_9abc3c,slow,prostrong,1.0,Brass,spectrum,,,0,0,0,0,0,0,0,0,0,0,-1,1,0,-3.76337675
+orch_trumpetsusvib_070_v1_9abc3c,slow,prostrong,1.0,Brass,own,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09550916
+orch_trumpetsusvib_070_v1_9abc3c,slow,basic,1.0,Brass,fixed,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09550916
+orch_trumpetsusvib_070_v1_9abc3c,slow,basic,1.0,Brass,spectrum,,,0,0,0,0,0,0,0,0,0,0,-1,1,0,-3.76337675
+orch_trumpetsusvib_070_v1_9abc3c,slow,basic,1.0,Brass,own,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09550916
+orch_trumpetsusvib_070_v1_9abc3c,pause,prostrong,1.0,Brass,fixed,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09031834
+orch_trumpetsusvib_070_v1_9abc3c,pause,prostrong,1.0,Brass,spectrum,,,0,0,0,0,0,0,0,0,0,0,-1,1,0,-3.75986074
+orch_trumpetsusvib_070_v1_9abc3c,pause,prostrong,1.0,Brass,own,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09031834
+orch_trumpetsusvib_070_v1_9abc3c,pause,basic,1.0,Brass,fixed,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09031834
+orch_trumpetsusvib_070_v1_9abc3c,pause,basic,1.0,Brass,spectrum,,,0,0,0,0,0,0,0,0,0,0,-1,1,0,-3.75986074
+orch_trumpetsusvib_070_v1_9abc3c,pause,basic,1.0,Brass,own,160.27210884,160.27210884,0,0,0,-1,0,0,0,1,0,0,3,-3,0,-7.09031834
+plk_acc_064_009,through,standard,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,16,-16,-2,-66.32724745
+plk_acc_064_009,through,standard,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,1,-52.50618664
+plk_acc_064_009,through,standard,-5.0,Free reed,own,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,16,-16,-2,-66.32724745
+plk_acc_064_009,through,prostrong,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+plk_acc_064_009,through,prostrong,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,1,-52.32795586
+plk_acc_064_009,through,prostrong,-5.0,Free reed,own,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+plk_acc_064_009,through,basic,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+plk_acc_064_009,through,basic,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,1,-52.32795586
+plk_acc_064_009,through,basic,-5.0,Free reed,own,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+orch_contrabasspizz_030_v3_4bfdab,through,standard,-10.0,Plucked,fixed,569.125,569.125,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.21625825
+orch_contrabasspizz_030_v3_4bfdab,through,standard,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,1,-1,0,-0.48318575
+orch_contrabasspizz_030_v3_4bfdab,through,standard,-10.0,Plucked,own,569.125,569.125,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.21625825
+orch_contrabasspizz_030_v3_4bfdab,through,prostrong,-10.0,Plucked,fixed,569.125,569.125,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.21740234
+orch_contrabasspizz_030_v3_4bfdab,through,prostrong,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,1,-1,0,-0.49353868
+orch_contrabasspizz_030_v3_4bfdab,through,prostrong,-10.0,Plucked,own,569.125,569.125,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.21740234
+orch_contrabasspizz_030_v3_4bfdab,through,basic,-10.0,Plucked,fixed,569.125,569.125,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.21753764
+orch_contrabasspizz_030_v3_4bfdab,through,basic,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,1,-1,0,-0.49229181
+orch_contrabasspizz_030_v3_4bfdab,through,basic,-10.0,Plucked,own,569.125,569.125,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.21753764
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,fixed,243.41666667,243.41666667,0,0,-1,-1,0,0,0,0,1,0,1,-1,-1,-6.33493979
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,spectrum,219.58333333,219.58333333,0,0,0,0,0,0,0,0,0,0,0,0,-1,-6.33493979
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,own,243.41666667,243.41666667,0,0,-1,-1,0,0,0,0,1,0,1,-1,-1,-6.33493979
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,fixed,434.08333333,434.08333333,0,0,0,0,0,0,0,0,0,0,1,-1,-1,-6.85282691
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,-1,-6.85282691
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,own,434.08333333,434.08333333,0,0,0,0,0,0,0,0,0,0,1,-1,-1,-6.85282691
+orch_oboesusvib_070_v3_2cd7ec,slow,prostrong,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.7166545
+orch_oboesusvib_070_v3_2cd7ec,slow,prostrong,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,2.5347649
+orch_oboesusvib_070_v3_2cd7ec,slow,prostrong,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.29157847
+orch_oboesusvib_070_v3_2cd7ec,slow,basic,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.71663617
+orch_oboesusvib_070_v3_2cd7ec,slow,basic,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,2.53475493
+orch_oboesusvib_070_v3_2cd7ec,slow,basic,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.29156014
+orch_oboesusvib_070_v3_2cd7ec,quick,prostrong,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06714572
+orch_oboesusvib_070_v3_2cd7ec,quick,prostrong,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.77848215
+orch_oboesusvib_070_v3_2cd7ec,quick,prostrong,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.00907468
+orch_oboesusvib_070_v3_2cd7ec,quick,basic,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.06712784
+orch_oboesusvib_070_v3_2cd7ec,quick,basic,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,-1,1,0,2.77847319
+orch_oboesusvib_070_v3_2cd7ec,quick,basic,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.00909255
+orch_oboesusvib_070_v3_2cd7ec,pause,prostrong,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.64085178
+orch_oboesusvib_070_v3_2cd7ec,pause,prostrong,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,2.56947961
+orch_oboesusvib_070_v3_2cd7ec,pause,prostrong,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.25288736
+orch_oboesusvib_070_v3_2cd7ec,pause,basic,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.64083391
+orch_oboesusvib_070_v3_2cd7ec,pause,basic,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,2.56946994
+orch_oboesusvib_070_v3_2cd7ec,pause,basic,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0.25286949
+orch_oboesusvib_070_v3_2cd7ec,reverse,prostrong,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,1,-1,0,-0.95298834
+orch_oboesusvib_070_v3_2cd7ec,reverse,prostrong,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,2.21294727
+orch_oboesusvib_070_v3_2cd7ec,reverse,prostrong,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.5052696
+orch_oboesusvib_070_v3_2cd7ec,reverse,basic,1.0,Woodwind,fixed,,,0,0,0,0,0,0,0,0,0,0,1,-1,0,-0.95298805
+orch_oboesusvib_070_v3_2cd7ec,reverse,basic,1.0,Woodwind,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,0,2.21294714
+orch_oboesusvib_070_v3_2cd7ec,reverse,basic,1.0,Woodwind,own,,,0,0,0,0,0,0,0,0,0,0,0,0,0,-0.50526931

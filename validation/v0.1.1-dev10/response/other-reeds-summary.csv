@@ -1,0 +1,5 @@
+path,streams,changed,other,frames,dev9_all_missing,dev9_all_valid,dev9_all_over1,dev9_all_over5,dev9_first_missing,dev9_first_valid,dev9_first_over1,dev9_first_over5,dev9_last_missing,dev9_last_valid,dev9_last_over1,dev9_last_over5,dev10_all_missing,dev10_all_valid,dev10_all_over1,dev10_all_over5,dev10_first_missing,dev10_first_valid,dev10_first_over1,dev10_first_over5,dev10_last_missing,dev10_last_valid,dev10_last_over1,dev10_last_over5
+dry,126,0,0,8442,0,4494,0,0,0,546,0,0,0,546,0,0,0,4494,0,0,0,546,0,0,0,546,0,0
+rise,126,0,0,8442,2,4366,3391,2529,0,546,467,308,0,546,480,385,2,4366,3391,2529,0,546,467,308,0,546,480,385
+fall,126,0,0,8442,0,4493,3440,2610,0,546,487,403,0,546,478,360,0,4493,3440,2610,0,546,487,403,0,546,478,360
+turns,252,0,0,16884,2,8859,6831,5139,0,1092,954,711,0,1092,958,745,2,8859,6831,5139,0,1092,954,711,0,1092,958,745

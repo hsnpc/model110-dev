@@ -1,0 +1,16 @@
+Source and build records agree 3fcc3a601e746994f1e99265342880e37a5f792c2303e9b0dbb4ae26538cfba7
+Verified 1440 recorded movements, 540 generated controls, 2772 streams, 5128 observer callbacks and 84 residual departures.
+Verified start offsets, second-turn tests, continuations, harmonic comparisons and early timing.
+Verified field recordings, detuned recordings, low tones, stationary mixtures, harmonic swells and motion controls.
+Verified transfer and independent signed-ramp tests.
+Matched rows 35 source identity.csv
+Matched rows 43 source extra-identity.csv
+Controlled waveforms 1044 changed 0 changed supported errors 0
+Cancellation probes verified 1728 changed 0
+Cancellation probes verified 432 changed 0
+Beat, repeat-turn and continuity diagnostics checked.
+Verified 69390 starts, 24693 auxiliary tests, C6-C8, ocarina and muted trumpet controls.
+Portable suite counts and optional inputs agree.
+Two matched CPU runs, original loaded comparison and isolated sidecar results checked.
+Viewer checks passed for 120 traces and the 5-trace severity subset, 125 navigation steps
+All report integrity checks passed.

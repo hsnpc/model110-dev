@@ -1,0 +1,9 @@
+schedule,streams,sources,families,prior,changed,frames,tracked_changed,pitch,target,clarity,rms
+earlier-baseline,384,32,8,6,0,35262,0,0,0,0,0
+earlier-confirm,384,32,8,6,0,35262,0,0,0,0,0
+previous-baseline,384,32,8,8,0,35262,0,0,0,0,0
+previous-confirm,384,32,8,8,0,35262,0,0,0,0,0
+fresh-baseline,384,32,8,8,0,35262,0,0,0,0,0
+fresh-confirm,384,32,8,8,0,35262,0,0,0,0,0
+extra-baseline,384,32,8,8,0,35262,0,0,0,0,0
+extra-confirm,384,32,8,8,0,35262,0,0,0,0,0

@@ -1,0 +1,10 @@
+OK en entries 1 Basic and Pro, open, history, privacy, back, close
+OK ko entries 1 Basic and Pro, open, history, privacy, back, close
+OK unknown entries 1 Basic and Pro, open, history, privacy, back, close
+History height cap and scrolling declarations present
+95 source files checked. Closed test history unchanged. Changes:
+app/build.gradle
+app/src/main/assets/index.html
+app/src/main/cpp/mono/mono_engine.cpp
+app/src/main/cpp/mono/mono_engine.hpp
+app/src/main/cpp/mono/strobe.cpp

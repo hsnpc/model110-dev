@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MONO • Settling after a pitch adjustment</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#182f32;background:#f4f5f0;--t:#006a60;--o:#be510f;--m:#526769}
+*{box-sizing:border-box}body{margin:0}main{width:min(1160px,95%);margin:auto;padding:24px 0}
+header,footer,.flex,nav,.caption,.controls,.metric{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.caption,nav{justify-content:space-between}header{padding-bottom:14px;border-bottom:1px solid #b5c2be}
+h1{font-size:clamp(23px,4vw,39px);font-weight:650;letter-spacing:-.04em;line-height:1.15;margin:23px 0 8px}
+h2{font-size:21px;margin:0;letter-spacing:-.025em}p{color:var(--m);margin:0 0 16px}a{color:var(--t)}
+small,footer{color:var(--m);font-size:13px}header strong,.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+nav button{border:1px solid #c4d2cf;border-radius:10px;background:white;flex:1;min-width:125px;text-align:left;font-size:14px;padding:10px 14px}
+nav button[aria-pressed=true]{border-color:var(--t);color:#fff;background:var(--t)}
+nav b{font-size:24px;margin-right:8px;font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid #bccac7;background:white;padding:7px 9px;border-radius:6px;max-width:100%}
+button:hover,select:hover{border-color:#006a60}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d6a20a}
+label{display:block;color:var(--m);font-size:13px}select{display:block;font-size:15px;color:#142f33;margin-top:4px}
+.controls{margin:15px 0 16px;align-items:flex-end}#trial{width:100%}
+.weight{min-width:180px;flex:2}.jump{font-size:17px;width:40px}
+section{box-shadow:0 2px 4px #1938320a;border-radius:12px;border:1px solid #d7dedb;background:white;padding:18px}
+.caption{align-items:flex-start}.pill{font-size:13px;padding:5px 11px;border-radius:6px;background:#eff4ef;color:var(--t)}
+.legend{font-size:14px;margin-bottom:5px}.legend b:before{content:'';display:inline-block;border-bottom:3px solid currentColor;width:19px;vertical-align:middle;margin-right:6px}
+#plot{display:block;width:100%;touch-action:pan-y;cursor:crosshair}#moment{width:100%;accent-color:var(--t);margin-bottom:12px}
+.metric{background:#f5f7f5;border-radius:8px;padding:9px 15px;font-variant-numeric:tabular-nums}.metric span{flex:1;min-width:91px}.metric b{display:block;font-size:20px}
+#trialTitle{overflow-wrap:anywhere}footer{gap:10px;padding:17px 0}details{color:#4a6364;font-size:14px;margin:16px 0}summary{cursor:pointer;font-weight:650;color:#243639}
+@media(max-width:650px){main{padding-top:10px}section{padding:10px}.controls{gap:6px}.weight{min-width:100%;order:-1}#graphLabel{display:none}nav{gap:6px}nav button{padding:5px 9px}nav b{font-size:20px}.metric{gap:7px}.metric b{font-size:17px}select{font-size:14px}.jump{width:34px}}
+</style></head><body><main>
+<header><strong>Instrument Tuner 110 &nbsp; / &nbsp; MONO</strong><small>0.1.1-dev9 → dev10 &nbsp; · &nbsp; Offline trace viewer</small></header>
+<h1>What happens after the turn?</h1>
+<p>Inspect all 88 previous departures and 32 held controls. Each trace is a recording, adjustment and mode. Multiple traces can share the same audio.</p>
+<nav aria-label="Trace group" id="tabs"></nav>
+<div class="controls">
+<label class="weight">Recording and adjustment<select id="trial"></select></label>
+<button aria-label="Previous trace" class="jump" id="prev">←</button><button aria-label="Next trace" class="jump" id="next">→</button>
+<label>Measurement<select id="stage"><option value="8">Before correction</option><option value="7">Kalman</option><option value="6">Fused input</option><option value="5">Phase tracker</option><option value="4">Median</option><option value="3">Raw spectrum</option><option value="2">Audio guide</option></select></label>
+<label>Vertical scale<select id="range"><option value="0">Auto</option><option value="2">±2 cents</option><option value="10">±10 cents</option><option value="50">±50 cents</option></select></label>
+</div>
+<section><div class="caption"><div><h2 id="trialTitle"></h2><small id="meta"></small></div><span class="pill" id="result"></span></div>
+<div class="legend flex" style="margin-top:14px"><b style="color:#007469">dev10</b><b style="color:#be510f">dev9</b><b style="color:#655590" id="source"></b><small id="graphLabel">Shaded band = arrival tolerance</small></div>
+<svg id="plot" height="330" role="img" aria-label="Cents from the frozen guide over time"></svg>
+<input id="moment" type="range" min="0" step="1" aria-label="Callback time">
+<div id="reading" class="metric"></div>
+<details><summary>How to read this comparison</summary>
+<p>The horizontal axis shows milliseconds from the end of the programmed motion. The shaded band spans 100–600 ms and uses the smaller of 1 cent and 25% of the turn. Three matched readings inside the band confirm arrival. Three matched readings outside it later count as a departure. Gaps break a run. The cursor starts on the largest dev9 error after arrival. In controls it starts near the end of the window.</p>
+<p>All lines show signed differences from the same historical no-turn guide with the prescribed motion added. That guide can drift. The independent audio guide may disagree. Missing measurements leave gaps. A fixed vertical range clips large values only in the graph. Move the slider for the actual values.</p>
+<p>The purple trace is the selected internal measurement or the independent audio guide. The two engines agree at every logged internal step. Their reported pitch may differ. Where traces overlap, dev10 is drawn last. The 32 controls are selected examples and do not estimate the failure rate.</p>
+</details></section>
+<footer><span>Instrument Tuner 110 · Engineering archive</span><div class="flex"><a href="README.md">Full report</a><a href="real/stage-cases.csv">Stage data</a><a href="real/departure-ledger.csv">All departures</a></div></footer>
+</main><script>
+const all=/*ROWS*/[],el=id=>document.getElementById(id),trial=el('trial'),stage=el('stage'),plot=el('plot'),cursor=el('moment'),modes={standard:'Pro Standard',basic:'Basic',prostrong:'Pro Strong'};
+const groups=[['Recovered','Recovered'],['Open','Remaining'],['High','Over 5 cents'],['Control','Held controls']];
+let rows=[],item,tx=()=>0;
+function select(group){
+ const lists=groups.map(([id])=>all.filter(r=>id==='High'?r.bucket==='Above 5':r.state===id));
+ el('tabs').replaceChildren(...groups.map(([id,label],i)=>{const b=document.createElement('button');b.setAttribute('aria-pressed',id===group?'true':'false');b.innerHTML='<b>'+lists[i].length+'</b>'+label;b.onclick=()=>select(id);return b}));
+ rows=lists[groups.findIndex(g=>g[0]===group)];
+ trial.replaceChildren(...rows.map((r,i)=>new Option((i+1)+' / '+rows.length+'   ·   '+r.name+'   /   '+r.path+'   /   '+modes[r.mode],i)));
+ show(0)
+}
+function show(i){
+ i=(i+rows.length)%rows.length;trial.selectedIndex=i;item=rows[i];
+ el('trialTitle').textContent=item.family+'  /  '+item.amount+' cents  /  '+item.path;
+ el('meta').textContent=item.name+'  ·  '+modes[item.mode]+'  ·  '+item.edits+' changed readings';
+ el('result').textContent=item.state==='Control'?'Held control':item.state==='Recovered'?'No further departure':item.final?'Departed, then returned':'Outside terminal criterion';
+ cursor.max=item.frames.length-1;cursor.value=item.frames.reduce((j,r,i)=>Math.abs(r[0]-item.peak)<Math.abs(item.frames[j][0]-item.peak)?i:j,0);draw();
+}
+function draw(){
+ const f=item.frames,k=Number(stage.value),j=Number(cursor.value),pos=f[j],m=stage.options[stage.selectedIndex].text;
+ const w=Math.max(285,plot.clientWidth),h=w<540?283:325,L=46,R=w-13,T=24,B=h-40;
+ const err=(r,i)=>r[i]==null||r[1]==null?null:r[i]-r[1],vals=f.flatMap(r=>[k,9,10].map(i=>Math.abs(err(r,i)||0)));
+ const cap=Number(el('range').value)||Math.max(1,Math.ceil(Math.max(...vals)*1.08*2)/2);
+ const x=t=>L+(t+110)/720*(R-L),y=c=>(T+B)/2-c/cap*(B-T)/2,tol=Math.min(1,Math.abs(item.amount)/4);
+ tx=px=>(px-L)/(R-L)*720-110;
+ const text=(px,py,s,a='middle')=>'<text x="'+px+'" y="'+py+'" text-anchor="'+a+'" font-size="11" fill="#516968">'+s+'</text>';
+ const line=(ax,ay,bx,by,color='#dbe3e1')=>'<path d="M'+ax+' '+ay+'L'+bx+' '+by+'" stroke="'+color+'"/>';
+ plot.setAttribute('viewBox','0 0 '+w+' '+h);plot.setAttribute('height',h);
+ let svg='<defs><clipPath id="bounds"><rect x="'+L+'" y="'+T+'" width="'+(R-L)+'" height="'+(B-T)+'"/></clipPath></defs>';
+ svg+='<rect x="'+x(100)+'" y="'+y(tol)+'" width="'+(x(600)-x(100))+'" height="'+(y(-tol)-y(tol))+'" fill="#d9f1e5"/>';
+ for(const t of (w<540?[0,200,400,600]:[-100,0,100,200,300,400,500,600]))svg+=line(x(t),T,x(t),B)+text(x(t),B+16,t);
+ for(let c of [-1,-.5,0,.5,1])svg+=line(L,y(c*cap),R,y(c*cap),c?'#e1e9e6':'#93aaa1')+text(L-5,y(c*cap)+4,Number((c*cap).toFixed(2)),'end');
+ svg+=text(L,12,'cents','start')+text(R,h-4,'ms from stop','end');
+ svg+=line(x(pos[0]),T,x(pos[0]),B,'#304b4d')+'<g clip-path="url(#bounds)">';
+ const fmt=c=>c==null?'—':(c>0?'+':'')+c.toFixed(2);
+ const box=(s,v,col='inherit')=>'<span><small>'+s+'</small><b style="color:'+col+'">'+v+'</b></span>';
+ let values=box('Time',Math.round(pos[0])+' ms');
+ for(const [q,col,name] of [[k,'#655590',m],[9,'#be510f','dev9'],[10,'#007469','dev10']]){
+    let d='',on=false;
+    for(const r of f){let v=err(r,q);if(v==null){on=false;continue}d+=(on?'L':'M')+x(r[0]).toFixed(2)+' '+y(v).toFixed(2);on=true}
+    svg+='<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="'+(q===k?1.7:q===9?4:2.5)+'" stroke-linejoin="round" stroke-dasharray="'+(q===k?'4 5':q===9?'7 3':'none')+'"/>';
+    const v=err(pos,q);if(v!=null)svg+='<circle cx="'+x(pos[0])+'" cy="'+y(v)+'" r="'+(q===10?3:5)+'" fill="'+col+'"/>';
+    values+=box(name,fmt(v),col);
+ }
+ el('source').textContent=m;el('reading').innerHTML=values+box('Tolerance','±'+tol);plot.innerHTML=svg+'</g>';
+}
+trial.onchange=()=>show(trial.selectedIndex);el('prev').onclick=()=>show(trial.selectedIndex-1);el('next').onclick=()=>show(trial.selectedIndex+1);
+window.onresize=stage.onchange=el('range').onchange=cursor.oninput=draw;
+plot.onpointerdown=e=>{let t=tx(e.clientX-plot.getBoundingClientRect().left);cursor.value=item.frames.reduce((j,r,i)=>Math.abs(r[0]-t)<Math.abs(item.frames[j][0]-t)?i:j,0);draw()};
+select('Recovered')
+</script></body></html>

@@ -1,0 +1,32 @@
+{
+  "dev9_core": "7449233704fa8d453c921a565550adb60520e7fee7ed590c45eff9a4a1875d87",
+  "initial_core": "8e210e02f23d56cfffea929c295d972c4f210eff7f5f771e5eed1317e746b2ab",
+  "dev10_core": "3fcc3a601e746994f1e99265342880e37a5f792c2303e9b0dbb4ae26538cfba7",
+  "ordinary_starts": 32470,
+  "initial_changed": 37,
+  "initial_edits": 69,
+  "final_changed": 0,
+  "final_edits": 0,
+  "initial_branch_counts": {
+    "low": 14,
+    "clamp": 42,
+    "release": 13
+  },
+  "initial_step_1_net": 23,
+  "final_step_1_net": 0,
+  "initial_step_3_net": 1,
+  "final_step_3_net": 0,
+  "initial_step_5_net": 0,
+  "final_step_5_net": 0,
+  "initial_excursion_1_net": 8,
+  "final_excursion_1_net": 0,
+  "initial_excursion_3_net": 0,
+  "final_excursion_3_net": 0,
+  "initial_excursion_5_net": 0,
+  "final_excursion_5_net": 0,
+  "muted_starts": 864,
+  "muted_initial_changed": 14,
+  "muted_final_changed": 0,
+  "muted_initial_one_cent_net": 5,
+  "muted_final_one_cent_net": 0
+}

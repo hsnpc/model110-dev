@@ -1,0 +1,3 @@
+arm,n,stream_changes,labels_changes,rings_changes,arrivals_more,arrivals_less,departed_more,departed_less,locked_more,locked_less,dip_step5_more,dip_step5_less,tail_over1_more,tail_over1_less,paired_over5_more,paired_over5_less,blank_more,blank_less,earlier,later
+static,432,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+motion,1296,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

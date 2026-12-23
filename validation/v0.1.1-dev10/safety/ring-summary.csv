@@ -1,0 +1,3 @@
+panel,trials,changed,mono_frames,ring_frames,ring_readings,phase,levels,targets,states,confidence,mono_other,mono_max_c,ring_max_c
+trough,1728,0,0,0,0,0,0,0,0,0,0,0.0,0.0
+deep,432,0,0,0,0,0,0,0,0,0,0,0.0,0.0

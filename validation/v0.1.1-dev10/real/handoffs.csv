@@ -1,0 +1,6 @@
+id,path,mode,family,amount,run,first_ms,last_ms,changed,matched,max_abs_change,last_change,dev9_abs_sum,dev10_abs_sum,improved,worse,dev9_over5,dev10_over5,raw_hops,raw_first,raw_max,prior_raw_max,observed_hops,recoil1,recoil5,first_recoil,recoil_max,error_growth_max
+plk_acc_064_009,through,standard,Free reed,-5.0,1,223.76417,628.52608,18,18,5.52209,-5.52209,78.68711,4.52853,18,0,2,0,0,,,,0,,,,,
+plk_acc_064_009,through,prostrong,Free reed,-5.0,1,223.76417,628.52608,18,18,5.51109,-5.51109,74.25833,6.43007,18,0,0,0,0,,,,0,,,,,
+plk_acc_064_009,through,basic,Free reed,-5.0,1,223.76417,628.52608,18,18,5.51109,-5.51109,74.25833,6.43007,18,0,0,0,0,,,,0,,,,,
+orch_harp_031_mp_f9fa1a,slow,standard,Plucked,-10.0,1,314.91667,314.91667,1,1,6.33494,6.33494,6.54159,0.20665,1,0,1,0,4,13.38535,15.97641,9.64147,4,1,0,1,15.97641,4.89063
+orch_harp_031_mp_f9fa1a,pause,standard,Plucked,-10.0,1,314.91667,314.91667,1,1,6.85283,6.85283,7.79493,0.9421,1,0,1,0,4,13.32193,15.42536,8.57253,4,1,0,1,15.42536,4.8759

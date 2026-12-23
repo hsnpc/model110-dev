@@ -1,0 +1,15 @@
+id,polarity,n,changed,dev9_arrived,dev10_arrived,increased_arrived,decreased_arrived,dev9_eligible_after,dev10_eligible_after,increased_eligible_after,decreased_eligible_after,dev9_departed,dev10_departed,increased_departed,decreased_departed,dev9_clock,dev10_clock,increased_clock,decreased_clock,dev9_over1_run,dev10_over1_run,increased_over1_run,decreased_over1_run,dev9_over5_run,dev10_over5_run,increased_over5_run,decreased_over5_run,dev9_hold,dev10_hold,increased_hold,decreased_hold,dev9_terminal3,dev10_terminal3,increased_terminal3,decreased_terminal3,dev9_valid,dev10_valid,increased_valid,decreased_valid,dev9_absolute_c,dev10_absolute_c,increased_absolute_c,decreased_absolute_c
+orch_contrabasssusnv_030_v3_a6e1d3,original,27,0,27,27,0,0,27,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,24,24,0,0,537,537,0,0,1905.95484,1905.95484,0,0
+orch_contrabasssusnv_030_v3_a6e1d3,mirror,27,0,27,27,0,0,27,27,0,0,6,6,0,0,6,6,0,0,6,6,0,0,0,0,0,0,0,0,0,0,27,27,0,0,549,549,0,0,1090.31817,1090.31817,0,0
+orch_contrabasssusvb_034_v3_f5fca5,original,27,0,27,27,0,0,27,27,0,0,11,11,0,0,11,11,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,16,0,0,567,567,0,0,192.1785,192.1785,0,0
+orch_contrabasssusvb_034_v3_f5fca5,mirror,27,0,27,27,0,0,27,27,0,0,6,6,0,0,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,21,21,0,0,567,567,0,0,171.78153,171.78153,0,0
+iowa_tuba_ff_g1,original,27,0,21,21,0,0,19,19,0,0,7,7,0,0,7,7,0,0,7,7,0,0,0,0,0,0,2,2,0,0,14,14,0,0,462,462,0,0,478.70612,478.70612,0,0
+iowa_tuba_ff_g1,mirror,27,0,21,21,0,0,20,20,0,0,5,5,0,0,5,5,0,0,5,5,0,0,0,0,0,0,0,0,0,0,14,14,0,0,462,462,0,0,521.54701,521.54701,0,0
+orch_harp_031_mp_f9fa1a,original,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,34,34,0,0,218.21982,218.21982,0,0
+orch_harp_031_mp_f9fa1a,mirror,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,32,0,0,293.42125,293.42125,0,0
+orch_contrabasspizz_030_v3_4bfdab,original,27,8,27,27,0,0,24,24,0,0,2,2,0,0,2,2,0,0,2,2,0,0,0,0,0,0,0,0,0,0,13,13,0,0,567,567,0,0,1220.20588,1219.78749,4,4
+orch_contrabasspizz_030_v3_4bfdab,mirror,27,4,27,27,0,0,27,27,0,0,4,4,0,0,4,4,0,0,4,4,0,0,3,3,0,0,0,0,0,0,22,22,0,0,567,567,0,0,1811.34377,1811.08821,0,1
+kw_021_H,original,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0
+kw_021_H,mirror,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0
+ext_renaissanceorgan_038_de08c86f,original,27,0,10,10,0,0,6,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,10,0,0,567,567,0,0,4610.73029,4610.73029,0,0
+ext_renaissanceorgan_038_de08c86f,mirror,27,0,6,6,0,0,6,6,0,0,3,3,0,0,3,3,0,0,3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,567,567,0,0,9093.62165,9093.62165,0,0

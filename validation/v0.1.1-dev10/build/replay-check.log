@@ -1,0 +1,6 @@
+Starting state
+20 block and reset checks 1280 post-reset or split callbacks
+Starting viewer
+Exported 120 traces {'Control': 32, 'Open': 84, 'Recovered': 4}
+Viewer checks passed for 120 traces and the 5-trace severity subset, 125 navigation steps
+Fresh replay and archived results match for the state and viewer stages.

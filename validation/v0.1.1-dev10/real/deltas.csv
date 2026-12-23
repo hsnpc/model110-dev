@@ -1,0 +1,16 @@
+id,path,mode,amount,family,guide,dev9_ms,dev10_ms,arrived,eligible_after,departed,over1_run,over5_run,terminal3,hold,hold1,hold5,valid,inside,outside,over5,abs_c
+plk_acc_064_009,through,standard,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,16,-16,-2,-66.32724745
+plk_acc_064_009,through,standard,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,1,-52.50618664
+plk_acc_064_009,through,standard,-5.0,Free reed,own,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,16,-16,-2,-66.32724745
+plk_acc_064_009,through,prostrong,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+plk_acc_064_009,through,prostrong,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,1,-52.32795586
+plk_acc_064_009,through,prostrong,-5.0,Free reed,own,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+plk_acc_064_009,through,basic,-5.0,Free reed,fixed,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+plk_acc_064_009,through,basic,-5.0,Free reed,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,1,-52.32795586
+plk_acc_064_009,through,basic,-5.0,Free reed,own,176.14512472,176.14512472,0,0,-1,-1,0,1,1,1,0,0,15,-15,0,-60.96838365
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,fixed,243.41666667,243.41666667,0,0,-1,-1,0,0,0,0,1,0,1,-1,-1,-6.33493979
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,spectrum,219.58333333,219.58333333,0,0,0,0,0,0,0,0,0,0,0,0,-1,-6.33493979
+orch_harp_031_mp_f9fa1a,slow,standard,-10.0,Plucked,own,243.41666667,243.41666667,0,0,-1,-1,0,0,0,0,1,0,1,-1,-1,-6.33493979
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,fixed,434.08333333,434.08333333,0,0,0,0,0,0,0,0,0,0,1,-1,-1,-6.85282691
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,spectrum,,,0,0,0,0,0,0,0,0,0,0,0,0,-1,-6.85282691
+orch_harp_031_mp_f9fa1a,pause,standard,-10.0,Plucked,own,434.08333333,434.08333333,0,0,0,0,0,0,0,0,0,0,1,-1,-1,-6.85282691

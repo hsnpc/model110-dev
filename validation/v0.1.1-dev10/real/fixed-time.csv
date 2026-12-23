@@ -1,0 +1,812 @@
+id,path,mode,family,amount,start_ms,dev9_valid,dev9_strict,dev9_strict_miss,dev9_1c,dev9_1c_miss,dev9_5c,dev9_5c_miss,dev9_terminal,dev9_arrival,dev10_valid,dev10_strict,dev10_strict_miss,dev10_1c,dev10_1c_miss,dev10_5c,dev10_5c_miss,dev10_terminal,dev10_arrival
+iowa_violin_arco_ff_sulg_c4,slow,standard,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,slow,prostrong,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,slow,basic,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,quick,standard,Bowed,-0.5,162.61904762,18,0,1,0,0,0,0,1,162.61904762,18,0,1,0,0,0,0,1,162.61904762
+iowa_violin_arco_ff_sulg_c4,quick,prostrong,Bowed,-0.5,162.61904762,18,0,1,0,0,0,0,1,162.61904762,18,0,1,0,0,0,0,1,162.61904762
+iowa_violin_arco_ff_sulg_c4,quick,basic,Bowed,-0.5,162.61904762,18,0,1,0,0,0,0,1,162.61904762,18,0,1,0,0,0,0,1,162.61904762
+iowa_violin_arco_ff_sulg_c4,pause,standard,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,pause,prostrong,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,pause,basic,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,reverse,standard,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,reverse,prostrong,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,reverse,basic,Bowed,-0.5,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,through,standard,Bowed,-0.5,157.61904762,18,1,3,0,0,0,0,0,157.61904762,18,1,3,0,0,0,0,0,157.61904762
+iowa_violin_arco_ff_sulg_c4,through,prostrong,Bowed,-0.5,157.61904762,18,0,4,0,1,0,0,1,157.61904762,18,0,4,0,1,0,0,1,157.61904762
+iowa_violin_arco_ff_sulg_c4,through,basic,Bowed,-0.5,157.61904762,18,0,4,0,1,0,0,1,157.61904762,18,0,4,0,1,0,0,1,157.61904762
+orch_contrabasssusvb_034_v3_f5fca5,slow,standard,Bowed,-1.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+orch_contrabasssusvb_034_v3_f5fca5,slow,prostrong,Bowed,-1.0,156.02083333,18,1,3,0,0,0,0,1,156.02083333,18,1,3,0,0,0,0,1,156.02083333
+orch_contrabasssusvb_034_v3_f5fca5,slow,basic,Bowed,-1.0,156.02083333,18,1,3,0,0,0,0,1,156.02083333,18,1,3,0,0,0,0,1,156.02083333
+orch_contrabasssusvb_034_v3_f5fca5,quick,standard,Bowed,-1.0,280.1875,13,0,0,0,0,0,0,1,280.1875,13,0,0,0,0,0,0,1,280.1875
+orch_contrabasssusvb_034_v3_f5fca5,quick,prostrong,Bowed,-1.0,304.02083333,12,0,0,0,0,0,0,1,304.02083333,12,0,0,0,0,0,0,1,304.02083333
+orch_contrabasssusvb_034_v3_f5fca5,quick,basic,Bowed,-1.0,304.02083333,12,0,0,0,0,0,0,1,304.02083333,12,0,0,0,0,0,0,1,304.02083333
+orch_contrabasssusvb_034_v3_f5fca5,pause,standard,Bowed,-1.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+orch_contrabasssusvb_034_v3_f5fca5,pause,prostrong,Bowed,-1.0,156.02083333,18,0,2,0,0,0,0,1,156.02083333,18,0,2,0,0,0,0,1,156.02083333
+orch_contrabasssusvb_034_v3_f5fca5,pause,basic,Bowed,-1.0,156.02083333,18,0,2,0,0,0,0,1,156.02083333,18,0,2,0,0,0,0,1,156.02083333
+orch_contrabasssusvb_034_v3_f5fca5,reverse,standard,Bowed,-1.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+orch_contrabasssusvb_034_v3_f5fca5,reverse,prostrong,Bowed,-1.0,275.1875,13,0,0,0,0,0,0,1,275.1875,13,0,0,0,0,0,0,1,275.1875
+orch_contrabasssusvb_034_v3_f5fca5,reverse,basic,Bowed,-1.0,275.1875,13,0,0,0,0,0,0,1,275.1875,13,0,0,0,0,0,0,1,275.1875
+orch_contrabasssusvb_034_v3_f5fca5,through,standard,Bowed,-1.0,394.35416667,8,0,0,0,0,0,0,1,394.35416667,8,0,0,0,0,0,0,1,394.35416667
+orch_contrabasssusvb_034_v3_f5fca5,through,prostrong,Bowed,-1.0,370.52083333,9,0,0,0,0,0,0,1,370.52083333,9,0,0,0,0,0,0,1,370.52083333
+orch_contrabasssusvb_034_v3_f5fca5,through,basic,Bowed,-1.0,370.52083333,9,0,0,0,0,0,0,1,370.52083333,9,0,0,0,0,0,0,1,370.52083333
+orch_violaenstrem_086_v1_731570,slow,basic,Bowed,3.0,414.24036281,7,0,0,0,0,0,0,1,414.24036281,7,0,0,0,0,0,0,1,414.24036281
+orch_violaenstrem_086_v1_731570,quick,basic,Bowed,3.0,371.62131519,9,0,1,0,0,0,0,1,371.62131519,9,0,1,0,0,0,0,1,371.62131519
+orch_violaenstrem_086_v1_731570,reverse,basic,Bowed,3.0,366.62131519,9,0,2,0,0,0,0,1,366.62131519,9,0,2,0,0,0,0,1,366.62131519
+orch_violaenstrem_086_v1_731570,through,standard,Bowed,3.0,199.95464853,16,1,8,1,7,0,2,1,199.95464853,16,1,8,1,7,0,2,1,199.95464853
+orch_violaenstrem_086_v1_731570,through,basic,Bowed,3.0,461.85941043,5,0,0,0,0,0,0,1,461.85941043,5,0,0,0,0,0,0,1,461.85941043
+orch_sviolinvib_096_f_f8223a,pause,prostrong,Bowed,5.0,150.72916667,18,1,14,1,14,1,14,0,150.72916667,18,1,14,1,14,1,14,0,150.72916667
+orch_sviolinvib_096_f_f8223a,pause,basic,Bowed,5.0,150.72916667,18,1,14,1,14,1,14,0,150.72916667,18,1,14,1,14,1,14,0,150.72916667
+orch_contrabassspic_031_v3_239a92,slow,prostrong,Bowed,-20.0,479.08333333,5,0,0,0,0,0,0,1,479.08333333,5,0,0,0,0,0,0,1,479.08333333
+orch_contrabassspic_031_v3_239a92,quick,prostrong,Bowed,-20.0,484.08333333,4,0,0,0,0,0,0,1,484.08333333,4,0,0,0,0,0,0,1,484.08333333
+orch_violaenssusvib_048_v2_09db4e,slow,standard,Bowed,-1.0,163.95833333,18,0,0,0,0,0,0,1,163.95833333,18,0,0,0,0,0,0,1,163.95833333
+orch_violaenssusvib_048_v2_09db4e,slow,prostrong,Bowed,-1.0,211.625,16,0,0,0,0,0,0,1,211.625,16,0,0,0,0,0,0,1,211.625
+orch_violaenssusvib_048_v2_09db4e,slow,basic,Bowed,-1.0,211.625,16,0,0,0,0,0,0,1,211.625,16,0,0,0,0,0,0,1,211.625
+orch_violaenssusvib_048_v2_09db4e,quick,standard,Bowed,-1.0,311.95833333,12,0,0,0,0,0,0,1,311.95833333,12,0,0,0,0,0,0,1,311.95833333
+orch_violaenssusvib_048_v2_09db4e,quick,prostrong,Bowed,-1.0,407.29166667,8,0,0,0,0,0,0,1,407.29166667,8,0,0,0,0,0,0,1,407.29166667
+orch_violaenssusvib_048_v2_09db4e,quick,basic,Bowed,-1.0,407.29166667,8,0,0,0,0,0,0,1,407.29166667,8,0,0,0,0,0,0,1,407.29166667
+orch_violaenssusvib_048_v2_09db4e,pause,standard,Bowed,-1.0,163.95833333,18,0,0,0,0,0,0,1,163.95833333,18,0,0,0,0,0,0,1,163.95833333
+orch_violaenssusvib_048_v2_09db4e,pause,prostrong,Bowed,-1.0,187.79166667,17,0,0,0,0,0,0,1,187.79166667,17,0,0,0,0,0,0,1,187.79166667
+orch_violaenssusvib_048_v2_09db4e,pause,basic,Bowed,-1.0,187.79166667,17,0,0,0,0,0,0,1,187.79166667,17,0,0,0,0,0,0,1,187.79166667
+orch_violaenssusvib_048_v2_09db4e,reverse,standard,Bowed,-1.0,378.45833333,9,0,0,0,0,0,0,1,378.45833333,9,0,0,0,0,0,0,1,378.45833333
+orch_violaenssusvib_048_v2_09db4e,reverse,prostrong,Bowed,-1.0,259.29166667,14,1,8,0,0,0,0,1,259.29166667,14,1,8,0,0,0,0,1,259.29166667
+orch_violaenssusvib_048_v2_09db4e,reverse,basic,Bowed,-1.0,259.29166667,14,1,8,0,0,0,0,1,259.29166667,14,1,8,0,0,0,0,1,259.29166667
+orch_violaenssusvib_048_v2_09db4e,through,prostrong,Bowed,-1.0,259.29166667,14,1,10,0,0,0,0,0,259.29166667,14,1,10,0,0,0,0,0,259.29166667
+orch_violaenssusvib_048_v2_09db4e,through,basic,Bowed,-1.0,259.29166667,14,1,10,0,0,0,0,0,259.29166667,14,1,10,0,0,0,0,0,259.29166667
+orch_celloenstrem_050_v2_1bd5cb,through,standard,Bowed,5.0,158.66666667,4,0,0,0,0,0,0,0,158.66666667,4,0,0,0,0,0,0,0,158.66666667
+orch_contrabasssusnv_030_v3_a6e1d3,slow,standard,Bowed,-20.0,296.375,12,0,1,0,1,0,0,0,296.375,12,0,1,0,1,0,0,0,296.375
+orch_contrabasssusnv_030_v3_a6e1d3,slow,prostrong,Bowed,-20.0,296.375,12,0,1,0,1,0,0,0,296.375,12,0,1,0,1,0,0,0,296.375
+orch_contrabasssusnv_030_v3_a6e1d3,slow,basic,Bowed,-20.0,296.375,12,0,1,0,1,0,0,0,296.375,12,0,1,0,1,0,0,0,296.375
+orch_contrabasssusnv_030_v3_a6e1d3,quick,standard,Bowed,-20.0,325.20833333,11,0,1,0,1,0,0,0,325.20833333,11,0,1,0,1,0,0,0,325.20833333
+orch_contrabasssusnv_030_v3_a6e1d3,quick,prostrong,Bowed,-20.0,325.20833333,11,0,1,0,1,0,0,0,325.20833333,11,0,1,0,1,0,0,0,325.20833333
+orch_contrabasssusnv_030_v3_a6e1d3,quick,basic,Bowed,-20.0,325.20833333,11,0,1,0,1,0,0,0,325.20833333,11,0,1,0,1,0,0,0,325.20833333
+orch_contrabasssusnv_030_v3_a6e1d3,pause,standard,Bowed,-20.0,320.20833333,11,0,1,0,1,0,0,0,320.20833333,11,0,1,0,1,0,0,0,320.20833333
+orch_contrabasssusnv_030_v3_a6e1d3,pause,prostrong,Bowed,-20.0,320.20833333,11,0,1,0,1,0,0,0,320.20833333,11,0,1,0,1,0,0,0,320.20833333
+orch_contrabasssusnv_030_v3_a6e1d3,pause,basic,Bowed,-20.0,320.20833333,11,0,1,0,1,0,0,0,320.20833333,11,0,1,0,1,0,0,0,320.20833333
+orch_contrabasssusnv_030_v3_a6e1d3,reverse,standard,Bowed,-20.0,415.54166667,7,0,0,0,0,0,0,1,415.54166667,7,0,0,0,0,0,0,1,415.54166667
+orch_contrabasssusnv_030_v3_a6e1d3,reverse,prostrong,Bowed,-20.0,415.54166667,7,0,0,0,0,0,0,1,415.54166667,7,0,0,0,0,0,0,1,415.54166667
+orch_contrabasssusnv_030_v3_a6e1d3,reverse,basic,Bowed,-20.0,415.54166667,7,0,0,0,0,0,0,1,415.54166667,7,0,0,0,0,0,0,1,415.54166667
+orch_contrabasssusnv_030_v3_a6e1d3,through,standard,Bowed,-20.0,248.70833333,14,0,2,0,2,0,0,1,248.70833333,14,0,2,0,2,0,0,1,248.70833333
+orch_contrabasssusnv_030_v3_a6e1d3,through,prostrong,Bowed,-20.0,248.70833333,14,0,2,0,2,0,0,1,248.70833333,14,0,2,0,2,0,0,1,248.70833333
+orch_contrabasssusnv_030_v3_a6e1d3,through,basic,Bowed,-20.0,248.70833333,14,0,2,0,2,0,0,1,248.70833333,14,0,2,0,2,0,0,1,248.70833333
+orch_fhornmute_051_v1_399809,slow,standard,Brass,1.0,152.33560091,18,1,5,0,0,0,0,1,152.33560091,18,1,5,0,0,0,0,1,152.33560091
+orch_fhornmute_051_v1_399809,slow,prostrong,Brass,1.0,152.33560091,18,1,5,0,0,0,0,1,152.33560091,18,1,5,0,0,0,0,1,152.33560091
+orch_fhornmute_051_v1_399809,slow,basic,Brass,1.0,152.33560091,18,1,5,0,0,0,0,1,152.33560091,18,1,5,0,0,0,0,1,152.33560091
+orch_fhornmute_051_v1_399809,quick,standard,Brass,1.0,395.430839,8,0,0,0,0,0,0,1,395.430839,8,0,0,0,0,0,0,1,395.430839
+orch_fhornmute_051_v1_399809,quick,prostrong,Brass,1.0,395.430839,8,0,0,0,0,0,0,1,395.430839,8,0,0,0,0,0,0,1,395.430839
+orch_fhornmute_051_v1_399809,quick,basic,Brass,1.0,395.430839,8,0,0,0,0,0,0,1,395.430839,8,0,0,0,0,0,0,1,395.430839
+orch_fhornmute_051_v1_399809,pause,standard,Brass,1.0,176.14512472,17,1,5,0,0,0,0,1,176.14512472,17,1,5,0,0,0,0,1,176.14512472
+orch_fhornmute_051_v1_399809,pause,prostrong,Brass,1.0,176.14512472,17,1,5,0,0,0,0,1,176.14512472,17,1,5,0,0,0,0,1,176.14512472
+orch_fhornmute_051_v1_399809,pause,basic,Brass,1.0,176.14512472,17,1,5,0,0,0,0,1,176.14512472,17,1,5,0,0,0,0,1,176.14512472
+orch_fhornmute_051_v1_399809,reverse,standard,Brass,1.0,414.24036281,7,0,0,0,0,0,0,1,414.24036281,7,0,0,0,0,0,0,1,414.24036281
+orch_fhornmute_051_v1_399809,reverse,prostrong,Brass,1.0,414.24036281,7,0,0,0,0,0,0,1,414.24036281,7,0,0,0,0,0,0,1,414.24036281
+orch_fhornmute_051_v1_399809,reverse,basic,Brass,1.0,414.24036281,7,0,0,0,0,0,0,1,414.24036281,7,0,0,0,0,0,0,1,414.24036281
+orch_fhornmute_051_v1_399809,through,prostrong,Brass,1.0,152.33560091,18,1,4,0,0,0,0,1,152.33560091,18,1,4,0,0,0,0,1,152.33560091
+orch_tubasus_029_v1_cfcf17,slow,standard,Brass,3.0,246.0625,14,0,4,0,4,0,1,0,246.0625,14,0,4,0,4,0,1,0,246.0625
+orch_tubasus_029_v1_cfcf17,slow,prostrong,Brass,3.0,436.72916667,6,0,1,0,1,0,1,0,436.72916667,6,0,1,0,1,0,1,0,436.72916667
+orch_tubasus_029_v1_cfcf17,quick,standard,Brass,3.0,441.72916667,6,0,2,0,2,0,1,0,441.72916667,6,0,2,0,2,0,1,0,441.72916667
+orch_tubasus_029_v1_cfcf17,quick,prostrong,Brass,3.0,417.89583333,7,0,0,0,0,0,0,1,417.89583333,7,0,0,0,0,0,0,1,417.89583333
+orch_tubasus_029_v1_cfcf17,pause,standard,Brass,3.0,246.0625,14,0,4,0,4,0,1,0,246.0625,14,0,4,0,4,0,1,0,246.0625
+orch_tubasus_029_v1_cfcf17,pause,prostrong,Brass,3.0,412.89583333,7,0,1,0,1,0,0,0,412.89583333,7,0,1,0,1,0,0,0,412.89583333
+orch_tubasus_029_v1_cfcf17,reverse,standard,Brass,3.0,412.89583333,7,0,0,0,0,0,0,1,412.89583333,7,0,0,0,0,0,0,1,412.89583333
+orch_tubasus_029_v1_cfcf17,reverse,prostrong,Brass,3.0,436.72916667,6,0,1,0,0,0,0,0,436.72916667,6,0,1,0,0,0,0,0,436.72916667
+orch_trumpetstraightmutesus_067_v1_8c530a,slow,standard,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,slow,prostrong,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,slow,basic,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,quick,standard,Brass,-5.0,366.31519274,9,0,3,0,3,0,0,0,366.31519274,9,0,3,0,3,0,0,0,366.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,quick,prostrong,Brass,-5.0,366.31519274,9,0,3,0,3,0,0,0,366.31519274,9,0,3,0,3,0,0,0,366.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,quick,basic,Brass,-5.0,366.31519274,9,0,3,0,3,0,0,0,366.31519274,9,0,3,0,3,0,0,0,366.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,pause,standard,Brass,-5.0,361.31519274,10,0,1,0,1,0,0,1,361.31519274,10,0,1,0,1,0,0,1,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,pause,prostrong,Brass,-5.0,361.31519274,10,0,1,0,1,0,0,1,361.31519274,10,0,1,0,1,0,0,1,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,pause,basic,Brass,-5.0,361.31519274,10,0,1,0,1,0,0,1,361.31519274,10,0,1,0,1,0,0,1,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,reverse,standard,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,reverse,prostrong,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,reverse,basic,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,through,standard,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,through,prostrong,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trumpetstraightmutesus_067_v1_8c530a,through,basic,Brass,-5.0,361.31519274,10,0,2,0,2,0,0,0,361.31519274,10,0,2,0,2,0,0,0,361.31519274
+orch_trombonesus_034_v2_c81925,slow,standard,Brass,-10.0,264.58333333,14,0,0,0,0,0,0,1,264.58333333,14,0,0,0,0,0,0,1,264.58333333
+orch_trombonesus_034_v2_c81925,slow,prostrong,Brass,-10.0,264.58333333,14,0,0,0,0,0,0,1,264.58333333,14,0,0,0,0,0,0,1,264.58333333
+orch_trombonesus_034_v2_c81925,slow,basic,Brass,-10.0,264.58333333,14,0,0,0,0,0,0,1,264.58333333,14,0,0,0,0,0,0,1,264.58333333
+orch_trombonesus_034_v2_c81925,quick,standard,Brass,-10.0,269.58333333,13,0,0,0,0,0,0,1,269.58333333,13,0,0,0,0,0,0,1,269.58333333
+orch_trombonesus_034_v2_c81925,quick,prostrong,Brass,-10.0,269.58333333,13,0,0,0,0,0,0,1,269.58333333,13,0,0,0,0,0,0,1,269.58333333
+orch_trombonesus_034_v2_c81925,quick,basic,Brass,-10.0,269.58333333,13,0,0,0,0,0,0,1,269.58333333,13,0,0,0,0,0,0,1,269.58333333
+orch_trombonesus_034_v2_c81925,pause,standard,Brass,-10.0,264.58333333,14,0,0,0,0,0,0,1,264.58333333,14,0,0,0,0,0,0,1,264.58333333
+orch_trombonesus_034_v2_c81925,pause,prostrong,Brass,-10.0,264.58333333,14,0,0,0,0,0,0,1,264.58333333,14,0,0,0,0,0,0,1,264.58333333
+orch_trombonesus_034_v2_c81925,pause,basic,Brass,-10.0,264.58333333,14,0,0,0,0,0,0,1,264.58333333,14,0,0,0,0,0,0,1,264.58333333
+orch_trombonesus_034_v2_c81925,reverse,prostrong,Brass,-10.0,383.75,9,0,0,0,0,0,0,1,383.75,9,0,0,0,0,0,0,1,383.75
+orch_trombonesus_034_v2_c81925,reverse,basic,Brass,-10.0,383.75,9,0,0,0,0,0,0,1,383.75,9,0,0,0,0,0,0,1,383.75
+orch_trombonesus_034_v2_c81925,through,prostrong,Brass,-10.0,240.75,15,0,1,0,1,0,0,1,240.75,15,0,1,0,1,0,0,1,240.75
+orch_trombonesus_034_v2_c81925,through,basic,Brass,-10.0,240.75,15,0,1,0,1,0,0,1,240.75,15,0,1,0,1,0,0,1,240.75
+iop_tuba_mf_c2b2_041,slow,standard,Brass,20.0,213.17460317,16,0,0,0,0,0,0,1,213.17460317,16,0,0,0,0,0,0,1,213.17460317
+iop_tuba_mf_c2b2_041,slow,prostrong,Brass,20.0,213.17460317,16,0,0,0,0,0,0,1,213.17460317,16,0,0,0,0,0,0,1,213.17460317
+iop_tuba_mf_c2b2_041,slow,basic,Brass,20.0,213.17460317,16,0,0,0,0,0,0,1,213.17460317,16,0,0,0,0,0,0,1,213.17460317
+iop_tuba_mf_c2b2_041,quick,standard,Brass,20.0,289.6031746,13,0,0,0,0,0,0,1,289.6031746,13,0,0,0,0,0,0,1,289.6031746
+iop_tuba_mf_c2b2_041,quick,prostrong,Brass,20.0,289.6031746,13,0,0,0,0,0,0,1,289.6031746,13,0,0,0,0,0,0,1,289.6031746
+iop_tuba_mf_c2b2_041,quick,basic,Brass,20.0,289.6031746,13,0,0,0,0,0,0,1,289.6031746,13,0,0,0,0,0,0,1,289.6031746
+iop_tuba_mf_c2b2_041,pause,standard,Brass,20.0,213.17460317,16,0,0,0,0,0,0,1,213.17460317,16,0,0,0,0,0,0,1,213.17460317
+iop_tuba_mf_c2b2_041,pause,prostrong,Brass,20.0,213.17460317,16,0,0,0,0,0,0,1,213.17460317,16,0,0,0,0,0,0,1,213.17460317
+iop_tuba_mf_c2b2_041,pause,basic,Brass,20.0,213.17460317,16,0,0,0,0,0,0,1,213.17460317,16,0,0,0,0,0,0,1,213.17460317
+iop_tuba_mf_c2b2_041,reverse,standard,Brass,20.0,451.26984127,6,0,0,0,0,0,0,1,451.26984127,6,0,0,0,0,0,0,1,451.26984127
+iop_tuba_mf_c2b2_041,reverse,prostrong,Brass,20.0,451.26984127,6,0,0,0,0,0,0,1,451.26984127,6,0,0,0,0,0,0,1,451.26984127
+iop_tuba_mf_c2b2_041,reverse,basic,Brass,20.0,451.26984127,6,0,0,0,0,0,0,1,451.26984127,6,0,0,0,0,0,0,1,451.26984127
+iop_tuba_mf_c2b2_041,through,standard,Brass,20.0,284.6031746,13,0,0,0,0,0,0,1,284.6031746,13,0,0,0,0,0,0,1,284.6031746
+iop_tuba_mf_c2b2_041,through,prostrong,Brass,20.0,284.6031746,13,0,0,0,0,0,0,1,284.6031746,13,0,0,0,0,0,0,1,284.6031746
+iop_tuba_mf_c2b2_041,through,basic,Brass,20.0,284.6031746,13,0,0,0,0,0,0,1,284.6031746,13,0,0,0,0,0,0,1,284.6031746
+orch_trumpetsusvib_070_v1_9abc3c,slow,standard,Brass,1.0,160.27210884,18,0,1,0,1,0,0,0,160.27210884,18,0,1,0,1,0,0,0,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,slow,prostrong,Brass,1.0,160.27210884,18,1,12,1,5,0,0,1,160.27210884,18,1,12,1,5,0,0,1,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,slow,basic,Brass,1.0,160.27210884,18,1,12,1,5,0,0,1,160.27210884,18,1,12,1,5,0,0,1,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,quick,standard,Brass,1.0,165.27210884,18,0,1,0,1,0,0,0,165.27210884,18,0,1,0,1,0,0,0,165.27210884
+orch_trumpetsusvib_070_v1_9abc3c,quick,prostrong,Brass,1.0,236.70068027,15,0,0,0,0,0,0,1,236.70068027,15,0,0,0,0,0,0,1,236.70068027
+orch_trumpetsusvib_070_v1_9abc3c,quick,basic,Brass,1.0,236.70068027,15,0,0,0,0,0,0,1,236.70068027,15,0,0,0,0,0,0,1,236.70068027
+orch_trumpetsusvib_070_v1_9abc3c,pause,standard,Brass,1.0,160.27210884,18,0,1,0,1,0,0,0,160.27210884,18,0,1,0,1,0,0,0,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,pause,prostrong,Brass,1.0,160.27210884,18,1,13,1,6,0,0,0,160.27210884,18,1,13,1,6,0,0,0,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,pause,basic,Brass,1.0,160.27210884,18,1,13,1,6,0,0,0,160.27210884,18,1,13,1,6,0,0,0,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,reverse,standard,Brass,1.0,160.27210884,18,0,1,0,1,0,0,0,160.27210884,18,0,1,0,1,0,0,0,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,reverse,prostrong,Brass,1.0,231.70068027,15,0,0,0,0,0,0,1,231.70068027,15,0,0,0,0,0,0,1,231.70068027
+orch_trumpetsusvib_070_v1_9abc3c,reverse,basic,Brass,1.0,231.70068027,15,0,0,0,0,0,0,1,231.70068027,15,0,0,0,0,0,0,1,231.70068027
+orch_trumpetsusvib_070_v1_9abc3c,through,standard,Brass,1.0,160.27210884,18,1,4,0,1,0,0,0,160.27210884,18,1,4,0,1,0,0,0,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,through,prostrong,Brass,1.0,160.27210884,18,0,6,0,0,0,0,1,160.27210884,18,0,6,0,0,0,0,1,160.27210884
+orch_trumpetsusvib_070_v1_9abc3c,through,basic,Brass,1.0,160.27210884,18,0,6,0,0,0,0,1,160.27210884,18,0,6,0,0,0,0,1,160.27210884
+iowa_tuba_ff_g1,through,standard,Brass,3.0,230.16666667,15,1,10,1,10,0,1,0,230.16666667,15,1,10,1,10,0,1,0,230.16666667
+orch_fhornmute_053_v1_29d442,slow,standard,Brass,-5.0,297.82312925,12,0,0,0,0,0,0,1,297.82312925,12,0,0,0,0,0,0,1,297.82312925
+orch_fhornmute_053_v1_29d442,slow,prostrong,Brass,-5.0,297.82312925,12,0,0,0,0,0,0,1,297.82312925,12,0,0,0,0,0,0,1,297.82312925
+orch_fhornmute_053_v1_29d442,slow,basic,Brass,-5.0,297.82312925,12,0,0,0,0,0,0,1,297.82312925,12,0,0,0,0,0,0,1,297.82312925
+orch_fhornmute_053_v1_29d442,quick,standard,Brass,-5.0,421.8707483,7,0,0,0,0,0,0,1,421.8707483,7,0,0,0,0,0,0,1,421.8707483
+orch_fhornmute_053_v1_29d442,quick,prostrong,Brass,-5.0,421.8707483,7,0,0,0,0,0,0,1,421.8707483,7,0,0,0,0,0,0,1,421.8707483
+orch_fhornmute_053_v1_29d442,quick,basic,Brass,-5.0,421.8707483,7,0,0,0,0,0,0,1,421.8707483,7,0,0,0,0,0,0,1,421.8707483
+orch_fhornmute_053_v1_29d442,pause,standard,Brass,-5.0,297.82312925,12,1,4,1,4,0,0,1,297.82312925,12,1,4,1,4,0,0,1,297.82312925
+orch_fhornmute_053_v1_29d442,pause,prostrong,Brass,-5.0,297.82312925,12,1,4,1,4,0,0,1,297.82312925,12,1,4,1,4,0,0,1,297.82312925
+orch_fhornmute_053_v1_29d442,pause,basic,Brass,-5.0,297.82312925,12,1,4,1,4,0,0,1,297.82312925,12,1,4,1,4,0,0,1,297.82312925
+orch_fhornmute_053_v1_29d442,reverse,standard,Brass,-5.0,416.8707483,7,0,2,0,2,0,0,0,416.8707483,7,0,2,0,2,0,0,0,416.8707483
+orch_fhornmute_053_v1_29d442,reverse,prostrong,Brass,-5.0,416.8707483,7,0,2,0,2,0,0,0,416.8707483,7,0,2,0,2,0,0,0,416.8707483
+orch_fhornmute_053_v1_29d442,reverse,basic,Brass,-5.0,416.8707483,7,0,2,0,2,0,0,0,416.8707483,7,0,2,0,2,0,0,0,416.8707483
+orch_fhornmute_053_v1_29d442,through,standard,Brass,-5.0,321.63265306,11,0,1,0,1,0,0,0,321.63265306,11,0,1,0,1,0,0,0,321.63265306
+orch_fhornmute_053_v1_29d442,through,prostrong,Brass,-5.0,321.63265306,11,0,1,0,1,0,0,0,321.63265306,11,0,1,0,1,0,0,0,321.63265306
+orch_fhornmute_053_v1_29d442,through,basic,Brass,-5.0,321.63265306,11,0,1,0,1,0,0,0,321.63265306,11,0,1,0,1,0,0,0,321.63265306
+orch_trombonesus_037_v2_b95725,slow,standard,Brass,20.0,221.11111111,15,0,0,0,0,0,0,1,221.11111111,15,0,0,0,0,0,0,1,221.11111111
+orch_trombonesus_037_v2_b95725,slow,prostrong,Brass,20.0,221.11111111,15,0,0,0,0,0,0,1,221.11111111,15,0,0,0,0,0,0,1,221.11111111
+orch_trombonesus_037_v2_b95725,slow,basic,Brass,20.0,221.11111111,15,0,0,0,0,0,0,1,221.11111111,15,0,0,0,0,0,0,1,221.11111111
+orch_trombonesus_037_v2_b95725,quick,standard,Brass,20.0,297.53968254,12,0,0,0,0,0,0,1,297.53968254,12,0,0,0,0,0,0,1,297.53968254
+orch_trombonesus_037_v2_b95725,quick,prostrong,Brass,20.0,297.53968254,12,0,1,0,1,0,0,1,297.53968254,12,0,1,0,1,0,0,1,297.53968254
+orch_trombonesus_037_v2_b95725,quick,basic,Brass,20.0,297.53968254,12,0,1,0,1,0,0,1,297.53968254,12,0,1,0,1,0,0,1,297.53968254
+orch_trombonesus_037_v2_b95725,pause,standard,Brass,20.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+orch_trombonesus_037_v2_b95725,pause,prostrong,Brass,20.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+orch_trombonesus_037_v2_b95725,pause,basic,Brass,20.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+orch_trombonesus_037_v2_b95725,reverse,standard,Brass,20.0,316.34920635,11,0,0,0,0,0,0,1,316.34920635,11,0,0,0,0,0,0,1,316.34920635
+orch_trombonesus_037_v2_b95725,reverse,prostrong,Brass,20.0,316.34920635,11,0,0,0,0,0,0,1,316.34920635,11,0,0,0,0,0,0,1,316.34920635
+orch_trombonesus_037_v2_b95725,reverse,basic,Brass,20.0,316.34920635,11,0,0,0,0,0,0,1,316.34920635,11,0,0,0,0,0,0,1,316.34920635
+orch_trombonesus_037_v2_b95725,through,standard,Brass,20.0,316.34920635,11,0,3,0,3,0,0,1,316.34920635,11,0,3,0,3,0,0,1,316.34920635
+orch_trombonesus_037_v2_b95725,through,prostrong,Brass,20.0,316.34920635,11,0,4,0,4,0,0,1,316.34920635,11,0,4,0,4,0,0,1,316.34920635
+orch_trombonesus_037_v2_b95725,through,basic,Brass,20.0,316.34920635,11,0,3,0,3,0,0,1,316.34920635,11,0,3,0,3,0,0,1,316.34920635
+plk_acc_071_013,slow,standard,Free reed,-3.0,410.25,7,0,0,0,0,0,0,1,410.25,7,0,0,0,0,0,0,1,410.25
+plk_acc_071_013,quick,standard,Free reed,-3.0,415.25,7,0,0,0,0,0,0,1,415.25,7,0,0,0,0,0,0,1,415.25
+plk_acc_071_013,pause,standard,Free reed,-3.0,291.08333333,12,0,0,0,0,0,0,1,291.08333333,12,0,0,0,0,0,0,1,291.08333333
+plk_acc_071_013,reverse,standard,Free reed,-3.0,267.25,13,0,0,0,0,0,0,1,267.25,13,0,0,0,0,0,0,1,267.25
+ext_diatonicharmonica_091_57e37134,slow,standard,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,slow,prostrong,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,slow,basic,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,quick,standard,Free reed,-5.0,149.39909297,18,0,0,0,0,0,0,1,149.39909297,18,0,0,0,0,0,0,1,149.39909297
+ext_diatonicharmonica_091_57e37134,quick,prostrong,Free reed,-5.0,149.39909297,18,0,0,0,0,0,0,1,149.39909297,18,0,0,0,0,0,0,1,149.39909297
+ext_diatonicharmonica_091_57e37134,quick,basic,Free reed,-5.0,149.39909297,18,0,0,0,0,0,0,1,149.39909297,18,0,0,0,0,0,0,1,149.39909297
+ext_diatonicharmonica_091_57e37134,pause,standard,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,pause,prostrong,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,pause,basic,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,reverse,standard,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,reverse,prostrong,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,reverse,basic,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,through,standard,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,through,prostrong,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_diatonicharmonica_091_57e37134,through,basic,Free reed,-5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_chromaticharmonica_052_f6ef8954,slow,standard,Free reed,10.0,428.77083333,7,0,0,0,0,0,0,1,428.77083333,7,0,0,0,0,0,0,1,428.77083333
+ext_chromaticharmonica_052_f6ef8954,slow,prostrong,Free reed,10.0,381.10416667,9,0,1,0,1,0,0,1,381.10416667,9,0,1,0,1,0,0,1,381.10416667
+ext_chromaticharmonica_052_f6ef8954,slow,basic,Free reed,10.0,452.60416667,6,0,0,0,0,0,0,1,452.60416667,6,0,0,0,0,0,0,1,452.60416667
+ext_chromaticharmonica_052_f6ef8954,quick,standard,Free reed,10.0,314.60416667,11,0,2,0,2,0,0,1,314.60416667,11,0,2,0,2,0,0,1,314.60416667
+ext_chromaticharmonica_052_f6ef8954,quick,prostrong,Free reed,10.0,219.27083333,15,0,2,0,2,0,0,0,219.27083333,15,0,2,0,2,0,0,0,219.27083333
+ext_chromaticharmonica_052_f6ef8954,quick,basic,Free reed,10.0,386.10416667,8,0,0,0,0,0,0,1,386.10416667,8,0,0,0,0,0,0,1,386.10416667
+ext_chromaticharmonica_052_f6ef8954,pause,standard,Free reed,10.0,428.77083333,7,0,0,0,0,0,0,1,428.77083333,7,0,0,0,0,0,0,1,428.77083333
+ext_chromaticharmonica_052_f6ef8954,pause,prostrong,Free reed,10.0,476.4375,5,0,0,0,0,0,0,1,476.4375,5,0,0,0,0,0,0,1,476.4375
+ext_chromaticharmonica_052_f6ef8954,pause,basic,Free reed,10.0,452.60416667,6,0,0,0,0,0,0,1,452.60416667,6,0,0,0,0,0,0,1,452.60416667
+ext_chromaticharmonica_052_f6ef8954,reverse,standard,Free reed,10.0,404.9375,8,0,0,0,0,0,0,1,404.9375,8,0,0,0,0,0,0,1,404.9375
+ext_chromaticharmonica_052_f6ef8954,reverse,basic,Free reed,10.0,404.9375,8,0,0,0,0,0,0,1,404.9375,8,0,0,0,0,0,0,1,404.9375
+ext_chromaticharmonica_052_f6ef8954,through,standard,Free reed,10.0,261.9375,14,0,0,0,0,0,0,1,261.9375,14,0,0,0,0,0,0,1,261.9375
+ext_chromaticharmonica_052_f6ef8954,through,basic,Free reed,10.0,333.4375,11,1,3,1,3,0,0,0,333.4375,11,1,3,1,3,0,0,0,333.4375
+ext_diatonicharmonica_084_56e0e396,slow,standard,Free reed,20.0,162.90249433,18,0,0,0,0,0,0,1,162.90249433,18,0,0,0,0,0,0,1,162.90249433
+ext_diatonicharmonica_084_56e0e396,slow,prostrong,Free reed,20.0,162.90249433,18,0,0,0,0,0,0,1,162.90249433,18,0,0,0,0,0,0,1,162.90249433
+ext_diatonicharmonica_084_56e0e396,slow,basic,Free reed,20.0,162.90249433,18,0,0,0,0,0,0,1,162.90249433,18,0,0,0,0,0,0,1,162.90249433
+ext_diatonicharmonica_084_56e0e396,quick,standard,Free reed,20.0,191.71201814,17,0,0,0,0,0,0,1,191.71201814,17,0,0,0,0,0,0,1,191.71201814
+ext_diatonicharmonica_084_56e0e396,quick,prostrong,Free reed,20.0,191.71201814,17,0,0,0,0,0,0,1,191.71201814,17,0,0,0,0,0,0,1,191.71201814
+ext_diatonicharmonica_084_56e0e396,quick,basic,Free reed,20.0,191.71201814,17,0,0,0,0,0,0,1,191.71201814,17,0,0,0,0,0,0,1,191.71201814
+ext_diatonicharmonica_084_56e0e396,pause,standard,Free reed,20.0,162.90249433,18,0,0,0,0,0,0,1,162.90249433,18,0,0,0,0,0,0,1,162.90249433
+ext_diatonicharmonica_084_56e0e396,pause,prostrong,Free reed,20.0,162.90249433,18,0,0,0,0,0,0,1,162.90249433,18,0,0,0,0,0,0,1,162.90249433
+ext_diatonicharmonica_084_56e0e396,pause,basic,Free reed,20.0,162.90249433,18,0,0,0,0,0,0,1,162.90249433,18,0,0,0,0,0,0,1,162.90249433
+ext_diatonicharmonica_084_56e0e396,reverse,standard,Free reed,20.0,305.75963719,12,0,0,0,0,0,0,1,305.75963719,12,0,0,0,0,0,0,1,305.75963719
+ext_diatonicharmonica_084_56e0e396,reverse,prostrong,Free reed,20.0,305.75963719,12,0,0,0,0,0,0,1,305.75963719,12,0,0,0,0,0,0,1,305.75963719
+ext_diatonicharmonica_084_56e0e396,reverse,basic,Free reed,20.0,305.75963719,12,0,0,0,0,0,0,1,305.75963719,12,0,0,0,0,0,0,1,305.75963719
+ext_diatonicharmonica_084_56e0e396,through,standard,Free reed,20.0,234.33106576,15,0,0,0,0,0,0,1,234.33106576,15,0,0,0,0,0,0,1,234.33106576
+ext_diatonicharmonica_084_56e0e396,through,prostrong,Free reed,20.0,234.33106576,15,0,0,0,0,0,0,1,234.33106576,15,0,0,0,0,0,0,1,234.33106576
+ext_diatonicharmonica_084_56e0e396,through,basic,Free reed,20.0,234.33106576,15,0,0,0,0,0,0,1,234.33106576,15,0,0,0,0,0,0,1,234.33106576
+ext_chromaticharmonica_079_60f8bada,slow,standard,Free reed,-1.0,157.61904762,18,0,2,0,0,0,0,1,157.61904762,18,0,2,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,slow,prostrong,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,slow,basic,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,quick,standard,Free reed,-1.0,162.61904762,18,0,3,0,0,0,0,1,162.61904762,18,0,3,0,0,0,0,1,162.61904762
+ext_chromaticharmonica_079_60f8bada,quick,prostrong,Free reed,-1.0,162.61904762,18,0,2,0,0,0,0,1,162.61904762,18,0,2,0,0,0,0,1,162.61904762
+ext_chromaticharmonica_079_60f8bada,quick,basic,Free reed,-1.0,162.61904762,18,0,2,0,0,0,0,1,162.61904762,18,0,2,0,0,0,0,1,162.61904762
+ext_chromaticharmonica_079_60f8bada,pause,standard,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,pause,prostrong,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,pause,basic,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,reverse,standard,Free reed,-1.0,157.61904762,18,0,4,0,0,0,0,1,157.61904762,18,0,4,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,reverse,prostrong,Free reed,-1.0,157.61904762,18,1,6,0,0,0,0,1,157.61904762,18,1,6,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,reverse,basic,Free reed,-1.0,157.61904762,18,1,6,0,0,0,0,1,157.61904762,18,1,6,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,through,standard,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,through,prostrong,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_chromaticharmonica_079_60f8bada,through,basic,Free reed,-1.0,157.61904762,18,0,1,0,0,0,0,1,157.61904762,18,0,1,0,0,0,0,1,157.61904762
+ext_diatonicharmonica_079_d57c8680,slow,standard,Free reed,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_diatonicharmonica_079_d57c8680,slow,prostrong,Free reed,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_diatonicharmonica_079_d57c8680,slow,basic,Free reed,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_diatonicharmonica_079_d57c8680,quick,standard,Free reed,-3.0,161.02083333,18,0,0,0,0,0,0,1,161.02083333,18,0,0,0,0,0,0,1,161.02083333
+ext_diatonicharmonica_079_d57c8680,quick,prostrong,Free reed,-3.0,161.02083333,18,0,0,0,0,0,0,1,161.02083333,18,0,0,0,0,0,0,1,161.02083333
+ext_diatonicharmonica_079_d57c8680,quick,basic,Free reed,-3.0,161.02083333,18,0,0,0,0,0,0,1,161.02083333,18,0,0,0,0,0,0,1,161.02083333
+ext_diatonicharmonica_079_d57c8680,pause,standard,Free reed,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_diatonicharmonica_079_d57c8680,pause,prostrong,Free reed,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_diatonicharmonica_079_d57c8680,pause,basic,Free reed,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_diatonicharmonica_079_d57c8680,reverse,standard,Free reed,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_diatonicharmonica_079_d57c8680,reverse,prostrong,Free reed,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_diatonicharmonica_079_d57c8680,reverse,basic,Free reed,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_diatonicharmonica_079_d57c8680,through,standard,Free reed,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_diatonicharmonica_079_d57c8680,through,prostrong,Free reed,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_diatonicharmonica_079_d57c8680,through,basic,Free reed,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+plk_acc_064_009,through,standard,Free reed,-5.0,176.14512472,17,1,16,1,16,0,2,0,176.14512472,17,0,0,0,0,0,0,1,176.14512472
+plk_acc_064_009,through,prostrong,Free reed,-5.0,176.14512472,17,1,15,1,15,0,0,0,176.14512472,17,0,0,0,0,0,0,1,176.14512472
+plk_acc_064_009,through,basic,Free reed,-5.0,176.14512472,17,1,15,1,15,0,0,0,176.14512472,17,0,0,0,0,0,0,1,176.14512472
+ext_diatonicharmonica_076_78726410,slow,standard,Free reed,20.0,218.45804989,16,0,0,0,0,0,0,1,218.45804989,16,0,0,0,0,0,0,1,218.45804989
+ext_diatonicharmonica_076_78726410,slow,prostrong,Free reed,20.0,218.45804989,16,0,0,0,0,0,0,1,218.45804989,16,0,0,0,0,0,0,1,218.45804989
+ext_diatonicharmonica_076_78726410,slow,basic,Free reed,20.0,218.45804989,16,0,0,0,0,0,0,1,218.45804989,16,0,0,0,0,0,0,1,218.45804989
+ext_diatonicharmonica_076_78726410,quick,standard,Free reed,20.0,271.07709751,13,0,0,0,0,0,0,1,271.07709751,13,0,0,0,0,0,0,1,271.07709751
+ext_diatonicharmonica_076_78726410,quick,prostrong,Free reed,20.0,271.07709751,13,0,0,0,0,0,0,1,271.07709751,13,0,0,0,0,0,0,1,271.07709751
+ext_diatonicharmonica_076_78726410,quick,basic,Free reed,20.0,271.07709751,13,0,0,0,0,0,0,1,271.07709751,13,0,0,0,0,0,0,1,271.07709751
+ext_diatonicharmonica_076_78726410,pause,standard,Free reed,20.0,266.07709751,14,0,0,0,0,0,0,1,266.07709751,14,0,0,0,0,0,0,1,266.07709751
+ext_diatonicharmonica_076_78726410,pause,prostrong,Free reed,20.0,266.07709751,14,0,0,0,0,0,0,1,266.07709751,14,0,0,0,0,0,0,1,266.07709751
+ext_diatonicharmonica_076_78726410,pause,basic,Free reed,20.0,266.07709751,14,0,0,0,0,0,0,1,266.07709751,14,0,0,0,0,0,0,1,266.07709751
+ext_diatonicharmonica_076_78726410,reverse,standard,Free reed,20.0,289.88662132,13,0,0,0,0,0,0,1,289.88662132,13,0,0,0,0,0,0,1,289.88662132
+ext_diatonicharmonica_076_78726410,reverse,prostrong,Free reed,20.0,289.88662132,13,0,0,0,0,0,0,1,289.88662132,13,0,0,0,0,0,0,1,289.88662132
+ext_diatonicharmonica_076_78726410,reverse,basic,Free reed,20.0,289.88662132,13,0,0,0,0,0,0,1,289.88662132,13,0,0,0,0,0,0,1,289.88662132
+ext_diatonicharmonica_076_78726410,through,standard,Free reed,20.0,289.88662132,13,0,0,0,0,0,0,1,289.88662132,13,0,0,0,0,0,0,1,289.88662132
+ext_diatonicharmonica_076_78726410,through,prostrong,Free reed,20.0,289.88662132,13,0,0,0,0,0,0,1,289.88662132,13,0,0,0,0,0,0,1,289.88662132
+ext_diatonicharmonica_076_78726410,through,basic,Free reed,20.0,289.88662132,13,0,0,0,0,0,0,1,289.88662132,13,0,0,0,0,0,0,1,289.88662132
+plk_acc_047_001,pause,prostrong,Free reed,-0.5,169.25,18,1,8,0,0,0,0,1,169.25,18,1,8,0,0,0,0,1,169.25
+plk_acc_047_001,pause,basic,Free reed,-0.5,169.25,18,1,8,0,0,0,0,1,169.25,18,1,8,0,0,0,0,1,169.25
+plk_acc_047_001,reverse,prostrong,Free reed,-0.5,455.25,6,1,5,0,0,0,0,0,455.25,6,1,5,0,0,0,0,0,455.25
+plk_acc_047_001,reverse,basic,Free reed,-0.5,455.25,6,1,5,0,0,0,0,0,455.25,6,1,5,0,0,0,0,0,455.25
+plk_acc_047_001,through,prostrong,Free reed,-0.5,407.58333333,8,0,0,0,0,0,0,1,407.58333333,8,0,0,0,0,0,0,1,407.58333333
+plk_acc_047_001,through,basic,Free reed,-0.5,407.58333333,8,0,0,0,0,0,0,1,407.58333333,8,0,0,0,0,0,0,1,407.58333333
+ext_diatonicharmonica_067_16573839,slow,standard,Free reed,-1.0,236.98412698,15,1,7,0,0,0,0,1,236.98412698,15,1,7,0,0,0,0,1,236.98412698
+ext_diatonicharmonica_067_16573839,slow,prostrong,Free reed,-1.0,236.98412698,15,1,7,0,0,0,0,1,236.98412698,15,1,7,0,0,0,0,1,236.98412698
+ext_diatonicharmonica_067_16573839,slow,basic,Free reed,-1.0,236.98412698,15,1,7,0,0,0,0,1,236.98412698,15,1,7,0,0,0,0,1,236.98412698
+ext_diatonicharmonica_067_16573839,quick,standard,Free reed,-1.0,289.6031746,13,1,7,0,0,0,0,1,289.6031746,13,1,7,0,0,0,0,1,289.6031746
+ext_diatonicharmonica_067_16573839,quick,prostrong,Free reed,-1.0,289.6031746,13,1,7,0,0,0,0,1,289.6031746,13,1,7,0,0,0,0,1,289.6031746
+ext_diatonicharmonica_067_16573839,quick,basic,Free reed,-1.0,289.6031746,13,1,7,0,0,0,0,1,289.6031746,13,1,7,0,0,0,0,1,289.6031746
+ext_diatonicharmonica_067_16573839,pause,standard,Free reed,-1.0,236.98412698,15,1,7,0,0,0,0,1,236.98412698,15,1,7,0,0,0,0,1,236.98412698
+ext_diatonicharmonica_067_16573839,pause,prostrong,Free reed,-1.0,236.98412698,15,1,7,0,0,0,0,1,236.98412698,15,1,7,0,0,0,0,1,236.98412698
+ext_diatonicharmonica_067_16573839,pause,basic,Free reed,-1.0,236.98412698,15,1,7,0,0,0,0,1,236.98412698,15,1,7,0,0,0,0,1,236.98412698
+ext_diatonicharmonica_067_16573839,through,standard,Free reed,-1.0,165.55555556,18,1,8,1,5,0,0,1,165.55555556,18,1,8,1,5,0,0,1,165.55555556
+ext_diatonicharmonica_067_16573839,through,prostrong,Free reed,-1.0,189.36507937,17,1,8,1,5,0,0,1,189.36507937,17,1,8,1,5,0,0,1,189.36507937
+ext_diatonicharmonica_067_16573839,through,basic,Free reed,-1.0,165.55555556,18,1,8,1,5,0,0,1,165.55555556,18,1,8,1,5,0,0,1,165.55555556
+orch_organloud_069_loud_dc5ad9,slow,standard,Organ,5.0,404.9375,8,0,0,0,0,0,0,1,404.9375,8,0,0,0,0,0,0,1,404.9375
+orch_organloud_069_loud_dc5ad9,slow,prostrong,Organ,5.0,404.9375,8,0,0,0,0,0,0,1,404.9375,8,0,0,0,0,0,0,1,404.9375
+orch_organloud_069_loud_dc5ad9,slow,basic,Organ,5.0,404.9375,8,0,0,0,0,0,0,1,404.9375,8,0,0,0,0,0,0,1,404.9375
+orch_organloud_069_loud_dc5ad9,quick,standard,Organ,5.0,409.9375,7,0,0,0,0,0,0,1,409.9375,7,0,0,0,0,0,0,1,409.9375
+orch_organloud_069_loud_dc5ad9,quick,prostrong,Organ,5.0,409.9375,7,0,0,0,0,0,0,1,409.9375,7,0,0,0,0,0,0,1,409.9375
+orch_organloud_069_loud_dc5ad9,quick,basic,Organ,5.0,409.9375,7,0,0,0,0,0,0,1,409.9375,7,0,0,0,0,0,0,1,409.9375
+orch_organloud_069_loud_dc5ad9,through,standard,Organ,5.0,261.9375,14,0,0,0,0,0,0,1,261.9375,14,0,0,0,0,0,0,1,261.9375
+orch_organloud_069_loud_dc5ad9,through,prostrong,Organ,5.0,261.9375,14,0,0,0,0,0,0,1,261.9375,14,0,0,0,0,0,0,1,261.9375
+orch_organloud_069_loud_dc5ad9,through,basic,Organ,5.0,261.9375,14,0,0,0,0,0,0,1,261.9375,14,0,0,0,0,0,0,1,261.9375
+ext_renaissanceorgan_050_2cc4e60d,slow,standard,Organ,10.0,234.33106576,15,0,0,0,0,0,0,1,234.33106576,15,0,0,0,0,0,0,1,234.33106576
+ext_renaissanceorgan_050_2cc4e60d,slow,prostrong,Organ,10.0,234.33106576,15,0,0,0,0,0,0,1,234.33106576,15,0,0,0,0,0,0,1,234.33106576
+ext_renaissanceorgan_050_2cc4e60d,slow,basic,Organ,10.0,234.33106576,15,0,0,0,0,0,0,1,234.33106576,15,0,0,0,0,0,0,1,234.33106576
+ext_renaissanceorgan_050_2cc4e60d,quick,standard,Organ,10.0,286.95011338,13,0,0,0,0,0,0,1,286.95011338,13,0,0,0,0,0,0,1,286.95011338
+ext_renaissanceorgan_050_2cc4e60d,quick,prostrong,Organ,10.0,286.95011338,13,0,0,0,0,0,0,1,286.95011338,13,0,0,0,0,0,0,1,286.95011338
+ext_renaissanceorgan_050_2cc4e60d,quick,basic,Organ,10.0,286.95011338,13,0,0,0,0,0,0,1,286.95011338,13,0,0,0,0,0,0,1,286.95011338
+ext_renaissanceorgan_050_2cc4e60d,pause,standard,Organ,10.0,258.14058957,14,0,0,0,0,0,0,1,258.14058957,14,0,0,0,0,0,0,1,258.14058957
+ext_renaissanceorgan_050_2cc4e60d,pause,prostrong,Organ,10.0,258.14058957,14,0,0,0,0,0,0,1,258.14058957,14,0,0,0,0,0,0,1,258.14058957
+ext_renaissanceorgan_050_2cc4e60d,pause,basic,Organ,10.0,258.14058957,14,0,0,0,0,0,0,1,258.14058957,14,0,0,0,0,0,0,1,258.14058957
+ext_renaissanceorgan_050_2cc4e60d,reverse,standard,Organ,10.0,281.95011338,13,0,0,0,0,0,0,1,281.95011338,13,0,0,0,0,0,0,1,281.95011338
+ext_renaissanceorgan_050_2cc4e60d,reverse,prostrong,Organ,10.0,281.95011338,13,0,0,0,0,0,0,1,281.95011338,13,0,0,0,0,0,0,1,281.95011338
+ext_renaissanceorgan_050_2cc4e60d,reverse,basic,Organ,10.0,281.95011338,13,0,0,0,0,0,0,1,281.95011338,13,0,0,0,0,0,0,1,281.95011338
+ext_renaissanceorgan_050_2cc4e60d,through,standard,Organ,10.0,281.95011338,13,0,0,0,0,0,0,1,281.95011338,13,0,0,0,0,0,0,1,281.95011338
+ext_renaissanceorgan_050_2cc4e60d,through,prostrong,Organ,10.0,281.95011338,13,0,0,0,0,0,0,1,281.95011338,13,0,0,0,0,0,0,1,281.95011338
+ext_renaissanceorgan_050_2cc4e60d,through,basic,Organ,10.0,281.95011338,13,0,0,0,0,0,0,1,281.95011338,13,0,0,0,0,0,0,1,281.95011338
+ext_renaissanceorgan_078_84ab7002,slow,standard,Organ,-20.0,208.97916667,16,0,0,0,0,0,0,1,208.97916667,16,0,0,0,0,0,0,1,208.97916667
+ext_renaissanceorgan_078_84ab7002,slow,prostrong,Organ,-20.0,208.97916667,16,0,0,0,0,0,0,1,208.97916667,16,0,0,0,0,0,0,1,208.97916667
+ext_renaissanceorgan_078_84ab7002,slow,basic,Organ,-20.0,208.97916667,16,0,0,0,0,0,0,1,208.97916667,16,0,0,0,0,0,0,1,208.97916667
+ext_renaissanceorgan_078_84ab7002,quick,standard,Organ,-20.0,285.47916667,13,0,0,0,0,0,0,1,285.47916667,13,0,0,0,0,0,0,1,285.47916667
+ext_renaissanceorgan_078_84ab7002,quick,prostrong,Organ,-20.0,285.47916667,13,0,0,0,0,0,0,1,285.47916667,13,0,0,0,0,0,0,1,285.47916667
+ext_renaissanceorgan_078_84ab7002,quick,basic,Organ,-20.0,285.47916667,13,0,0,0,0,0,0,1,285.47916667,13,0,0,0,0,0,0,1,285.47916667
+ext_renaissanceorgan_078_84ab7002,pause,standard,Organ,-20.0,208.97916667,16,0,0,0,0,0,0,1,208.97916667,16,0,0,0,0,0,0,1,208.97916667
+ext_renaissanceorgan_078_84ab7002,pause,prostrong,Organ,-20.0,232.8125,15,0,0,0,0,0,0,1,232.8125,15,0,0,0,0,0,0,1,232.8125
+ext_renaissanceorgan_078_84ab7002,pause,basic,Organ,-20.0,232.8125,15,0,0,0,0,0,0,1,232.8125,15,0,0,0,0,0,0,1,232.8125
+ext_renaissanceorgan_078_84ab7002,reverse,standard,Organ,-20.0,280.47916667,13,0,0,0,0,0,0,1,280.47916667,13,0,0,0,0,0,0,1,280.47916667
+ext_renaissanceorgan_078_84ab7002,reverse,prostrong,Organ,-20.0,280.47916667,13,0,0,0,0,0,0,1,280.47916667,13,0,0,0,0,0,0,1,280.47916667
+ext_renaissanceorgan_078_84ab7002,reverse,basic,Organ,-20.0,280.47916667,13,0,0,0,0,0,0,1,280.47916667,13,0,0,0,0,0,0,1,280.47916667
+ext_renaissanceorgan_078_84ab7002,through,standard,Organ,-20.0,304.3125,12,0,0,0,0,0,0,1,304.3125,12,0,0,0,0,0,0,1,304.3125
+ext_renaissanceorgan_078_84ab7002,through,prostrong,Organ,-20.0,304.3125,12,0,0,0,0,0,0,1,304.3125,12,0,0,0,0,0,0,1,304.3125
+ext_renaissanceorgan_078_84ab7002,through,basic,Organ,-20.0,304.3125,12,0,0,0,0,0,0,1,304.3125,12,0,0,0,0,0,0,1,304.3125
+ext_renaissanceorgan_080_e4afcbce,slow,standard,Organ,1.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_renaissanceorgan_080_e4afcbce,slow,prostrong,Organ,1.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_renaissanceorgan_080_e4afcbce,slow,basic,Organ,1.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_renaissanceorgan_080_e4afcbce,quick,standard,Organ,1.0,161.02083333,18,0,0,0,0,0,0,1,161.02083333,18,0,0,0,0,0,0,1,161.02083333
+ext_renaissanceorgan_080_e4afcbce,quick,prostrong,Organ,1.0,184.85416667,17,0,0,0,0,0,0,1,184.85416667,17,0,0,0,0,0,0,1,184.85416667
+ext_renaissanceorgan_080_e4afcbce,quick,basic,Organ,1.0,184.85416667,17,0,0,0,0,0,0,1,184.85416667,17,0,0,0,0,0,0,1,184.85416667
+ext_renaissanceorgan_080_e4afcbce,pause,standard,Organ,1.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_renaissanceorgan_080_e4afcbce,pause,prostrong,Organ,1.0,251.35416667,14,0,0,0,0,0,0,1,251.35416667,14,0,0,0,0,0,0,1,251.35416667
+ext_renaissanceorgan_080_e4afcbce,pause,basic,Organ,1.0,251.35416667,14,0,0,0,0,0,0,1,251.35416667,14,0,0,0,0,0,0,1,251.35416667
+ext_renaissanceorgan_080_e4afcbce,reverse,standard,Organ,1.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_renaissanceorgan_080_e4afcbce,reverse,prostrong,Organ,1.0,203.6875,16,0,0,0,0,0,0,1,203.6875,16,0,0,0,0,0,0,1,203.6875
+ext_renaissanceorgan_080_e4afcbce,reverse,basic,Organ,1.0,203.6875,16,0,0,0,0,0,0,1,203.6875,16,0,0,0,0,0,0,1,203.6875
+ext_renaissanceorgan_080_e4afcbce,through,standard,Organ,1.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+ext_renaissanceorgan_080_e4afcbce,through,prostrong,Organ,1.0,322.85416667,11,0,0,0,0,0,0,1,322.85416667,11,0,0,0,0,0,0,1,322.85416667
+ext_renaissanceorgan_080_e4afcbce,through,basic,Organ,1.0,322.85416667,11,0,0,0,0,0,0,1,322.85416667,11,0,0,0,0,0,0,1,322.85416667
+orch_organquiet_063_quiet_fa2784,slow,standard,Organ,3.0,199.95464853,16,0,0,0,0,0,0,1,199.95464853,16,0,0,0,0,0,0,1,199.95464853
+orch_organquiet_063_quiet_fa2784,slow,prostrong,Organ,3.0,199.95464853,16,0,0,0,0,0,0,1,199.95464853,16,0,0,0,0,0,0,1,199.95464853
+orch_organquiet_063_quiet_fa2784,slow,basic,Organ,3.0,199.95464853,16,0,0,0,0,0,0,1,199.95464853,16,0,0,0,0,0,0,1,199.95464853
+orch_organquiet_063_quiet_fa2784,quick,standard,Organ,3.0,252.57369615,14,0,0,0,0,0,0,1,252.57369615,14,0,0,0,0,0,0,1,252.57369615
+orch_organquiet_063_quiet_fa2784,quick,prostrong,Organ,3.0,252.57369615,14,0,0,0,0,0,0,1,252.57369615,14,0,0,0,0,0,0,1,252.57369615
+orch_organquiet_063_quiet_fa2784,quick,basic,Organ,3.0,252.57369615,14,0,0,0,0,0,0,1,252.57369615,14,0,0,0,0,0,0,1,252.57369615
+orch_organquiet_063_quiet_fa2784,pause,standard,Organ,3.0,199.95464853,16,0,0,0,0,0,0,1,199.95464853,16,0,0,0,0,0,0,1,199.95464853
+orch_organquiet_063_quiet_fa2784,pause,prostrong,Organ,3.0,199.95464853,16,0,0,0,0,0,0,1,199.95464853,16,0,0,0,0,0,0,1,199.95464853
+orch_organquiet_063_quiet_fa2784,pause,basic,Organ,3.0,199.95464853,16,0,0,0,0,0,0,1,199.95464853,16,0,0,0,0,0,0,1,199.95464853
+orch_organquiet_063_quiet_fa2784,reverse,standard,Organ,3.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+orch_organquiet_063_quiet_fa2784,reverse,prostrong,Organ,3.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+orch_organquiet_063_quiet_fa2784,reverse,basic,Organ,3.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+orch_organquiet_063_quiet_fa2784,through,standard,Organ,3.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+orch_organquiet_063_quiet_fa2784,through,prostrong,Organ,3.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+orch_organquiet_063_quiet_fa2784,through,basic,Organ,3.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+ext_renaissanceorgan_082_580ddf92,slow,standard,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,slow,prostrong,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,slow,basic,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,quick,standard,Organ,5.0,179.5625,17,0,0,0,0,0,0,1,179.5625,17,0,0,0,0,0,0,1,179.5625
+ext_renaissanceorgan_082_580ddf92,quick,prostrong,Organ,5.0,179.5625,17,0,0,0,0,0,0,1,179.5625,17,0,0,0,0,0,0,1,179.5625
+ext_renaissanceorgan_082_580ddf92,quick,basic,Organ,5.0,179.5625,17,0,0,0,0,0,0,1,179.5625,17,0,0,0,0,0,0,1,179.5625
+ext_renaissanceorgan_082_580ddf92,pause,standard,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,pause,prostrong,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,pause,basic,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,reverse,standard,Organ,5.0,269.89583333,13,0,0,0,0,0,0,1,269.89583333,13,0,0,0,0,0,0,1,269.89583333
+ext_renaissanceorgan_082_580ddf92,reverse,prostrong,Organ,5.0,269.89583333,13,0,0,0,0,0,0,1,269.89583333,13,0,0,0,0,0,0,1,269.89583333
+ext_renaissanceorgan_082_580ddf92,reverse,basic,Organ,5.0,269.89583333,13,0,0,0,0,0,0,1,269.89583333,13,0,0,0,0,0,0,1,269.89583333
+ext_renaissanceorgan_082_580ddf92,through,standard,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,through,prostrong,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+ext_renaissanceorgan_082_580ddf92,through,basic,Organ,5.0,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+orch_organquiet_036_quiet_daad4d,slow,standard,Organ,10.0,432.74376417,7,1,3,1,3,0,0,1,432.74376417,7,1,3,1,3,0,0,1,432.74376417
+orch_organquiet_036_quiet_daad4d,slow,basic,Organ,10.0,361.31519274,10,0,0,0,0,0,0,1,361.31519274,10,0,0,0,0,0,0,1,361.31519274
+orch_organquiet_036_quiet_daad4d,quick,standard,Organ,10.0,294.88662132,12,0,1,0,1,0,0,1,294.88662132,12,0,1,0,1,0,0,1,294.88662132
+orch_organquiet_036_quiet_daad4d,quick,basic,Organ,10.0,294.88662132,12,0,0,0,0,0,0,1,294.88662132,12,0,0,0,0,0,0,1,294.88662132
+orch_organquiet_036_quiet_daad4d,pause,basic,Organ,10.0,385.12471655,9,0,0,0,0,0,0,1,385.12471655,9,0,0,0,0,0,0,1,385.12471655
+orch_organquiet_036_quiet_daad4d,reverse,basic,Organ,10.0,266.07709751,14,0,1,0,1,0,0,0,266.07709751,14,0,1,0,1,0,0,0,266.07709751
+ext_renaissanceorgan_038_de08c86f,slow,standard,Organ,-20.0,336.08333333,11,0,0,0,0,0,0,1,336.08333333,11,0,0,0,0,0,0,1,336.08333333
+ext_renaissanceorgan_038_de08c86f,slow,prostrong,Organ,-20.0,336.08333333,11,0,0,0,0,0,0,1,336.08333333,11,0,0,0,0,0,0,1,336.08333333
+ext_renaissanceorgan_038_de08c86f,slow,basic,Organ,-20.0,336.08333333,11,0,0,0,0,0,0,1,336.08333333,11,0,0,0,0,0,0,1,336.08333333
+ext_renaissanceorgan_038_de08c86f,quick,standard,Organ,-20.0,484.08333333,4,0,0,0,0,0,0,1,484.08333333,4,0,0,0,0,0,0,1,484.08333333
+ext_renaissanceorgan_038_de08c86f,quick,prostrong,Organ,-20.0,484.08333333,4,0,0,0,0,0,0,1,484.08333333,4,0,0,0,0,0,0,1,484.08333333
+ext_renaissanceorgan_038_de08c86f,quick,basic,Organ,-20.0,484.08333333,4,0,0,0,0,0,0,1,484.08333333,4,0,0,0,0,0,0,1,484.08333333
+ext_renaissanceorgan_038_de08c86f,pause,standard,Organ,-20.0,336.08333333,11,0,0,0,0,0,0,1,336.08333333,11,0,0,0,0,0,0,1,336.08333333
+ext_renaissanceorgan_038_de08c86f,pause,prostrong,Organ,-20.0,336.08333333,11,0,0,0,0,0,0,1,336.08333333,11,0,0,0,0,0,0,1,336.08333333
+ext_renaissanceorgan_038_de08c86f,pause,basic,Organ,-20.0,336.08333333,11,0,0,0,0,0,0,1,336.08333333,11,0,0,0,0,0,0,1,336.08333333
+orch_organquiet_078_quiet_e7e199,slow,standard,Organ,-0.5,379.84126984,9,0,0,0,0,0,0,1,379.84126984,9,0,0,0,0,0,0,1,379.84126984
+orch_organquiet_078_quiet_e7e199,slow,prostrong,Organ,-0.5,379.84126984,9,0,0,0,0,0,0,1,379.84126984,9,0,0,0,0,0,0,1,379.84126984
+orch_organquiet_078_quiet_e7e199,slow,basic,Organ,-0.5,379.84126984,9,0,0,0,0,0,0,1,379.84126984,9,0,0,0,0,0,0,1,379.84126984
+orch_organquiet_078_quiet_e7e199,quick,standard,Organ,-0.5,503.88888889,4,0,0,0,0,0,0,1,503.88888889,4,0,0,0,0,0,0,1,503.88888889
+orch_organquiet_078_quiet_e7e199,quick,prostrong,Organ,-0.5,503.88888889,4,0,0,0,0,0,0,1,503.88888889,4,0,0,0,0,0,0,1,503.88888889
+orch_organquiet_078_quiet_e7e199,quick,basic,Organ,-0.5,503.88888889,4,0,0,0,0,0,0,1,503.88888889,4,0,0,0,0,0,0,1,503.88888889
+orch_organquiet_078_quiet_e7e199,pause,standard,Organ,-0.5,332.22222222,11,0,0,0,0,0,0,1,332.22222222,11,0,0,0,0,0,0,1,332.22222222
+orch_organquiet_078_quiet_e7e199,pause,prostrong,Organ,-0.5,332.22222222,11,0,0,0,0,0,0,1,332.22222222,11,0,0,0,0,0,0,1,332.22222222
+orch_organquiet_078_quiet_e7e199,pause,basic,Organ,-0.5,332.22222222,11,0,0,0,0,0,0,1,332.22222222,11,0,0,0,0,0,0,1,332.22222222
+orch_organquiet_078_quiet_e7e199,reverse,standard,Organ,-0.5,498.88888889,4,0,0,0,0,0,0,1,498.88888889,4,0,0,0,0,0,0,1,498.88888889
+orch_organquiet_078_quiet_e7e199,reverse,prostrong,Organ,-0.5,498.88888889,4,0,0,0,0,0,0,1,498.88888889,4,0,0,0,0,0,0,1,498.88888889
+orch_organquiet_078_quiet_e7e199,reverse,basic,Organ,-0.5,498.88888889,4,0,0,0,0,0,0,1,498.88888889,4,0,0,0,0,0,0,1,498.88888889
+orch_organquiet_078_quiet_e7e199,through,standard,Organ,-0.5,498.88888889,4,0,0,0,0,0,0,1,498.88888889,4,0,0,0,0,0,0,1,498.88888889
+orch_organquiet_078_quiet_e7e199,through,prostrong,Organ,-0.5,498.88888889,4,0,0,0,0,0,0,1,498.88888889,4,0,0,0,0,0,0,1,498.88888889
+orch_organquiet_078_quiet_e7e199,through,basic,Organ,-0.5,498.88888889,4,0,0,0,0,0,0,1,498.88888889,4,0,0,0,0,0,0,1,498.88888889
+ext_renaissanceorgan_036_d425ea69,slow,standard,Organ,1.0,306.95833333,12,0,1,0,0,0,0,1,306.95833333,12,0,1,0,0,0,0,1,306.95833333
+ext_renaissanceorgan_036_d425ea69,slow,prostrong,Organ,1.0,187.79166667,17,0,0,0,0,0,0,1,187.79166667,17,0,0,0,0,0,0,1,187.79166667
+ext_renaissanceorgan_036_d425ea69,slow,basic,Organ,1.0,187.79166667,17,0,0,0,0,0,0,1,187.79166667,17,0,0,0,0,0,0,1,187.79166667
+ext_renaissanceorgan_036_d425ea69,quick,standard,Organ,1.0,168.95833333,18,0,0,0,0,0,0,1,168.95833333,18,0,0,0,0,0,0,1,168.95833333
+ext_renaissanceorgan_036_d425ea69,quick,prostrong,Organ,1.0,264.29166667,14,0,2,0,0,0,0,1,264.29166667,14,0,2,0,0,0,0,1,264.29166667
+ext_renaissanceorgan_036_d425ea69,quick,basic,Organ,1.0,264.29166667,14,0,2,0,0,0,0,1,264.29166667,14,0,2,0,0,0,0,1,264.29166667
+ext_renaissanceorgan_036_d425ea69,pause,standard,Organ,1.0,163.95833333,18,0,1,0,0,0,0,1,163.95833333,18,0,1,0,0,0,0,1,163.95833333
+ext_renaissanceorgan_036_d425ea69,pause,prostrong,Organ,1.0,211.625,16,0,0,0,0,0,0,1,211.625,16,0,0,0,0,0,0,1,211.625
+ext_renaissanceorgan_036_d425ea69,pause,basic,Organ,1.0,211.625,16,0,0,0,0,0,0,1,211.625,16,0,0,0,0,0,0,1,211.625
+ext_renaissanceorgan_036_d425ea69,reverse,standard,Organ,1.0,187.79166667,17,0,1,0,0,0,0,1,187.79166667,17,0,1,0,0,0,0,1,187.79166667
+ext_renaissanceorgan_036_d425ea69,reverse,prostrong,Organ,1.0,330.79166667,11,1,4,0,0,0,0,1,330.79166667,11,1,4,0,0,0,0,1,330.79166667
+ext_renaissanceorgan_036_d425ea69,reverse,basic,Organ,1.0,330.79166667,11,1,4,0,0,0,0,1,330.79166667,11,1,4,0,0,0,0,1,330.79166667
+orch_organquiet_042_quiet_0a85d5,slow,standard,Organ,3.0,255.51020408,14,0,0,0,0,0,0,1,255.51020408,14,0,0,0,0,0,0,1,255.51020408
+orch_organquiet_042_quiet_0a85d5,pause,standard,Organ,3.0,255.51020408,14,0,0,0,0,0,0,1,255.51020408,14,0,0,0,0,0,0,1,255.51020408
+meta_073_1,slow,prostrong,Piano,-10.0,398.36734694,8,0,0,0,0,0,0,1,398.36734694,8,0,0,0,0,0,0,1,398.36734694
+meta_073_1,quick,prostrong,Piano,-10.0,403.36734694,8,0,0,0,0,0,0,1,403.36734694,8,0,0,0,0,0,0,1,403.36734694
+meta_073_1,pause,prostrong,Piano,-10.0,398.36734694,8,0,0,0,0,0,0,1,398.36734694,8,0,0,0,0,0,0,1,398.36734694
+meta_073_1,reverse,prostrong,Piano,-10.0,422.17687075,7,0,0,0,0,0,0,1,422.17687075,7,0,0,0,0,0,0,1,422.17687075
+meta_093_4,slow,standard,Piano,1.0,391.70833333,8,0,0,0,0,0,0,1,391.70833333,8,0,0,0,0,0,0,1,391.70833333
+meta_093_4,slow,prostrong,Piano,1.0,391.70833333,8,0,0,0,0,0,0,1,391.70833333,8,0,0,0,0,0,0,1,391.70833333
+meta_093_4,slow,basic,Piano,1.0,391.70833333,8,0,0,0,0,0,0,1,391.70833333,8,0,0,0,0,0,0,1,391.70833333
+meta_093_4,quick,standard,Piano,1.0,396.70833333,8,0,0,0,0,0,0,1,396.70833333,8,0,0,0,0,0,0,1,396.70833333
+meta_093_4,quick,prostrong,Piano,1.0,396.70833333,8,0,0,0,0,0,0,1,396.70833333,8,0,0,0,0,0,0,1,396.70833333
+meta_093_4,quick,basic,Piano,1.0,396.70833333,8,0,0,0,0,0,0,1,396.70833333,8,0,0,0,0,0,0,1,396.70833333
+meta_093_4,pause,standard,Piano,1.0,391.70833333,8,0,0,0,0,0,0,1,391.70833333,8,0,0,0,0,0,0,1,391.70833333
+meta_093_4,pause,prostrong,Piano,1.0,177.20833333,17,0,2,0,0,0,0,1,177.20833333,17,0,2,0,0,0,0,1,177.20833333
+meta_093_4,pause,basic,Piano,1.0,177.20833333,17,0,2,0,0,0,0,1,177.20833333,17,0,2,0,0,0,0,1,177.20833333
+meta_093_4,reverse,standard,Piano,1.0,415.54166667,7,0,0,0,0,0,0,1,415.54166667,7,0,0,0,0,0,0,1,415.54166667
+meta_093_4,reverse,prostrong,Piano,1.0,367.875,9,0,0,0,0,0,0,1,367.875,9,0,0,0,0,0,0,1,367.875
+meta_093_4,reverse,basic,Piano,1.0,367.875,9,0,0,0,0,0,0,1,367.875,9,0,0,0,0,0,0,1,367.875
+meta_093_4,through,standard,Piano,1.0,153.375,18,0,0,0,0,0,0,1,153.375,18,0,0,0,0,0,0,1,153.375
+meta_093_4,through,prostrong,Piano,1.0,153.375,18,0,0,0,0,0,0,1,153.375,18,0,0,0,0,0,0,1,153.375
+meta_093_4,through,basic,Piano,1.0,153.375,18,0,0,0,0,0,0,1,153.375,18,0,0,0,0,0,0,1,153.375
+iowa_piano_mf_db2,slow,standard,Piano,-3.0,197.3015873,16,0,0,0,0,0,0,1,197.3015873,16,0,0,0,0,0,0,1,197.3015873
+iowa_piano_mf_db2,slow,prostrong,Piano,-3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+iowa_piano_mf_db2,slow,basic,Piano,-3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+iowa_piano_mf_db2,quick,standard,Piano,-3.0,202.3015873,16,0,0,0,0,0,0,1,202.3015873,16,0,0,0,0,0,0,1,202.3015873
+iowa_piano_mf_db2,quick,prostrong,Piano,-3.0,154.68253968,18,0,0,0,0,0,0,1,154.68253968,18,0,0,0,0,0,0,1,154.68253968
+iowa_piano_mf_db2,quick,basic,Piano,-3.0,154.68253968,18,0,0,0,0,0,0,1,154.68253968,18,0,0,0,0,0,0,1,154.68253968
+iowa_piano_mf_db2,pause,standard,Piano,-3.0,197.3015873,16,0,0,0,0,0,0,1,197.3015873,16,0,0,0,0,0,0,1,197.3015873
+iowa_piano_mf_db2,pause,prostrong,Piano,-3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+iowa_piano_mf_db2,pause,basic,Piano,-3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+iowa_piano_mf_db2,reverse,standard,Piano,-3.0,197.3015873,16,1,4,1,3,0,0,1,197.3015873,16,1,4,1,3,0,0,1,197.3015873
+iowa_piano_mf_db2,reverse,prostrong,Piano,-3.0,149.68253968,18,0,2,0,0,0,0,1,149.68253968,18,0,2,0,0,0,0,1,149.68253968
+iowa_piano_mf_db2,reverse,basic,Piano,-3.0,149.68253968,18,0,2,0,0,0,0,1,149.68253968,18,0,2,0,0,0,0,1,149.68253968
+iowa_piano_mf_db2,through,standard,Piano,-3.0,292.53968254,12,0,0,0,0,0,0,1,292.53968254,12,0,0,0,0,0,0,1,292.53968254
+iowa_piano_mf_db2,through,prostrong,Piano,-3.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+iowa_piano_mf_db2,through,basic,Piano,-3.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+kw_035_H,slow,standard,Piano,-5.0,291.08333333,12,0,0,0,0,0,0,1,291.08333333,12,0,0,0,0,0,0,1,291.08333333
+kw_035_H,slow,prostrong,Piano,-5.0,267.25,13,0,0,0,0,0,0,1,267.25,13,0,0,0,0,0,0,1,267.25
+kw_035_H,slow,basic,Piano,-5.0,267.25,13,0,0,0,0,0,0,1,267.25,13,0,0,0,0,0,0,1,267.25
+kw_035_H,quick,prostrong,Piano,-5.0,319.91666667,11,0,0,0,0,0,0,1,319.91666667,11,0,0,0,0,0,0,1,319.91666667
+kw_035_H,quick,basic,Piano,-5.0,319.91666667,11,0,0,0,0,0,0,1,319.91666667,11,0,0,0,0,0,0,1,319.91666667
+kw_035_H,pause,standard,Piano,-5.0,291.08333333,12,0,0,0,0,0,0,1,291.08333333,12,0,0,0,0,0,0,1,291.08333333
+kw_035_H,pause,prostrong,Piano,-5.0,291.08333333,12,0,0,0,0,0,0,1,291.08333333,12,0,0,0,0,0,0,1,291.08333333
+kw_035_H,pause,basic,Piano,-5.0,291.08333333,12,0,0,0,0,0,0,1,291.08333333,12,0,0,0,0,0,0,1,291.08333333
+kw_035_H,reverse,prostrong,Piano,-5.0,314.91666667,11,0,0,0,0,0,0,1,314.91666667,11,0,0,0,0,0,0,1,314.91666667
+kw_035_H,reverse,basic,Piano,-5.0,314.91666667,11,0,0,0,0,0,0,1,314.91666667,11,0,0,0,0,0,0,1,314.91666667
+kw_035_H,through,standard,Piano,-5.0,434.08333333,6,0,0,0,0,0,0,1,434.08333333,6,0,0,0,0,0,0,1,434.08333333
+kw_035_H,through,prostrong,Piano,-5.0,386.41666667,8,0,0,0,0,0,0,1,386.41666667,8,0,0,0,0,0,0,1,386.41666667
+kw_035_H,through,basic,Piano,-5.0,386.41666667,8,0,0,0,0,0,0,1,386.41666667,8,0,0,0,0,0,0,1,386.41666667
+meta_028_1,slow,standard,Piano,-10.0,192.01814059,17,0,2,0,2,0,0,0,192.01814059,17,0,2,0,2,0,0,0,192.01814059
+meta_028_1,slow,prostrong,Piano,-10.0,168.20861678,18,0,1,0,1,0,0,0,168.20861678,18,0,1,0,1,0,0,0,168.20861678
+meta_028_1,slow,basic,Piano,-10.0,168.20861678,18,0,1,0,1,0,0,0,168.20861678,18,0,1,0,1,0,0,0,168.20861678
+meta_028_1,quick,standard,Piano,-10.0,363.68480726,9,0,1,0,1,0,0,0,363.68480726,9,0,1,0,1,0,0,0,363.68480726
+meta_028_1,quick,prostrong,Piano,-10.0,197.01814059,16,0,0,0,0,0,0,1,197.01814059,16,0,0,0,0,0,0,1,197.01814059
+meta_028_1,quick,basic,Piano,-10.0,197.01814059,16,0,0,0,0,0,0,1,197.01814059,16,0,0,0,0,0,0,1,197.01814059
+meta_028_1,pause,standard,Piano,-10.0,287.25623583,13,0,2,0,2,0,0,0,287.25623583,13,0,2,0,2,0,0,0,287.25623583
+meta_028_1,pause,prostrong,Piano,-10.0,215.8276644,16,0,1,0,1,0,0,0,215.8276644,16,0,1,0,1,0,0,0,215.8276644
+meta_028_1,pause,basic,Piano,-10.0,215.8276644,16,0,1,0,1,0,0,0,215.8276644,16,0,1,0,1,0,0,0,215.8276644
+meta_028_1,reverse,standard,Piano,-10.0,287.25623583,13,0,2,0,2,0,0,0,287.25623583,13,0,2,0,2,0,0,0,287.25623583
+meta_028_1,reverse,prostrong,Piano,-10.0,453.92290249,6,0,1,0,1,0,0,0,453.92290249,6,0,1,0,1,0,0,0,453.92290249
+meta_028_1,reverse,basic,Piano,-10.0,453.92290249,6,0,1,0,1,0,0,0,453.92290249,6,0,1,0,1,0,0,0,453.92290249
+meta_028_1,through,standard,Piano,-10.0,358.68480726,10,0,0,0,0,0,0,1,358.68480726,10,0,0,0,0,0,0,1,358.68480726
+meta_028_1,through,prostrong,Piano,-10.0,311.06575964,12,0,3,0,3,0,0,0,311.06575964,12,0,3,0,3,0,0,0,311.06575964
+meta_028_1,through,basic,Piano,-10.0,382.49433107,9,0,3,0,3,0,0,0,382.49433107,9,0,3,0,3,0,0,0,382.49433107
+iowa_piano_mf_e3,slow,standard,Piano,-20.0,333.4375,11,0,0,0,0,0,0,1,333.4375,11,0,0,0,0,0,0,1,333.4375
+iowa_piano_mf_e3,slow,prostrong,Piano,-20.0,309.60416667,12,0,0,0,0,0,0,1,309.60416667,12,0,0,0,0,0,0,1,309.60416667
+iowa_piano_mf_e3,slow,basic,Piano,-20.0,309.60416667,12,0,0,0,0,0,0,1,309.60416667,12,0,0,0,0,0,0,1,309.60416667
+iowa_piano_mf_e3,quick,standard,Piano,-20.0,290.77083333,12,0,0,0,0,0,0,1,290.77083333,12,0,0,0,0,0,0,1,290.77083333
+iowa_piano_mf_e3,quick,prostrong,Piano,-20.0,171.60416667,17,0,0,0,0,0,0,1,171.60416667,17,0,0,0,0,0,0,1,171.60416667
+iowa_piano_mf_e3,quick,basic,Piano,-20.0,171.60416667,17,0,0,0,0,0,0,1,171.60416667,17,0,0,0,0,0,0,1,171.60416667
+iowa_piano_mf_e3,pause,standard,Piano,-20.0,309.60416667,12,0,0,0,0,0,0,1,309.60416667,12,0,0,0,0,0,0,1,309.60416667
+iowa_piano_mf_e3,pause,prostrong,Piano,-20.0,309.60416667,12,0,0,0,0,0,0,1,309.60416667,12,0,0,0,0,0,0,1,309.60416667
+iowa_piano_mf_e3,pause,basic,Piano,-20.0,309.60416667,12,0,0,0,0,0,0,1,309.60416667,12,0,0,0,0,0,0,1,309.60416667
+iowa_piano_mf_e3,through,standard,Piano,-20.0,261.9375,14,1,8,1,8,0,0,0,261.9375,14,1,8,1,8,0,0,0,261.9375
+iowa_piano_mf_e3,through,prostrong,Piano,-20.0,357.27083333,10,0,0,0,0,0,0,1,357.27083333,10,0,0,0,0,0,0,1,357.27083333
+iowa_piano_mf_e3,through,basic,Piano,-20.0,357.27083333,10,0,0,0,0,0,0,1,357.27083333,10,0,0,0,0,0,0,1,357.27083333
+kw_087_H,slow,standard,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,slow,prostrong,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,slow,basic,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,quick,standard,Piano,0.5,429.80725624,7,0,0,0,0,0,0,1,429.80725624,7,0,0,0,0,0,0,1,429.80725624
+kw_087_H,quick,prostrong,Piano,0.5,429.80725624,7,0,0,0,0,0,0,1,429.80725624,7,0,0,0,0,0,0,1,429.80725624
+kw_087_H,quick,basic,Piano,0.5,429.80725624,7,0,0,0,0,0,0,1,429.80725624,7,0,0,0,0,0,0,1,429.80725624
+kw_087_H,pause,standard,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,pause,prostrong,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,pause,basic,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,reverse,standard,Piano,0.5,377.18820862,9,0,0,0,0,0,0,1,377.18820862,9,0,0,0,0,0,0,1,377.18820862
+kw_087_H,reverse,prostrong,Piano,0.5,377.18820862,9,0,0,0,0,0,0,1,377.18820862,9,0,0,0,0,0,0,1,377.18820862
+kw_087_H,reverse,basic,Piano,0.5,377.18820862,9,0,0,0,0,0,0,1,377.18820862,9,0,0,0,0,0,0,1,377.18820862
+kw_087_H,through,standard,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,through,prostrong,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+kw_087_H,through,basic,Piano,0.5,424.80725624,7,0,0,0,0,0,0,1,424.80725624,7,0,0,0,0,0,0,1,424.80725624
+meta_063_1,slow,standard,Piano,-3.0,229.04761905,15,0,0,0,0,0,0,1,229.04761905,15,0,0,0,0,0,0,1,229.04761905
+meta_063_1,slow,prostrong,Piano,-3.0,205.23809524,16,0,0,0,0,0,0,1,205.23809524,16,0,0,0,0,0,0,1,205.23809524
+meta_063_1,slow,basic,Piano,-3.0,205.23809524,16,0,0,0,0,0,0,1,205.23809524,16,0,0,0,0,0,0,1,205.23809524
+meta_063_1,quick,standard,Piano,-3.0,162.61904762,18,0,0,0,0,0,0,1,162.61904762,18,0,0,0,0,0,0,1,162.61904762
+meta_063_1,quick,prostrong,Piano,-3.0,162.61904762,18,0,0,0,0,0,0,1,162.61904762,18,0,0,0,0,0,0,1,162.61904762
+meta_063_1,quick,basic,Piano,-3.0,162.61904762,18,0,0,0,0,0,0,1,162.61904762,18,0,0,0,0,0,0,1,162.61904762
+meta_063_1,pause,standard,Piano,-3.0,229.04761905,15,0,0,0,0,0,0,1,229.04761905,15,0,0,0,0,0,0,1,229.04761905
+meta_063_1,pause,prostrong,Piano,-3.0,205.23809524,16,0,0,0,0,0,0,1,205.23809524,16,0,0,0,0,0,0,1,205.23809524
+meta_063_1,pause,basic,Piano,-3.0,205.23809524,16,0,0,0,0,0,0,1,205.23809524,16,0,0,0,0,0,0,1,205.23809524
+meta_063_1,through,standard,Piano,-3.0,300.47619048,12,0,0,0,0,0,0,1,300.47619048,12,0,0,0,0,0,0,1,300.47619048
+kw_033_L,slow,standard,Piano,-5.0,275.1875,13,0,0,0,0,0,0,1,275.1875,13,0,0,0,0,0,0,1,275.1875
+kw_033_L,slow,prostrong,Piano,-5.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+kw_033_L,slow,basic,Piano,-5.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+kw_033_L,quick,standard,Piano,-5.0,375.52083333,9,0,0,0,0,0,0,1,375.52083333,9,0,0,0,0,0,0,1,375.52083333
+kw_033_L,quick,prostrong,Piano,-5.0,399.35416667,8,0,0,0,0,0,0,1,399.35416667,8,0,0,0,0,0,0,1,399.35416667
+kw_033_L,quick,basic,Piano,-5.0,399.35416667,8,0,0,0,0,0,0,1,399.35416667,8,0,0,0,0,0,0,1,399.35416667
+kw_033_L,pause,standard,Piano,-5.0,275.1875,13,0,0,0,0,0,0,1,275.1875,13,0,0,0,0,0,0,1,275.1875
+kw_033_L,pause,prostrong,Piano,-5.0,275.1875,13,0,0,0,0,0,0,1,275.1875,13,0,0,0,0,0,0,1,275.1875
+kw_033_L,pause,basic,Piano,-5.0,275.1875,13,0,0,0,0,0,0,1,275.1875,13,0,0,0,0,0,0,1,275.1875
+kw_033_L,reverse,standard,Piano,-5.0,370.52083333,9,0,0,0,0,0,0,1,370.52083333,9,0,0,0,0,0,0,1,370.52083333
+kw_033_L,reverse,prostrong,Piano,-5.0,465.85416667,5,0,0,0,0,0,0,1,465.85416667,5,0,0,0,0,0,0,1,465.85416667
+kw_033_L,reverse,basic,Piano,-5.0,465.85416667,5,0,0,0,0,0,0,1,465.85416667,5,0,0,0,0,0,0,1,465.85416667
+kw_033_L,through,standard,Piano,-5.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+kw_033_L,through,prostrong,Piano,-5.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+kw_033_L,through,basic,Piano,-5.0,299.02083333,12,0,0,0,0,0,0,1,299.02083333,12,0,0,0,0,0,0,1,299.02083333
+ext_handchimes_088_937a0622,slow,standard,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,slow,prostrong,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,slow,basic,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,quick,standard,Pitched percussion,5.0,173.20861678,17,0,0,0,0,0,0,1,173.20861678,17,0,0,0,0,0,0,1,173.20861678
+ext_handchimes_088_937a0622,quick,prostrong,Pitched percussion,5.0,173.20861678,17,0,0,0,0,0,0,1,173.20861678,17,0,0,0,0,0,0,1,173.20861678
+ext_handchimes_088_937a0622,quick,basic,Pitched percussion,5.0,173.20861678,17,0,0,0,0,0,0,1,173.20861678,17,0,0,0,0,0,0,1,173.20861678
+ext_handchimes_088_937a0622,pause,standard,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,pause,prostrong,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,pause,basic,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,reverse,standard,Pitched percussion,5.0,239.63718821,15,0,0,0,0,0,0,1,239.63718821,15,0,0,0,0,0,0,1,239.63718821
+ext_handchimes_088_937a0622,reverse,prostrong,Pitched percussion,5.0,215.8276644,16,0,0,0,0,0,0,1,215.8276644,16,0,0,0,0,0,0,1,215.8276644
+ext_handchimes_088_937a0622,reverse,basic,Pitched percussion,5.0,215.8276644,16,0,0,0,0,0,0,1,215.8276644,16,0,0,0,0,0,0,1,215.8276644
+ext_handchimes_088_937a0622,through,standard,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,through,prostrong,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_088_937a0622,through,basic,Pitched percussion,5.0,168.20861678,18,0,0,0,0,0,0,1,168.20861678,18,0,0,0,0,0,0,1,168.20861678
+ext_handchimes_090_9e0ad1a8,slow,standard,Pitched percussion,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+ext_handchimes_090_9e0ad1a8,quick,standard,Pitched percussion,-3.0,184.85416667,17,0,0,0,0,0,0,1,184.85416667,17,0,0,0,0,0,0,1,184.85416667
+ext_handchimes_090_9e0ad1a8,pause,standard,Pitched percussion,-3.0,156.02083333,18,0,0,0,0,0,0,1,156.02083333,18,0,0,0,0,0,0,1,156.02083333
+ext_handchimes_090_9e0ad1a8,reverse,standard,Pitched percussion,-3.0,203.6875,16,0,0,0,0,0,0,1,203.6875,16,0,0,0,0,0,0,1,203.6875
+ext_handchimes_090_9e0ad1a8,through,standard,Pitched percussion,-3.0,179.85416667,17,0,0,0,0,0,0,1,179.85416667,17,0,0,0,0,0,0,1,179.85416667
+iop_marimba_yarn_pp_c3b3_053,slow,standard,Pitched percussion,5.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+iop_marimba_yarn_pp_c3b3_053,slow,prostrong,Pitched percussion,5.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+iop_marimba_yarn_pp_c3b3_053,slow,basic,Pitched percussion,5.0,247.57369615,14,0,0,0,0,0,0,1,247.57369615,14,0,0,0,0,0,0,1,247.57369615
+iop_marimba_yarn_pp_c3b3_053,quick,standard,Pitched percussion,5.0,395.430839,8,0,0,0,0,0,0,1,395.430839,8,0,0,0,0,0,0,1,395.430839
+iop_marimba_yarn_pp_c3b3_053,quick,prostrong,Pitched percussion,5.0,395.430839,8,0,0,0,0,0,0,1,395.430839,8,0,0,0,0,0,0,1,395.430839
+iop_marimba_yarn_pp_c3b3_053,quick,basic,Pitched percussion,5.0,395.430839,8,0,0,0,0,0,0,1,395.430839,8,0,0,0,0,0,0,1,395.430839
+iop_marimba_yarn_pp_c3b3_053,pause,standard,Pitched percussion,5.0,271.38321995,13,0,0,0,0,0,0,1,271.38321995,13,0,0,0,0,0,0,1,271.38321995
+iop_marimba_yarn_pp_c3b3_053,pause,prostrong,Pitched percussion,5.0,271.38321995,13,0,0,0,0,0,0,1,271.38321995,13,0,0,0,0,0,0,1,271.38321995
+iop_marimba_yarn_pp_c3b3_053,pause,basic,Pitched percussion,5.0,271.38321995,13,0,0,0,0,0,0,1,271.38321995,13,0,0,0,0,0,0,1,271.38321995
+iop_marimba_yarn_pp_c3b3_053,through,standard,Pitched percussion,5.0,295.19274376,12,0,0,0,0,0,0,1,295.19274376,12,0,0,0,0,0,0,1,295.19274376
+iop_marimba_yarn_pp_c3b3_053,through,prostrong,Pitched percussion,5.0,295.19274376,12,0,0,0,0,0,0,1,295.19274376,12,0,0,0,0,0,0,1,295.19274376
+iop_marimba_yarn_pp_c3b3_053,through,basic,Pitched percussion,5.0,295.19274376,12,0,0,0,0,0,0,1,295.19274376,12,0,0,0,0,0,0,1,295.19274376
+ext_tubularbells_089_b676cb3d,through,standard,Pitched percussion,10.0,317.5625,6,0,0,0,0,0,0,0,317.5625,6,0,0,0,0,0,0,0,317.5625
+plk_eg_041_014,slow,standard,Plucked,-0.5,365.22916667,9,0,0,0,0,0,0,1,365.22916667,9,0,0,0,0,0,0,1,365.22916667
+plk_eg_041_014,slow,prostrong,Plucked,-0.5,436.72916667,6,0,0,0,0,0,0,1,436.72916667,6,0,0,0,0,0,0,1,436.72916667
+plk_eg_041_014,slow,basic,Plucked,-0.5,436.72916667,6,0,0,0,0,0,0,1,436.72916667,6,0,0,0,0,0,0,1,436.72916667
+plk_eg_041_014,quick,standard,Plucked,-0.5,370.22916667,9,0,0,0,0,0,0,1,370.22916667,9,0,0,0,0,0,0,1,370.22916667
+plk_eg_041_014,quick,prostrong,Plucked,-0.5,441.72916667,6,0,0,0,0,0,0,1,441.72916667,6,0,0,0,0,0,0,1,441.72916667
+plk_eg_041_014,quick,basic,Plucked,-0.5,441.72916667,6,0,0,0,0,0,0,1,441.72916667,6,0,0,0,0,0,0,1,441.72916667
+plk_eg_041_014,pause,standard,Plucked,-0.5,222.22916667,15,0,0,0,0,0,0,1,222.22916667,15,0,0,0,0,0,0,1,222.22916667
+plk_eg_041_014,pause,prostrong,Plucked,-0.5,436.72916667,6,0,0,0,0,0,0,1,436.72916667,6,0,0,0,0,0,0,1,436.72916667
+plk_eg_041_014,pause,basic,Plucked,-0.5,436.72916667,6,0,0,0,0,0,0,1,436.72916667,6,0,0,0,0,0,0,1,436.72916667
+plk_eg_041_014,reverse,standard,Plucked,-0.5,365.22916667,9,1,6,0,2,0,0,0,365.22916667,9,1,6,0,2,0,0,0,365.22916667
+plk_eg_041_014,reverse,prostrong,Plucked,-0.5,436.72916667,6,0,0,0,0,0,0,1,436.72916667,6,0,0,0,0,0,0,1,436.72916667
+plk_eg_041_014,reverse,basic,Plucked,-0.5,436.72916667,6,0,0,0,0,0,0,1,436.72916667,6,0,0,0,0,0,0,1,436.72916667
+plk_eg_041_014,through,standard,Plucked,-0.5,389.0625,8,0,0,0,0,0,0,1,389.0625,8,0,0,0,0,0,0,1,389.0625
+plk_eg_041_014,through,prostrong,Plucked,-0.5,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+plk_eg_041_014,through,basic,Plucked,-0.5,150.72916667,18,0,0,0,0,0,0,1,150.72916667,18,0,0,0,0,0,0,1,150.72916667
+orch_harp_035_mf_284034,slow,standard,Plucked,-1.0,242.2675737,15,0,2,0,0,0,0,1,242.2675737,15,0,2,0,0,0,0,1,242.2675737
+orch_harp_035_mf_284034,slow,prostrong,Plucked,-1.0,242.2675737,15,0,2,0,0,0,0,1,242.2675737,15,0,2,0,0,0,0,1,242.2675737
+orch_harp_035_mf_284034,slow,basic,Plucked,-1.0,242.2675737,15,0,2,0,0,0,0,1,242.2675737,15,0,2,0,0,0,0,1,242.2675737
+orch_harp_035_mf_284034,quick,standard,Plucked,-1.0,271.07709751,13,0,2,0,0,0,0,1,271.07709751,13,0,2,0,0,0,0,1,271.07709751
+orch_harp_035_mf_284034,quick,prostrong,Plucked,-1.0,271.07709751,13,0,2,0,0,0,0,1,271.07709751,13,0,2,0,0,0,0,1,271.07709751
+orch_harp_035_mf_284034,quick,basic,Plucked,-1.0,271.07709751,13,0,2,0,0,0,0,1,271.07709751,13,0,2,0,0,0,0,1,271.07709751
+orch_harp_035_mf_284034,pause,standard,Plucked,-1.0,242.2675737,15,0,2,0,0,0,0,1,242.2675737,15,0,2,0,0,0,0,1,242.2675737
+orch_harp_035_mf_284034,pause,prostrong,Plucked,-1.0,242.2675737,15,0,2,0,0,0,0,1,242.2675737,15,0,2,0,0,0,0,1,242.2675737
+orch_harp_035_mf_284034,pause,basic,Plucked,-1.0,242.2675737,15,0,2,0,0,0,0,1,242.2675737,15,0,2,0,0,0,0,1,242.2675737
+orch_harp_035_mf_284034,reverse,standard,Plucked,-1.0,289.88662132,13,0,2,0,0,0,0,1,289.88662132,13,0,2,0,0,0,0,1,289.88662132
+orch_harp_035_mf_284034,reverse,prostrong,Plucked,-1.0,289.88662132,13,0,2,0,0,0,0,1,289.88662132,13,0,2,0,0,0,0,1,289.88662132
+orch_harp_035_mf_284034,reverse,basic,Plucked,-1.0,289.88662132,13,0,2,0,0,0,0,1,289.88662132,13,0,2,0,0,0,0,1,289.88662132
+orch_harp_035_mf_284034,through,standard,Plucked,-1.0,170.83900227,18,0,0,0,0,0,0,1,170.83900227,18,0,0,0,0,0,0,1,170.83900227
+orch_harp_035_mf_284034,through,prostrong,Plucked,-1.0,170.83900227,18,0,0,0,0,0,0,1,170.83900227,18,0,0,0,0,0,0,1,170.83900227
+orch_harp_035_mf_284034,through,basic,Plucked,-1.0,170.83900227,18,0,0,0,0,0,0,1,170.83900227,18,0,0,0,0,0,0,1,170.83900227
+ext_harpsichord_086_c13f81ea,quick,prostrong,Plucked,3.0,460.25,5,0,0,0,0,0,0,1,460.25,5,0,0,0,0,0,0,1,460.25
+ext_harpsichord_086_c13f81ea,quick,basic,Plucked,3.0,460.25,5,0,1,0,0,0,0,0,460.25,5,0,1,0,0,0,0,0,460.25
+ext_harpsichord_086_c13f81ea,reverse,standard,Plucked,3.0,216.91666667,16,0,0,0,0,0,0,1,216.91666667,16,0,0,0,0,0,0,1,216.91666667
+ext_harpsichord_086_c13f81ea,reverse,prostrong,Plucked,3.0,216.91666667,16,1,15,1,4,0,0,0,216.91666667,16,1,15,1,4,0,0,0,216.91666667
+ext_harpsichord_086_c13f81ea,reverse,basic,Plucked,3.0,216.91666667,16,1,15,1,4,0,0,0,216.91666667,16,1,15,1,4,0,0,0,216.91666667
+ext_harpsichord_086_c13f81ea,through,prostrong,Plucked,3.0,431.41666667,7,0,0,0,0,0,0,1,431.41666667,7,0,0,0,0,0,0,1,431.41666667
+ext_harpsichord_086_c13f81ea,through,basic,Plucked,3.0,431.41666667,7,0,0,0,0,0,0,1,431.41666667,7,0,0,0,0,0,0,1,431.41666667
+plk_cg_058_014,slow,standard,Plucked,5.0,356.03174603,10,0,0,0,0,0,0,1,356.03174603,10,0,0,0,0,0,0,1,356.03174603
+plk_cg_058_014,slow,prostrong,Plucked,5.0,260.79365079,14,0,0,0,0,0,0,1,260.79365079,14,0,0,0,0,0,0,1,260.79365079
+plk_cg_058_014,slow,basic,Plucked,5.0,260.79365079,14,0,0,0,0,0,0,1,260.79365079,14,0,0,0,0,0,0,1,260.79365079
+plk_cg_058_014,quick,standard,Plucked,5.0,337.22222222,11,0,0,0,0,0,0,1,337.22222222,11,0,0,0,0,0,0,1,337.22222222
+plk_cg_058_014,quick,prostrong,Plucked,5.0,289.6031746,13,0,0,0,0,0,0,1,289.6031746,13,0,0,0,0,0,0,1,289.6031746
+plk_cg_058_014,quick,basic,Plucked,5.0,289.6031746,13,0,0,0,0,0,0,1,289.6031746,13,0,0,0,0,0,0,1,289.6031746
+plk_cg_058_014,pause,prostrong,Plucked,5.0,308.41269841,12,0,0,0,0,0,0,1,308.41269841,12,0,0,0,0,0,0,1,308.41269841
+plk_cg_058_014,pause,basic,Plucked,5.0,308.41269841,12,0,0,0,0,0,0,1,308.41269841,12,0,0,0,0,0,0,1,308.41269841
+plk_cg_058_014,reverse,standard,Plucked,5.0,356.03174603,10,0,0,0,0,0,0,1,356.03174603,10,0,0,0,0,0,0,1,356.03174603
+plk_cg_058_014,reverse,prostrong,Plucked,5.0,284.6031746,13,0,0,0,0,0,0,1,284.6031746,13,0,0,0,0,0,0,1,284.6031746
+plk_cg_058_014,reverse,basic,Plucked,5.0,284.6031746,13,0,0,0,0,0,0,1,284.6031746,13,0,0,0,0,0,0,1,284.6031746
+orch_contrabasspizz_030_v3_4bfdab,slow,standard,Plucked,-10.0,497.625,4,0,0,0,0,0,0,1,497.625,4,0,0,0,0,0,0,1,497.625
+orch_contrabasspizz_030_v3_4bfdab,slow,prostrong,Plucked,-10.0,521.45833333,3,0,0,0,0,0,0,1,521.45833333,3,0,0,0,0,0,0,1,521.45833333
+orch_contrabasspizz_030_v3_4bfdab,slow,basic,Plucked,-10.0,521.45833333,3,0,0,0,0,0,0,1,521.45833333,3,0,0,0,0,0,0,1,521.45833333
+orch_contrabasspizz_030_v3_4bfdab,quick,standard,Plucked,-10.0,454.95833333,6,0,0,0,0,0,0,1,454.95833333,6,0,0,0,0,0,0,1,454.95833333
+orch_contrabasspizz_030_v3_4bfdab,quick,prostrong,Plucked,-10.0,431.125,7,0,0,0,0,0,0,1,431.125,7,0,0,0,0,0,0,1,431.125
+orch_contrabasspizz_030_v3_4bfdab,quick,basic,Plucked,-10.0,407.29166667,8,0,0,0,0,0,0,1,407.29166667,8,0,0,0,0,0,0,1,407.29166667
+orch_contrabasspizz_030_v3_4bfdab,pause,standard,Plucked,-10.0,497.625,4,0,0,0,0,0,0,1,497.625,4,0,0,0,0,0,0,1,497.625
+orch_contrabasspizz_030_v3_4bfdab,pause,prostrong,Plucked,-10.0,497.625,4,0,0,0,0,0,0,1,497.625,4,0,0,0,0,0,0,1,497.625
+orch_contrabasspizz_030_v3_4bfdab,pause,basic,Plucked,-10.0,497.625,4,0,0,0,0,0,0,1,497.625,4,0,0,0,0,0,0,1,497.625
+ext_dantranh_063_950d24e9,slow,prostrong,Plucked,-0.5,277.83333333,13,1,3,0,0,0,0,1,277.83333333,13,1,3,0,0,0,0,1,277.83333333
+ext_dantranh_063_950d24e9,slow,basic,Plucked,-0.5,277.83333333,13,1,4,0,0,0,0,1,277.83333333,13,1,4,0,0,0,0,1,277.83333333
+ext_dantranh_063_950d24e9,quick,prostrong,Plucked,-0.5,473.5,5,0,0,0,0,0,0,1,473.5,5,0,0,0,0,0,0,1,473.5
+ext_dantranh_063_950d24e9,quick,basic,Plucked,-0.5,282.83333333,13,1,5,0,0,0,0,1,282.83333333,13,1,5,0,0,0,0,1,282.83333333
+ext_dantranh_063_950d24e9,pause,prostrong,Plucked,-0.5,301.66666667,12,0,1,0,0,0,0,1,301.66666667,12,0,1,0,0,0,0,1,301.66666667
+ext_dantranh_063_950d24e9,pause,basic,Plucked,-0.5,301.66666667,12,0,0,0,0,0,0,1,301.66666667,12,0,0,0,0,0,0,1,301.66666667
+ext_dantranh_063_950d24e9,reverse,prostrong,Plucked,-0.5,516.16666667,3,0,0,0,0,0,0,1,516.16666667,3,0,0,0,0,0,0,1,516.16666667
+ext_dantranh_063_950d24e9,reverse,basic,Plucked,-0.5,516.16666667,3,0,0,0,0,0,0,1,516.16666667,3,0,0,0,0,0,0,1,516.16666667
+ext_dantranh_063_950d24e9,through,prostrong,Plucked,-0.5,444.66666667,6,0,0,0,0,0,0,1,444.66666667,6,0,0,0,0,0,0,1,444.66666667
+ext_dantranh_063_950d24e9,through,basic,Plucked,-0.5,277.83333333,13,1,8,0,0,0,0,1,277.83333333,13,1,8,0,0,0,0,1,277.83333333
+plk_bas_031_016,slow,standard,Plucked,-1.0,154.96598639,18,0,1,0,0,0,0,1,154.96598639,18,0,1,0,0,0,0,1,154.96598639
+plk_bas_031_016,slow,prostrong,Plucked,-1.0,154.96598639,18,0,1,0,0,0,0,1,154.96598639,18,0,1,0,0,0,0,1,154.96598639
+plk_bas_031_016,slow,basic,Plucked,-1.0,154.96598639,18,0,1,0,0,0,0,1,154.96598639,18,0,1,0,0,0,0,1,154.96598639
+plk_bas_031_016,quick,standard,Plucked,-1.0,159.96598639,18,0,0,0,0,0,0,1,159.96598639,18,0,0,0,0,0,0,1,159.96598639
+plk_bas_031_016,quick,prostrong,Plucked,-1.0,159.96598639,18,0,0,0,0,0,0,1,159.96598639,18,0,0,0,0,0,0,1,159.96598639
+plk_bas_031_016,quick,basic,Plucked,-1.0,159.96598639,18,0,0,0,0,0,0,1,159.96598639,18,0,0,0,0,0,0,1,159.96598639
+plk_bas_031_016,pause,standard,Plucked,-1.0,154.96598639,18,0,1,0,0,0,0,1,154.96598639,18,0,1,0,0,0,0,1,154.96598639
+plk_bas_031_016,pause,prostrong,Plucked,-1.0,154.96598639,18,0,1,0,0,0,0,1,154.96598639,18,0,1,0,0,0,0,1,154.96598639
+plk_bas_031_016,pause,basic,Plucked,-1.0,154.96598639,18,0,1,0,0,0,0,1,154.96598639,18,0,1,0,0,0,0,1,154.96598639
+plk_bas_031_016,reverse,standard,Plucked,-1.0,154.96598639,18,0,1,0,1,0,0,1,154.96598639,18,0,1,0,1,0,0,1,154.96598639
+plk_bas_031_016,reverse,prostrong,Plucked,-1.0,154.96598639,18,0,1,0,1,0,0,1,154.96598639,18,0,1,0,1,0,0,1,154.96598639
+plk_bas_031_016,reverse,basic,Plucked,-1.0,154.96598639,18,0,1,0,1,0,0,1,154.96598639,18,0,1,0,1,0,0,1,154.96598639
+plk_bas_031_016,through,standard,Plucked,-1.0,226.39455782,15,0,1,0,0,0,0,0,226.39455782,15,0,1,0,0,0,0,0,226.39455782
+plk_bas_031_016,through,prostrong,Plucked,-1.0,202.58503401,16,0,1,0,0,0,0,1,202.58503401,16,0,1,0,0,0,0,1,202.58503401
+plk_bas_031_016,through,basic,Plucked,-1.0,202.58503401,16,0,1,0,0,0,0,1,202.58503401,16,0,1,0,0,0,0,1,202.58503401
+plk_eg_085_109,slow,standard,Plucked,3.0,510.875,3,0,0,0,0,0,0,1,510.875,3,0,0,0,0,0,0,1,510.875
+plk_eg_085_109,quick,standard,Plucked,3.0,372.875,9,0,0,0,0,0,0,1,372.875,9,0,0,0,0,0,0,1,372.875
+plk_eg_085_109,pause,standard,Plucked,3.0,510.875,3,0,0,0,0,0,0,1,510.875,3,0,0,0,0,0,0,1,510.875
+plk_eg_085_109,reverse,standard,Plucked,3.0,415.54166667,7,0,0,0,0,0,0,1,415.54166667,7,0,0,0,0,0,0,1,415.54166667
+plk_eg_085_109,through,standard,Plucked,3.0,367.875,9,0,0,0,0,0,0,1,367.875,9,0,0,0,0,0,0,1,367.875
+iop_guitar_mf_sulg_g3b3_stereo_058,slow,standard,Plucked,5.0,435.3968254,6,0,0,0,0,0,0,1,435.3968254,6,0,0,0,0,0,0,1,435.3968254
+iop_guitar_mf_sulg_g3b3_stereo_058,slow,prostrong,Plucked,5.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+iop_guitar_mf_sulg_g3b3_stereo_058,slow,basic,Plucked,5.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+iop_guitar_mf_sulg_g3b3_stereo_058,quick,prostrong,Plucked,5.0,226.11111111,15,0,0,0,0,0,0,1,226.11111111,15,0,0,0,0,0,0,1,226.11111111
+iop_guitar_mf_sulg_g3b3_stereo_058,quick,basic,Plucked,5.0,226.11111111,15,0,0,0,0,0,0,1,226.11111111,15,0,0,0,0,0,0,1,226.11111111
+iop_guitar_mf_sulg_g3b3_stereo_058,pause,prostrong,Plucked,5.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+iop_guitar_mf_sulg_g3b3_stereo_058,pause,basic,Plucked,5.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+iop_guitar_mf_sulg_g3b3_stereo_058,reverse,prostrong,Plucked,5.0,292.53968254,12,0,0,0,0,0,0,1,292.53968254,12,0,0,0,0,0,0,1,292.53968254
+iop_guitar_mf_sulg_g3b3_stereo_058,reverse,basic,Plucked,5.0,292.53968254,12,0,0,0,0,0,0,1,292.53968254,12,0,0,0,0,0,0,1,292.53968254
+iop_guitar_mf_sulg_g3b3_stereo_058,through,standard,Plucked,5.0,221.11111111,15,0,0,0,0,0,0,1,221.11111111,15,0,0,0,0,0,0,1,221.11111111
+iop_guitar_mf_sulg_g3b3_stereo_058,through,prostrong,Plucked,5.0,197.3015873,16,0,0,0,0,0,0,1,197.3015873,16,0,0,0,0,0,0,1,197.3015873
+iop_guitar_mf_sulg_g3b3_stereo_058,through,basic,Plucked,5.0,173.49206349,17,0,0,0,0,0,0,1,173.49206349,17,0,0,0,0,0,0,1,173.49206349
+orch_harp_031_mp_f9fa1a,slow,standard,Plucked,-10.0,243.41666667,14,1,4,1,4,0,2,0,243.41666667,14,0,3,0,3,0,1,0,243.41666667
+orch_harp_031_mp_f9fa1a,quick,standard,Plucked,-10.0,439.08333333,6,0,1,0,1,0,0,0,439.08333333,6,0,1,0,1,0,0,0,439.08333333
+orch_harp_031_mp_f9fa1a,pause,standard,Plucked,-10.0,434.08333333,6,0,0,0,0,0,0,1,434.08333333,6,0,0,0,0,0,0,1,434.08333333
+orch_harp_031_mp_f9fa1a,reverse,standard,Plucked,-10.0,434.08333333,6,0,1,0,1,0,0,0,434.08333333,6,0,1,0,1,0,0,0,434.08333333
+orch_bassoonvib_055_v2_cb6cf2,slow,standard,Woodwind,1.0,240.75,15,0,1,0,0,0,0,1,240.75,15,0,1,0,0,0,0,1,240.75
+orch_bassoonvib_055_v2_cb6cf2,slow,prostrong,Woodwind,1.0,264.58333333,14,0,1,0,0,0,0,1,264.58333333,14,0,1,0,0,0,0,1,264.58333333
+orch_bassoonvib_055_v2_cb6cf2,slow,basic,Woodwind,1.0,264.58333333,14,0,1,0,0,0,0,1,264.58333333,14,0,1,0,0,0,0,1,264.58333333
+orch_bassoonvib_055_v2_cb6cf2,quick,standard,Woodwind,1.0,460.25,5,0,0,0,0,0,0,1,460.25,5,0,0,0,0,0,0,1,460.25
+orch_bassoonvib_055_v2_cb6cf2,quick,prostrong,Woodwind,1.0,436.41666667,6,0,0,0,0,0,0,1,436.41666667,6,0,0,0,0,0,0,1,436.41666667
+orch_bassoonvib_055_v2_cb6cf2,quick,basic,Woodwind,1.0,436.41666667,6,0,0,0,0,0,0,1,436.41666667,6,0,0,0,0,0,0,1,436.41666667
+orch_bassoonvib_055_v2_cb6cf2,pause,standard,Woodwind,1.0,240.75,15,0,1,0,0,0,0,1,240.75,15,0,1,0,0,0,0,1,240.75
+orch_bassoonvib_055_v2_cb6cf2,pause,prostrong,Woodwind,1.0,264.58333333,14,0,1,0,0,0,0,1,264.58333333,14,0,1,0,0,0,0,1,264.58333333
+orch_bassoonvib_055_v2_cb6cf2,pause,basic,Woodwind,1.0,264.58333333,14,0,1,0,0,0,0,1,264.58333333,14,0,1,0,0,0,0,1,264.58333333
+orch_bassoonvib_055_v2_cb6cf2,reverse,standard,Woodwind,1.0,288.41666667,13,1,3,0,0,0,0,1,288.41666667,13,1,3,0,0,0,0,1,288.41666667
+orch_bassoonvib_055_v2_cb6cf2,reverse,prostrong,Woodwind,1.0,431.41666667,7,0,0,0,0,0,0,1,431.41666667,7,0,0,0,0,0,0,1,431.41666667
+orch_bassoonvib_055_v2_cb6cf2,reverse,basic,Woodwind,1.0,431.41666667,7,0,0,0,0,0,0,1,431.41666667,7,0,0,0,0,0,0,1,431.41666667
+orch_bassoonvib_055_v2_cb6cf2,through,standard,Woodwind,1.0,288.41666667,13,0,0,0,0,0,0,1,288.41666667,13,0,0,0,0,0,0,1,288.41666667
+orch_bassoonvib_055_v2_cb6cf2,through,prostrong,Woodwind,1.0,288.41666667,13,0,0,0,0,0,0,1,288.41666667,13,0,0,0,0,0,0,1,288.41666667
+orch_bassoonvib_055_v2_cb6cf2,through,basic,Woodwind,1.0,288.41666667,13,0,0,0,0,0,0,1,288.41666667,13,0,0,0,0,0,0,1,288.41666667
+ext_altorecorder_088_48012492,slow,standard,Woodwind,3.0,165.55555556,18,0,0,0,0,0,0,1,165.55555556,18,0,0,0,0,0,0,1,165.55555556
+ext_altorecorder_088_48012492,slow,prostrong,Woodwind,3.0,165.55555556,18,0,0,0,0,0,0,1,165.55555556,18,0,0,0,0,0,0,1,165.55555556
+ext_altorecorder_088_48012492,slow,basic,Woodwind,3.0,165.55555556,18,0,0,0,0,0,0,1,165.55555556,18,0,0,0,0,0,0,1,165.55555556
+ext_altorecorder_088_48012492,quick,standard,Woodwind,3.0,194.36507937,17,0,0,0,0,0,0,1,194.36507937,17,0,0,0,0,0,0,1,194.36507937
+ext_altorecorder_088_48012492,quick,prostrong,Woodwind,3.0,194.36507937,17,0,0,0,0,0,0,1,194.36507937,17,0,0,0,0,0,0,1,194.36507937
+ext_altorecorder_088_48012492,quick,basic,Woodwind,3.0,194.36507937,17,0,0,0,0,0,0,1,194.36507937,17,0,0,0,0,0,0,1,194.36507937
+ext_altorecorder_088_48012492,pause,standard,Woodwind,3.0,165.55555556,18,0,0,0,0,0,0,1,165.55555556,18,0,0,0,0,0,0,1,165.55555556
+ext_altorecorder_088_48012492,pause,prostrong,Woodwind,3.0,165.55555556,18,0,0,0,0,0,0,1,165.55555556,18,0,0,0,0,0,0,1,165.55555556
+ext_altorecorder_088_48012492,pause,basic,Woodwind,3.0,165.55555556,18,0,0,0,0,0,0,1,165.55555556,18,0,0,0,0,0,0,1,165.55555556
+ext_altorecorder_088_48012492,reverse,standard,Woodwind,3.0,165.55555556,18,0,2,0,0,0,0,0,165.55555556,18,0,2,0,0,0,0,0,165.55555556
+ext_altorecorder_088_48012492,reverse,prostrong,Woodwind,3.0,165.55555556,18,0,2,0,0,0,0,0,165.55555556,18,0,2,0,0,0,0,0,165.55555556
+ext_altorecorder_088_48012492,reverse,basic,Woodwind,3.0,165.55555556,18,0,2,0,0,0,0,0,165.55555556,18,0,2,0,0,0,0,0,165.55555556
+ext_altorecorder_088_48012492,through,standard,Woodwind,3.0,165.55555556,18,0,1,0,1,0,0,1,165.55555556,18,0,1,0,1,0,0,1,165.55555556
+ext_altorecorder_088_48012492,through,prostrong,Woodwind,3.0,165.55555556,18,0,1,0,1,0,0,1,165.55555556,18,0,1,0,1,0,0,1,165.55555556
+ext_altorecorder_088_48012492,through,basic,Woodwind,3.0,165.55555556,18,0,1,0,1,0,0,1,165.55555556,18,0,1,0,1,0,0,1,165.55555556
+orch_piccolosus_096_single_72a4ef,slow,standard,Woodwind,-5.0,426.125,7,0,2,0,2,0,0,1,426.125,7,0,2,0,2,0,0,1,426.125
+orch_piccolosus_096_single_72a4ef,slow,prostrong,Woodwind,-5.0,426.125,7,0,2,0,2,0,0,1,426.125,7,0,2,0,2,0,0,1,426.125
+orch_piccolosus_096_single_72a4ef,slow,basic,Woodwind,-5.0,426.125,7,0,2,0,2,0,0,1,426.125,7,0,2,0,2,0,0,1,426.125
+orch_piccolosus_096_single_72a4ef,quick,standard,Woodwind,-5.0,454.95833333,6,0,1,0,1,0,0,1,454.95833333,6,0,1,0,1,0,0,1,454.95833333
+orch_piccolosus_096_single_72a4ef,quick,prostrong,Woodwind,-5.0,454.95833333,6,0,1,0,1,0,0,1,454.95833333,6,0,1,0,1,0,0,1,454.95833333
+orch_piccolosus_096_single_72a4ef,quick,basic,Woodwind,-5.0,454.95833333,6,0,1,0,1,0,0,1,454.95833333,6,0,1,0,1,0,0,1,454.95833333
+orch_piccolosus_096_single_72a4ef,pause,standard,Woodwind,-5.0,283.125,13,0,1,0,1,0,0,1,283.125,13,0,1,0,1,0,0,1,283.125
+orch_piccolosus_096_single_72a4ef,pause,prostrong,Woodwind,-5.0,283.125,13,0,1,0,1,0,0,1,283.125,13,0,1,0,1,0,0,1,283.125
+orch_piccolosus_096_single_72a4ef,pause,basic,Woodwind,-5.0,283.125,13,0,1,0,1,0,0,1,283.125,13,0,1,0,1,0,0,1,283.125
+orch_piccolosus_096_single_72a4ef,through,standard,Woodwind,-5.0,354.625,10,0,0,0,0,0,0,1,354.625,10,0,0,0,0,0,0,1,354.625
+orch_piccolosus_096_single_72a4ef,through,prostrong,Woodwind,-5.0,354.625,10,0,0,0,0,0,0,1,354.625,10,0,0,0,0,0,0,1,354.625
+orch_piccolosus_096_single_72a4ef,through,basic,Woodwind,-5.0,354.625,10,0,0,0,0,0,0,1,354.625,10,0,0,0,0,0,0,1,354.625
+iop_sopsax_novib_ff_c5b5_073,slow,standard,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,slow,prostrong,Woodwind,-10.0,160.27210884,18,0,1,0,1,0,0,1,160.27210884,18,0,1,0,1,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,slow,basic,Woodwind,-10.0,160.27210884,18,0,1,0,1,0,0,1,160.27210884,18,0,1,0,1,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,quick,standard,Woodwind,-10.0,189.08163265,17,0,0,0,0,0,0,1,189.08163265,17,0,0,0,0,0,0,1,189.08163265
+iop_sopsax_novib_ff_c5b5_073,quick,prostrong,Woodwind,-10.0,236.70068027,15,0,0,0,0,0,0,1,236.70068027,15,0,0,0,0,0,0,1,236.70068027
+iop_sopsax_novib_ff_c5b5_073,quick,basic,Woodwind,-10.0,236.70068027,15,0,0,0,0,0,0,1,236.70068027,15,0,0,0,0,0,0,1,236.70068027
+iop_sopsax_novib_ff_c5b5_073,pause,standard,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,pause,prostrong,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,pause,basic,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,reverse,standard,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,reverse,prostrong,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,reverse,basic,Woodwind,-10.0,160.27210884,18,0,0,0,0,0,0,1,160.27210884,18,0,0,0,0,0,0,1,160.27210884
+iop_sopsax_novib_ff_c5b5_073,through,standard,Woodwind,-10.0,231.70068027,15,0,0,0,0,0,0,1,231.70068027,15,0,0,0,0,0,0,1,231.70068027
+iop_sopsax_novib_ff_c5b5_073,through,prostrong,Woodwind,-10.0,231.70068027,15,0,0,0,0,0,0,1,231.70068027,15,0,0,0,0,0,0,1,231.70068027
+iop_sopsax_novib_ff_c5b5_073,through,basic,Woodwind,-10.0,231.70068027,15,0,0,0,0,0,0,1,231.70068027,15,0,0,0,0,0,0,1,231.70068027
+ext_tenorsaxophone_084_74ed9fd7,slow,standard,Woodwind,20.0,158.66666667,18,0,0,0,0,0,0,1,158.66666667,18,0,0,0,0,0,0,1,158.66666667
+ext_tenorsaxophone_084_74ed9fd7,slow,prostrong,Woodwind,20.0,158.66666667,18,0,0,0,0,0,0,1,158.66666667,18,0,0,0,0,0,0,1,158.66666667
+ext_tenorsaxophone_084_74ed9fd7,slow,basic,Woodwind,20.0,158.66666667,18,0,0,0,0,0,0,1,158.66666667,18,0,0,0,0,0,0,1,158.66666667
+ext_tenorsaxophone_084_74ed9fd7,quick,standard,Woodwind,20.0,187.5,17,0,0,0,0,0,0,1,187.5,17,0,0,0,0,0,0,1,187.5
+ext_tenorsaxophone_084_74ed9fd7,quick,prostrong,Woodwind,20.0,187.5,17,0,0,0,0,0,0,1,187.5,17,0,0,0,0,0,0,1,187.5
+ext_tenorsaxophone_084_74ed9fd7,quick,basic,Woodwind,20.0,187.5,17,0,0,0,0,0,0,1,187.5,17,0,0,0,0,0,0,1,187.5
+ext_tenorsaxophone_084_74ed9fd7,pause,standard,Woodwind,20.0,158.66666667,18,0,0,0,0,0,0,1,158.66666667,18,0,0,0,0,0,0,1,158.66666667
+ext_tenorsaxophone_084_74ed9fd7,pause,prostrong,Woodwind,20.0,158.66666667,18,0,0,0,0,0,0,1,158.66666667,18,0,0,0,0,0,0,1,158.66666667
+ext_tenorsaxophone_084_74ed9fd7,pause,basic,Woodwind,20.0,158.66666667,18,0,0,0,0,0,0,1,158.66666667,18,0,0,0,0,0,0,1,158.66666667
+ext_tenorsaxophone_084_74ed9fd7,reverse,standard,Woodwind,20.0,277.83333333,13,0,0,0,0,0,0,1,277.83333333,13,0,0,0,0,0,0,1,277.83333333
+ext_tenorsaxophone_084_74ed9fd7,reverse,prostrong,Woodwind,20.0,277.83333333,13,0,0,0,0,0,0,1,277.83333333,13,0,0,0,0,0,0,1,277.83333333
+ext_tenorsaxophone_084_74ed9fd7,reverse,basic,Woodwind,20.0,277.83333333,13,0,0,0,0,0,0,1,277.83333333,13,0,0,0,0,0,0,1,277.83333333
+ext_tenorsaxophone_084_74ed9fd7,through,standard,Woodwind,20.0,230.16666667,15,0,0,0,0,0,0,1,230.16666667,15,0,0,0,0,0,0,1,230.16666667
+ext_tenorsaxophone_084_74ed9fd7,through,prostrong,Woodwind,20.0,230.16666667,15,0,0,0,0,0,0,1,230.16666667,15,0,0,0,0,0,0,1,230.16666667
+ext_tenorsaxophone_084_74ed9fd7,through,basic,Woodwind,20.0,230.16666667,15,0,0,0,0,0,0,1,230.16666667,15,0,0,0,0,0,0,1,230.16666667
+iop_bassclarinet_ff_c3b3_052,slow,standard,Woodwind,0.5,178.7755102,17,0,0,0,0,0,0,1,178.7755102,17,0,0,0,0,0,0,1,178.7755102
+iop_bassclarinet_ff_c3b3_052,slow,prostrong,Woodwind,0.5,250.20408163,14,0,0,0,0,0,0,1,250.20408163,14,0,0,0,0,0,0,1,250.20408163
+iop_bassclarinet_ff_c3b3_052,slow,basic,Woodwind,0.5,178.7755102,17,0,0,0,0,0,0,1,178.7755102,17,0,0,0,0,0,0,1,178.7755102
+iop_bassclarinet_ff_c3b3_052,quick,standard,Woodwind,0.5,255.20408163,14,0,0,0,0,0,0,1,255.20408163,14,0,0,0,0,0,0,1,255.20408163
+iop_bassclarinet_ff_c3b3_052,quick,prostrong,Woodwind,0.5,255.20408163,14,0,0,0,0,0,0,1,255.20408163,14,0,0,0,0,0,0,1,255.20408163
+iop_bassclarinet_ff_c3b3_052,quick,basic,Woodwind,0.5,255.20408163,14,0,0,0,0,0,0,1,255.20408163,14,0,0,0,0,0,0,1,255.20408163
+iop_bassclarinet_ff_c3b3_052,pause,standard,Woodwind,0.5,178.7755102,17,0,0,0,0,0,0,1,178.7755102,17,0,0,0,0,0,0,1,178.7755102
+iop_bassclarinet_ff_c3b3_052,pause,prostrong,Woodwind,0.5,178.7755102,17,0,0,0,0,0,0,1,178.7755102,17,0,0,0,0,0,0,1,178.7755102
+iop_bassclarinet_ff_c3b3_052,pause,basic,Woodwind,0.5,178.7755102,17,0,0,0,0,0,0,1,178.7755102,17,0,0,0,0,0,0,1,178.7755102
+iop_bassclarinet_ff_c3b3_052,reverse,standard,Woodwind,0.5,274.01360544,13,0,0,0,0,0,0,1,274.01360544,13,0,0,0,0,0,0,1,274.01360544
+iop_bassclarinet_ff_c3b3_052,reverse,prostrong,Woodwind,0.5,274.01360544,13,0,0,0,0,0,0,1,274.01360544,13,0,0,0,0,0,0,1,274.01360544
+iop_bassclarinet_ff_c3b3_052,reverse,basic,Woodwind,0.5,274.01360544,13,0,0,0,0,0,0,1,274.01360544,13,0,0,0,0,0,0,1,274.01360544
+iop_bassclarinet_ff_c3b3_052,through,standard,Woodwind,0.5,154.96598639,18,0,0,0,0,0,0,1,154.96598639,18,0,0,0,0,0,0,1,154.96598639
+iop_bassclarinet_ff_c3b3_052,through,prostrong,Woodwind,0.5,154.96598639,18,0,0,0,0,0,0,1,154.96598639,18,0,0,0,0,0,0,1,154.96598639
+iop_bassclarinet_ff_c3b3_052,through,basic,Woodwind,0.5,154.96598639,18,0,0,0,0,0,0,1,154.96598639,18,0,0,0,0,0,0,1,154.96598639
+orch_oboesusvib_070_v3_2cd7ec,slow,standard,Woodwind,1.0,296.375,12,1,4,0,0,0,0,1,296.375,12,1,4,0,0,0,0,1,296.375
+orch_oboesusvib_070_v3_2cd7ec,quick,standard,Woodwind,1.0,396.70833333,8,0,2,0,0,0,0,1,396.70833333,8,0,2,0,0,0,0,1,396.70833333
+orch_oboesusvib_070_v3_2cd7ec,pause,standard,Woodwind,1.0,320.20833333,11,1,8,0,0,0,0,0,320.20833333,11,1,8,0,0,0,0,0,320.20833333
+orch_oboesusvib_070_v3_2cd7ec,reverse,standard,Woodwind,1.0,296.375,12,1,8,0,0,0,0,0,296.375,12,1,8,0,0,0,0,0,296.375
+orch_clarinetsus_089_v3_13355c,slow,standard,Woodwind,3.0,149.68253968,18,0,2,0,0,0,0,1,149.68253968,18,0,2,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,slow,prostrong,Woodwind,3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,slow,basic,Woodwind,3.0,149.68253968,18,0,2,0,0,0,0,1,149.68253968,18,0,2,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,quick,standard,Woodwind,3.0,273.73015873,13,0,0,0,0,0,0,1,273.73015873,13,0,0,0,0,0,0,1,273.73015873
+orch_clarinetsus_089_v3_13355c,quick,prostrong,Woodwind,3.0,273.73015873,13,0,0,0,0,0,0,1,273.73015873,13,0,0,0,0,0,0,1,273.73015873
+orch_clarinetsus_089_v3_13355c,quick,basic,Woodwind,3.0,273.73015873,13,0,0,0,0,0,0,1,273.73015873,13,0,0,0,0,0,0,1,273.73015873
+orch_clarinetsus_089_v3_13355c,pause,standard,Woodwind,3.0,149.68253968,18,0,2,0,0,0,0,1,149.68253968,18,0,2,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,pause,prostrong,Woodwind,3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,pause,basic,Woodwind,3.0,149.68253968,18,0,2,0,0,0,0,1,149.68253968,18,0,2,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,reverse,standard,Woodwind,3.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+orch_clarinetsus_089_v3_13355c,reverse,prostrong,Woodwind,3.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+orch_clarinetsus_089_v3_13355c,reverse,basic,Woodwind,3.0,244.92063492,14,0,0,0,0,0,0,1,244.92063492,14,0,0,0,0,0,0,1,244.92063492
+orch_clarinetsus_089_v3_13355c,through,standard,Woodwind,3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,through,prostrong,Woodwind,3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+orch_clarinetsus_089_v3_13355c,through,basic,Woodwind,3.0,149.68253968,18,0,0,0,0,0,0,1,149.68253968,18,0,0,0,0,0,0,1,149.68253968
+ext_bassrecorder_067_9c3d321e,slow,standard,Woodwind,-5.0,195.75,16,1,8,1,8,0,0,1,195.75,16,1,8,1,8,0,0,1,195.75
+ext_bassrecorder_067_9c3d321e,slow,prostrong,Woodwind,-5.0,195.75,16,0,4,0,4,0,0,1,195.75,16,0,4,0,4,0,0,1,195.75
+ext_bassrecorder_067_9c3d321e,slow,basic,Woodwind,-5.0,195.75,16,0,3,0,3,0,0,1,195.75,16,0,3,0,3,0,0,1,195.75
+ext_bassrecorder_067_9c3d321e,quick,standard,Woodwind,-5.0,462.91666667,5,0,0,0,0,0,0,1,462.91666667,5,0,0,0,0,0,0,1,462.91666667
+ext_bassrecorder_067_9c3d321e,quick,prostrong,Woodwind,-5.0,153.08333333,18,0,2,0,2,0,0,1,153.08333333,18,0,2,0,2,0,0,1,153.08333333
+ext_bassrecorder_067_9c3d321e,quick,basic,Woodwind,-5.0,153.08333333,18,0,2,0,2,0,0,1,153.08333333,18,0,2,0,2,0,0,1,153.08333333
+ext_bassrecorder_067_9c3d321e,pause,standard,Woodwind,-5.0,148.08333333,18,1,8,1,8,0,0,1,148.08333333,18,1,8,1,8,0,0,1,148.08333333
+ext_bassrecorder_067_9c3d321e,pause,prostrong,Woodwind,-5.0,148.08333333,18,0,4,0,4,0,0,1,148.08333333,18,0,4,0,4,0,0,1,148.08333333
+ext_bassrecorder_067_9c3d321e,pause,basic,Woodwind,-5.0,148.08333333,18,0,4,0,4,0,0,1,148.08333333,18,0,4,0,4,0,0,1,148.08333333
+ext_bassrecorder_067_9c3d321e,reverse,standard,Woodwind,-5.0,457.91666667,5,0,0,0,0,0,0,1,457.91666667,5,0,0,0,0,0,0,1,457.91666667
+ext_bassrecorder_067_9c3d321e,reverse,prostrong,Woodwind,-5.0,267.25,13,0,2,0,2,0,0,1,267.25,13,0,2,0,2,0,0,1,267.25
+ext_bassrecorder_067_9c3d321e,reverse,basic,Woodwind,-5.0,243.41666667,14,0,2,0,2,0,0,1,243.41666667,14,0,2,0,2,0,0,1,243.41666667
+ext_bassrecorder_067_9c3d321e,through,standard,Woodwind,-5.0,243.41666667,14,1,4,1,4,0,2,0,243.41666667,14,1,4,1,4,0,2,0,243.41666667
+ext_bassrecorder_067_9c3d321e,through,prostrong,Woodwind,-5.0,148.08333333,18,0,0,0,0,0,0,1,148.08333333,18,0,0,0,0,0,0,1,148.08333333
+ext_bassrecorder_067_9c3d321e,through,basic,Woodwind,-5.0,148.08333333,18,0,0,0,0,0,0,1,148.08333333,18,0,0,0,0,0,0,1,148.08333333
+ext_altorecorder_086_5c541952,slow,standard,Woodwind,-10.0,215.8276644,16,1,10,1,10,0,1,0,215.8276644,16,1,10,1,10,0,1,0,215.8276644
+ext_altorecorder_086_5c541952,slow,prostrong,Woodwind,-10.0,215.8276644,16,1,10,1,10,0,1,0,215.8276644,16,1,10,1,10,0,1,0,215.8276644
+ext_altorecorder_086_5c541952,slow,basic,Woodwind,-10.0,215.8276644,16,1,10,1,10,0,1,0,215.8276644,16,1,10,1,10,0,1,0,215.8276644
+ext_altorecorder_086_5c541952,pause,standard,Woodwind,-10.0,215.8276644,16,1,10,1,10,0,0,0,215.8276644,16,1,10,1,10,0,0,0,215.8276644
+ext_altorecorder_086_5c541952,pause,prostrong,Woodwind,-10.0,215.8276644,16,1,10,1,10,0,0,0,215.8276644,16,1,10,1,10,0,0,0,215.8276644
+ext_altorecorder_086_5c541952,pause,basic,Woodwind,-10.0,215.8276644,16,1,10,1,10,0,0,0,215.8276644,16,1,10,1,10,0,0,0,215.8276644
+ext_altorecorder_086_5c541952,reverse,standard,Woodwind,-10.0,382.49433107,9,1,7,1,7,1,3,0,382.49433107,9,1,7,1,7,1,3,0,382.49433107
+ext_altorecorder_086_5c541952,reverse,prostrong,Woodwind,-10.0,382.49433107,9,1,7,1,7,1,3,0,382.49433107,9,1,7,1,7,1,3,0,382.49433107
+ext_altorecorder_086_5c541952,reverse,basic,Woodwind,-10.0,382.49433107,9,1,7,1,7,1,3,0,382.49433107,9,1,7,1,7,1,3,0,382.49433107
+orch_fluteexpvib_093_v1_27e56b,slow,standard,Woodwind,0.5,234.33106576,15,1,10,0,3,0,0,0,234.33106576,15,1,10,0,3,0,0,0,234.33106576
+orch_fluteexpvib_093_v1_27e56b,slow,prostrong,Woodwind,0.5,281.95011338,13,1,9,0,4,0,0,1,281.95011338,13,1,9,0,4,0,0,1,281.95011338
+orch_fluteexpvib_093_v1_27e56b,slow,basic,Woodwind,0.5,234.33106576,15,1,10,0,3,0,0,0,234.33106576,15,1,10,0,3,0,0,0,234.33106576
+orch_fluteexpvib_093_v1_27e56b,quick,standard,Woodwind,0.5,334.569161,11,1,10,0,3,0,0,0,334.569161,11,1,10,0,3,0,0,0,334.569161
+orch_fluteexpvib_093_v1_27e56b,quick,basic,Woodwind,0.5,334.569161,11,1,10,0,3,0,0,0,334.569161,11,1,10,0,3,0,0,0,334.569161
+orch_fluteexpvib_093_v1_27e56b,pause,standard,Woodwind,0.5,258.14058957,14,1,10,0,3,0,0,0,258.14058957,14,1,10,0,3,0,0,0,258.14058957
+orch_fluteexpvib_093_v1_27e56b,pause,prostrong,Woodwind,0.5,281.95011338,13,1,9,0,4,0,0,1,281.95011338,13,1,9,0,4,0,0,1,281.95011338
+orch_fluteexpvib_093_v1_27e56b,pause,basic,Woodwind,0.5,258.14058957,14,1,10,0,3,0,0,0,258.14058957,14,1,10,0,3,0,0,0,258.14058957
+orch_fluteexpvib_093_v1_27e56b,through,standard,Woodwind,0.5,210.52154195,16,1,10,0,4,0,0,0,210.52154195,16,1,10,0,4,0,0,0,210.52154195
+orch_fluteexpvib_093_v1_27e56b,through,prostrong,Woodwind,0.5,210.52154195,16,1,9,0,4,0,0,1,210.52154195,16,1,9,0,4,0,0,1,210.52154195
+orch_fluteexpvib_093_v1_27e56b,through,basic,Woodwind,0.5,210.52154195,16,1,10,0,4,0,0,0,210.52154195,16,1,10,0,4,0,0,0,210.52154195

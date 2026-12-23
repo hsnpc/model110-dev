@@ -1,0 +1,4 @@
+cohort,version,n,sources,movements,departures,priority,early_only,behind,ahead,both,final,hold,lost_ms,missing,over1,over5,arrived,eligible
+all,dev9,1440,96,480,88,23,48,45,57,14,750,244,23198.381,19,36,5,856,811
+departures,dev9,88,27,47,88,23,48,45,57,14,48,0,16172.0952,0,36,5,88,88
+priority,dev9,23,10,12,23,23,0,17,16,10,0,0,5716.3571,0,23,5,23,23

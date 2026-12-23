@@ -1,0 +1,11 @@
+Native dev9 MONO bank
+Replayed 4 streams with a late upper run.
+Verified 9 dev9 bank tables and 16 auxiliary tables.
+Verified 69390 dev9 MONO stream digests with no mismatches.
+All 12,988 PCM buffers match their source and transform.
+Verified 324 dev6 ocarina playback digests.
+Verified 2988 dev6 ocarina callbacks in the scoring window.
+Verified 324 dev9 ocarina playback digests.
+Verified 2988 dev9 ocarina callbacks in the scoring window.
+Verified 864 dev9 muted trumpet playback digests.
+The dev9 phase observer reproduced all 11,520 low-register MONO streams.
