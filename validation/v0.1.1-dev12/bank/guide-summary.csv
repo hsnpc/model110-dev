@@ -1,0 +1,7 @@
+table,axis,value,ticks,lower_error,higher_error,dev9_mae,dev12_mae,gained_1,lost_1,gained_5,lost_5
+errors.csv.gz,band,C2-B5,3,2,1,4.10367,4.14727,0,0,0,0
+errors.csv.gz,family,Brass,2,2,0,3.21345,3.08775,0,0,0,0
+errors.csv.gz,family,Free reed,1,0,1,5.8841,6.2663,0,0,0,0
+errors.csv.gz,mode,standard,1,1,0,3.1989,3.0739,0,0,0,0
+errors.csv.gz,mode,strong,2,1,1,4.55605,4.68395,0,0,0,0
+errors.csv.gz,total,all,3,2,1,4.10367,4.14727,0,0,0,0

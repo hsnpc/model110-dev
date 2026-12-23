@@ -1,0 +1,6 @@
+dev10 3fcc3a601e746994f1e99265342880e37a5f792c2303e9b0dbb4ae26538cfba7 {'streams': 69390, 'callbacks': 4841472} Verified 12,988 source buffers, 9 bank tables, 16 control tables and every native stream.
+dev10 ocarina 324 Historical input, MONO and strobe recordings match.
+dev10 muted 864 Historical input, MONO and strobe recordings match.
+dev11 2acc23409770dfa868740e20909822fc911664ed115b24d3f35ca593aaf4ee12 {'streams': 69390, 'callbacks': 4841472} Verified 12,988 source buffers, 9 bank tables, 16 control tables and every native stream.
+dev11 ocarina 324 Historical input, MONO and strobe recordings match.
+dev11 muted 864 Historical input, MONO and strobe recordings match.

@@ -1,0 +1,181 @@
+part,trial,arm,id,panel,family,split,band,path,mode,align,ref,rate,amp,direction,changed,control_changed,label,supported,n,pairs,blank,wrong,blank3,wrong3,first,all_legs,verified5,early_pairs,early_bad,back5,back_steps,max_back,new_back5,relapse5,improved_steps,overshoot3,final3,settle_ms,arrival,ms,lost,strict,hold1,hold5,median,max_error
+main,14,dev10,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,1,1,1,5,0,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.1172,0.2757
+main,14,dev11,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,1,1,1,5,0,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.1172,0.2757
+main,14,dev12,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,1,0,own,1,8,8,0,0,0,0,1,1,1,5,0,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.1172,0.2757
+main,1653,dev10,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.6279,1.5707
+main,1653,dev11,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.6279,1.5707
+main,1653,dev12,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,1,0,own,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.6279,1.5707
+main,1654,dev10,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.629,1.5673
+main,1654,dev11,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.629,1.5673
+main,1654,dev12,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,1,0,own,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.629,1.5673
+main,14,dev10,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,1,1,1,5,0,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.1172,0.2757
+main,14,dev11,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,1,1,1,5,0,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.1172,0.2757
+main,14,dev12,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,1,0,fixed,1,8,8,0,0,0,0,1,1,1,5,0,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.1172,0.2757
+main,1653,dev10,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.6279,1.5707
+main,1653,dev11,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.6279,1.5707
+main,1653,dev12,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,1,0,fixed,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.6279,1.5707
+main,1654,dev10,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.629,1.5673
+main,1654,dev11,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.629,1.5673
+main,1654,dev12,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,1,0,fixed,1,8,8,0,0,0,0,0,0,0,5,3,0,0,,0,0,0,0,0,,1,171.083,1,0,0,1,0.629,1.5673
+main,14,dev10,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,1,1,1,5,1,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.2282,0.6381
+main,14,dev11,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,1,1,1,5,1,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.2282,0.6381
+main,14,dev12,ext_handchimes_070_30f2180a,historical,Pitched percussion,diagnostic,C2-B5,historical,standard,3,440.0,44100,-20.0,up-down,1,0,spectral2,1,8,8,0,0,0,0,1,1,1,5,1,0,0,,0,0,0,0,1,96.825,1,96.825,0,1,1,1,0.2282,0.6381
+main,1653,dev10,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,0,0,spectral2,0,8,7,0,0,0,0,0,0,0,5,1,0,0,,0,0,0,0,0,,1,194.917,0,0,0,0,0.4974,2.1591
+main,1653,dev11,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,0,0,spectral2,0,8,7,0,0,0,0,0,0,0,5,1,0,0,,0,0,0,0,0,,1,194.917,0,0,0,0,0.4974,2.1591
+main,1653,dev12,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,standard,5,490.0,48000,-10.0,up-down,1,0,spectral2,0,8,7,0,0,0,0,0,0,0,5,1,0,0,,0,0,0,0,0,,1,194.917,0,0,0,0,0.4974,2.1591
+main,1654,dev10,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,0,0,spectral2,0,8,7,0,0,0,0,0,0,0,5,1,0,0,,0,0,0,0,0,,1,194.917,0,0,0,0,0.4936,2.159
+main,1654,dev11,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,0,0,spectral2,0,8,7,0,0,0,0,0,0,0,5,1,0,0,,0,0,0,0,0,,1,194.917,0,0,0,0,0.4936,2.159
+main,1654,dev12,orch_organloud_063_loud_c8eb1b,primary,Organ,dev,C2-B5,slow,basic,5,490.0,48000,-10.0,up-down,1,0,spectral2,0,8,7,0,0,0,0,0,0,0,5,1,0,0,,0,0,0,0,0,,1,194.917,0,0,0,0,0.4936,2.159
+transfer,109,dev10,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,28.5276,29.4142
+transfer,109,dev11,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,28.5276,29.4142
+transfer,109,dev12,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,1,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,28.5276,29.4142
+transfer,111,dev10,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,1,223.81,0,0,0,0,2.3096,14.2841
+transfer,111,dev11,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,1,223.81,0,0,0,0,2.3096,14.2841
+transfer,111,dev12,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,1,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,1,223.81,0,0,0,0,2.3096,14.2841
+transfer,216,dev10,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,0,0,own,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.3436,4.1353
+transfer,216,dev11,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,0,0,own,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.3436,4.1353
+transfer,216,dev12,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,1,0,own,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.2412,4.1353
+transfer,217,dev10,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,0,0,own,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.2638,4.0652
+transfer,217,dev11,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,0,0,own,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.2638,4.0652
+transfer,217,dev12,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,1,0,own,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.1663,4.0652
+transfer,314,dev10,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.5018,29.951
+transfer,314,dev11,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.5018,29.951
+transfer,314,dev12,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,1,0,own,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.5018,29.951
+transfer,315,dev10,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.4659,29.6144
+transfer,315,dev11,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,own,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.4659,29.6144
+transfer,315,dev12,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,1,0,own,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.4659,29.6144
+transfer,109,dev10,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,28.5276,29.4142
+transfer,109,dev11,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,28.5276,29.4142
+transfer,109,dev12,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,1,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,28.5276,29.4142
+transfer,111,dev10,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,1,223.81,0,0,0,0,2.3096,14.2841
+transfer,111,dev11,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,1,223.81,0,0,0,0,2.3096,14.2841
+transfer,111,dev12,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,1,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,1,223.81,0,0,0,0,2.3096,14.2841
+transfer,216,dev10,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.3436,4.1353
+transfer,216,dev11,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.3436,4.1353
+transfer,216,dev12,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,1,0,fixed,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.2412,4.1353
+transfer,217,dev10,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.2638,4.0652
+transfer,217,dev11,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.2638,4.0652
+transfer,217,dev12,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,1,0,fixed,1,8,8,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,0,,0,,,0,0,1,2.1663,4.0652
+transfer,314,dev10,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.5018,29.951
+transfer,314,dev11,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.5018,29.951
+transfer,314,dev12,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,1,0,fixed,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.5018,29.951
+transfer,315,dev10,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.4659,29.6144
+transfer,315,dev11,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,fixed,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.4659,29.6144
+transfer,315,dev12,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,1,0,fixed,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,1,295.238,1,295.238,0,0,0,0,4.4659,29.6144
+transfer,109,dev10,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,24.6241,26.7618
+transfer,109,dev11,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,24.6241,26.7618
+transfer,109,dev12,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,20.0,down-up,0,1,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,24.6241,26.7618
+transfer,111,dev10,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,1,1,18.1026,0,0,0,0,0,,0,,,0,0,0,10.5343,21.402
+transfer,111,dev11,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,1,1,18.1026,0,0,0,0,0,,0,,,0,0,0,10.5343,21.402
+transfer,111,dev12,plk_acc_066_010,transfer,Free reed,dev,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,1,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,1,1,18.1026,0,0,0,0,0,,0,,,0,0,0,10.5343,21.402
+transfer,216,dev10,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,5.3982,7.502
+transfer,216,dev11,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,5.3982,7.502
+transfer,216,dev12,meta_036_2,transfer,Piano,reserved,C2-B5,historical,standard,0,440.0,48000,20.0,down-up,1,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,5.3626,7.502
+transfer,217,dev10,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,5.3821,7.494
+transfer,217,dev11,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,5.3821,7.494
+transfer,217,dev12,meta_036_2,transfer,Piano,reserved,C2-B5,historical,basic,0,440.0,48000,20.0,down-up,1,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,5.3444,7.494
+transfer,314,dev10,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,3.6236,31.08
+transfer,314,dev11,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,3.6236,31.08
+transfer,314,dev12,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,standard,0,440.0,44100,-20.0,up-down,1,0,spectral2,1,8,8,0,0,0,0,0,0,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,3.6236,31.08
+transfer,315,dev10,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,3.5838,30.7394
+transfer,315,dev11,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,0,0,spectral2,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,3.5838,30.7394
+transfer,315,dev12,orch_harp_065_mf_db27eb,transfer,Plucked,reserved,C2-B5,historical,basic,0,440.0,44100,-20.0,up-down,1,0,spectral2,1,8,8,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,3.5838,30.7394
+confirm,216,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,2.0226,3.0751
+confirm,216,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,2.0226,3.0751
+confirm,216,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,1,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,303.5,1,303.5,0,0,0,1,2.0226,3.0751
+confirm,217,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.983,3.0269
+confirm,217,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.983,3.0269
+confirm,217,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,1,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,303.5,1,303.5,0,0,0,1,1.983,3.0269
+confirm,218,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.9919,3.0377
+confirm,218,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.9919,3.0377
+confirm,218,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,1,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,303.5,1,303.5,0,0,0,1,1.9919,3.0377
+confirm,264,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,0,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2855,0.9931
+confirm,264,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,0,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2855,0.9931
+confirm,264,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,1,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2855,0.9931
+confirm,265,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,0,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2854,0.9943
+confirm,265,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,0,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2854,0.9943
+confirm,265,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,1,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2854,0.9943
+confirm,266,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,0,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3091,1.1008
+confirm,266,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,0,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3091,1.1008
+confirm,266,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,1,0,own,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3091,1.1008
+confirm,579,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0497,5.3376
+confirm,579,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0497,5.3376
+confirm,579,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,1,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,274.375,1,274.375,0,0,0,1,2.0497,4.9838
+confirm,580,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0507,5.3376
+confirm,580,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0507,5.3376
+confirm,580,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,1,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,274.375,1,274.375,0,0,0,1,2.0507,4.9838
+confirm,581,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0496,5.3377
+confirm,581,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0496,5.3377
+confirm,581,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,1,0,own,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,274.375,1,274.375,0,0,0,1,2.0496,4.9838
+confirm,610,dev10,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2594,2.0686
+confirm,610,dev11,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2594,2.0686
+confirm,610,dev12,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,1,0,own,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.7908,2.0686
+confirm,611,dev10,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2548,2.0727
+confirm,611,dev11,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,0,0,own,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2548,2.0727
+confirm,611,dev12,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,1,0,own,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.7137,2.0727
+confirm,216,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,2.0226,3.0751
+confirm,216,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,2.0226,3.0751
+confirm,216,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,303.5,1,303.5,0,0,0,1,2.0226,3.0751
+confirm,217,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.983,3.0269
+confirm,217,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.983,3.0269
+confirm,217,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,303.5,1,303.5,0,0,0,1,1.983,3.0269
+confirm,218,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.9919,3.0377
+confirm,218,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,303.5,1,303.5,0,0,0,1,1.9919,3.0377
+confirm,218,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,303.5,1,303.5,0,0,0,1,1.9919,3.0377
+confirm,264,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,0,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2855,0.9931
+confirm,264,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,0,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2855,0.9931
+confirm,264,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,1,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2855,0.9931
+confirm,265,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,0,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2854,0.9943
+confirm,265,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,0,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2854,0.9943
+confirm,265,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,1,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,150.431,1,150.431,0,1,1,1,0.2854,0.9943
+confirm,266,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,0,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3091,1.1008
+confirm,266,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,0,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3091,1.1008
+confirm,266,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,1,0,fixed,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3091,1.1008
+confirm,579,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0497,5.3376
+confirm,579,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0497,5.3376
+confirm,579,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,274.375,1,274.375,0,0,0,1,2.0497,4.9838
+confirm,580,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0507,5.3376
+confirm,580,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0507,5.3376
+confirm,580,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,274.375,1,274.375,0,0,0,1,2.0507,4.9838
+confirm,581,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0496,5.3377
+confirm,581,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,0,0,1,274.375,1,274.375,0,0,0,0,2.0496,5.3377
+confirm,581,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,3,0,0,,0,0,1,0,1,274.375,1,274.375,0,0,0,1,2.0496,4.9838
+confirm,610,dev10,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2594,2.0686
+confirm,610,dev11,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2594,2.0686
+confirm,610,dev12,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.7908,2.0686
+confirm,611,dev10,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2548,2.0727
+confirm,611,dev11,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,0,0,fixed,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.2548,2.0727
+confirm,611,dev12,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,1,0,fixed,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,1,1.7137,2.0727
+confirm,216,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,0,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,2.4754,6.5768
+confirm,216,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,0,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,2.4754,6.5768
+confirm,216,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,standard,0,415.0,48000,10.0,down-up,1,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,1,0,0,,0,,,0,0,0,2.4754,6.5768
+confirm,217,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,0,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,2.471,6.572
+confirm,217,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,0,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,2.471,6.572
+confirm,217,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,basic,0,415.0,48000,10.0,down-up,1,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,1,0,0,,0,,,0,0,0,2.471,6.572
+confirm,218,dev10,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,0,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,2.4805,6.5825
+confirm,218,dev11,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,0,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,0,0,0,,0,,,0,0,0,2.4805,6.5825
+confirm,218,dev12,ext_diatonicharmonica_064_1d7aaa7b,primary,Free reed,confirm,C2-B5,slow,prostrong,0,415.0,48000,10.0,down-up,1,0,spectral2,1,9,9,0,0,0,0,1,1,0,4,4,0,0,,0,0,1,0,0,,0,,,0,0,0,2.4805,6.5825
+confirm,264,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,0,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.2982,2.3995
+confirm,264,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,0,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.2982,2.3995
+confirm,264,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,standard,2,440.0,44100,5.0,down-up,1,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.2982,2.3995
+confirm,265,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,0,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3041,2.3961
+confirm,265,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,0,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3041,2.3961
+confirm,265,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,basic,2,440.0,44100,5.0,down-up,1,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.3041,2.3961
+confirm,266,dev10,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,0,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.323,2.5054
+confirm,266,dev11,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,0,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.323,2.5054
+confirm,266,dev12,ext_diatonicharmonica_060_54f247f1,primary,Free reed,confirm,C2-B5,late,prostrong,2,440.0,44100,5.0,down-up,1,0,spectral2,1,6,6,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,1,174.24,1,174.24,0,0,0,1,0.323,2.5054
+confirm,579,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,0,,0,,,0,0,1,1.5198,3.8816
+confirm,579,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,0,,0,,,0,0,1,1.5198,3.8816
+confirm,579,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,standard,2,442.0,48000,-10.0,up-down,1,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,1,0,0,,0,,,0,0,1,1.5198,3.4376
+confirm,580,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,0,,0,,,0,0,1,1.5197,3.8816
+confirm,580,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,0,,0,,,0,0,1,1.5197,3.8816
+confirm,580,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,basic,2,442.0,48000,-10.0,up-down,1,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,1,0,0,,0,,,0,0,1,1.5197,3.4375
+confirm,581,dev10,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,0,,0,,,0,0,1,1.5196,3.8816
+confirm,581,dev11,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,0,0,0,,0,,,0,0,1,1.5196,3.8816
+confirm,581,dev12,plk_bas_032_005,primary,Plucked,confirm,A0-B1,slow,prostrong,2,442.0,48000,-10.0,up-down,1,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,2,0,0,,0,0,1,0,0,,0,,,0,0,1,1.5196,3.4375
+confirm,610,dev10,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,0,2.5772,5.4933
+confirm,610,dev11,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,0,2.5772,5.4933
+confirm,610,dev12,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,basic,4,390.0,44100,-5.0,up-down,1,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,1,0,0,,0,,,0,0,0,2.4367,5.4933
+confirm,611,dev10,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,0,2.5771,5.4894
+confirm,611,dev11,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,0,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,0,0,0,,0,,,0,0,0,2.5771,5.4894
+confirm,611,dev12,plk_eg_059_059,primary,Plucked,confirm,C2-B5,slow,prostrong,4,390.0,44100,-5.0,up-down,1,0,spectral2,1,9,9,0,0,0,0,0,0,0,4,1,0,0,,0,0,1,0,0,,0,,,0,0,0,2.4409,5.4894

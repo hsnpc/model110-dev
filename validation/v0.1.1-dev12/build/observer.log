@@ -1,0 +1,4 @@
+Observer comparison 120 traces 5128 hops 71 edited published pitches, all other logged fields identical
+control 32 dev9 stage losses {'raw': 9, 'median': 12, 'pll': 9, 'blend': 11, 'fused': 11, 'filtered': 2, 'base': 2, 'follow': 2, 'recovered': 2, 'pre': 2, 'public': 0}
+departure 88 dev9 stage losses {'raw': 23, 'median': 45, 'pll': 27, 'blend': 39, 'fused': 39, 'filtered': 88, 'base': 88, 'follow': 88, 'recovered': 88, 'pre': 88, 'public': 88}
+priority 23 dev9 stage losses {'raw': 6, 'median': 17, 'pll': 7, 'blend': 14, 'fused': 14, 'filtered': 23, 'base': 23, 'follow': 23, 'recovered': 23, 'pre': 23, 'public': 23}

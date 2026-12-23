@@ -1,0 +1,12 @@
+Final core f45cd4bae178eb0ec03843d6ba015dd22549cc3f08b25eaeff61e1debb416a2e
+AppOnly verified against the 97-file inventory
+Fixed controls and common clocks verified. Primary 84 / 84 / 78. Aligned subset 107 / 103 on shared trials.
+Matched turns, returns, releases and artificial continuations verified
+Stationary neighbors and paired harmonic-level controls verified
+Private records, alternate tuning references and guard inputs verified
+Isolated components and independent references verified
+Build and host checks passed
+Checked bank
+Checked transfer
+Checked safety
+All offline report checks passed

@@ -1,0 +1,9 @@
+{
+  "core": "f45cd4bae178eb0ec03843d6ba015dd22549cc3f08b25eaeff61e1debb416a2e",
+  "driver": "97d4d47d524b41844b21480ced323cd6bc1b29b1070373c2fd6eff7114ab9abb",
+  "numpy": "2.3.5",
+  "panel": "b0249b31cbb18acb100d9c14f45ff4b5bafbd66d0926ad6a7a7b9c399e7578d0",
+  "composite": "656fe6afe24d1904c396eb046130553b2c2eee17abd1bcda2b5a2a2bc672133a",
+  "recorded": "6c8445732b0afa8561d10c628ed45fff5bf8bee917f2dd3de514fb3d7bc3778a",
+  "cases": 2772
+}

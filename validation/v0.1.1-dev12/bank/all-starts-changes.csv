@@ -1,0 +1,8 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tick,sample,dev9_c,dev12_c
+native,plk_acc_066_010,44100,direct,strong,0,Free reed,ButtonAccordion,F#4,650,50400,5.8841,6.2663
+native,iop_tenortrombone_mf_c3b3_052,48000,direct,strong,0,Brass,TenorTrombone,E3,450,45760,3.228,3.1016
+native,iop_tenortrombone_mf_c3b3_052,48000,mic,standard,0,Brass,TenorTrombone,E3,450,45760,3.1989,3.0739
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,350,Woodwind,AltoSaxVibrato,D4,650,51450,-2.5757,-3.1776
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,700,Woodwind,AltoSaxVibrato,D4,650,51450,-2.7822,-3.5057
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,127,Brass,BassTrombone,A#2,1050,74360,0.4451,1.4049
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,1017,Brass,BassTrombone,A#2,1050,75504,0.6335,1.2689

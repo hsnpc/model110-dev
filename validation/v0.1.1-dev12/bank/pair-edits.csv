@@ -1,0 +1,2 @@
+row,case,mode,rate,sample,ms_from_upper,prior_hz,guide_hz,dev9_hz,dev12_hz,delta_cents,hit,stable_ms
+8,FluteVibrato-0,standard,44100,28350,17.868480725623584,514.9995235109718,1030.0008612836439,517.4920381583232,517.6518440282699,0.5345370247582678,1,160.726

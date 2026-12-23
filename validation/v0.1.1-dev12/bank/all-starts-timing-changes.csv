@@ -1,0 +1,15 @@
+panel,id,rate,route,mode,pad,family,instrument,note,tolerance,start,stop,dev9_first,dev12_first,dev9_departure,dev12_departure
+native,plk_acc_066_010,44100,direct,strong,0,Free reed,ButtonAccordion,F#4,1,250,750,,,,
+native,plk_acc_066_010,44100,direct,strong,0,Free reed,ButtonAccordion,F#4,5,250,750,450,450,1,1
+native,iop_tenortrombone_mf_c3b3_052,48000,direct,strong,0,Brass,TenorTrombone,E3,1,150,1050,,,,
+native,iop_tenortrombone_mf_c3b3_052,48000,direct,strong,0,Brass,TenorTrombone,E3,5,150,1050,650,650,0,0
+native,iop_tenortrombone_mf_c3b3_052,48000,mic,standard,0,Brass,TenorTrombone,E3,1,150,1050,,,,
+native,iop_tenortrombone_mf_c3b3_052,48000,mic,standard,0,Brass,TenorTrombone,E3,5,150,1050,650,650,0,0
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,350,Woodwind,AltoSaxVibrato,D4,1,150,1050,,,,
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,350,Woodwind,AltoSaxVibrato,D4,5,150,1050,,,,
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,700,Woodwind,AltoSaxVibrato,D4,1,150,1050,,,,
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,700,Woodwind,AltoSaxVibrato,D4,5,150,1050,,,,
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,127,Brass,BassTrombone,A#2,1,150,1050,850,850,,
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,127,Brass,BassTrombone,A#2,5,150,1050,650,650,0,0
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,1017,Brass,BassTrombone,A#2,1,150,1050,,,,
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,1017,Brass,BassTrombone,A#2,5,150,1050,850,850,,

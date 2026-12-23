@@ -1,0 +1,7 @@
+id,rate,route,mode,start,stop,band,dev9_arrived,dev12_arrived,earlier,later,lost,new,followup,dev9_missing,dev9_departure,dev9_continuous,dev9_hits,dev12_missing,dev12_departure,dev12_continuous,dev12_hits,samples
+plk_acc_066_010,44100,direct,strong,250,750,1,0,0,0,0,0,0,,,,,,,,,,
+plk_acc_066_010,44100,direct,strong,250,750,5,1,1,0,0,0,0,1,0,1,0,0,0,1,0,0,3
+iop_tenortrombone_mf_c3b3_052,48000,direct,strong,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+iop_tenortrombone_mf_c3b3_052,48000,direct,strong,150,1050,5,1,1,0,0,0,0,1,0,0,1,4,0,0,1,4,4
+iop_tenortrombone_mf_c3b3_052,48000,mic,standard,150,1050,1,0,0,0,0,0,0,,,,,,,,,,
+iop_tenortrombone_mf_c3b3_052,48000,mic,standard,150,1050,5,1,1,0,0,0,0,1,0,0,1,4,0,0,1,4,4

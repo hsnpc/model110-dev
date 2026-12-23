@@ -1,0 +1,33 @@
+kind,axis,value,runs,clips,frames,order_frames,supported,sources,supported_frames,supported_order_frames
+blank,total,all,4728,784,82217,0,306,86,6060,0
+blank,family,Bowed,1172,183,20597,0,53,13,904,0
+blank,family,Brass,901,125,17882,0,0,0,0,0
+blank,family,Organ,11,3,221,0,3,1,52,0
+blank,family,Piano,613,113,12225,0,63,12,1200,0
+blank,family,Pitched percussion,597,112,13390,0,115,30,2656,0
+blank,family,Plucked,793,154,12309,0,72,30,1248,0
+blank,family,Woodwind,641,94,5593,0,0,0,0,0
+blank,stage,prior,4728,784,82217,0,306,86,6060,0
+blank,stage,initial,0,0,0,0,0,0,0,0
+wrong,total,all,1054,244,18048,4996,60,23,815,337
+wrong,family,Bowed,276,88,3521,1418,3,2,17,17
+wrong,family,Brass,36,18,495,370,0,0,0,0
+wrong,family,Free reed,5,1,150,150,0,0,0,0
+wrong,family,Organ,157,18,4404,300,0,0,0,0
+wrong,family,Piano,59,15,1350,63,3,2,63,63
+wrong,family,Pitched percussion,123,29,2827,410,12,3,157,15
+wrong,family,Plucked,140,44,1961,1074,42,16,578,242
+wrong,family,Woodwind,258,31,3340,1211,0,0,0,0
+wrong,stage,prior,468,130,5292,1423,24,11,167,162
+wrong,stage,initial,586,139,12756,3573,36,14,648,175
+upper,total,all,330,124,5097,4996,37,16,339,337
+upper,family,Bowed,125,61,1464,1418,3,2,17,17
+upper,family,Brass,24,12,394,370,0,0,0,0
+upper,family,Free reed,5,1,150,150,0,0,0,0
+upper,family,Organ,10,1,300,300,0,0,0,0
+upper,family,Piano,3,2,63,63,3,2,63,63
+upper,family,Pitched percussion,20,6,432,410,3,1,15,15
+upper,family,Plucked,85,30,1083,1074,28,11,244,242
+upper,family,Woodwind,58,11,1211,1211,0,0,0,0
+upper,stage,prior,146,68,1466,1423,23,10,162,162
+upper,stage,initial,184,65,3631,3573,14,7,177,175

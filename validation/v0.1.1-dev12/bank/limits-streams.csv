@@ -1,0 +1,18 @@
+panel,id,rate,route,mode,pad,family,band,note,samples,raw_rail,input_rail,soft_knee,reduced,steps,edits
+native,meta_026_3,44100,direct,standard,0,Piano,A0-B1,D1,74970,0,0,0,0,39,1
+native,plk_acc_066_010,44100,direct,strong,0,Free reed,C2-B5,F#4,74970,0,0,0,0,47,2
+native,orch_fhornmute_051_v1_399809,44100,direct,strong,0,Brass,C2-B5,D#3,74970,0,0,0,0,45,3
+native,orch_oboesusvib_074_v3_3d45ff,48000,direct,standard,0,Woodwind,C2-B5,D5,81600,0,0,0,0,45,1
+native,iop_altosax_vib_mf_c4b4_067,48000,direct,standard,0,Woodwind,C2-B5,G4,81600,0,0,0,0,47,1
+native,orch_oboesusvib_074_v3_3d45ff,48000,direct,strong,0,Woodwind,C2-B5,D5,81600,0,0,0,0,45,1
+native,iop_tenortrombone_mf_c3b3_052,48000,direct,strong,0,Brass,C2-B5,E3,81600,0,0,0,0,45,2
+native,iop_altosax_vib_mf_c4b4_067,48000,mic,standard,0,Woodwind,C2-B5,G4,81600,0,0,0,0,47,1
+native,iop_tenortrombone_mf_c3b3_052,48000,mic,standard,0,Brass,C2-B5,E3,81600,0,0,0,0,45,2
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,350,Woodwind,C2-B5,D4,75320,0,0,0,0,46,1
+balanced,iop_altosax_vib_ff_c4b4_062,44100,mic,prostrong,700,Woodwind,C2-B5,D4,75670,0,0,0,0,47,1
+balanced,orch_tubasus_034_v3_13617e,44100,mic,strong,583,Brass,A0-B1,A#1,75553,0,0,0,0,44,2
+balanced,iop_basstrombone_ff_c2b2_037,48000,direct,standard,127,Brass,C2-B5,C#2,81727,0,0,0,0,45,2
+balanced,iop_basstrombone_ff_c2b2_037,48000,direct,standard,254,Brass,C2-B5,C#2,81854,0,0,0,0,45,2
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,127,Brass,C2-B5,A#2,81727,0,0,0,0,44,1
+balanced,iop_basstrombone_ff_c2b2_046,48000,direct,standard,1017,Brass,C2-B5,A#2,82617,0,0,0,0,45,1
+balanced,orch_trumpetsusvib_065_v1_974702,48000,direct,strong,127,Brass,C2-B5,F4,81727,0,0,0,0,43,1

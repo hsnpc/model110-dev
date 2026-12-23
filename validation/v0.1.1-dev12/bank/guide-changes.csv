@@ -1,0 +1,4 @@
+id,tick,ms,rate,route,mode,family,note,band,source,dev9_c,dev12_c
+plk_acc_066_010,650,642.8571,44100,direct,strong,Free reed,F#4,C2-B5,spectral,5.8841,6.2663
+iop_tenortrombone_mf_c3b3_052,450,453.3333,48000,direct,strong,Brass,E3,C2-B5,spectral,3.228,3.1016
+iop_tenortrombone_mf_c3b3_052,450,453.3333,48000,mic,standard,Brass,E3,C2-B5,spectral,3.1989,3.0739
