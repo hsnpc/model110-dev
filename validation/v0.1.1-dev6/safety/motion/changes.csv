@@ -1,0 +1,666 @@
+panel,id,mode,route,path,turn,pad,order,job,clip,ring,rule,family,split,motion,protocol,subset,group,vib,start_shift_ms,end_shift_ms,metric,dev5,dev6
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.756074,106.918143
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.63776,106.793732
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.644069,106.797458
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,quick,,,,,,,,Brass,development,,,,,,,,end_error,114.406976,112.813937
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,quick,,,,,,,,Brass,development,,,,,,,,end_error,113.839755,112.261692
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,quick,,,,,,,,Brass,development,,,,,,,,end_error,113.845391,112.264721
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.771237,107.550209
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.669781,107.448757
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.660234,107.436634
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.396871,111.64264
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.323636,111.608364
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.336202,111.61506
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.493695,104.517038
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.781973,104.801376
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.823897,104.842554
+long-recorded-legacy,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-legacy,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,midpoint_ms,225.589569,201.780045
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,end_error,23.948388,24.634812
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,source_error,44.355266,43.640954
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,end_ok,9,12
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,29.08051,26.514505
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,later_loss,1,0
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,43.905483,42.026151
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,15.798816,16.041502
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,42.918343,41.734232
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,25.623838,24.981918
+long-recorded-legacy,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,42.899934,41.41003
+long-recorded-legacy,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.938513,123.938513
+long-recorded-legacy,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.510089,124.510089
+long-recorded-legacy,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.97194,123.97194
+long-recorded-legacy,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.543564,124.543564
+long-recorded-legacy,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.971909,123.971909
+long-recorded-legacy,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.543533,124.543533
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,15,21
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,13.203027,7.179705
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,later_loss,1,0
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,14.707494,9.318734
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,settle_ms,279.319728,160.272109
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,19,20
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,9.883766,6.878292
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,12.465392,10.334198
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,19,20
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,9.852586,6.847061
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,12.441789,10.310501
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,20
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,11.665433,9.793265
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,14.996119,14.760405
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,19
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,12.847419,11.471493
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,15.859297,15.570437
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,settle_ms,284.319728,236.70068
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,19
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,12.847357,11.471427
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,15.859388,15.570517
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,settle_ms,284.319728,236.70068
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,21
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,end_error,8.807495,5.015807
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,source_error,14.641383,10.959508
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,settle_ms,279.319728,160.272109
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,9.063384,8.14018
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,10.895958,9.972754
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,7.427097,6.58176
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,12.538856,11.693519
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,7.42586,6.580524
+long-recorded-legacy,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,12.539065,11.693728
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.489754,76.698569
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.862573,127.981707
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.488439,76.696756
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.861313,127.98016
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.488439,76.696756
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.861313,127.98016
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.07634,78.247707
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210394,104.927928
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.074512,78.247771
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210554,104.928129
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.074326,78.247028
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210806,104.928333
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.24609,76.396924
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.612567,122.881135
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.238587,76.39728
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.613216,122.879878
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.238587,76.39728
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.613216,122.879878
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877834,137.585381
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-legacy,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.578432,169.107429
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877468,137.585646
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-legacy,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.580474,169.109262
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877167,137.584547
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-legacy,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.581151,169.109767
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.756074,106.918143
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.63776,106.793732
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.644069,106.797458
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,quick,,,,,,,,Brass,development,,,,,,,,end_error,114.406976,112.813937
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,quick,,,,,,,,Brass,development,,,,,,,,end_error,113.839755,112.261692
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,quick,,,,,,,,Brass,development,,,,,,,,end_error,113.845391,112.264721
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.771237,107.550209
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.669781,107.448757
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.660234,107.436634
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.396871,111.64264
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.323636,111.608364
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.336202,111.61506
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.493695,104.517038
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.781973,104.801376
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.823897,104.842554
+long-recorded-fixed,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-fixed,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,midpoint_ms,225.589569,201.780045
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,end_error,23.948388,24.634812
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,source_error,44.355266,43.640954
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,end_ok,9,12
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,29.08051,26.514505
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,later_loss,1,0
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,43.905483,42.026151
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,15.798816,16.041502
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,42.918343,41.734232
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,25.623838,24.981918
+long-recorded-fixed,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,42.899934,41.41003
+long-recorded-fixed,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.938513,123.938513
+long-recorded-fixed,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.510089,124.510089
+long-recorded-fixed,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.97194,123.97194
+long-recorded-fixed,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.543564,124.543564
+long-recorded-fixed,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.971909,123.971909
+long-recorded-fixed,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.543533,124.543533
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,15,21
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,13.203027,7.179705
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,later_loss,1,0
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,14.707494,9.318734
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,settle_ms,279.319728,160.272109
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,19,20
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,9.883766,6.878292
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,12.465392,10.334198
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,19,20
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,9.852586,6.847061
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,12.441789,10.310501
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,20
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,11.665433,9.793265
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,14.996119,14.760405
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,19
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,12.847419,11.471493
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,15.859297,15.570437
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,settle_ms,284.319728,236.70068
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,19
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,12.847357,11.471427
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,15.859388,15.570517
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,settle_ms,284.319728,236.70068
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,21
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,end_error,8.807495,5.015807
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,source_error,14.641383,10.959508
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,settle_ms,279.319728,160.272109
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,9.063384,8.14018
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,10.895958,9.972754
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,7.427097,6.58176
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,12.538856,11.693519
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,7.42586,6.580524
+long-recorded-fixed,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,12.539065,11.693728
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.489754,76.698569
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.862573,127.981707
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.488439,76.696756
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.861313,127.98016
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.488439,76.696756
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.861313,127.98016
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.07634,78.247707
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210394,104.927928
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.074512,78.247771
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210554,104.928129
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.074326,78.247028
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210806,104.928333
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.24609,76.396924
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.612567,122.881135
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.238587,76.39728
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.613216,122.879878
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.238587,76.39728
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.613216,122.879878
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877834,137.585381
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-fixed,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.578432,169.107429
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877468,137.585646
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-fixed,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.580474,169.109262
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877167,137.584547
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-fixed,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.581151,169.109767
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.756074,106.918143
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.63776,106.793732
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,end_error,112.644069,106.797458
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,quick,,,,,,,,Brass,development,,,,,,,,end_error,114.406976,112.813937
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,quick,,,,,,,,Brass,development,,,,,,,,end_error,113.839755,112.261692
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,quick,,,,,,,,Brass,development,,,,,,,,end_error,113.845391,112.264721
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.771237,107.550209
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.669781,107.448757
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,end_error,113.660234,107.436634
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,last3,0,1
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.396871,111.64264
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.323636,111.608364
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,end_ok,10,11
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,end_error,117.336202,111.61506
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.493695,104.517038
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.781973,104.801376
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,end_ok,10,12
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,end_error,112.823897,104.842554
+long-recorded-own,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,later_loss,1,0
+long-recorded-own,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,midpoint_ms,225.589569,201.780045
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,end_error,23.948388,24.634812
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,source_error,44.355266,43.640954
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,end_ok,9,12
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,29.08051,26.514505
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,later_loss,1,0
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,43.905483,42.026151
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,15.798816,16.041502
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,42.918343,41.734232
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,end_error,25.623838,24.981918
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,source_error,42.899934,41.41003
+long-recorded-own,ext_chromaticharmonica_052_f6ef8954,basic,,through,,,,,,,,Free reed,development,,,,,,,,end_error,40.310691,40.950297
+long-recorded-own,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.938513,123.938513
+long-recorded-own,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.510089,124.510089
+long-recorded-own,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.97194,123.97194
+long-recorded-own,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.543564,124.543564
+long-recorded-own,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,end_error,126.971909,123.971909
+long-recorded-own,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,source_error,127.543533,124.543533
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,15,21
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,13.203027,7.179705
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,later_loss,1,0
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,14.707494,9.318734
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,settle_ms,279.319728,160.272109
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,19,20
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,9.883766,6.878292
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,12.465392,10.334198
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,end_ok,19,20
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,end_error,9.852586,6.847061
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,source_error,12.441789,10.310501
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,20
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,11.665433,9.793265
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,14.996119,14.760405
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,19
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,12.847419,11.471493
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,15.859297,15.570437
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,settle_ms,284.319728,236.70068
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,19
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,end_error,12.847357,11.471427
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,source_error,15.859388,15.570517
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,settle_ms,284.319728,236.70068
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,held,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,held_1,0,1
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,end_ok,18,21
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,end_error,8.807495,5.015807
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,source_error,14.641383,10.959508
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,settle_ms,279.319728,160.272109
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,9.063384,8.14018
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,10.895958,9.972754
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,7.427097,6.58176
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,12.538856,11.693519
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_ok,20,21
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,end_error,7.42586,6.580524
+long-recorded-own,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,source_error,12.539065,11.693728
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.489754,76.698569
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.862573,127.981707
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.488439,76.696756
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.861313,127.98016
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,5,3
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,end_error,87.488439,76.696756
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,9,10
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,source_error,133.861313,127.98016
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.07634,78.247707
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210394,104.927928
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.074512,78.247771
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210554,104.928129
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,2,3
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,7,5
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,end_error,96.074326,78.247028
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,source_error,111.210806,104.928333
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.24609,76.396924
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.612567,122.881135
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.238587,76.39728
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.613216,122.879878
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,8,9
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,end_error,77.238587,76.39728
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,source_error,129.613216,122.879878
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877834,137.585381
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-own,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.578432,169.107429
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877468,137.585646
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-own,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.580474,169.109262
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_ok,4,5
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_over5,14,10
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,end_error,158.877167,137.584547
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_ok5,7,8
+long-recorded-own,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,source_error,182.581151,169.109767
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held,Brass,development,,,,,,,,terminal3,0,1
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held,Brass,development,,,,,,,,late_or_recovered,0,1
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held,Brass,development,,,,,,,,arrived_then_outside,1,0
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held,Brass,development,,,,,,,,suffix_confirm_ms,,575.601
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held,Brass,development,,,,,,,,terminal3,0,1
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held,Brass,development,,,,,,,,late_or_recovered,0,1
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held,Brass,development,,,,,,,,arrived_then_outside,1,0
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held,Brass,development,,,,,,,,suffix_confirm_ms,,575.601
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held,Brass,development,,,,,,,,terminal3,0,1
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held,Brass,development,,,,,,,,late_or_recovered,0,1
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held,Brass,development,,,,,,,,arrived_then_outside,1,0
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held,Brass,development,,,,,,,,suffix_confirm_ms,,575.601
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,held,Brass,development,,,,,,,,departed,1,0
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,held,Brass,development,,,,,,,,departed,1,0
+final-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,held,Brass,development,,,,,,,,departed,1,0
+final-held,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,held,Free reed,development,,,,,,,,early_over5,3,2
+final-held,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,held,Free reed,development,,,,,,,,departed,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held,Woodwind,development,,,,,,,,held,0,1
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held,Woodwind,development,,,,,,,,departed,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,445.986,160.272
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,held,Woodwind,development,,,,,,,,held,0,1
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,held,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,379.558,189.082
+final-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,held,Woodwind,development,,,,,,,,held,0,1
+final-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,held,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,284.32,236.701
+final-held,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,held,Woodwind,development,,,,,,,,held,0,1
+final-held,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,held,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,284.32,236.701
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,held,Woodwind,development,,,,,,,,held,0,1
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,held,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,374.558,160.272
+final-held,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,279.32,160.272
+final-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,279.32,160.272
+final-held,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,held,Woodwind,development,,,,,,,,suffix_confirm_ms,279.32,160.272
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held_1,Brass,development,,,,,,,,terminal3,0,1
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held_1,Brass,development,,,,,,,,late_or_recovered,0,1
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held_1,Brass,development,,,,,,,,arrived_then_outside,1,0
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,held_1,Brass,development,,,,,,,,suffix_confirm_ms,,575.601
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held_1,Brass,development,,,,,,,,terminal3,0,1
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held_1,Brass,development,,,,,,,,late_or_recovered,0,1
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held_1,Brass,development,,,,,,,,arrived_then_outside,1,0
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,held_1,Brass,development,,,,,,,,suffix_confirm_ms,,575.601
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held_1,Brass,development,,,,,,,,terminal3,0,1
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held_1,Brass,development,,,,,,,,late_or_recovered,0,1
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held_1,Brass,development,,,,,,,,arrived_then_outside,1,0
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,held_1,Brass,development,,,,,,,,suffix_confirm_ms,,575.601
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,held_1,Brass,development,,,,,,,,departed,1,0
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,held_1,Brass,development,,,,,,,,departed,1,0
+final-held_1,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,held_1,Brass,development,,,,,,,,departed,1,0
+final-held_1,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,held_1,Free reed,development,,,,,,,,early_over5,3,2
+final-held_1,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,held_1,Free reed,development,,,,,,,,departed,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held_1,Woodwind,development,,,,,,,,held,0,1
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held_1,Woodwind,development,,,,,,,,departed,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held_1,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,445.986,160.272
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,held,0,1
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,379.558,189.082
+final-held_1,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,held,0,1
+final-held_1,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,284.32,236.701
+final-held_1,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,held,0,1
+final-held_1,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,284.32,236.701
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,held_1,Woodwind,development,,,,,,,,held,0,1
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,held_1,Woodwind,development,,,,,,,,late_or_recovered,1,0
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,374.558,160.272
+final-held_1,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,279.32,160.272
+final-held_1,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,279.32,160.272
+final-held_1,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,held_1,Woodwind,development,,,,,,,,suffix_confirm_ms,279.32,160.272
+final-held_5,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,held_5,Free reed,development,,,,,,,,early_over5,3,2
+final-held_5,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,held_5,Woodwind,reserved,,,,,,,,departed,1,0
+final-held_5,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,held_5,Woodwind,reserved,,,,,,,,departed,1,0
+final-held_5,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,held_5,Woodwind,reserved,,,,,,,,departed,1,0
+final-held_5,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,held_5,Woodwind,reserved,,,,,,,,departed,1,0
+final-held_5,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,held_5,Woodwind,reserved,,,,,,,,departed,1,0
+final-held_5,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,held_5,Woodwind,reserved,,,,,,,,departed,1,0
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,over5,3,2
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,sustained,1,0
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,25.26093,18.82075
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,behind5,3,2
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,1,0
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,23.9877,20.9877
+continuity-recorded-first100,ext_diatonicharmonica_091_57e37134,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,23.98783,20.98783
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,abs_total,112.75607,106.91814
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,abs_total,112.63776,106.79373
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,abs_total,112.64407,106.79746
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,quick,,,,,,,,Brass,development,,,,,,,,abs_total,114.40698,112.81394
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,quick,,,,,,,,Brass,development,,,,,,,,abs_total,113.83976,112.26169
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,quick,,,,,,,,Brass,development,,,,,,,,abs_total,113.84539,112.26472
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,abs_total,113.77124,107.55021
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,abs_total,113.66978,107.44876
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,abs_total,113.66023,107.43663
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,abs_total,117.39687,111.64264
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,abs_total,117.32364,111.60836
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,abs_total,117.3362,111.61506
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,abs_total,112.4937,104.51704
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,abs_total,112.78197,104.80138
+continuity-recorded-held,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,abs_total,112.8239,104.84255
+continuity-recorded-held,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,abs_total,23.94839,24.63481
+continuity-recorded-held,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,abs_total,29.08051,26.51451
+continuity-recorded-held,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,abs_total,15.79882,16.0415
+continuity-recorded-held,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,abs_total,25.62384,24.98192
+continuity-recorded-held,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,126.93851,123.93851
+continuity-recorded-held,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,3,2
+continuity-recorded-held,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,126.97194,123.97194
+continuity-recorded-held,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,3,2
+continuity-recorded-held,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,126.97191,123.97191
+continuity-recorded-held,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,3,2
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,abs_total,13.20303,7.17971
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,abs_total,9.88377,6.87829
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,abs_total,9.85259,6.84706
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,abs_total,11.66543,9.79326
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,abs_total,12.84742,11.47149
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,abs_total,12.84736,11.47143
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,abs_total,8.80749,5.01581
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,abs_total,9.06338,8.14018
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,abs_total,7.4271,6.58176
+continuity-recorded-held,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,abs_total,7.42586,6.58052
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,over5,5,3
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,sustained,1,0
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,87.48975,76.69857
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,behind5,3,1
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,over5,5,3
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,sustained,1,0
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,87.48844,76.69676
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,behind5,3,1
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,over5,5,3
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,sustained,1,0
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,87.48844,76.69676
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,behind5,3,1
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,over5,7,5
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,96.07634,78.24771
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,behind5,7,5
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,over5,7,5
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,96.07451,78.24777
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,behind5,7,5
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,over5,7,5
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,96.07433,78.24703
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,behind5,7,5
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,77.24609,76.39692
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,77.23859,76.39728
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,77.23859,76.39728
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,over5,14,10
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,158.87783,137.58538
+continuity-recorded-held,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,behind5,14,10
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,over5,14,10
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,158.87747,137.58565
+continuity-recorded-held,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,behind5,14,10
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,over5,14,10
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,158.87717,137.58455
+continuity-recorded-held,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,behind5,14,10
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,slow,,,,,,,,Brass,development,,,,,,,,abs_total,118.55637,112.71844
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,slow,,,,,,,,Brass,development,,,,,,,,abs_total,118.43896,112.59494
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,slow,,,,,,,,Brass,development,,,,,,,,abs_total,118.44661,112.6
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,quick,,,,,,,,Brass,development,,,,,,,,abs_total,128.50536,126.91232
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,quick,,,,,,,,Brass,development,,,,,,,,abs_total,127.29213,125.71407
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,quick,,,,,,,,Brass,development,,,,,,,,abs_total,127.2978,125.71713
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,pause,,,,,,,,Brass,development,,,,,,,,abs_total,120.17353,113.95251
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,pause,,,,,,,,Brass,development,,,,,,,,abs_total,120.09693,113.87591
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,pause,,,,,,,,Brass,development,,,,,,,,abs_total,120.0874,113.8638
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,reverse,,,,,,,,Brass,development,,,,,,,,abs_total,150.82577,145.07154
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,reverse,,,,,,,,Brass,development,,,,,,,,abs_total,150.29682,144.58155
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,reverse,,,,,,,,Brass,development,,,,,,,,abs_total,150.3094,144.58825
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,standard,,through,,,,,,,,Brass,development,,,,,,,,abs_total,115.3258,107.34915
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,prostrong,,through,,,,,,,,Brass,development,,,,,,,,abs_total,114.56595,106.58535
+continuity-recorded-full,orch_trumpetstraightmutesus_067_v1_8c530a,basic,,through,,,,,,,,Brass,development,,,,,,,,abs_total,114.6088,106.62746
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,over5,3,2
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,sustained,1,0
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,30.81051,24.37033
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,behind5,3,2
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,1,0
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,29.38176,26.38176
+continuity-recorded-full,ext_diatonicharmonica_091_57e37134,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,29.38189,26.38189
+continuity-recorded-full,ext_chromaticharmonica_052_f6ef8954,prostrong,,slow,,,,,,,,Free reed,development,,,,,,,,abs_total,60.57423,61.26066
+continuity-recorded-full,ext_chromaticharmonica_052_f6ef8954,standard,,quick,,,,,,,,Free reed,development,,,,,,,,abs_total,68.23642,65.67042
+continuity-recorded-full,ext_chromaticharmonica_052_f6ef8954,prostrong,,quick,,,,,,,,Free reed,development,,,,,,,,abs_total,47.97836,48.22105
+continuity-recorded-full,ext_chromaticharmonica_052_f6ef8954,basic,,quick,,,,,,,,Free reed,development,,,,,,,,abs_total,63.83177,63.18985
+continuity-recorded-full,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,261.1541,258.1541
+continuity-recorded-full,ext_diatonicharmonica_084_56e0e396,standard,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,3,2
+continuity-recorded-full,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,261.19155,258.19155
+continuity-recorded-full,ext_diatonicharmonica_084_56e0e396,prostrong,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,3,2
+continuity-recorded-full,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,abs_total,261.19151,258.19151
+continuity-recorded-full,ext_diatonicharmonica_084_56e0e396,basic,,reverse,,,,,,,,Free reed,development,,,,,,,,jumps,3,2
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,standard,,slow,,,,,,,,Woodwind,development,,,,,,,,abs_total,20.97334,14.95002
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,prostrong,,slow,,,,,,,,Woodwind,development,,,,,,,,abs_total,15.4659,12.46042
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,basic,,slow,,,,,,,,Woodwind,development,,,,,,,,abs_total,15.43471,12.42919
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,standard,,quick,,,,,,,,Woodwind,development,,,,,,,,abs_total,38.15494,36.28277
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,prostrong,,quick,,,,,,,,Woodwind,development,,,,,,,,abs_total,39.93396,38.55803
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,basic,,quick,,,,,,,,Woodwind,development,,,,,,,,abs_total,39.93402,38.55809
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,standard,,pause,,,,,,,,Woodwind,development,,,,,,,,abs_total,15.37278,11.5811
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,standard,,reverse,,,,,,,,Woodwind,development,,,,,,,,abs_total,57.7135,56.7903
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,prostrong,,reverse,,,,,,,,Woodwind,development,,,,,,,,abs_total,54.99191,54.14657
+continuity-recorded-full,iop_sopsax_novib_ff_c5b5_073,basic,,reverse,,,,,,,,Woodwind,development,,,,,,,,abs_total,54.99071,54.14537
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,over5,10,8
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,120.69966,109.90848
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,slow,,,,,,,,Woodwind,reserved,,,,,,,,behind5,8,6
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,over5,10,8
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,120.69859,109.90691
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,slow,,,,,,,,Woodwind,reserved,,,,,,,,behind5,8,6
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,over5,10,8
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,120.69859,109.90691
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,slow,,,,,,,,Woodwind,reserved,,,,,,,,behind5,8,6
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,over5,11,9
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,136.09466,118.26603
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,quick,,,,,,,,Woodwind,reserved,,,,,,,,behind5,11,9
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,over5,11,9
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,136.09284,118.2661
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,quick,,,,,,,,Woodwind,reserved,,,,,,,,behind5,11,9
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,over5,11,9
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,136.09266,118.26536
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,quick,,,,,,,,Woodwind,reserved,,,,,,,,behind5,11,9
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,pause,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,100.98787,100.1387
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,pause,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,100.98053,100.13922
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,pause,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,100.98053,100.13922
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,over5,19,15
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,254.01876,232.72631
+continuity-recorded-full,ext_altorecorder_086_5c541952,standard,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,behind5,19,15
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,over5,19,15
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,254.01879,232.72697
+continuity-recorded-full,ext_altorecorder_086_5c541952,prostrong,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,behind5,19,15
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,over5,19,15
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,abs_total,254.01849,232.72587
+continuity-recorded-full,ext_altorecorder_086_5c541952,basic,,reverse,,,,,,,,Woodwind,reserved,,,,,,,,behind5,19,15

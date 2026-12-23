@@ -1,0 +1,17 @@
+id,tick,ms,rate,route,mode,family,note,band,source,dev5_c,dev6_c
+iop_altosax_vib_ff_c4b4_067,350,357.1429,44100,direct,standard,Woodwind,G4,C2-B5,spectral,1.3604,0.1012
+iop_flute_vib_mf_c5b5_082,750,738.0952,44100,direct,standard,Woodwind,A#5,C2-B5,spectral,3.9219,-0.3212
+ext_altorecorder_084_6939666e,550,547.619,44100,direct,standard,Woodwind,C6,C6-B6,spectral,-5.0747,-3.9638
+ext_saxello_088_9d72d84a,750,738.0952,44100,direct,standard,Woodwind,E6,C6-B6,spectral,0.0245,-0.6899
+iop_flute_vib_mf_c5b5_082,750,738.0952,44100,direct,strong,Woodwind,A#5,C2-B5,spectral,3.9218,-0.3212
+ext_altorecorder_084_6939666e,550,547.619,44100,direct,strong,Woodwind,C6,C6-B6,spectral,-5.0755,-3.9639
+ext_saxello_088_9d72d84a,750,738.0952,44100,direct,strong,Woodwind,E6,C6-B6,spectral,0.0245,-0.6899
+iop_altosax_vib_ff_c4b4_067,350,357.1429,44100,mic,standard,Woodwind,G4,C2-B5,spectral,1.3609,0.1019
+ext_saxello_088_9d72d84a,750,738.0952,44100,mic,standard,Woodwind,E6,C6-B6,spectral,0.3967,-0.5578
+ext_saxello_088_9d72d84a,750,738.0952,44100,mic,strong,Woodwind,E6,C6-B6,spectral,0.0426,-0.6762
+plk_oca_073_002,650,644.0,48000,direct,standard,Woodwind,C#5,C2-B5,spectral,0.7474,-1.9997
+plk_oca_073_002,650,644.0,48000,direct,strong,Woodwind,C#5,C2-B5,spectral,1.3461,-1.8827
+plk_oca_073_002,650,644.0,48000,mic,prostrong,Woodwind,C#5,C2-B5,spectral,1.3458,-1.8832
+plk_oca_073_002,650,644.0,48000,mic,standard,Woodwind,C#5,C2-B5,spectral,0.7474,-1.9999
+ext_diatonicharmonica_072_e6b2f8a8,250,238.8333,48000,mic,standard,Free reed,C5,C2-B5,spectral,-4.9179,-0.9478
+plk_oca_073_002,650,644.0,48000,mic,strong,Woodwind,C#5,C2-B5,spectral,1.3458,-1.8832

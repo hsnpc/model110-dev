@@ -1,0 +1,31 @@
+family,id,dev5_arrived,dev5_eligible_after,dev5_departed,dev5_over1_run,dev5_over5_run,dev5_hold,dev5_terminal3,dev6_arrived,dev6_eligible_after,dev6_departed,dev6_over1_run,dev6_over5_run,dev6_hold,dev6_terminal3,avoided,added,shared,distinct_paths,modes,dev5_peak_shared_within_1c,dev5_peak_shared_between_1_and_5c,dev5_peak_shared_over_5c,dev5_peak_shared_insufficient,remaining_paths
+Woodwind,ext_altorecorder_086_5c541952,9,9,9,9,6,0,0,9,9,9,9,3,0,0,0,0,9,3,3,0,3,6,0,pause reverse slow
+Bowed,orch_sviolinvib_096_f_f8223a,3,2,2,2,2,0,0,3,2,2,2,2,0,0,0,0,2,1,2,0,0,0,2,pause
+Free reed,ext_diatonicharmonica_067_16573839,15,12,12,3,0,0,15,15,12,12,3,0,0,15,0,0,12,4,3,5,7,0,0,pause quick slow through
+Woodwind,ext_bassrecorder_067_9c3d321e,15,15,11,11,0,2,6,15,15,11,11,0,2,6,0,0,11,5,3,0,1,0,10,pause quick reverse slow through
+Woodwind,orch_fluteexpvib_093_v1_27e56b,12,11,11,0,0,0,4,12,11,11,0,0,0,4,0,0,11,4,3,0,7,2,2,pause quick slow through
+Brass,orch_fhornmute_051_v1_399809,13,13,7,0,0,0,13,13,13,7,0,0,0,13,0,0,7,3,3,0,3,4,0,pause slow through
+Brass,orch_fhornmute_053_v1_29d442,15,15,6,6,0,0,9,15,15,6,6,0,0,9,0,0,6,2,3,0,3,0,3,pause reverse
+Brass,orch_trumpetsusvib_070_v1_9abc3c,15,15,5,4,0,0,8,15,15,5,4,0,0,8,0,0,5,3,3,1,4,0,0,pause slow through
+Bowed,orch_violaenssusvib_048_v2_09db4e,14,14,4,0,0,6,12,14,14,4,0,0,6,12,0,0,4,2,2,0,4,0,0,reverse through
+Free reed,plk_acc_047_001,10,6,4,0,0,0,8,10,6,4,0,0,0,8,0,0,4,2,2,2,0,0,2,pause reverse
+Plucked,ext_dantranh_063_950d24e9,11,10,4,0,0,0,11,11,10,4,0,0,0,11,0,0,4,3,2,4,0,0,0,quick slow through
+Bowed,orch_contrabasssusnv_030_v3_a6e1d3,15,15,3,3,0,0,6,15,15,3,3,0,0,6,0,0,3,1,3,3,0,0,0,through
+Free reed,plk_acc_064_009,6,3,3,3,0,0,3,6,3,3,3,0,0,3,0,0,3,1,3,0,0,3,0,through
+Woodwind,orch_oboesusvib_070_v3_2cd7ec,7,4,3,0,0,0,5,7,4,3,0,0,0,5,0,0,3,3,1,0,1,2,0,pause reverse slow
+Bowed,orch_contrabasssusvb_034_v3_f5fca5,15,15,2,0,0,4,15,15,15,2,0,0,4,15,0,0,2,1,2,2,0,0,0,slow
+Free reed,ext_chromaticharmonica_079_60f8bada,15,15,2,0,0,11,15,15,15,2,0,0,11,15,0,0,2,1,2,2,0,0,0,reverse
+Organ,ext_renaissanceorgan_036_d425ea69,12,12,2,0,0,7,12,12,12,2,0,0,7,12,0,0,2,1,2,0,0,0,2,reverse
+Plucked,ext_harpsichord_086_c13f81ea,9,7,2,2,0,1,5,9,7,2,2,0,1,5,0,0,2,1,2,0,2,0,0,reverse
+Bowed,iowa_violin_arco_ff_sulg_c4,15,15,1,0,0,12,14,15,15,1,0,0,12,14,0,0,1,1,1,0,1,0,0,through
+Bowed,orch_violaenstrem_086_v1_731570,5,5,1,1,0,0,5,5,5,1,1,0,0,5,0,0,1,1,1,0,0,0,1,through
+Brass,iowa_tuba_ff_g1,1,1,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,1,0,1,0,0,through
+Free reed,ext_chromaticharmonica_052_f6ef8954,14,13,2,2,0,0,11,14,13,1,1,0,0,11,1,0,1,1,1,0,1,0,0,through
+Organ,orch_organquiet_036_quiet_daad4d,7,6,1,1,0,0,6,7,6,1,1,0,0,6,0,0,1,1,1,0,0,0,1,slow
+Piano,iowa_piano_mf_db2,15,15,1,1,0,11,15,15,15,1,1,0,11,15,0,0,1,1,1,1,0,0,0,reverse
+Piano,iowa_piano_mf_e3,15,12,1,1,0,2,14,15,12,1,1,0,2,14,0,0,1,1,1,1,0,0,0,through
+Plucked,orch_harp_031_mp_f9fa1a,4,4,1,1,0,0,1,4,4,1,1,0,0,1,0,0,1,1,1,0,0,1,0,slow
+Plucked,plk_eg_041_014,15,15,1,0,0,2,14,15,15,1,0,0,2,14,0,0,1,1,1,0,1,0,0,reverse
+Woodwind,orch_bassoonvib_055_v2_cb6cf2,15,15,1,0,0,0,15,15,15,1,0,0,0,15,0,0,1,1,1,1,0,0,0,reverse
+Brass,orch_trumpetstraightmutesus_067_v1_8c530a,15,15,3,3,0,0,0,15,15,0,0,0,0,3,3,0,0,0,0,0,0,0,0,
+Woodwind,iop_sopsax_novib_ff_c5b5_073,15,15,1,1,0,10,15,15,15,0,0,0,15,15,1,0,0,0,0,0,0,0,0,

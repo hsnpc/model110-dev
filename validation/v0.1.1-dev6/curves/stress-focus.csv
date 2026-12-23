@@ -1,0 +1,13 @@
+panel,scene,index,mode,pcm,delta,edits,before,late,rules,step5_delta,over5_delta,opposite_delta
+stress,irregular,11,prostrong,830839c00f5c91cab3c5113463398f34ac1297d095b602c5b892ef2e7c29f064,-1,1,1,0,light,0,0,0
+stress,irregular,11,basic,830839c00f5c91cab3c5113463398f34ac1297d095b602c5b892ef2e7c29f064,-1,1,1,0,light,0,0,0
+stress,valley,17,prostrong,a669fd08881cfd651c49d1a1db18fe543a3f0a5e41c4536399073f63d17d9d54,0,1,0,1,light,0,0,0
+stress,valley,17,basic,a669fd08881cfd651c49d1a1db18fe543a3f0a5e41c4536399073f63d17d9d54,0,1,0,1,light,0,0,0
+blind,irregular,15,prostrong,c93e178aa98ce9525bbc63e813f449d2388558ecc873d83c1663aea951238909,-10,2,0,2,light,0,0,0
+blind,irregular,15,basic,c93e178aa98ce9525bbc63e813f449d2388558ecc873d83c1663aea951238909,-10,2,0,2,light,0,0,0
+blind,halt,15,standard,d404d498372d266904c27ec87527f6fbe189ed103e4262c1abaa5c5b021defc3,-10,1,1,0,light,0,0,0
+blind,reverse,15,standard,cfd50119a6f66ac35cfd161ee9c6881016419e8db30f9e06dcd919bbd66f0f5f,-10,1,1,0,light,0,0,0
+blind,valley,15,standard,8bc2b3da62478018113b0b6a6511fcdd7da2288d231f603c17d2455d673f4c55,-10,1,1,0,light,0,0,0
+blind,fade,15,standard,1a8c43b734a94ae65c09a3a8e68495503eca2f441b514635991bdc98a22593b9,-10,1,1,0,light,0,0,0
+blind,reverse,16,standard,51db30e9a36717c5fb7e274276eb89cacc3e82db26685fbf1dd62591292f7e22,-20,1,0,1,light,0,0,0
+blind,reverse,16,prostrong,51db30e9a36717c5fb7e274276eb89cacc3e82db26685fbf1dd62591292f7e22,-20,1,0,1,light,0,0,0

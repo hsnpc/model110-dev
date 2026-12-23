@@ -1,0 +1,7 @@
+id,mode,path,family,split,amp,from_ms,to_ms,hops,cents,worse_by,prior_delta,over5
+ext_altorecorder_086_5c541952,standard,slow,Woodwind,reserved,-10.0,525.351,549.161,1,1.20877,1.93617,-2.45516,0
+ext_altorecorder_086_5c541952,prostrong,slow,Woodwind,reserved,-10.0,525.351,549.161,1,1.20964,1.93712,-2.45527,0
+ext_altorecorder_086_5c541952,basic,slow,Woodwind,reserved,-10.0,525.351,549.161,1,1.20964,1.93712,-2.45527,0
+ext_altorecorder_086_5c541952,standard,reverse,Woodwind,reserved,-10.0,525.351,549.161,1,1.86869,2.51378,-6.65043,0
+ext_altorecorder_086_5c541952,prostrong,reverse,Woodwind,reserved,-10.0,525.351,549.161,1,1.86872,2.51384,-6.65015,0
+ext_altorecorder_086_5c541952,basic,reverse,Woodwind,reserved,-10.0,525.351,549.161,1,1.86887,2.51398,-6.65051,0

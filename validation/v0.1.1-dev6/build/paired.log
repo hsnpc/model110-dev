@@ -1,0 +1,46 @@
+starting guard 11:49:07
+continuity 612 changed streams 0
+reversals 6354 changed streams 25
+Reversal changes 54
+done guard
+starting motion 11:49:11
+Stream differences [('long', 48), ('travel', 1), ('field', 0), ('shapes', 0), ('sweep', 4), ('synthetic', 0), ('beat-holdout', 1)]
+long-recorded-legacy hit3 856.0 856.0 increased 0 decreased 0 availability 1440 1440
+long-recorded-legacy held 237.0 242.0 increased 5 decreased 0 availability 1440 1440
+long-recorded-legacy held_5 879.0 879.0 increased 0 decreased 0 availability 1440 1440
+long-generated-legacy hit3 531.0 531.0 increased 0 decreased 0 availability 540 540
+long-generated-legacy held 341.0 341.0 increased 0 decreased 0 availability 540 540
+long-generated-legacy held_5 514.0 514.0 increased 0 decreased 0 availability 540 540
+long-recorded-fixed hit3 856.0 856.0 increased 0 decreased 0 availability 1440 1440
+long-recorded-fixed held 232.0 237.0 increased 5 decreased 0 availability 1440 1440
+long-recorded-fixed held_5 881.0 881.0 increased 0 decreased 0 availability 1440 1440
+long-recorded-own hit3 856.0 856.0 increased 0 decreased 0 availability 1440 1440
+long-recorded-own held 232.0 237.0 increased 5 decreased 0 availability 1440 1440
+long-recorded-own held_5 881.0 881.0 increased 0 decreased 0 availability 1440 1440
+final-held held 237.0 242.0 increased 5 decreased 0 availability 1440 1440
+final-held_1 held 489.0 494.0 increased 5 decreased 0 availability 1440 1440
+final-held_5 held 879.0 879.0 increased 0 decreased 0 availability 1440 1440
+travel-regular-own strict 198.0 198.0 increased 0 decreased 0 availability 1536 1536
+travel-regular-own hold5 609.0 609.0 increased 0 decreased 0 availability 1536 1536
+travel-regular-own hit3_ms 232.688 232.688 increased 0 decreased 0 availability 799 799
+travel-late-own strict 38.0 38.0 increased 0 decreased 0 availability 384 384
+travel-late-own hold5 103.0 103.0 increased 0 decreased 0 availability 384 384
+travel-late-own hit3_ms 111.89 111.89 increased 0 decreased 0 availability 92 92
+travel-regular-fixed strict 198.0 198.0 increased 0 decreased 0 availability 1536 1536
+travel-regular-fixed hold5 609.0 609.0 increased 0 decreased 0 availability 1536 1536
+travel-regular-fixed hit3_ms 232.688 232.688 increased 0 decreased 0 availability 799 799
+travel-late-fixed strict 38.0 38.0 increased 0 decreased 0 availability 384 384
+travel-late-fixed hold5 103.0 103.0 increased 0 decreased 0 availability 384 384
+travel-late-fixed hit3_ms 111.89 111.89 increased 0 decreased 0 availability 92 92
+Changed field pitch samples: 0
+field-end held 190.0 190.0 increased 0 decreased 0 availability 351 351
+Field guards 51 / 51
+sweep/sweep-trials hit3_ms 85.5 85.5 increased 0 decreased 0 availability 183 183
+Differences: 665 group rows: 5950
+full {'total': 8100.0, 'missing': 265.0, 'changed': 1.0, 'pairs': 7775.0, 'over1_dev5': 628.0, 'outside1_dev5': 432.0, 'over5_dev5': 113.0, 'outside5_dev5': 180.0, 'sum_step_dev5': 2879.5258, 'over1_dev6': 627.0, 'outside1_dev6': 432.0, 'over5_dev6': 113.0, 'outside5_dev6': 180.0, 'sum_step_dev6': 2878.2483}
+late {'total': 6420.0, 'missing': 0.0, 'changed': 0.0, 'pairs': 6420.0, 'over1_dev5': 437.0, 'outside1_dev5': 368.0, 'over5_dev5': 87.0, 'outside5_dev5': 163.0, 'sum_step_dev5': 1905.9778, 'over1_dev6': 437.0, 'outside1_dev6': 368.0, 'over5_dev6': 87.0, 'outside5_dev6': 163.0, 'sum_step_dev6': 1905.9778}
+full {'frames': 6840.0, 'missing': 350.0, 'changed': 4.0, 'pairs': 6382.0, 'step1_dev5': 461.0, 'outside1_dev5': 190.0, 'step5_dev5': 111.0, 'outside5_dev5': 79.0, 'sum_step_dev5': 3985.4461, 'step1_dev6': 458.0, 'outside1_dev6': 190.0, 'step5_dev6': 111.0, 'outside5_dev6': 79.0, 'sum_step_dev6': 3979.2098}
+late {'frames': 2268.0, 'missing': 0.0, 'changed': 3.0, 'pairs': 2268.0, 'step1_dev5': 76.0, 'outside1_dev5': 44.0, 'step5_dev5': 20.0, 'outside5_dev5': 32.0, 'sum_step_dev5': 487.0678, 'step1_dev6': 73.0, 'outside1_dev6': 44.0, 'step5_dev6': 20.0, 'outside5_dev6': 32.0, 'sum_step_dev6': 482.6162}
+dip {'frames': 1686.0, 'missing': 4.0, 'changed': 1.0, 'pairs': 1668.0, 'step1_dev5': 120.0, 'outside1_dev5': 15.0, 'step5_dev5': 18.0, 'outside5_dev5': 8.0, 'sum_step_dev5': 556.3846, 'step1_dev6': 120.0, 'outside1_dev6': 15.0, 'step5_dev6': 18.0, 'outside5_dev6': 8.0, 'sum_step_dev6': 552.8484}
+81 field streams verified. Changed 0
+done motion

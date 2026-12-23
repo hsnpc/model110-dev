@@ -1,0 +1,8 @@
+action,count,remeasured,measured_after_event,after_stop,quiet_bad_dev5,quiet_bad_dev6,quiet_n_dev5,quiet_n_dev6,quiet_missing_dev5,quiet_missing_dev6,held_dev5,held_dev6,late_bad_dev5,late_bad_dev6,late_n_dev5,late_n_dev6,late_missing_dev5,late_missing_dev6,over5_dev5,over5_dev6,later,earlier,lost_hold
+-1,16,5,3,0,0,0,2952,2952,0,0,16,16,0,0,1139,1139,0,0,0,0,0,0,0
+-8,16,5,3,0,0,0,2952,2952,0,0,13,13,202,202,1139,1139,0,0,0,0,0,0,0
+0,16,5,3,3,0,0,2952,2952,0,0,16,16,0,0,1139,1139,0,0,0,0,0,0,0
+1,16,5,3,3,0,0,2952,2952,0,0,16,16,0,0,1139,1139,0,0,0,0,0,0,0
+8,16,5,3,0,0,0,2952,2952,0,0,14,14,117,117,1139,1139,0,0,0,0,0,0,0
+mute,16,5,0,0,0,0,2952,2952,0,0,16,16,0,0,1475,1475,1475,1475,0,0,0,0,0
+switch,16,5,0,0,0,0,2952,2952,0,0,3,3,77,77,1475,1475,0,0,23,23,0,0,0

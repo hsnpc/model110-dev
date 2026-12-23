@@ -1,0 +1,7 @@
+panel,n,sources,families,prior,changed,frames,pitch,other
+earlier-baseline,384,32,8,6,0,35262,0,0
+earlier-confirm,384,32,8,6,8,35262,24,0
+previous-baseline,384,32,8,8,0,35262,0,0
+previous-confirm,384,32,8,8,0,35262,0,0
+fresh-baseline,384,32,8,8,0,35262,0,0
+fresh-confirm,384,32,8,8,3,35262,3,0

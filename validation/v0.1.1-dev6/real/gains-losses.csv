@@ -1,0 +1,514 @@
+guide,subset,n,measure,dev5,dev6,increased,decreased,more_clips,fewer_clips
+fixed,All,1440,arrived,856,856,0,0,0,0
+fixed,All,1440,eligible_after,811,811,0,0,0,0
+fixed,All,1440,departed,107,102,0,5,0,3
+fixed,All,1440,over1_run,55,50,0,5,0,3
+fixed,All,1440,over5_run,8,5,0,3,0,1
+fixed,All,1440,terminal3,739,742,3,0,1,0
+fixed,All,1440,hold,237,242,5,0,1,0
+fixed,All,1440,hold1,489,494,5,0,1,0
+fixed,All,1440,hold5,879,879,0,0,0,0
+fixed,Bowed,180,arrived,70,70,0,0,0,0
+fixed,Bowed,180,eligible_after,69,69,0,0,0,0
+fixed,Bowed,180,departed,13,13,0,0,0,0
+fixed,Bowed,180,over1_run,6,6,0,0,0,0
+fixed,Bowed,180,over5_run,2,2,0,0,0,0
+fixed,Bowed,180,terminal3,54,54,0,0,0,0
+fixed,Bowed,180,hold,22,22,0,0,0,0
+fixed,Bowed,180,hold1,56,56,0,0,0,0
+fixed,Bowed,180,hold5,76,76,0,0,0,0
+fixed,Brass,180,arrived,111,111,0,0,0,0
+fixed,Brass,180,eligible_after,110,110,0,0,0,0
+fixed,Brass,180,departed,22,19,0,3,0,1
+fixed,Brass,180,over1_run,14,11,0,3,0,1
+fixed,Brass,180,over5_run,0,0,0,0,0,0
+fixed,Brass,180,terminal3,76,79,3,0,1,0
+fixed,Brass,180,hold,6,6,0,0,0,0
+fixed,Brass,180,hold1,28,28,0,0,0,0
+fixed,Brass,180,hold5,78,78,0,0,0,0
+fixed,Free reed,180,arrived,136,136,0,0,0,0
+fixed,Free reed,180,eligible_after,113,113,0,0,0,0
+fixed,Free reed,180,departed,23,22,0,1,0,1
+fixed,Free reed,180,over1_run,8,7,0,1,0,1
+fixed,Free reed,180,over5_run,0,0,0,0,0,0
+fixed,Free reed,180,terminal3,128,128,0,0,0,0
+fixed,Free reed,180,hold,53,53,0,0,0,0
+fixed,Free reed,180,hold1,95,95,0,0,0,0
+fixed,Free reed,180,hold5,140,140,0,0,0,0
+fixed,Organ,180,arrived,129,129,0,0,0,0
+fixed,Organ,180,eligible_after,128,128,0,0,0,0
+fixed,Organ,180,departed,3,3,0,0,0,0
+fixed,Organ,180,over1_run,1,1,0,0,0,0
+fixed,Organ,180,over5_run,0,0,0,0,0,0
+fixed,Organ,180,terminal3,128,128,0,0,0,0
+fixed,Organ,180,hold,39,39,0,0,0,0
+fixed,Organ,180,hold1,63,63,0,0,0,0
+fixed,Organ,180,hold5,126,126,0,0,0,0
+fixed,Piano,180,arrived,117,117,0,0,0,0
+fixed,Piano,180,eligible_after,114,114,0,0,0,0
+fixed,Piano,180,departed,2,2,0,0,0,0
+fixed,Piano,180,over1_run,2,2,0,0,0,0
+fixed,Piano,180,over5_run,0,0,0,0,0,0
+fixed,Piano,180,terminal3,104,104,0,0,0,0
+fixed,Piano,180,hold,25,25,0,0,0,0
+fixed,Piano,180,hold1,62,62,0,0,0,0
+fixed,Piano,180,hold5,129,129,0,0,0,0
+fixed,Pitched percussion,180,arrived,33,33,0,0,0,0
+fixed,Pitched percussion,180,eligible_after,33,33,0,0,0,0
+fixed,Pitched percussion,180,departed,0,0,0,0,0,0
+fixed,Pitched percussion,180,over1_run,0,0,0,0,0,0
+fixed,Pitched percussion,180,over5_run,0,0,0,0,0,0
+fixed,Pitched percussion,180,terminal3,32,32,0,0,0,0
+fixed,Pitched percussion,180,hold,19,19,0,0,0,0
+fixed,Pitched percussion,180,hold1,49,49,0,0,0,0
+fixed,Pitched percussion,180,hold5,76,76,0,0,0,0
+fixed,Plucked,180,arrived,112,112,0,0,0,0
+fixed,Plucked,180,eligible_after,103,103,0,0,0,0
+fixed,Plucked,180,departed,8,8,0,0,0,0
+fixed,Plucked,180,over1_run,3,3,0,0,0,0
+fixed,Plucked,180,over5_run,0,0,0,0,0,0
+fixed,Plucked,180,terminal3,100,100,0,0,0,0
+fixed,Plucked,180,hold,22,22,0,0,0,0
+fixed,Plucked,180,hold1,61,61,0,0,0,0
+fixed,Plucked,180,hold5,112,112,0,0,0,0
+fixed,Woodwind,180,arrived,148,148,0,0,0,0
+fixed,Woodwind,180,eligible_after,141,141,0,0,0,0
+fixed,Woodwind,180,departed,36,35,0,1,0,1
+fixed,Woodwind,180,over1_run,21,20,0,1,0,1
+fixed,Woodwind,180,over5_run,6,3,0,3,0,1
+fixed,Woodwind,180,terminal3,117,117,0,0,0,0
+fixed,Woodwind,180,hold,51,56,5,0,1,0
+fixed,Woodwind,180,hold1,75,80,5,0,1,0
+fixed,Woodwind,180,hold5,142,142,0,0,0,0
+fixed,basic,480,arrived,281,281,0,0,0,0
+fixed,basic,480,eligible_after,268,268,0,0,0,0
+fixed,basic,480,departed,37,36,0,1,0,1
+fixed,basic,480,over1_run,18,17,0,1,0,1
+fixed,basic,480,over5_run,3,2,0,1,0,1
+fixed,basic,480,terminal3,244,245,1,0,1,0
+fixed,basic,480,hold,80,81,1,0,1,0
+fixed,basic,480,hold1,165,166,1,0,1,0
+fixed,basic,480,hold5,292,292,0,0,0,0
+fixed,prostrong,480,arrived,283,283,0,0,0,0
+fixed,prostrong,480,eligible_after,268,268,0,0,0,0
+fixed,prostrong,480,departed,34,33,0,1,0,1
+fixed,prostrong,480,over1_run,17,16,0,1,0,1
+fixed,prostrong,480,over5_run,3,2,0,1,0,1
+fixed,prostrong,480,terminal3,248,249,1,0,1,0
+fixed,prostrong,480,hold,80,81,1,0,1,0
+fixed,prostrong,480,hold1,164,165,1,0,1,0
+fixed,prostrong,480,hold5,289,289,0,0,0,0
+fixed,standard,480,arrived,292,292,0,0,0,0
+fixed,standard,480,eligible_after,275,275,0,0,0,0
+fixed,standard,480,departed,36,33,0,3,0,3
+fixed,standard,480,over1_run,20,17,0,3,0,3
+fixed,standard,480,over5_run,2,1,0,1,0,1
+fixed,standard,480,terminal3,247,248,1,0,1,0
+fixed,standard,480,hold,77,80,3,0,1,0
+fixed,standard,480,hold1,160,163,3,0,1,0
+fixed,standard,480,hold5,298,298,0,0,0,0
+fixed,pause,288,arrived,177,177,0,0,0,0
+fixed,pause,288,eligible_after,170,170,0,0,0,0
+fixed,pause,288,departed,25,25,0,0,0,0
+fixed,pause,288,over1_run,13,13,0,0,0,0
+fixed,pause,288,over5_run,2,2,0,0,0,0
+fixed,pause,288,terminal3,152,155,3,0,1,0
+fixed,pause,288,hold,61,62,1,0,1,0
+fixed,pause,288,hold1,110,111,1,0,1,0
+fixed,pause,288,hold5,204,204,0,0,0,0
+fixed,quick,288,arrived,177,177,0,0,0,0
+fixed,quick,288,eligible_after,169,169,0,0,0,0
+fixed,quick,288,departed,9,8,0,1,0,1
+fixed,quick,288,over1_run,3,2,0,1,0,1
+fixed,quick,288,over5_run,0,0,0,0,0,0
+fixed,quick,288,terminal3,161,161,0,0,0,0
+fixed,quick,288,hold,44,47,3,0,1,0
+fixed,quick,288,hold1,106,109,3,0,1,0
+fixed,quick,288,hold5,172,172,0,0,0,0
+fixed,reverse,288,arrived,161,161,0,0,0,0
+fixed,reverse,288,eligible_after,145,145,0,0,0,0
+fixed,reverse,288,departed,22,22,0,0,0,0
+fixed,reverse,288,over1_run,11,11,0,0,0,0
+fixed,reverse,288,over5_run,3,3,0,0,0,0
+fixed,reverse,288,terminal3,132,132,0,0,0,0
+fixed,reverse,288,hold,25,25,0,0,0,0
+fixed,reverse,288,hold1,74,74,0,0,0,0
+fixed,reverse,288,hold5,139,139,0,0,0,0
+fixed,slow,288,arrived,182,182,0,0,0,0
+fixed,slow,288,eligible_after,174,174,0,0,0,0
+fixed,slow,288,departed,25,24,0,1,0,1
+fixed,slow,288,over1_run,11,10,0,1,0,1
+fixed,slow,288,over5_run,3,0,0,3,0,1
+fixed,slow,288,terminal3,162,162,0,0,0,0
+fixed,slow,288,hold,67,68,1,0,1,0
+fixed,slow,288,hold1,112,113,1,0,1,0
+fixed,slow,288,hold5,195,195,0,0,0,0
+fixed,through,288,arrived,159,159,0,0,0,0
+fixed,through,288,eligible_after,153,153,0,0,0,0
+fixed,through,288,departed,26,23,0,3,0,1
+fixed,through,288,over1_run,17,14,0,3,0,1
+fixed,through,288,over5_run,0,0,0,0,0,0
+fixed,through,288,terminal3,132,132,0,0,0,0
+fixed,through,288,hold,40,40,0,0,0,0
+fixed,through,288,hold1,87,87,0,0,0,0
+fixed,through,288,hold5,169,169,0,0,0,0
+fixed,eligible in both,811,arrived,811,811,0,0,0,0
+fixed,eligible in both,811,eligible_after,811,811,0,0,0,0
+fixed,eligible in both,811,departed,107,102,0,5,0,3
+fixed,eligible in both,811,over1_run,55,50,0,5,0,3
+fixed,eligible in both,811,over5_run,8,5,0,3,0,1
+fixed,eligible in both,811,terminal3,700,703,3,0,1,0
+fixed,eligible in both,811,hold,237,242,5,0,1,0
+fixed,eligible in both,811,hold1,406,411,5,0,1,0
+fixed,eligible in both,811,hold5,693,693,0,0,0,0
+fixed,dev5 departures,107,arrived,107,107,0,0,0,0
+fixed,dev5 departures,107,eligible_after,107,107,0,0,0,0
+fixed,dev5 departures,107,departed,107,102,0,5,0,3
+fixed,dev5 departures,107,over1_run,55,50,0,5,0,3
+fixed,dev5 departures,107,over5_run,8,5,0,3,0,1
+fixed,dev5 departures,107,terminal3,53,53,0,0,0,0
+fixed,dev5 departures,107,hold,0,1,1,0,1,0
+fixed,dev5 departures,107,hold1,33,34,1,0,1,0
+fixed,dev5 departures,107,hold5,88,88,0,0,0,0
+own,All,1440,arrived,856,856,0,0,0,0
+own,All,1440,eligible_after,811,811,0,0,0,0
+own,All,1440,departed,106,101,0,5,0,3
+own,All,1440,over1_run,55,50,0,5,0,3
+own,All,1440,over5_run,8,5,0,3,0,1
+own,All,1440,terminal3,740,743,3,0,1,0
+own,All,1440,hold,232,237,5,0,1,0
+own,All,1440,hold1,489,494,5,0,1,0
+own,All,1440,hold5,881,881,0,0,0,0
+own,Bowed,180,arrived,70,70,0,0,0,0
+own,Bowed,180,eligible_after,69,69,0,0,0,0
+own,Bowed,180,departed,13,13,0,0,0,0
+own,Bowed,180,over1_run,6,6,0,0,0,0
+own,Bowed,180,over5_run,2,2,0,0,0,0
+own,Bowed,180,terminal3,54,54,0,0,0,0
+own,Bowed,180,hold,16,16,0,0,0,0
+own,Bowed,180,hold1,56,56,0,0,0,0
+own,Bowed,180,hold5,76,76,0,0,0,0
+own,Brass,180,arrived,111,111,0,0,0,0
+own,Brass,180,eligible_after,110,110,0,0,0,0
+own,Brass,180,departed,21,18,0,3,0,1
+own,Brass,180,over1_run,14,11,0,3,0,1
+own,Brass,180,over5_run,0,0,0,0,0,0
+own,Brass,180,terminal3,77,80,3,0,1,0
+own,Brass,180,hold,7,7,0,0,0,0
+own,Brass,180,hold1,28,28,0,0,0,0
+own,Brass,180,hold5,78,78,0,0,0,0
+own,Free reed,180,arrived,136,136,0,0,0,0
+own,Free reed,180,eligible_after,113,113,0,0,0,0
+own,Free reed,180,departed,23,22,0,1,0,1
+own,Free reed,180,over1_run,8,7,0,1,0,1
+own,Free reed,180,over5_run,0,0,0,0,0,0
+own,Free reed,180,terminal3,128,128,0,0,0,0
+own,Free reed,180,hold,53,53,0,0,0,0
+own,Free reed,180,hold1,95,95,0,0,0,0
+own,Free reed,180,hold5,140,140,0,0,0,0
+own,Organ,180,arrived,129,129,0,0,0,0
+own,Organ,180,eligible_after,128,128,0,0,0,0
+own,Organ,180,departed,3,3,0,0,0,0
+own,Organ,180,over1_run,1,1,0,0,0,0
+own,Organ,180,over5_run,0,0,0,0,0,0
+own,Organ,180,terminal3,128,128,0,0,0,0
+own,Organ,180,hold,39,39,0,0,0,0
+own,Organ,180,hold1,63,63,0,0,0,0
+own,Organ,180,hold5,126,126,0,0,0,0
+own,Piano,180,arrived,117,117,0,0,0,0
+own,Piano,180,eligible_after,114,114,0,0,0,0
+own,Piano,180,departed,2,2,0,0,0,0
+own,Piano,180,over1_run,2,2,0,0,0,0
+own,Piano,180,over5_run,0,0,0,0,0,0
+own,Piano,180,terminal3,104,104,0,0,0,0
+own,Piano,180,hold,25,25,0,0,0,0
+own,Piano,180,hold1,62,62,0,0,0,0
+own,Piano,180,hold5,129,129,0,0,0,0
+own,Pitched percussion,180,arrived,33,33,0,0,0,0
+own,Pitched percussion,180,eligible_after,33,33,0,0,0,0
+own,Pitched percussion,180,departed,0,0,0,0,0,0
+own,Pitched percussion,180,over1_run,0,0,0,0,0,0
+own,Pitched percussion,180,over5_run,0,0,0,0,0,0
+own,Pitched percussion,180,terminal3,32,32,0,0,0,0
+own,Pitched percussion,180,hold,19,19,0,0,0,0
+own,Pitched percussion,180,hold1,49,49,0,0,0,0
+own,Pitched percussion,180,hold5,76,76,0,0,0,0
+own,Plucked,180,arrived,112,112,0,0,0,0
+own,Plucked,180,eligible_after,103,103,0,0,0,0
+own,Plucked,180,departed,8,8,0,0,0,0
+own,Plucked,180,over1_run,3,3,0,0,0,0
+own,Plucked,180,over5_run,0,0,0,0,0,0
+own,Plucked,180,terminal3,100,100,0,0,0,0
+own,Plucked,180,hold,22,22,0,0,0,0
+own,Plucked,180,hold1,61,61,0,0,0,0
+own,Plucked,180,hold5,114,114,0,0,0,0
+own,Woodwind,180,arrived,148,148,0,0,0,0
+own,Woodwind,180,eligible_after,141,141,0,0,0,0
+own,Woodwind,180,departed,36,35,0,1,0,1
+own,Woodwind,180,over1_run,21,20,0,1,0,1
+own,Woodwind,180,over5_run,6,3,0,3,0,1
+own,Woodwind,180,terminal3,117,117,0,0,0,0
+own,Woodwind,180,hold,51,56,5,0,1,0
+own,Woodwind,180,hold1,75,80,5,0,1,0
+own,Woodwind,180,hold5,142,142,0,0,0,0
+own,basic,480,arrived,281,281,0,0,0,0
+own,basic,480,eligible_after,268,268,0,0,0,0
+own,basic,480,departed,37,36,0,1,0,1
+own,basic,480,over1_run,18,17,0,1,0,1
+own,basic,480,over5_run,3,2,0,1,0,1
+own,basic,480,terminal3,244,245,1,0,1,0
+own,basic,480,hold,78,79,1,0,1,0
+own,basic,480,hold1,165,166,1,0,1,0
+own,basic,480,hold5,292,292,0,0,0,0
+own,prostrong,480,arrived,283,283,0,0,0,0
+own,prostrong,480,eligible_after,268,268,0,0,0,0
+own,prostrong,480,departed,34,33,0,1,0,1
+own,prostrong,480,over1_run,17,16,0,1,0,1
+own,prostrong,480,over5_run,3,2,0,1,0,1
+own,prostrong,480,terminal3,248,249,1,0,1,0
+own,prostrong,480,hold,78,79,1,0,1,0
+own,prostrong,480,hold1,164,165,1,0,1,0
+own,prostrong,480,hold5,289,289,0,0,0,0
+own,standard,480,arrived,292,292,0,0,0,0
+own,standard,480,eligible_after,275,275,0,0,0,0
+own,standard,480,departed,35,32,0,3,0,3
+own,standard,480,over1_run,20,17,0,3,0,3
+own,standard,480,over5_run,2,1,0,1,0,1
+own,standard,480,terminal3,248,249,1,0,1,0
+own,standard,480,hold,76,79,3,0,1,0
+own,standard,480,hold1,160,163,3,0,1,0
+own,standard,480,hold5,300,300,0,0,0,0
+own,pause,288,arrived,177,177,0,0,0,0
+own,pause,288,eligible_after,170,170,0,0,0,0
+own,pause,288,departed,25,25,0,0,0,0
+own,pause,288,over1_run,13,13,0,0,0,0
+own,pause,288,over5_run,2,2,0,0,0,0
+own,pause,288,terminal3,152,155,3,0,1,0
+own,pause,288,hold,58,59,1,0,1,0
+own,pause,288,hold1,110,111,1,0,1,0
+own,pause,288,hold5,204,204,0,0,0,0
+own,quick,288,arrived,177,177,0,0,0,0
+own,quick,288,eligible_after,169,169,0,0,0,0
+own,quick,288,departed,9,8,0,1,0,1
+own,quick,288,over1_run,3,2,0,1,0,1
+own,quick,288,over5_run,0,0,0,0,0,0
+own,quick,288,terminal3,161,161,0,0,0,0
+own,quick,288,hold,44,47,3,0,1,0
+own,quick,288,hold1,106,109,3,0,1,0
+own,quick,288,hold5,173,173,0,0,0,0
+own,reverse,288,arrived,161,161,0,0,0,0
+own,reverse,288,eligible_after,145,145,0,0,0,0
+own,reverse,288,departed,22,22,0,0,0,0
+own,reverse,288,over1_run,11,11,0,0,0,0
+own,reverse,288,over5_run,3,3,0,0,0,0
+own,reverse,288,terminal3,132,132,0,0,0,0
+own,reverse,288,hold,25,25,0,0,0,0
+own,reverse,288,hold1,74,74,0,0,0,0
+own,reverse,288,hold5,140,140,0,0,0,0
+own,slow,288,arrived,182,182,0,0,0,0
+own,slow,288,eligible_after,174,174,0,0,0,0
+own,slow,288,departed,25,24,0,1,0,1
+own,slow,288,over1_run,11,10,0,1,0,1
+own,slow,288,over5_run,3,0,0,3,0,1
+own,slow,288,terminal3,162,162,0,0,0,0
+own,slow,288,hold,64,65,1,0,1,0
+own,slow,288,hold1,112,113,1,0,1,0
+own,slow,288,hold5,195,195,0,0,0,0
+own,through,288,arrived,159,159,0,0,0,0
+own,through,288,eligible_after,153,153,0,0,0,0
+own,through,288,departed,25,22,0,3,0,1
+own,through,288,over1_run,17,14,0,3,0,1
+own,through,288,over5_run,0,0,0,0,0,0
+own,through,288,terminal3,133,133,0,0,0,0
+own,through,288,hold,41,41,0,0,0,0
+own,through,288,hold1,87,87,0,0,0,0
+own,through,288,hold5,169,169,0,0,0,0
+own,eligible in both,811,arrived,811,811,0,0,0,0
+own,eligible in both,811,eligible_after,811,811,0,0,0,0
+own,eligible in both,811,departed,106,101,0,5,0,3
+own,eligible in both,811,over1_run,55,50,0,5,0,3
+own,eligible in both,811,over5_run,8,5,0,3,0,1
+own,eligible in both,811,terminal3,701,704,3,0,1,0
+own,eligible in both,811,hold,232,237,5,0,1,0
+own,eligible in both,811,hold1,406,411,5,0,1,0
+own,eligible in both,811,hold5,695,695,0,0,0,0
+own,dev5 departures,106,arrived,106,106,0,0,0,0
+own,dev5 departures,106,eligible_after,106,106,0,0,0,0
+own,dev5 departures,106,departed,106,101,0,5,0,3
+own,dev5 departures,106,over1_run,55,50,0,5,0,3
+own,dev5 departures,106,over5_run,8,5,0,3,0,1
+own,dev5 departures,106,terminal3,53,53,0,0,0,0
+own,dev5 departures,106,hold,0,1,1,0,1,0
+own,dev5 departures,106,hold1,32,33,1,0,1,0
+own,dev5 departures,106,hold5,87,87,0,0,0,0
+spectrum,All,1440,arrived,340,343,3,0,1,0
+spectrum,All,1440,eligible_after,315,318,3,0,1,0
+spectrum,All,1440,departed,153,156,3,0,1,0
+spectrum,All,1440,over1_run,148,151,3,0,1,0
+spectrum,All,1440,over5_run,7,7,0,0,0,0
+spectrum,All,1440,terminal3,74,74,0,0,0,0
+spectrum,All,1440,hold,6,6,0,0,0,0
+spectrum,All,1440,hold1,9,9,0,0,0,0
+spectrum,All,1440,hold5,177,177,0,0,0,0
+spectrum,Bowed,180,arrived,13,13,0,0,0,0
+spectrum,Bowed,180,eligible_after,13,13,0,0,0,0
+spectrum,Bowed,180,departed,13,13,0,0,0,0
+spectrum,Bowed,180,over1_run,13,13,0,0,0,0
+spectrum,Bowed,180,over5_run,0,0,0,0,0,0
+spectrum,Bowed,180,terminal3,0,0,0,0,0,0
+spectrum,Bowed,180,hold,0,0,0,0,0,0
+spectrum,Bowed,180,hold1,0,0,0,0,0,0
+spectrum,Bowed,180,hold5,15,15,0,0,0,0
+spectrum,Brass,180,arrived,58,58,0,0,0,0
+spectrum,Brass,180,eligible_after,49,49,0,0,0,0
+spectrum,Brass,180,departed,44,44,0,0,0,0
+spectrum,Brass,180,over1_run,44,44,0,0,0,0
+spectrum,Brass,180,over5_run,0,0,0,0,0,0
+spectrum,Brass,180,terminal3,18,18,0,0,0,0
+spectrum,Brass,180,hold,0,0,0,0,0,0
+spectrum,Brass,180,hold1,0,0,0,0,0,0
+spectrum,Brass,180,hold5,10,10,0,0,0,0
+spectrum,Free reed,180,arrived,80,83,3,0,1,0
+spectrum,Free reed,180,eligible_after,80,83,3,0,1,0
+spectrum,Free reed,180,departed,20,23,3,0,1,0
+spectrum,Free reed,180,over1_run,16,19,3,0,1,0
+spectrum,Free reed,180,over5_run,0,0,0,0,0,0
+spectrum,Free reed,180,terminal3,0,0,0,0,0,0
+spectrum,Free reed,180,hold,0,0,0,0,0,0
+spectrum,Free reed,180,hold1,0,0,0,0,0,0
+spectrum,Free reed,180,hold5,35,35,0,0,0,0
+spectrum,Organ,180,arrived,61,61,0,0,0,0
+spectrum,Organ,180,eligible_after,61,61,0,0,0,0
+spectrum,Organ,180,departed,15,15,0,0,0,0
+spectrum,Organ,180,over1_run,15,15,0,0,0,0
+spectrum,Organ,180,over5_run,0,0,0,0,0,0
+spectrum,Organ,180,terminal3,15,15,0,0,0,0
+spectrum,Organ,180,hold,6,6,0,0,0,0
+spectrum,Organ,180,hold1,9,9,0,0,0,0
+spectrum,Organ,180,hold5,31,31,0,0,0,0
+spectrum,Piano,180,arrived,12,12,0,0,0,0
+spectrum,Piano,180,eligible_after,12,12,0,0,0,0
+spectrum,Piano,180,departed,7,7,0,0,0,0
+spectrum,Piano,180,over1_run,7,7,0,0,0,0
+spectrum,Piano,180,over5_run,6,6,0,0,0,0
+spectrum,Piano,180,terminal3,5,5,0,0,0,0
+spectrum,Piano,180,hold,0,0,0,0,0,0
+spectrum,Piano,180,hold1,0,0,0,0,0,0
+spectrum,Piano,180,hold5,22,22,0,0,0,0
+spectrum,Pitched percussion,180,arrived,3,3,0,0,0,0
+spectrum,Pitched percussion,180,eligible_after,3,3,0,0,0,0
+spectrum,Pitched percussion,180,departed,3,3,0,0,0,0
+spectrum,Pitched percussion,180,over1_run,3,3,0,0,0,0
+spectrum,Pitched percussion,180,over5_run,0,0,0,0,0,0
+spectrum,Pitched percussion,180,terminal3,0,0,0,0,0,0
+spectrum,Pitched percussion,180,hold,0,0,0,0,0,0
+spectrum,Pitched percussion,180,hold1,0,0,0,0,0,0
+spectrum,Pitched percussion,180,hold5,0,0,0,0,0,0
+spectrum,Plucked,180,arrived,52,52,0,0,0,0
+spectrum,Plucked,180,eligible_after,36,36,0,0,0,0
+spectrum,Plucked,180,departed,14,14,0,0,0,0
+spectrum,Plucked,180,over1_run,13,13,0,0,0,0
+spectrum,Plucked,180,over5_run,1,1,0,0,0,0
+spectrum,Plucked,180,terminal3,21,21,0,0,0,0
+spectrum,Plucked,180,hold,0,0,0,0,0,0
+spectrum,Plucked,180,hold1,0,0,0,0,0,0
+spectrum,Plucked,180,hold5,37,37,0,0,0,0
+spectrum,Woodwind,180,arrived,61,61,0,0,0,0
+spectrum,Woodwind,180,eligible_after,61,61,0,0,0,0
+spectrum,Woodwind,180,departed,37,37,0,0,0,0
+spectrum,Woodwind,180,over1_run,37,37,0,0,0,0
+spectrum,Woodwind,180,over5_run,0,0,0,0,0,0
+spectrum,Woodwind,180,terminal3,15,15,0,0,0,0
+spectrum,Woodwind,180,hold,0,0,0,0,0,0
+spectrum,Woodwind,180,hold1,0,0,0,0,0,0
+spectrum,Woodwind,180,hold5,27,27,0,0,0,0
+spectrum,basic,480,arrived,110,111,1,0,1,0
+spectrum,basic,480,eligible_after,101,102,1,0,1,0
+spectrum,basic,480,departed,49,50,1,0,1,0
+spectrum,basic,480,over1_run,49,50,1,0,1,0
+spectrum,basic,480,over5_run,2,2,0,0,0,0
+spectrum,basic,480,terminal3,23,23,0,0,0,0
+spectrum,basic,480,hold,2,2,0,0,0,0
+spectrum,basic,480,hold1,3,3,0,0,0,0
+spectrum,basic,480,hold5,59,59,0,0,0,0
+spectrum,prostrong,480,arrived,113,114,1,0,1,0
+spectrum,prostrong,480,eligible_after,104,105,1,0,1,0
+spectrum,prostrong,480,departed,47,48,1,0,1,0
+spectrum,prostrong,480,over1_run,47,48,1,0,1,0
+spectrum,prostrong,480,over5_run,2,2,0,0,0,0
+spectrum,prostrong,480,terminal3,28,28,0,0,0,0
+spectrum,prostrong,480,hold,2,2,0,0,0,0
+spectrum,prostrong,480,hold1,3,3,0,0,0,0
+spectrum,prostrong,480,hold5,60,60,0,0,0,0
+spectrum,standard,480,arrived,117,118,1,0,1,0
+spectrum,standard,480,eligible_after,110,111,1,0,1,0
+spectrum,standard,480,departed,57,58,1,0,1,0
+spectrum,standard,480,over1_run,52,53,1,0,1,0
+spectrum,standard,480,over5_run,3,3,0,0,0,0
+spectrum,standard,480,terminal3,23,23,0,0,0,0
+spectrum,standard,480,hold,2,2,0,0,0,0
+spectrum,standard,480,hold1,3,3,0,0,0,0
+spectrum,standard,480,hold5,58,58,0,0,0,0
+spectrum,pause,288,arrived,77,77,0,0,0,0
+spectrum,pause,288,eligible_after,72,72,0,0,0,0
+spectrum,pause,288,departed,35,35,0,0,0,0
+spectrum,pause,288,over1_run,34,34,0,0,0,0
+spectrum,pause,288,over5_run,3,3,0,0,0,0
+spectrum,pause,288,terminal3,16,16,0,0,0,0
+spectrum,pause,288,hold,3,3,0,0,0,0
+spectrum,pause,288,hold1,3,3,0,0,0,0
+spectrum,pause,288,hold5,36,36,0,0,0,0
+spectrum,quick,288,arrived,68,70,2,0,1,0
+spectrum,quick,288,eligible_after,63,65,2,0,1,0
+spectrum,quick,288,departed,31,33,2,0,1,0
+spectrum,quick,288,over1_run,30,32,2,0,1,0
+spectrum,quick,288,over5_run,0,0,0,0,0,0
+spectrum,quick,288,terminal3,16,16,0,0,0,0
+spectrum,quick,288,hold,0,0,0,0,0,0
+spectrum,quick,288,hold1,0,0,0,0,0,0
+spectrum,quick,288,hold5,38,38,0,0,0,0
+spectrum,reverse,288,arrived,57,57,0,0,0,0
+spectrum,reverse,288,eligible_after,50,50,0,0,0,0
+spectrum,reverse,288,departed,18,18,0,0,0,0
+spectrum,reverse,288,over1_run,17,17,0,0,0,0
+spectrum,reverse,288,over5_run,0,0,0,0,0,0
+spectrum,reverse,288,terminal3,13,13,0,0,0,0
+spectrum,reverse,288,hold,0,0,0,0,0,0
+spectrum,reverse,288,hold1,0,0,0,0,0,0
+spectrum,reverse,288,hold5,28,28,0,0,0,0
+spectrum,slow,288,arrived,77,78,1,0,1,0
+spectrum,slow,288,eligible_after,72,73,1,0,1,0
+spectrum,slow,288,departed,38,39,1,0,1,0
+spectrum,slow,288,over1_run,37,38,1,0,1,0
+spectrum,slow,288,over5_run,4,4,0,0,0,0
+spectrum,slow,288,terminal3,16,16,0,0,0,0
+spectrum,slow,288,hold,3,3,0,0,0,0
+spectrum,slow,288,hold1,3,3,0,0,0,0
+spectrum,slow,288,hold5,40,40,0,0,0,0
+spectrum,through,288,arrived,61,61,0,0,0,0
+spectrum,through,288,eligible_after,58,58,0,0,0,0
+spectrum,through,288,departed,31,31,0,0,0,0
+spectrum,through,288,over1_run,30,30,0,0,0,0
+spectrum,through,288,over5_run,0,0,0,0,0,0
+spectrum,through,288,terminal3,13,13,0,0,0,0
+spectrum,through,288,hold,0,0,0,0,0,0
+spectrum,through,288,hold1,3,3,0,0,0,0
+spectrum,through,288,hold5,35,35,0,0,0,0
+spectrum,eligible in both,315,arrived,315,315,0,0,0,0
+spectrum,eligible in both,315,eligible_after,315,315,0,0,0,0
+spectrum,eligible in both,315,departed,153,153,0,0,0,0
+spectrum,eligible in both,315,over1_run,148,148,0,0,0,0
+spectrum,eligible in both,315,over5_run,7,7,0,0,0,0
+spectrum,eligible in both,315,terminal3,63,63,0,0,0,0
+spectrum,eligible in both,315,hold,6,6,0,0,0,0
+spectrum,eligible in both,315,hold1,9,9,0,0,0,0
+spectrum,eligible in both,315,hold5,76,76,0,0,0,0
+spectrum,dev5 departures,153,arrived,153,153,0,0,0,0
+spectrum,dev5 departures,153,eligible_after,153,153,0,0,0,0
+spectrum,dev5 departures,153,departed,153,153,0,0,0,0
+spectrum,dev5 departures,153,over1_run,148,148,0,0,0,0
+spectrum,dev5 departures,153,over5_run,7,7,0,0,0,0
+spectrum,dev5 departures,153,terminal3,31,31,0,0,0,0
+spectrum,dev5 departures,153,hold,0,0,0,0,0,0
+spectrum,dev5 departures,153,hold1,0,0,0,0,0,0
+spectrum,dev5 departures,153,hold5,51,51,0,0,0,0

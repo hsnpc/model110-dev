@@ -1,0 +1,8 @@
+id,path,mode,family,amount,run,first_ms,last_ms,changed,matched,max_abs_change,last_change,dev5_abs_sum,dev6_abs_sum,improved,worse,dev5_over5,dev6_over5,raw_hops,raw_first,raw_max,prior_raw_max,observed_hops,recoil1,recoil5,first_recoil,recoil_max,error_growth_max
+ext_chromaticharmonica_052_f6ef8954,fixed,basic,Free reed,-10.0,1,381.10417,381.10417,1,1,0.82595,-0.82595,0.0,0.82595,0,1,0,0,4,0.57107,0.57107,-0.25488,4,0,0,,0.57107,-0.82595
+ext_diatonicharmonica_084_56e0e396,through,standard,Free reed,-20.0,1,162.90249,162.90249,1,1,3.0,-3.0,11.37266,8.37266,1,0,1,1,4,-4.50975,-4.50975,-7.50975,4,0,0,,-4.50975,-4.48057
+ext_diatonicharmonica_084_56e0e396,through,prostrong,Free reed,-20.0,1,162.90249,162.90249,1,1,3.0,-3.0,11.37529,8.37529,1,0,1,1,4,-4.51074,-4.51074,-7.51074,4,0,0,,-4.51074,-4.48156
+ext_diatonicharmonica_084_56e0e396,through,basic,Free reed,-20.0,1,162.90249,162.90249,1,1,3.0,-3.0,11.3764,8.3764,1,0,1,1,4,-4.51117,-4.51117,-7.51117,4,0,0,,-4.51117,-4.48198
+ext_altorecorder_088_48012492,reverse,standard,Woodwind,-3.0,1,22.69841,22.69841,1,1,1.50761,-1.50761,5.27497,3.76735,1,0,1,0,4,-2.98197,-2.98197,-4.48958,4,0,0,,-2.98197,-2.9302
+ext_altorecorder_088_48012492,reverse,prostrong,Woodwind,-3.0,1,22.69841,22.69841,1,1,1.5096,-1.5096,5.26554,3.75595,1,0,1,0,4,-2.9728,-2.9728,-4.48239,4,0,0,,-2.9728,-2.92119
+ext_altorecorder_088_48012492,reverse,basic,Woodwind,-3.0,1,22.69841,22.69841,1,1,1.5096,-1.5096,5.26554,3.75595,1,0,1,0,4,-2.9728,-2.9728,-4.48239,4,0,0,,-2.9728,-2.92119

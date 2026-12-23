@@ -1,0 +1,15 @@
+id,path,mode,family,amount,kind,after_ms,paired_step,spectrum_step,dev5_step,dev5_over1,dev5_over5,dev6_step,dev6_over1,dev6_over5
+ext_chromaticharmonica_052_f6ef8954,fixed,basic,Free reed,-10.0,entry,381.10416667,-0.22765807,-0.25826001,-0.22765807,0,0,-1.05360394,1,0
+ext_chromaticharmonica_052_f6ef8954,fixed,basic,Free reed,-10.0,exit,404.9375,-0.25488067,-0.03439165,-0.25488067,0,0,0.57106521,0,0
+ext_diatonicharmonica_084_56e0e396,through,standard,Free reed,-20.0,entry,162.90249433,-0.10661841,-0.02961525,-8.20649986,1,1,-11.20649986,1,1
+ext_diatonicharmonica_084_56e0e396,through,standard,Free reed,-20.0,exit,186.71201814,-0.02918706,-0.12437686,-7.50975322,1,1,-4.50975322,1,0
+ext_diatonicharmonica_084_56e0e396,through,prostrong,Free reed,-20.0,entry,162.90249433,-0.10661884,-0.02961525,-8.20402275,1,1,-11.20402275,1,1
+ext_diatonicharmonica_084_56e0e396,through,prostrong,Free reed,-20.0,exit,186.71201814,-0.0291874,-0.12437686,-7.51074371,1,1,-4.51074371,1,0
+ext_diatonicharmonica_084_56e0e396,through,basic,Free reed,-20.0,entry,162.90249433,-0.10663338,-0.02961525,-8.20301276,1,1,-11.20301276,1,1
+ext_diatonicharmonica_084_56e0e396,through,basic,Free reed,-20.0,exit,186.71201814,-0.0291945,-0.12437686,-7.51117109,1,1,-4.51117109,1,0
+ext_altorecorder_088_48012492,reverse,standard,Woodwind,-3.0,entry,22.6984127,-0.25105431,-0.05346436,-0.5651902,0,0,-2.07280116,1,0
+ext_altorecorder_088_48012492,reverse,standard,Woodwind,-3.0,exit,46.50793651,-0.05176554,0.0380161,-4.48957888,1,0,-2.98196792,1,0
+ext_altorecorder_088_48012492,reverse,prostrong,Woodwind,-3.0,entry,22.6984127,-0.2504787,-0.05346436,-0.56646657,0,0,-2.07606248,1,0
+ext_altorecorder_088_48012492,reverse,prostrong,Woodwind,-3.0,exit,46.50793651,-0.05160412,0.0380161,-4.48239444,1,0,-2.97279853,1,0
+ext_altorecorder_088_48012492,reverse,basic,Woodwind,-3.0,entry,22.6984127,-0.2504787,-0.05346436,-0.56646657,0,0,-2.07606248,1,0
+ext_altorecorder_088_48012492,reverse,basic,Woodwind,-3.0,exit,46.50793651,-0.05160412,0.0380161,-4.48239444,1,0,-2.97279853,1,0

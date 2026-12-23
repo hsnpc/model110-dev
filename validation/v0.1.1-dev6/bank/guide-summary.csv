@@ -1,0 +1,9 @@
+table,axis,value,ticks,lower_error,higher_error,dev5_mae,dev6_mae,gained_1,lost_1,gained_5,lost_5
+errors.csv.gz,band,C2-B5,10,5,5,2.10154,1.1442,5,2,0,0
+errors.csv.gz,band,C6-B6,6,2,4,1.77308,1.75692,0,0,2,0
+errors.csv.gz,family,Free reed,1,1,0,4.9179,0.9478,1,0,0,0
+errors.csv.gz,family,Woodwind,15,6,9,1.7824,1.40238,4,2,2,0
+errors.csv.gz,mode,prostrong,1,0,1,1.3458,1.8832,0,0,0,0
+errors.csv.gz,mode,standard,9,5,4,2.06131,1.18702,4,2,1,0
+errors.csv.gz,mode,strong,6,2,4,1.95938,1.56952,1,0,1,0
+errors.csv.gz,total,all,16,7,9,1.97837,1.37397,5,2,2,0
