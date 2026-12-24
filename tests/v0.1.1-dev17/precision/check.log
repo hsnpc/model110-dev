@@ -1,0 +1,7 @@
+One-ULP inputs 13198 rounded back 10188 down 3589 up 6599
+Candidate Hz 439.99999999999994 gap cents -1.9220559022889507e-13 first Hz 440.0
+Candidate Hz 440.00000000000006 gap cents 3.8441118045779003e-13 first Hz 440.0
+Unique movements 43344 changed 1446
+Including untreated 48528 changed 1485
+Changed movement set matched. Equal-stream movements with changed controls and no root event 650
+Recorded absolute gaps 12744 minimum cents 0.00022480143029686035

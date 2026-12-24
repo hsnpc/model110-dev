@@ -1,0 +1,27 @@
+debug app-debug.apk sha256 b7601bc84c6b7d1c29784154f37964a1e2de0e388095dd9116b1d07abcf0db45
+package: name='com.model110.tuner' versionCode='19' versionName='0.1.1-dev17' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+Permissions android.permission.MODIFY_AUDIO_SETTINGS android.permission.RECORD_AUDIO
+ZIP alignment passed
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+DEX native methods 10 runtime JavascriptInterface methods 16
+DEX present. Compressed archive and packaged WebView assets verified
+arm64-v8a tuner110 ELF minimum LOAD alignment 16384
+arm64-v8a JNI exports verified 10
+arm64-v8a c++_shared ELF minimum LOAD alignment 16384
+arm64-v8a oboe ELF minimum LOAD alignment 16384
+armeabi-v7a tuner110 ELF minimum LOAD alignment 16384
+armeabi-v7a JNI exports verified 10
+armeabi-v7a c++_shared ELF minimum LOAD alignment 4096
+armeabi-v7a oboe ELF minimum LOAD alignment 16384
+x86_64 tuner110 ELF minimum LOAD alignment 16384
+x86_64 JNI exports verified 10
+x86_64 c++_shared ELF minimum LOAD alignment 16384
+x86_64 oboe ELF minimum LOAD alignment 16384
+PASS debug

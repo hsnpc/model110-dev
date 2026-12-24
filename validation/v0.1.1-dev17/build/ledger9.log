@@ -1,0 +1,33 @@
+          samples  changed  instrumented    ab
+panel                                         
+control    334080      213           327    39
+cross-15    37479      339           416   153
+extra      127439     2393          1187  1127
+phase-15   236147      400           543   166
+panel
+control     5184
+cross-15     581
+extra       1977
+phase-15    3665
+dtype: int64
+id              path 
+plk_cg_058_014  dry      16
+                fixed     2
+dtype: int64
+pad             20736.000000
+edits             213.000000
+max_edit            9.530686
+readings        93428.000000
+supported         213.000000
+err16             103.663681
+travel16        28167.891654
+step1_16         5883.000000
+reversal1_16      373.000000
+reversal3_16       87.000000
+reversal5_16       25.000000
+err17              88.941006
+travel17        28149.460276
+step1_17         5883.000000
+reversal1_17      373.000000
+reversal3_17       87.000000
+reversal5_17       25.000000

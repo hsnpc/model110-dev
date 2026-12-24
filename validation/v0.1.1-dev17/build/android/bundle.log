@@ -1,0 +1,4 @@
+app-release.aab sha256 53a9cf02f72b22d35ab02647ce27fb9ad1173f7715d1f9e6955db0e4618ad6dd
+PASS release bundle archive, manifest, DEX, resources, native libraries and WebView assets
+bundletool 1.18.3 validation passed
+PASS 0.1.1-dev17 base module package, permissions, activity, SDK, uncompressed native libraries, 16 KiB alignment

@@ -1,0 +1,71 @@
+group,stage,lag_ms,n,median_triple_mae
+Piccolo,raw,0,12,4.263
+Piccolo,raw,24,12,4.2752
+Piccolo,raw,48,12,4.2811
+Piccolo,raw,72,12,4.2334
+Piccolo,raw,96,12,4.0748
+Piccolo,fused,0,12,2.9698
+Piccolo,fused,24,12,2.9387
+Piccolo,fused,48,12,2.9275
+Piccolo,fused,72,12,2.8782
+Piccolo,fused,96,12,2.7152
+Alto recorder,raw,0,9,3.8551
+Alto recorder,raw,24,9,5.0215
+Alto recorder,raw,48,9,6.3399
+Alto recorder,raw,72,9,6.7145
+Alto recorder,raw,96,9,6.7222
+Alto recorder,fused,0,9,3.5855
+Alto recorder,fused,24,9,2.8037
+Alto recorder,fused,48,9,3.3873
+Alto recorder,fused,72,9,3.7427
+Alto recorder,fused,96,9,3.7455
+Tuba F1,raw,0,7,6.3167
+Tuba F1,raw,24,7,6.2934
+Tuba F1,raw,48,7,5.998
+Tuba F1,raw,72,7,5.7083
+Tuba F1,raw,96,7,5.5964
+Tuba F1,fused,0,7,1.6428
+Tuba F1,fused,24,7,1.8076
+Tuba F1,fused,48,7,1.6958
+Tuba F1,fused,72,7,1.3938
+Tuba F1,fused,96,7,1.2025
+Piano,raw,0,7,2.8253
+Piano,raw,24,7,2.6502
+Piano,raw,48,7,1.502
+Piano,raw,72,7,1.2463
+Piano,raw,96,7,1.2956
+Piano,fused,0,7,2.3103
+Piano,fused,24,7,1.7433
+Piano,fused,48,7,1.3474
+Piano,fused,72,7,1.7287
+Piano,fused,96,7,1.7292
+Bowed,raw,0,7,12.6317
+Bowed,raw,24,7,14.3658
+Bowed,raw,48,7,15.7955
+Bowed,raw,72,7,17.3447
+Bowed,raw,96,7,18.7066
+Bowed,fused,0,7,14.1592
+Bowed,fused,24,7,15.8999
+Bowed,fused,48,7,17.327
+Bowed,fused,72,7,18.8784
+Bowed,fused,96,7,20.2925
+Other,raw,0,18,1.7377
+Other,raw,24,18,0.9785
+Other,raw,48,18,0.9691
+Other,raw,72,18,1.0837
+Other,raw,96,18,1.1488
+Other,fused,0,18,2.7831
+Other,fused,24,18,2.4881
+Other,fused,48,18,1.9336
+Other,fused,72,18,2.265
+Other,fused,96,18,2.4302
+All,raw,0,60,3.8551
+All,raw,24,60,4.2664
+All,raw,48,60,4.0833
+All,raw,72,60,4.2249
+All,raw,96,60,4.0672
+All,fused,0,60,2.9905
+All,fused,24,60,2.5972
+All,fused,48,60,2.8653
+All,fused,72,60,2.6878
+All,fused,96,60,2.6029

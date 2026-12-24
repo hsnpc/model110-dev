@@ -1,0 +1,47 @@
+App Bundle information
+------------
+Feature modules:
+	Feature module: base
+		File: assets/app.js
+		File: assets/index.html
+		File: assets/presets.js
+		File: assets/styles.css
+		File: dex/classes.dex
+		File: root/kotlin/annotation/annotation.kotlin_builtins
+		File: root/kotlin/collections/collections.kotlin_builtins
+		File: root/kotlin/concurrent/atomics/atomics.kotlin_builtins
+		File: root/kotlin/coroutines/coroutines.kotlin_builtins
+		File: root/kotlin/internal/internal.kotlin_builtins
+		File: root/kotlin/kotlin.kotlin_builtins
+		File: root/kotlin/ranges/ranges.kotlin_builtins
+		File: root/kotlin/reflect/reflect.kotlin_builtins
+		File: res/drawable-hdpi-v4/ic_launcher_background.png
+		File: res/drawable-hdpi-v4/ic_launcher_foreground.png
+		File: res/drawable-hdpi-v4/ic_launcher_monochrome.png
+		File: res/drawable-mdpi-v4/ic_launcher_background.png
+		File: res/drawable-mdpi-v4/ic_launcher_foreground.png
+		File: res/drawable-mdpi-v4/ic_launcher_monochrome.png
+		File: res/drawable-xhdpi-v4/ic_launcher_background.png
+		File: res/drawable-xhdpi-v4/ic_launcher_foreground.png
+		File: res/drawable-xhdpi-v4/ic_launcher_monochrome.png
+		File: res/drawable-xxhdpi-v4/ic_launcher_background.png
+		File: res/drawable-xxhdpi-v4/ic_launcher_foreground.png
+		File: res/drawable-xxhdpi-v4/ic_launcher_monochrome.png
+		File: res/drawable-xxxhdpi-v4/ic_launcher_background.png
+		File: res/drawable-xxxhdpi-v4/ic_launcher_foreground.png
+		File: res/drawable-xxxhdpi-v4/ic_launcher_monochrome.png
+		File: res/mipmap-anydpi-v26/ic_launcher.xml
+		File: res/mipmap-anydpi-v26/ic_launcher_round.xml
+		File: res/mipmap-anydpi-v33/ic_launcher.xml
+		File: res/mipmap-anydpi-v33/ic_launcher_round.xml
+		File: root/META-INF/com/android/build/gradle/app-metadata.properties
+		File: root/META-INF/version-control-info.textproto
+		File: lib/arm64-v8a/libc++_shared.so
+		File: lib/arm64-v8a/liboboe.so
+		File: lib/arm64-v8a/libtuner110.so
+		File: lib/armeabi-v7a/libc++_shared.so
+		File: lib/armeabi-v7a/liboboe.so
+		File: lib/armeabi-v7a/libtuner110.so
+		File: lib/x86_64/libc++_shared.so
+		File: lib/x86_64/liboboe.so
+		File: lib/x86_64/libtuner110.so

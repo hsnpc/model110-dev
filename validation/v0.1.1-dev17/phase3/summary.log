@@ -1,0 +1,26 @@
+Tuba matched frames 21 of 21
+Tuba clips, down / up 8 11
+Tuba opposite controls above five cents 0
+Tuba maximum source time gap in ms 1.65294009
+Tuba signed change in error from limiter, better / same / worse
+[8, 13, 0]
+raw supported 21 median absolute error 7.3634
+limited supported 21 median absolute error 1.4591
+median supported 21 median absolute error 1.0276
+lock supported 12 median absolute error 7.4879
+fused supported 21 median absolute error 1.8558
+filtered supported 21 median absolute error 0.9578
+Piano H1 gate ratio fell 16 of 21
+Bowed before turn, differing flags 500 visible pitch gap over one cent 576 of 576
+Bowed state and pitch gap both observed, state first, same, pitch first
+575 73 59 443
+Bowed first differing states Counter({'support': 381, 'note_age': 236, 'attack': 101, 'lock': 57, 'onset': 16, 'clamp': 12, 'phase': 12, 'blocked': 3})
+Bowed H1/H2 first difference support
+delta_h1 supported 160 at most one cent 115
+delta_h2 supported 160 at most one cent 79
+delta_h3 supported 48 at most one cent 24
+Bowed median output / guide / residual start RMS, cents 7.8166 6.1427 8.3305
+Bowed median peak adjacent gap 27.9452
+Bowed maximum peak adjacent gap 66.5611001
+Bowed residual exceeded one cent at the largest adjacent output gap 71 of 72
+D-flat 2 retained departures / unresolved 9 7

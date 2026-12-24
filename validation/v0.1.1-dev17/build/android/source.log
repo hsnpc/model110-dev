@@ -1,0 +1,10 @@
+Version label app/build.gradle
+Version label app/src/main/assets/index.html
+Modified app/src/main/cpp/mono/mono_engine.hpp 299badc123d45e4c8222fae21c20191774685a24aa20c2dac6029a493d509df4
+Modified app/src/main/cpp/mono/settling.cpp d99e2cbe97e066ebd9ae189e02a50878a87542dc0ba86fdaf5a1bf48df368e51
+Verified 97 files, versionCode 19 and public release 0.1.0
+OK en entries 1 Basic and Pro, open, history, privacy, back, close
+OK ko entries 1 Basic and Pro, open, history, privacy, back, close
+OK unknown entries 1 Basic and Pro, open, history, privacy, back, close
+History height cap and scrolling declarations present
+PASS dev17 source and UI handlers

@@ -1,0 +1,17 @@
+{
+  "dev16": "42106501448bdae5f51b8958d73b4c51d296b5c69b149d98f51f441240f820f2",
+  "dev17": "a55163830000e9531473c89f033cd5d3b4f97c6a9f244e8e449b5029d44dd9a2",
+  "starts": 69390,
+  "callbacks": 4841472,
+  "direct": 366,
+  "retained": 69024,
+  "changed": 16,
+  "frames": 24,
+  "edited": 178,
+  "checks_by_reason": {
+    "control": 71,
+    "edited": 178,
+    "targeted": 117
+  },
+  "peak_cent": 0.4177473564006676
+}

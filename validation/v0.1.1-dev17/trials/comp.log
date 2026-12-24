@@ -1,0 +1,48 @@
+wide j 0 41 share 46 holds 0 new 53 0 down 18 15 lost 0 0 relapse 0 sizesFineΔ [0, 0] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+phase [0 0 0 0 0 0 0] [0 0 0 0 0 0 0]
+sizes [ 0  0 -4 -4  0  4 -4] [0 0 4 4 0 0 4]
+extra [  0   0 -36 -36   0  37 -36] [ 0  0 36 36  0  0 36]
+hist [0 0 0 0 0 0 0] [0 0 0 0 0 0 0]
+Empty DataFrame
+Columns: [count]
+Index: []
+full steps 2
+veto j 0 41 share 46 holds 0 new 53 0 down 18 15 lost 0 0 relapse 0 sizesFineΔ [0, 0] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+phase [0 0 0 0 0 0 0] [0 0 0 0 0 0 0]
+sizes [ 0  0 -4 -4  0  4 -4] [0 0 4 4 0 0 4]
+extra [  0   0 -36 -36   0  37 -36] [ 0  0 36 36  0  0 36]
+hist [0 0 0 0 0 0 0] [0 0 0 0 0 0 0]
+Empty DataFrame
+Columns: [count]
+Index: []
+full steps 2
+u4_-0.1 j 0 41 share 36 holds 12 new 53 0 down 18 15 lost 2 0 relapse 4 sizesFineΔ [-2, 2] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u4_0 j 0 41 share 32 holds 16 new 53 0 down 18 15 lost 2 0 relapse 5 sizesFineΔ [-2, 2] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u4_0.1 j 0 41 share 24 holds 28 new 53 0 down 18 15 lost 3 0 relapse 5 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u4_0.2 j 0 41 share 11 holds 42 new 48 0 down 18 15 lost 11 0 relapse 5 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u5_-0.1 j 0 41 share 36 holds 14 new 53 0 down 18 15 lost 2 0 relapse 3 sizesFineΔ [-2, 2] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u5_0 j 0 41 share 28 holds 24 new 53 0 down 18 15 lost 3 0 relapse 6 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u5_0.1 j 0 41 share 18 holds 34 new 52 0 down 18 15 lost 7 0 relapse 6 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u5_0.2 j 0 41 share 9 holds 42 new 47 0 down 18 15 lost 12 0 relapse 6 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u6_-0.1 j 0 41 share 34 holds 14 new 53 0 down 18 15 lost 2 0 relapse 0 sizesFineΔ [-2, 2] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u6_0 j 0 41 share 32 holds 16 new 53 0 down 18 15 lost 2 0 relapse 0 sizesFineΔ [-2, 2] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u6_0.1 j 0 41 share 26 holds 26 new 53 0 down 18 15 lost 3 0 relapse 2 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u6_0.2 j 0 41 share 16 holds 38 new 53 0 down 18 15 lost 6 0 relapse 2 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u7_-0.1 j 0 41 share 36 holds 14 new 53 0 down 18 15 lost 2 0 relapse 0 sizesFineΔ [-2, 2] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u7_0 j 0 41 share 28 holds 24 new 53 0 down 18 15 lost 2 0 relapse 0 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u7_0.1 j 0 41 share 18 holds 34 new 53 0 down 18 15 lost 3 0 relapse 2 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u7_0.2 j 0 41 share 11 holds 40 new 49 0 down 18 15 lost 11 0 relapse 3 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u8_-0.1 j 0 41 share 21 holds 30 new 53 0 down 18 15 lost 0 0 relapse 0 sizesFineΔ [-4, 6] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u8_0 j 0 41 share 15 holds 36 new 53 0 down 18 15 lost 3 0 relapse 0 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u8_0.1 j 0 41 share 13 holds 38 new 50 0 down 18 15 lost 9 0 relapse 0 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u8_0.2 j 0 41 share 12 holds 38 new 43 0 down 18 15 lost 17 0 relapse 0 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+u8 j 0 41 share 15 holds 36 new 53 0 down 18 15 lost 3 0 relapse 0 sizesFineΔ [-6, 8] phaseΔ [0, 0, 0, 0, 0, 0, 0]
+phase [0 0 0 0 0 0 0] [0 0 0 0 0 0 0]
+sizes [  0   6 -10  -4   8   4  -4] [ 0  0 10  4  0  0  4]
+extra [  3  42 -49 -36  28  37 -36] [ 3  2 61 36  0  1 36]
+hist [0 0 0 0 0 0 0] [0 0 0 0 0 0 0]
+                                                count
+id             path    mode      amount cohort       
+plk_cg_058_014 reverse basic     0.5    NaN         1
+                       prostrong 0.5    NaN         1
+               through standard  1.0    NaN         1

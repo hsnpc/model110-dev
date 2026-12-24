@@ -1,0 +1,20 @@
+release app-release-unsigned.apk sha256 1c032ddf7a38280fd97e749a3d35a9cdc5455218cffeeac1b93ceb4f0aad4cb4
+package: name='com.model110.tuner' versionCode='19' versionName='0.1.1-dev17' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+Permissions android.permission.MODIFY_AUDIO_SETTINGS android.permission.RECORD_AUDIO
+ZIP alignment passed
+Unsigned release APK confirmed
+DEX native methods 8 runtime JavascriptInterface methods 15
+DEX present. Compressed archive and packaged WebView assets verified
+arm64-v8a tuner110 ELF minimum LOAD alignment 16384
+arm64-v8a JNI exports verified 8
+arm64-v8a c++_shared ELF minimum LOAD alignment 16384
+arm64-v8a oboe ELF minimum LOAD alignment 16384
+armeabi-v7a tuner110 ELF minimum LOAD alignment 16384
+armeabi-v7a JNI exports verified 8
+armeabi-v7a c++_shared ELF minimum LOAD alignment 4096
+armeabi-v7a oboe ELF minimum LOAD alignment 16384
+x86_64 tuner110 ELF minimum LOAD alignment 16384
+x86_64 JNI exports verified 8
+x86_64 c++_shared ELF minimum LOAD alignment 16384
+x86_64 oboe ELF minimum LOAD alignment 16384
+PASS release

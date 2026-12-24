@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model 110 · dev17 조율 검증</title>
+<style>
+*{box-sizing:border-box}body{--ink:#162e35;--sub:#536b73;--teal:#006f64;--orange:#b95616;--line:#d9e3e4;margin:0;color:var(--ink);background:#f1f5f4;font:15px/1.55 system-ui,-apple-system,'Malgun Gothic',sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+header{color:#f4f9f8;background:#10353e;border-top:5px solid #37cdb1}main,.wrap{max-width:1200px;margin:auto;padding:24px 4%}.wrap{padding-block:29px}h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3.1vw,35px);line-height:1.3;letter-spacing:-.04em;margin:8px 0 10px}h2{font-size:20px;letter-spacing:-.025em}header p{color:#c4dadc}.code{font:700 13px/1.5 ui-monospace,monospace;letter-spacing:.08em;color:#89ecda}.nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.nav .code{margin-right:auto}
+section{border:1px solid var(--line);background:white;border-radius:14px;padding:20px;margin:0 0 18px}.scroller{overflow:auto}table{border-collapse:collapse;text-align:right;width:100%;white-space:nowrap;font-size:14px}th,td{padding:10px 8px;border-bottom:1px solid #e5eded}th{font-weight:550;color:var(--sub)}th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}td b{color:var(--teal)}td em{color:var(--orange);font-style:normal}small,.sub{color:var(--sub);font-size:13px}.sub{margin-top:9px}button,select,input{font:inherit;font-size:14px;padding:8px 10px;border:1px solid #c6d4d7;border-radius:7px;background:white;color:var(--ink);min-height:41px;max-width:100%}button,select{cursor:pointer}button:hover{background:#effaf7}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #2fbdac;outline-offset:2px}a{color:#cfeee9;font-weight:600;font-size:13px}label{display:flex;flex-direction:column;font-size:12px;font-weight:550;gap:4px;color:var(--sub)}
+.form{display:grid;gap:10px;grid-template-columns:1.4fr 1fr .75fr 1fr;margin:16px 0}.bar{display:flex;gap:8px;align-items:center}.bar select{flex:1;min-width:0;font-weight:550}.bar span{white-space:nowrap;color:var(--sub)}.headline{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;justify-content:space-between}.headline strong{font:600 16px ui-monospace,monospace;overflow-wrap:anywhere}.legend{display:flex;gap:15px;flex-wrap:wrap;font-weight:600;font-size:13px;align-items:center}.legend i{width:20px;display:inline-block;vertical-align:middle;border-bottom:3px solid currentColor;margin-right:5px}.legend .prev{color:var(--orange)}.legend .new{color:var(--teal)}.key{padding:12px 0 0}.info{color:#2b5056;padding:12px 14px;background:#edf6f5;border-radius:8px}.chart{width:100%;display:block;touch-action:pan-y}.chart text{font:13px system-ui;fill:var(--sub)}.chart .marker{fill:#90450f;font-weight:600}#picker{color:#174f50}.sl{display:grid;gap:10px;align-items:center;grid-template-columns:minmax(120px,1fr) 2fr}.sl input{width:100%;accent-color:var(--teal)}.sl output{font:600 14px/1.5 system-ui}#rows tr:last-child{background:#f2faf8}details{margin:13px 0}summary{cursor:pointer;color:var(--teal);font-weight:600}details p{margin-top:8px}footer{color:var(--sub);font-size:13px;margin:0 0 24px}
+@media(max-width:740px){main,.wrap{padding:15px 12px}section{padding:14px}.form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bar{flex-wrap:wrap}.bar select{flex-basis:100%;order:-1}.sl{grid-template-columns:1fr;gap:0}.headline{gap:5px}table{font-size:13px}.legend{gap:8px}.chart text{font-size:12px}}
+</style></head>
+<body><header><div class="wrap"><div class="nav"><span class="code">MODEL 110 &nbsp; / &nbsp; MONO &nbsp; / &nbsp; v0.1.1-dev17</span><a href="#cases">사례 탐색</a><a href="#definitions">지표 설명</a></div>
+<h1>조율이 끝난 뒤 표시가 얼마나 안정됐나</h1>
+<p>행드럼 한 음원의 급격한 점프 53건이 사라졌습니다. 전체 교차 시험에서 재이탈은 하행 68건이 줄고 상행 6건이 늘었습니다. 별도 120개 음원에서는 재이탈과 미복귀 건수가 같았습니다.</p></div></header>
+<main>
+<section><div class="headline"><h2>시험별 결과</h2><small>dev16 → dev17 &nbsp; · &nbsp; 단위 건</small></div>
+<div class="scroller"><table><thead><tr><th>시험</th><th>전체</th><th>도달</th><th>판정 가능</th><th>재이탈</th><th>1센트 초과 미복귀</th><th>엄격 유지</th><th>마지막 3회</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="sub">같은 입력이 여러 시험에 포함됩니다. 각 행은 따로 읽어 주세요. 기존 2,880건은 당시의 고정 대조음을, 나머지는 시작 위치를 맞춘 dev15 대조음을 사용했습니다. 같은 값은 한 번만 표시합니다.</p></section>
+<section id="cases"><div class="headline"><h2>발생 시점과 오차 비교</h2><span class="sub">이전 분석에서 dev15와 dev16의 출력이 달라진 1,446건</span></div>
+<div class="form">
+<label>사례 묶음<select id="tag"></select></label>
+<label>악기 음원<select id="source"></select></label>
+<label>조율 방향<select id="sign"><option value="0">양방향</option><option value="1">상행</option><option value="-1">하행</option></select></label>
+<label>설정<select id="mode"><option value="">모든 설정</option><option value="basic">Basic</option><option value="standard">Pro Standard</option><option value="prostrong">Pro Strong</option></select></label></div>
+<div class="bar"><button id="prev" aria-label="이전 기록">← 이전</button><select id="picker" aria-label="비교할 기록"></select><span id="count"></span><button id="next" aria-label="다음 기록">다음 →</button></div>
+<p class="info" id="hint" style="margin:14px 0"></p>
+<div id="detail">
+<div class="headline"><strong id="case"></strong><small id="meta"></small></div>
+<div class="legend key"><span class="prev"><i></i>dev16</span><span class="new"><i></i>dev17</span><label style="display:inline"><input type="checkbox" id="old" style="vertical-align:middle;min-height:0"> dev15 함께 보기</label><span class="sub" style="margin:0">연녹색 영역은 허용 오차</span></div>
+<svg class="chart" id="plot" role="img" aria-label="조율 종료 후 시간에 따른 표시 오차"></svg>
+<div class="sl info"><input type="range" id="cursor" min="0" aria-label="판독 시점"><output id="point" aria-live="polite"></output></div>
+<div class="scroller"><table><thead><tr><th>빌드</th><th>도달</th><th>판정 가능</th><th>재이탈</th><th>미복귀</th><th>엄격 유지</th><th>마지막 3회</th></tr></thead><tbody id="outcomes"></tbody></table></div>
+</div></section>
+<section id="definitions"><h2>판정 방법과 한계</h2>
+<details open><summary>그래프의 기준</summary><p>조율이 끝난 뒤 100~600ms 구간을 표시합니다. 각 점은 같은 녹음의 dev15 대조음에 지시한 조율 폭을 더한 값을 기준으로 계산한 오차입니다. 위쪽은 높게, 아래쪽은 낮게 표시됐다는 뜻입니다. 측정이 빠진 곳은 선이 끊어집니다.</p></details>
+<details><summary>도달, 재이탈과 미복귀</summary><p>허용 범위는 조율 폭의 ¼이며 최대 ±1센트입니다. 연속 세 번 범위 안에 들어오면 도달로 봅니다. 그 뒤 비교할 수 있는 값이 세 번 연속 있어야 재이탈을 판정합니다. 연속 세 번 범위를 벗어나면 재이탈, 그중 1센트를 초과하는 연속 세 판독이 있고 마지막 세 판독에서 엄격한 범위로 복귀하지 못하면 미복귀입니다. 엄격 유지는 판독의 90% 이상과 마지막 세 번이 모두 범위에 든 경우입니다.</p></details>
+<details><summary>전체 악기에 일반화할 수 있는 범위</summary><p>기존 점프 53건은 한 행드럼 녹음에서 나왔습니다. 미세 조율 실패도 특정 클래식 기타에 집중됐습니다. 설정과 시작점을 바꾼 결과는 서로 독립인 음원으로 볼 수 없습니다. 그래프에 표시한 사례는 이전 분석에서 뽑은 기록입니다. 별도 120개 녹음의 변경 사례와 음원별 상세 결과는 개발 키트 보고서에서 확인할 수 있습니다.</p></details>
+</section><footer>Instrument Tuner 110 · 재생 기반 엔진 검증 · 오디오 및 네트워크 연결 불필요</footer>
+</main>
+<script>
+const D=/*DATA*/, all=D.records, el=k=>document.getElementById(k),fmt=n=>n.toLocaleString('ko-KR'),num=(x,k=3)=>x==null?'측정 없음':(x>0?'+':'')+x.toFixed(k)
+const opts=[['jump','기존 점프','같은 시점의 연속 두 표시가 dev16에서 5센트 넘게 벌어진 기록입니다. 점선은 그 시점을 가리킵니다.'],['shared','기존 도달 후 미세 재이탈','dev15에서 이미 도달한 뒤 dev16에서 새로 재이탈한 미세 조율 기록입니다.'],['new_arrival','첫 도달 후 미세 재이탈','dev16에서 처음 도달했지만 다시 벗어난 기록입니다. 마지막 세 번의 판독도 확인해 주세요.'],['unresolved','하행 미복귀','dev16에서 새로 미복귀로 바뀐 하행 기록입니다.'],['resolved','dev16의 미복귀 해소','dev16에서 해소된 미복귀가 다시 나타나는지 확인하는 기록입니다.'],['removed','dev17에서 재이탈 해소','재이탈이 없어진 기록입니다. 도달 여부도 함께 표시합니다.'],['added','dev17에서 재이탈 발생','dev17에서 새로 목표에 들어간 뒤 이탈한 기록을 포함합니다.'],['changed','dev17 출력 변화','시험의 전체 구간에서 dev16 대비 하나 이상의 출력이 바뀌었습니다. 그래프는 채점 구간을 표시합니다.'],['all','전체 사례','기존 원인 분석용 1,446건입니다. 묶음끼리 같은 입력이 겹칠 수 있습니다.']]
+const names={slow:'느린 조율',quick:'빠른 조율',pause:'멈춤 후 조율',through:'음량 저하',reverse:'방향 전환'},profile={basic:'Basic',standard:'Pro Standard',prostrong:'Pro Strong'}
+function option(box,name,value){box.add(new Option(name,value))}
+for(const [id,name]of opts)option(el('tag'),name+' · '+fmt(all.filter(r=>id==='all'||r.tags.includes(id)).length),id)
+option(el('source'),'모든 음원','')
+for(const s of [...new Set(all.map(r=>r.source))].sort())option(el('source'),s,s)
+for(const [name,n,aa,bb] of D.summary){el('rows').innerHTML+='<tr><td>'+name+'</td><td>'+fmt(n)+'</td>'+aa.map((a,i)=>{const b=bb[i],good=(b-a)*([2,3].includes(i)?-1:1)>0,t=good?'b':'em';return '<td>'+(a===b?fmt(a):fmt(a)+' → <'+t+'>'+fmt(b)+'</'+t+'>')+'</td>'}).join('')+'</tr>'}
+let list=[],r,xy,steps
+function filter(){const id=el('tag').value,m=el('mode').value,s=el('source').value,k=+el('sign').value
+list=all.filter(x=>(id==='all'||x.tags.includes(id))&&(!m||m===x.setting)&&(!s||s===x.source)&&(!k||k*x.amount>0))
+el('picker').length=0
+for(const [i,a]of list.entries())option(el('picker'),a.source+' · '+num(a.amount,1)+'센트 · '+names[a.path]+' · 시작 '+(a.pad+1)+' · '+profile[a.setting],i)
+el('hint').textContent=list.length?opts.find(x=>x[0]===id)[2]:'이 조건에 맞는 기록이 없습니다. 음원이나 방향, 설정을 변경해 주세요.'
+for(const key of ['prev','next','picker'])el(key).disabled=!list.length
+el('detail').hidden=!list.length
+select()}
+function select(){const i=+el('picker').value;r=list[i];el('count').textContent=r?(i+1)+' / '+fmt(list.length):'0 / 0';if(!r)return
+const c=el('cursor');c.max=r.points.length-1;c.value=r.step==null?r.points.length-1:r.points.findIndex(x=>Math.abs(x[0]-r.step)<.01)
+el('case').textContent=r.source
+el('meta').textContent='허용 ±'+Math.min(1,Math.abs(r.amount)/4)+'센트 · 입력 '+r.key
+el('outcomes').innerHTML=r.scores.map((v,i)=>'<tr><td>dev'+(16+i)+'</td>'+v.map((b,j)=>'<td>'+(b?'예':(j===2||j===3)&&!v[1]?'판정 불가':'아니요')+'</td>').join('')+'</tr>').join('')
+draw()}
+function draw(){if(!r)return
+const plot=el('plot'),w=Math.max(280,plot.clientWidth),h=w<500?266:304,L=50,R=w-17,T=31,B=h-40
+plot.setAttribute('viewBox','0 0 '+w+' '+h)
+const cols=el('old').checked?[3,1,2]:[1,2],colors=['','#b95616','#006f64','#77828e'],tol=Math.min(1,Math.abs(r.amount)/4)
+const aim=Math.max(tol,...r.points.flatMap(v=>cols.map(j=>Math.abs(v[j]))))*1.15
+const step=Math.pow(10,Math.floor(Math.log10(aim)))/2
+const hi=Math.ceil(aim/step)*step
+const x=t=>L+(R-L)*(t-100)/500,y=v=>T+(hi-v)*(B-T)/hi/2
+xy={x,y,cols,colors}
+let s='<rect x="'+L+'" y="'+y(tol)+'" width="'+(R-L)+'" height="'+(y(-tol)-y(tol))+'" fill="#d8f3e8"/>'
+for(let a=-2;a<=2;a++){const v=a*hi/2;s+='<path d="M'+L+' '+y(v)+'H'+R+'" stroke="'+(a?'#dbe6e6':'#99b8b4')+'"/><text text-anchor="end" x="'+(L-6)+'" y="'+(y(v)+4)+'">'+(+v.toFixed(3))+'</text>'}
+for(let ms=100;ms<=600;ms+=100)s+='<text x="'+x(ms)+'" y="'+(B+18)+'" text-anchor="middle">'+ms+'</text>'
+s+='<text x="'+L+'" y="18">오차 (센트)</text><text x="'+((R+L)/2)+'" y="'+(h-5)+'" text-anchor="middle">조율 종료 후 경과 시간 (ms)</text>'
+if(r.step!=null)s+='<line x1="'+x(r.step)+'" x2="'+x(r.step)+'" y1="'+T+'" y2="'+B+'" stroke="#c97941" stroke-dasharray="4 3"/><text class="marker" x="'+(x(r.step)-5)+'" text-anchor="end" y="18">기존 점프</text>'
+for(const j of cols){let line='',go=false
+for(const v of r.points){if(v[j]==null){go=false;continue}line+=(go?' L':' M')+x(v[0])+' '+y(v[j]);go=true}
+s+='<path fill="none" stroke="'+colors[j]+'" stroke-width="'+(j===3?1.65:2.8)+'" stroke-linejoin="round" d="'+line+'" '+(j===2?'':'stroke-dasharray="5 3"')+'/>'}
+plot.innerHTML=s+'<g id="mark"></g>';point()}
+function point(){if(!r)return
+const {x,y,cols,colors}=xy,v=r.points[+el('cursor').value]
+el('mark').innerHTML='<line x1="'+x(v[0])+'" x2="'+x(v[0])+'" y1="31" y2="'+(el('plot').viewBox.baseVal.height-40)+'" stroke="#526e77" opacity=".6"/>'+cols.filter(j=>v[j]!=null).map(j=>'<circle cx="'+x(v[0])+'" cy="'+y(v[j])+'" r="4.3" stroke="white" stroke-width="1.5" fill="'+colors[j]+'"/>').join('')
+el('point').textContent=v[0].toFixed(1)+' ms　'+cols.map(j=>'dev'+[0,16,17,15][j]+' '+num(v[j])).join('　')+' 센트'}
+function skip(k){if(!list.length)return;el('picker').value=(+el('picker').value+k+list.length)%list.length;select()}
+for(const id of ['tag','source','mode','sign'])el(id).onchange=filter
+el('old').onchange=draw;el('picker').onchange=select;el('next').onclick=()=>skip(1);el('prev').onclick=()=>skip(-1);el('cursor').oninput=point
+el('plot').onpointermove=e=>{if(!r)return;const dist=r.points.map(v=>Math.abs(xy.x(v[0])-e.offsetX));el('cursor').value=dist.indexOf(Math.min(...dist));point()}
+window.addEventListener('resize',draw);filter()
+</script></body></html>

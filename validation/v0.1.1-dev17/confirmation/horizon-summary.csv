@@ -1,0 +1,6 @@
+cohort,end_ms,arrived16,eligible16,departed16,unresolved16,supported16,returned16,beyond116,over1_no_return16,arrived17,eligible17,departed17,unresolved17,supported17,returned17,beyond117,over1_no_return17
+original-speed,600,143,136,24,11,167,117,32,11,143,136,24,11,167,117,32,11
+original-speed,900,143,136,24,11,163,112,37,13,143,136,24,11,163,112,37,13
+retimed,600,123,119,22,12,166,98,52,12,123,119,22,12,166,98,52,12
+retimed,900,123,119,22,12,160,104,41,12,123,119,22,12,160,104,41,12
+retimed,1200,123,119,22,12,162,95,44,19,123,119,22,12,162,95,44,19

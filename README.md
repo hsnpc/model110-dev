@@ -1,9 +1,9 @@
-# Instrument Tuner 110 · 0.1.1-dev16 development kit
+# Instrument Tuner 110 · development kit 0.1.1-dev17
 
-[Validation results](validation/v0.1.1-dev16/README.md) · [Offline replay viewer](validation/v0.1.1-dev16/index.html) · [Engineering notes](docs/v0.1.1-dev16/DEVELOPMENT.md) · [Replay guide](tests/v0.1.1-dev16/README.md) · [Archive](docs/README.md)
+[Validation report](validation/v0.1.1-dev17/README.md) · [Offline case viewer](validation/v0.1.1-dev17/index.html) · [Engine changes](docs/v0.1.1-dev17/DEVELOPMENT.md) · [Reproduction](tests/v0.1.1-dev17/README.md) · [Earlier versions](docs/README.md)
 
-This development candidate improves relative settling on specific plucked and struck recordings. The fresh confirmation group showed no reduction in departures. The comparison includes adverse results, alternate references and the implementation limits. Review the validation notes before promoting this build.
+This development build changes how MONO publishes the pitch when a resolved fundamental separates from a weaker second partial. In the original six-size panel the number of post-arrival departures falls from 1,610 to 1,600 and unresolved movements fall from 637 to 633. The historical score remains at 232 and 67. See the report for independent confirmation, adverse cases, reference sensitivity and coverage.
 
-Extract the kit first and open the HTML viewer locally. It contains all 2,880 historical movements for dev14, dev15 and dev16. No audio is needed to inspect results. Signal replay needs the separate development app sources and test recordings.
+Extract this archive before opening the local viewer. Its case selector covers the previously affected traces. Use the report tables for the full denominator. Inspecting the results needs no audio. Replay requires the matching Android sources and test recordings. Raw private recordings and signing material are excluded.
 
-Keep the kit separate from the Android source tree. The [app patch](docs/v0.1.1-dev16/model110-dev16.patch) applies to the dev15 develop commit edb2977. The Android source ZIP contains the complete app. Private recordings, signing keys and Android tool downloads are excluded.
+Keep this kit in the model110-devkit repository. The [app patch](docs/v0.1.1-dev17/model110-dev17.patch) applies in the separate model110 dev16 source tree. The dev17 AppOnly ZIP already includes these edits. The Changes archive overlays both dev16 trees by repository name. No repository history is included.

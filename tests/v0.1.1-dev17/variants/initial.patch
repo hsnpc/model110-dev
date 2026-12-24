@@ -1,0 +1,37 @@
+--- dev17
++++ initial.cpp
+@@ -928,12 +928,6 @@
+                            std::abs(a.offset - b.offset) > 2.5 &&
+                            std::abs(b.offset - upper.offset) < 1;
+ 
+-    // Use the same upper-order confidence on both sides of the gap
+-    // boundary. Otherwise a nearly equal competitor makes a small
+-    // oscillation of the measured gap toggle the entire correction.
+-    const double ratio = std::max(upper.level / root.level, b.level / a.level);
+-    const double dominance = std::min(1.0, (0.5 - ratio) / 0.2);
+-
+     // Once the carrier has separated, the quieter order may fade or
+     // pass the carrier. Re-estimate the dominant root on this hop only.
+     // Its two slopes, phase and spectrum must still independently agree.
+@@ -957,6 +951,8 @@
+         if (std::abs(phase - root.offset) >= 0.35 && !bend) return;
+         // Reduce trust as the upper order approaches the dominance veto
+         // or a fresh bend spreads the two short slopes. Use no past pitch.
++        const double ratio = std::max(upper.level / root.level, b.level / a.level);
++        const double dominance = std::min(1.0, (0.5 - ratio) / 0.2);
+         const double consistency = bend ? 0.5 : std::min({1.0,
+             (1.25 - a.spread) / 0.6, (0.6 - root.spread) / 0.3,
+             (0.85 - std::abs(a.offset - root.offset)) / 0.35});
+@@ -990,12 +986,6 @@
+         const double onset = fit == RootFit::reversal ? 0.5 : 0.6;
+         correction *= std::clamp((std::abs(correction) - onset) / 0.4, 0.0, 1.0);
+     }
+-    // Leave small turns alone. Reach the full dominance check by
+-    // the first gap that can arm a separated continuation.
+-    if (std::abs(lag) >= 5.0)
+-        correction *= dominance;
+-    else if (std::abs(lag) > 3.0)
+-        correction *= 1.0 - (1.0 - dominance) * (std::abs(lag) - 3.0) * 0.5;
+     publish(correction, fit);
+ }
+ 

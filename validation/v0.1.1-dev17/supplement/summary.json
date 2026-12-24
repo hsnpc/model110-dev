@@ -1,0 +1,21 @@
+{
+  "core_sha256": "a55163830000e9531473c89f033cd5d3b4f97c6a9f244e8e449b5029d44dd9a2",
+  "unisons": {
+    "direct": 864,
+    "expected": 864,
+    "callbacks": 68130,
+    "mismatches": 0,
+    "fixed": 288,
+    "late_step1": 524,
+    "dip_step1": 533
+  },
+  "field": {
+    "direct": 93,
+    "expected": 93,
+    "callbacks": 492077,
+    "recordings": 15,
+    "primary": 81,
+    "older": 12,
+    "mismatches": 0
+  }
+}

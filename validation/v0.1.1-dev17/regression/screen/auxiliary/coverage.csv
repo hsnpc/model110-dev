@@ -1,0 +1,16 @@
+test,trials,direct,retained
+range,10504,386,10118
+acoustic,2280,0,2280
+runs,60,0,60
+extensions,19,0,19
+duet,512,0,512
+overlap,1008,0,1008
+neighbors,1062,1062,0
+balanced,960,960,0
+phase,180,180,0
+energy,72,72,0
+synthetic,96,96,0
+descending,108,108,0
+pairs,80,80,0
+extra,1512,23,1489
+levels,6240,0,6240

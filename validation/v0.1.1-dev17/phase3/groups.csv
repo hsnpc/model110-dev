@@ -1,0 +1,8 @@
+group,n,ref_unresolved,neighbor_unresolved,neighbor_eligible,neighbor_arrived,neighbor_terminal,neighbor_unsupported,remained_unresolved,first_state_before_stop,pitch_gt1_before_stop,historic_clip_cases,historical_lag,endpoint_consistent,raw_hit_cases,fused_hit_cases,plateau_cases,partial_cases,h1_gate_before,h1_gate_at,phase_agreement,third_order_min_nyquist_hz
+Piccolo,12,12,0,6,6,6,0,0,12,3,0,6,0,0,0,0,0,266.7931,214.7796,0,17708.96
+Alto recorder,9,9,6,6,6,0,0,6,3,0,0,3,0,0,9,0,0,107.7791,100.9482,0,18604.43
+Tuba F1,7,7,0,2,6,2,0,0,0,7,6,7,0,1,0,0,0,0.8931,0.7386,0,23869.48
+Piano,7,7,3,5,5,0,0,3,5,5,0,7,0,2,2,0,0,8.1939,4.7248,10,18631.27
+Bowed,10,10,0,0,0,0,4,0,6,6,2,3,3,0,1,0,0,6.6938,4.4283,0,17898.25
+Other,22,22,9,20,20,9,0,9,20,21,7,8,2,9,4,0,0,8.1831,9.0996,13,20521.38
+All,67,67,18,39,43,17,4,18,46,42,15,34,5,12,16,0,0,16.6801,20.5292,23,17708.96

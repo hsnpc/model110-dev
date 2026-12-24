@@ -1,0 +1,7 @@
+# Direct A9 follow-up
+
+All 864 unison streams (68,130 callbacks) and all 93 private recording traces (492,077 callbacks) were replayed directly on A9. Every output digest matched dev16. This resolves the retained-output caveat for these two sets. Across 288 fixed unisons, 524 late and 533 near-dip steps exceeded 1 cent. The 8,830 other interference streams remain outside this follow-up. These checks overlap the retained rows of the main regression report. They must not be added to its coverage totals.
+
+The unison panel uses 96 deterministic scenes with two or three voices, three motion conditions and three modes. Every row records the selected A9 archive, input hash, output hash, detection and harmonic digests, plus the interference statistics. The audit checks each measurement against the A8 run and the full ordered PCM and output manifests against dev16.
+
+The field panel checks project videos using the original driver and frozen hashes. Each listed trace is a direct capture at the indicated offset and profile. The first 15 are standard zero-pad traces covering every source video. The additional primary traces vary the starting pad and mode. All 15 source video hashes and all 15 PCM hashes matched. The 81 primary traces cover three recordings, three profiles and nine pads. The other 12 traces cover 12 older recordings. The separate 19 host checks still require their own fixtures.

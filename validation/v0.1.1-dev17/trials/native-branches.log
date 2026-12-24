@@ -1,0 +1,11 @@
+1446 53 {'resolved': 303, 'new_arrival': 53, 'shared': 46, 'unresolved': 18, 'hold_only': 8}
+a jumps 0 53 edits 53 fine size delta [np.int64(0), np.int64(0)] lost 0 new dep 0
+b jumps 0 0 edits 297 fine size delta [np.int64(-6), np.int64(8)] lost 0 new dep 16
+ab jumps 0 53 edits 350 fine size delta [np.int64(-6), np.int64(8)] lost 0 new dep 16
+             arrivedab  departedab  unresolvedab  holdab  terminal3ab
+cohort                                                               
+hold_only            8           0             0       8            8
+new_arrival         53          53             0       0            0
+resolved           303           1             0       8          280
+shared              46           8             0      36           45
+unresolved          18           3             3       0           15

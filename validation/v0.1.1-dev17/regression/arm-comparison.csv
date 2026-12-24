@@ -1,0 +1,10 @@
+panel,unit,total,a8_direct,a9_direct,evidence,digests,changed_digests
+bank,starts,69390,366,366,direct starts,366,0
+continuous,streams,1728,81,81,streams,1728,0
+reversals,streams,576,84,84,streams,576,0
+holds,streams,576,84,84,streams,576,0
+offgrid,streams,2688,14,14,streams,2688,0
+auxiliary,trials,24693,2967,2967,tables,16,0
+interference,streams,9694,864,0,panels,12,0
+primary field,traces,81,0,0,traces,81,0
+older field,traces,12,4,0,traces,12,0

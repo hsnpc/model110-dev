@@ -1,0 +1,5 @@
+id,split,rate,ref,mode,off,travel,path,route,tolerance,metric,dev15,dev16,dev17
+plk_han_064_014,dev,44100,490.0,standard,-49.7,-2,attack,auto,0.5,strict,1,0,0
+plk_han_064_014,dev,44100,490.0,standard,-49.7,-2,attack,auto,0.5,abs_med,0.01548,0.02023,0.02023
+plk_han_064_014,dev,44100,490.0,standard,-49.7,-2,attack,auto,0.5,signed_med,-0.00778,-0.00728,-0.00728
+plk_han_064_014,dev,44100,490.0,standard,-49.7,2,slow,auto,0.5,midpoint_ms,,177.579,177.579

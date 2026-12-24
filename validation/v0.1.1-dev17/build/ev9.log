@@ -1,0 +1,18 @@
+RMS 2112 {'output16': {0.5: 0.4499537, 0.9: 3.7221863}, 'output17': {0.5: 0.4499537, 0.9: 3.7221863}}
+fine 336 6381 {'common16': 0.2606, 'common17': 0.19216, 'response16': 0.51297, 'response17': 0.48814}
+larger 909 17233 {'common16': 1.02321, 'common17': 0.98489, 'response16': 2.42723, 'response17': 2.38784}
+arms     arrived  eligible_after  departed  unresolved  hold  new5  removed5
+v                                                                      
+16     1012             949       155          53   176     0         0
+17     1028            1009        93          13   220     0        53
+a      1012             949       115          13   176     0        53
+b      1028            1009       133          53   220     0         0
+          arrived  eligible_after  departed  unresolved  hold
+guide v                                                      
+15    16     1357            1294       170          67   234
+      17     1373            1354       108          27   278
+16    16     1487            1409       274          69   242
+      17     1449            1336       251          29   206
+17    16     1394            1335       199          71   234
+      17     1406            1390       134          31   280
+jump medians [1.376959, 8.50482, 0.099873]

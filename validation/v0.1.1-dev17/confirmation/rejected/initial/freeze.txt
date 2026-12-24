@@ -1,0 +1,3 @@
+Candidate frozen by developer on 2026-12-24 12:51 KST.
+Confirmation began at 2026-12-24 12:51:33 KST.
+During replay verification, native replay and edited callback counts on the first three processed recordings were viewed after the initial freeze. The primary reserve endpoint summaries were not consulted before amendment. initial-review.csv identifies these files. The amended selection was based on a separate forced-gap stress test. The two passes retain separate output and cache directories.
