@@ -1,0 +1,5 @@
+Linux · host C++17
+g++ (Debian 14.2.0-19) 14.2.0
+-O3 -fno-math-errno -Wall -Wextra -Werror
+dev17 core.a  a081d845313e797dcac247ae25010a70dcd33a1c9688e83338499a5a41f977df
+dev18 core.a  adf682ab8a3b5a8cd70907343cdfae0632c7dc676b83fad3eb08f027574c819e

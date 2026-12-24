@@ -1,0 +1,3 @@
+export DEV=$(realpath kit) AUDIO=$(realpath audio) JOBS=6 PYTHONPATH="$PWD" PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export SCRATCH=$PWD/scratch
+export PYTHONPATH="$PYTHONPATH:$DEV/tests/v0.1.1-dev16:$DEV/tests/v0.1.1-dev6:$DEV/tests/v0.1.1-dev15/transfer"

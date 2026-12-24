@@ -1,0 +1,159 @@
+--- a/app/build.gradle
++++ b/app/build.gradle
+@@ -11,7 +11,7 @@
+         minSdk 26
+         targetSdk 36
+         versionCode 19
+-        versionName "0.1.1-dev17"
++        versionName "0.1.1-dev18"
+ 
+         ndk {
+             abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64'
+--- a/app/src/main/assets/index.html
++++ b/app/src/main/assets/index.html
+@@ -1433,7 +1433,7 @@
+             <p id="aboutLeadDesc" class="m90-about-lead" data-i18n="aboutLeadDesc">An everyday and precision instrument tuner.</p>
+             <p id="aboutSubDesc" class="m90-about-sub" data-i18n="aboutSubDesc">Tune quickly and easily on a clean, clear screen.</p>
+           </div>
+-          <span class="m90-version-pill font-mono-num">v0.1.1-dev17</span>
++          <span class="m90-version-pill font-mono-num">v0.1.1-dev18</span>
+         </div>
+         <div class="m90-about-divider"></div>
+         <div class="m90-about-actions">
+--- a/app/src/main/cpp/mono/scoring.cpp
++++ b/app/src/main/cpp/mono/scoring.cpp
+@@ -1,6 +1,41 @@
+ #include "mono/mono_engine.hpp"
+ 
+ namespace model110::detail {
++
++// A strong, isolated high partial alone says nothing about a lower
++// fundamental. Require other resolved modes that are not explained by
++// any single upper note. Do not count two bins of one partial twice.
++static bool hasSeparateModes(const Fit& fit, double root, double strongest,
++                             double bin, bool continuing) noexcept {
++    if (bin > root * 0.12 || strongest <= 0.0) return false;
++    unsigned orders = 0;
++    int count = 0;
++    int top = 0;
++    double best = 0.0;
++    int resolved = 0;
++    for (std::size_t i = 0; i < fit.peaks.size(); ++i) {
++        const auto* p = fit.peaks[i];
++        if (!p || p->snr < 2.55 || p->sharpness < 0.34 ||
++            p->amplitude < strongest * 0.065) continue;
++        const int k = static_cast<int>(i) + 1;
++        const double ratio = p->hz / (root * k);
++        if (ratio < 0.989 || ratio > 1.017) continue;
++        if (p->amplitude > best) { best = p->amplitude; top = k; }
++        if (p->snr >= 6.0 && p->sharpness >= 0.55) ++resolved;
++        orders |= 1u << i;
++        ++count;
++    }
++    if (resolved < (continuing ? 2 : 3)) return false;
++    if (top < 5 || best < strongest * 0.55 || count < (continuing ? 3 : 4)) return false;
++    for (int d = 2; d <= top; ++d) {
++        if (top % d) continue;
++        int independent = count;
++        for (int k = d; k <= static_cast<int>(fit.peaks.size()); k += d)
++            if (orders & (1u << (k - 1))) --independent;
++        if (independent < 2) return false;
++    }
++    return true;
++}
+ 
+ void MonoEngine::evaluateSwipeCandidates(const NsdfResult& nsdf,
+                              const PeakFrame& peaks,
+@@ -481,7 +516,11 @@
+                 fit.peaks[0] && p0Sharp >= 0.36 && low1to4HarmCnt >= 3 && maxConsecutiveRun >= 5 &&
+                 mid2to6TonalCnt >= 4 && fit.peaks[0]->snr >= 3.25 &&
+                 fit.peaks[0]->amplitude >= candBandStrongest * 0.08;
+-            if (isMic && refinedHz < 260.0 && powAll > 1e-16 && !independentLowLadder &&
++            const bool canRescue = isMic && ctx_.config_.stringCount == 0 &&
++                ctx_.config_.lockedTargetHz <= 0.0 && refinedHz < 260.0;
++            const bool supported = canRescue && maxSingle9to16Pow > 0.45 * powAll &&
++                hasSeparateModes(fit, refinedHz, peaks.strongest, peaks.bin, isActiveContinuation);
++            if (!supported && isMic && refinedHz < 260.0 && powAll > 1e-16 && !independentLowLadder &&
+                 maxSingle9to16Pow >= powAll * 0.65 && pow2to8 < powAll * 0.18) {
+                 dominatedByUpperFundamental = true;
+             }
+@@ -520,7 +559,7 @@
+                 const bool emptyMid2to5UnderHighSub = (isMic && subM >= 6 && refinedHz >= 64.0 && refinedHz < 210.0 &&
+                                                        upperHarmCnt <= 2 && pow2to5 < powAll * 0.06 && mid2to6TonalCnt == 0);
+                 const double nonMultCeil = emptyMid2to5UnderHighSub ? 0.32 : (emptyLow1to4 ? 0.16 : 0.0095);
+-                if (unmutedUpperStringPluck || (!genuineOwnModes && multPow > 1e-16 && nonMultPow < multPow * nonMultCeil)) {
++                if (unmutedUpperStringPluck || (!supported && !genuineOwnModes && multPow > 1e-16 && nonMultPow < multPow * nonMultCeil)) {
+                     dominatedByUpperFundamental = true;
+                     break;
+                 }
+--- a/app/src/main/cpp/mono/selection.cpp
++++ b/app/src/main/cpp/mono/selection.cpp
+@@ -1,6 +1,30 @@
+ #include "mono/mono_engine.hpp"
+ 
+ namespace model110::detail {
++
++// A pair of strong, equally spaced lower modes can expose an upper
++// partial before the longer analysis window resolves the missing root.
++// Test the spacing in harmonic order, allowing a small increase for
++// stretched strings. Never infer or publish pitch from this test.
++static bool upperOfOddSeries(const PeakFrame& pf, double hz) noexcept {
++    if (hz < 440.0 || pf.strongest <= 0.0) return false;
++    const auto* upper = nearestPeak(pf, hz, std::max(pf.bin, 0.006 * hz));
++    if (!upper || upper->amplitude > 0.70 * pf.strongest ||
++        upper->snr < 6.0 || upper->sharpness < 0.50) return false;
++    for (int order = 7; order <= 17; order += 2) {
++        const double unit = upper->hz / order;
++        if (unit < 9.0 * pf.bin || unit > 260.0) continue;
++        const auto* mid = nearestPeak(pf, (order - 2) * unit, 0.07 * unit);
++        const auto* low = nearestPeak(pf, (order - 4) * unit, 0.09 * unit);
++        if (!mid || !low || mid->snr < 8.0 || low->snr < 6.0 ||
++            mid->sharpness < 0.55 || low->sharpness < 0.55 ||
++            mid->amplitude < 0.80 * pf.strongest || low->amplitude < 0.18 * pf.strongest)
++            continue;
++        const double curvature = upper->hz + low->hz - 2.0 * mid->hz;
++        if (curvature >= -0.012 * unit && curvature <= 0.060 * unit) return true;
++    }
++    return false;
++}
+ 
+ Frame MonoEngine::selectAndPublish(HopEvidence& hop, Frame& result, double hmmEnvRms) {
+     // Do not acquire a low-clarity near-gate note or a random
+@@ -15,6 +39,25 @@
+                 (c.hz >= 1150.0 && pf.bgNoiseRatio >= 0.20 &&
+                  pf.cleanAmpNearHz(c.hz) < pf.bandCleanRms(1150.0, hop.upperHz) * 0.42))
+                 c = SwipeCandidate{};
++        }
++    }
++    // Only after a tracked bass note. Piano action noise can otherwise
++    // mask a true top-octave attack in both windows.
++    // A weak high-frequency line in a much louder low-register tail
++    // must not bypass attack blanking as an independent treble onset.
++    // Require the large energy imbalance in BOTH windows so a real
++    // new high note can take over as soon as the short window sees it.
++    if (hop.chromaticMode && ctx_.config_.inputProfile == InputProfile::mic &&
++        bassPrior_[0].hz > 0.0 && ctx_.sequence_ - bassPrior_[0].seen <= 32u &&
++        hop.shortTreblePeaks && !hmm_.isVoiced()) {
++        for (auto& c : hop.stateObs) {
++            if (!c.valid || c.hz < 1950.0) continue;
++            const auto buried = [&](const PeakFrame& pf) noexcept {
++                const double low = pf.bandCleanRms(45.0, 0.25 * c.hz);
++                return low > hop.baseGate && low > 7.0 * pf.bandCleanRms(c.hz * 0.94, c.hz * 1.06) &&
++                    pf.cleanAmpNearHz(c.hz) < pf.strongest * 0.145;
++            };
++            if (buried(hop.peaks) && buried(*hop.shortTreblePeaks)) c = SwipeCandidate{};
+         }
+     }
+     const auto decisiveTreble = [&](const SwipeCandidate& candidate) noexcept {
+@@ -204,6 +247,11 @@
+         }
+     }
+ 
++    if (hop.chromaticMode && ctx_.config_.inputProfile == InputProfile::mic && !hmm_.isVoiced()) {
++        for (auto& c : hop.stateObs) {
++            if (c.valid && upperOfOddSeries(hop.peaks, c.hz)) c = SwipeCandidate{};
++        }
++    }
+     const bool effOnsetForHmm = hop.onsetActive || (hop.liveOctaveUpHz > 0.0) || (verifiedLegatoState > 0);
+     const SwipeCandidate win = hmm_.step(hop.stateObs, hop.nActiveVoices, effOnsetForHmm, hop.hardPluckOnset, effAttackBlank,
+                                          hop.strongMode, hop.chromaticMode, hmmEnvRms, hop.baseGate,

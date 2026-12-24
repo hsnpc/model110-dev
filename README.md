@@ -1,9 +1,9 @@
-# Instrument Tuner 110 · development kit 0.1.1-dev17
+# Instrument Tuner 110 · development kit 0.1.1-dev18
 
-[Validation report](validation/v0.1.1-dev17/README.md) · [Offline case viewer](validation/v0.1.1-dev17/index.html) · [Engine changes](docs/v0.1.1-dev17/DEVELOPMENT.md) · [Reproduction](tests/v0.1.1-dev17/README.md) · [Earlier versions](docs/README.md)
+[Validation](validation/v0.1.1-dev18/README.md) · [Offline viewer](validation/v0.1.1-dev18/index.html) · [Engine notes](docs/v0.1.1-dev18/DEVELOPMENT.md) · [Replay](tests/v0.1.1-dev18/README.md) · [Earlier versions](docs/README.md)
 
-This development build changes how MONO publishes the pitch when a resolved fundamental separates from a weaker second partial. In the original six-size panel the number of post-arrival departures falls from 1,610 to 1,600 and unresolved movements fall from 637 to 633. The historical score remains at 232 and 67. See the report for independent confirmation, adverse cases, reference sensitivity and coverage.
+This revision focuses on false notes from prominent partials and on cent excursions during early tracking. The report separates the private guitar case, the 3,247-clip catalog, the selected start and mode panel, and the controlled motion and interference tests. It lists the limits on coverage.
 
-Extract this archive before opening the local viewer. Its case selector covers the previously affected traces. Use the report tables for the full denominator. Inspecting the results needs no audio. Replay requires the matching Android sources and test recordings. Raw private recordings and signing material are excluded.
+Apply the model110-devkit directory to a dev17 kit. The matching app changes are in the separate model110 directory. The [source patch](docs/v0.1.1-dev18/model110-dev18.patch) is an alternative for an unchanged dev17 app. Do not apply it twice. The archives contain no repository history, signing credentials or private audio.
 
-Keep this kit in the model110-devkit repository. The [app patch](docs/v0.1.1-dev17/model110-dev17.patch) applies in the separate model110 dev16 source tree. The dev17 AppOnly ZIP already includes these edits. The Changes archive overlays both dev16 trees by repository name. No repository history is included.
+[dev17 report](validation/v0.1.1-dev17/README.md) · [dev17 viewer](validation/v0.1.1-dev17/index.html) · [dev17 replay](tests/v0.1.1-dev17/README.md)

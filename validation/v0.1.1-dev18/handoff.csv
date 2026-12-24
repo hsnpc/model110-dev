@@ -1,0 +1,121 @@
+id,family,midi,at,gain,pad,base_hits,base_ms,product_hits,product_ms
+B3-1,B3,59,35.2,0,0,0,,0,
+B3-1,B3,59,35.2,0,286,0,,0,
+B3-1,B3,59,35.2,0,572,0,,0,
+B3-1,B3,59,35.2,0,858,0,,0,
+B3-2,B3,59,35.2,0,0,44,172.166,44,172.166
+B3-2,B3,59,35.2,0,286,44,166.208,44,166.208
+B3-2,B3,59,35.2,0,572,41,231.75,41,231.75
+B3-2,B3,59,35.2,0,858,14,178.125,14,178.125
+B3-1,B3,59,52.16,0,0,0,,0,
+B3-1,B3,59,52.16,0,286,0,,0,
+B3-1,B3,59,52.16,0,572,0,,0,
+B3-1,B3,59,52.16,0,858,0,,0,
+B3-2,B3,59,52.16,0,0,45,172.166,43,172.166
+B3-2,B3,59,52.16,0,286,44,166.208,43,166.208
+B3-2,B3,59,52.16,0,572,15,184.083,15,184.083
+B3-2,B3,59,52.16,0,858,43,178.125,43,178.125
+B3-1,B3,59,68.05,0,0,0,,0,
+B3-1,B3,59,68.05,0,286,0,,0,
+B3-1,B3,59,68.05,0,572,0,,0,
+B3-1,B3,59,68.05,0,858,0,,0,
+B3-2,B3,59,68.05,0,0,0,,0,
+B3-2,B3,59,68.05,0,286,0,,0,
+B3-2,B3,59,68.05,0,572,0,,0,
+B3-2,B3,59,68.05,0,858,0,,0,
+iowa_violin_arco_ff_sule_e7,Bowed,100,52.16,0,0,37,172.166,37,172.166
+iowa_violin_arco_ff_sule_e7,Bowed,100,68.05,0,0,37,172.166,37,172.166
+iowa_violin_arco_ff_sule_e7,Bowed,100,52.16,-24,0,37,172.166,37,172.166
+iowa_violin_arco_ff_sule_e7,Bowed,100,68.05,-24,0,37,172.166,37,172.166
+iowa_violin_arco_ff_sule_d7,Bowed,98,52.16,0,0,37,172.166,37,172.166
+iowa_violin_arco_ff_sule_d7,Bowed,98,68.05,0,0,37,172.166,37,172.166
+iowa_violin_arco_ff_sule_d7,Bowed,98,52.16,-24,0,37,148.333,37,148.333
+iowa_violin_arco_ff_sule_d7,Bowed,98,68.05,-24,0,37,148.333,37,148.333
+iowa_violin_arco_ff_sule_c7,Bowed,96,52.16,0,0,22,124.5,22,124.5
+iowa_violin_arco_ff_sule_c7,Bowed,96,68.05,0,0,21,148.333,21,148.333
+iowa_violin_arco_ff_sule_c7,Bowed,96,52.16,-24,0,18,124.5,18,124.5
+iowa_violin_arco_ff_sule_c7,Bowed,96,68.05,-24,0,18,124.5,18,124.5
+orch_trumpetstac_084_v1_591c81,Brass,84,52.16,0,0,25,219.833,25,219.833
+orch_trumpetstac_084_v1_591c81,Brass,84,68.05,0,0,0,,31,219.833
+orch_trumpetstac_084_v1_591c81,Brass,84,52.16,-24,0,0,,0,
+orch_trumpetstac_084_v1_591c81,Brass,84,68.05,-24,0,2,,2,
+orch_trumpetstac_084_v2_17dd7a,Brass,84,52.16,0,0,29,172.166,29,172.166
+orch_trumpetstac_084_v2_17dd7a,Brass,84,68.05,0,0,0,,19,172.166
+orch_trumpetstac_084_v2_17dd7a,Brass,84,52.16,-24,0,0,,0,
+orch_trumpetstac_084_v2_17dd7a,Brass,84,68.05,-24,0,2,,2,
+orch_trumpetstac_084_v3_9a66e3,Brass,84,52.16,0,0,35,148.333,35,148.333
+orch_trumpetstac_084_v3_9a66e3,Brass,84,68.05,0,0,34,148.333,36,100.666
+orch_trumpetstac_084_v3_9a66e3,Brass,84,52.16,-24,0,17,124.5,17,124.5
+orch_trumpetstac_084_v3_9a66e3,Brass,84,68.05,-24,0,16,148.333,16,148.333
+ext_chromaticharmonica_096_7253dc29,Free reed,96,52.16,0,0,40,100.666,40,100.666
+ext_chromaticharmonica_096_7253dc29,Free reed,96,68.05,0,0,40,100.666,40,100.666
+ext_chromaticharmonica_096_7253dc29,Free reed,96,52.16,-24,0,40,100.666,40,100.666
+ext_chromaticharmonica_096_7253dc29,Free reed,96,68.05,-24,0,39,124.5,39,124.5
+ext_chromaticharmonica_096_cb23d534,Free reed,96,52.16,0,0,0,,0,
+ext_chromaticharmonica_096_cb23d534,Free reed,96,68.05,0,0,0,,0,
+ext_chromaticharmonica_096_cb23d534,Free reed,96,52.16,-24,0,0,,0,
+ext_chromaticharmonica_096_cb23d534,Free reed,96,68.05,-24,0,0,,0,
+ext_diatonicharmonica_096_be593dbd,Free reed,96,52.16,0,0,41,76.833,41,76.833
+ext_diatonicharmonica_096_be593dbd,Free reed,96,68.05,0,0,39,124.5,39,124.5
+ext_diatonicharmonica_096_be593dbd,Free reed,96,52.16,-24,0,40,100.666,40,100.666
+ext_diatonicharmonica_096_be593dbd,Free reed,96,68.05,-24,0,37,172.166,37,172.166
+orch_organquiet_096_quiet_178b87,Organ,96,52.16,0,0,39,124.5,39,124.5
+orch_organquiet_096_quiet_178b87,Organ,96,68.05,0,0,39,124.5,39,124.5
+orch_organquiet_096_quiet_178b87,Organ,96,52.16,-24,0,0,,0,
+orch_organquiet_096_quiet_178b87,Organ,96,68.05,-24,0,0,,0,
+orch_organquiet_093_quiet_105b97,Organ,93,52.16,0,0,38,148.333,38,148.333
+orch_organquiet_093_quiet_105b97,Organ,93,68.05,0,0,0,,0,
+orch_organquiet_093_quiet_105b97,Organ,93,52.16,-24,0,25,458.166,25,458.166
+orch_organquiet_093_quiet_105b97,Organ,93,68.05,-24,0,0,,0,
+orch_organquiet_090_quiet_7dc91d,Organ,90,52.16,0,0,39,124.5,39,124.5
+orch_organquiet_090_quiet_7dc91d,Organ,90,68.05,0,0,38,148.333,38,148.333
+orch_organquiet_090_quiet_7dc91d,Organ,90,52.16,-24,0,0,,0,
+orch_organquiet_090_quiet_7dc91d,Organ,90,68.05,-24,0,0,,0,
+iowa_piano_ff_c8,Piano,108,52.16,0,0,2,,2,
+iowa_piano_ff_c8,Piano,108,68.05,0,0,0,,0,
+iowa_piano_ff_c8,Piano,108,52.16,-24,0,0,,0,
+iowa_piano_ff_c8,Piano,108,68.05,-24,0,0,,0,
+iowa_piano_ff_b7,Piano,107,52.16,0,0,38,196.0,38,196.0
+iowa_piano_ff_b7,Piano,107,68.05,0,0,35,219.833,35,219.833
+iowa_piano_ff_b7,Piano,107,52.16,-24,0,2,,2,
+iowa_piano_ff_b7,Piano,107,68.05,-24,0,0,,0,
+iowa_piano_pp_b7,Piano,107,52.16,0,0,0,,0,
+iowa_piano_pp_b7,Piano,107,68.05,0,0,0,,0,
+iowa_piano_pp_b7,Piano,107,52.16,-24,0,0,,0,
+iowa_piano_pp_b7,Piano,107,68.05,-24,0,0,,0,
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,108,52.16,0,0,40,100.666,40,100.666
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,108,68.05,0,0,40,100.666,40,100.666
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,108,52.16,-24,0,0,,0,
+orch_glockenspiel_108_single_b2ecbe,Pitched percussion,108,68.05,-24,0,0,,0,
+orch_xylophone_108_ff_f922a9,Pitched percussion,108,52.16,0,0,19,100.666,19,100.666
+orch_xylophone_108_ff_f922a9,Pitched percussion,108,68.05,0,0,19,100.666,19,100.666
+orch_xylophone_108_ff_f922a9,Pitched percussion,108,52.16,-24,0,12,100.666,12,100.666
+orch_xylophone_108_ff_f922a9,Pitched percussion,108,68.05,-24,0,12,100.666,12,100.666
+iop_bells_plastic_ff_c7b7_107,Pitched percussion,107,52.16,0,0,40,100.666,40,100.666
+iop_bells_plastic_ff_c7b7_107,Pitched percussion,107,68.05,0,0,40,100.666,40,100.666
+iop_bells_plastic_ff_c7b7_107,Pitched percussion,107,52.16,-24,0,40,100.666,40,100.666
+iop_bells_plastic_ff_c7b7_107,Pitched percussion,107,68.05,-24,0,40,100.666,40,100.666
+orch_harp_101_f_638b40,Plucked,101,52.16,0,0,22,124.5,22,124.5
+orch_harp_101_f_638b40,Plucked,101,68.05,0,0,22,124.5,22,124.5
+orch_harp_101_f_638b40,Plucked,101,52.16,-24,0,11,124.5,11,124.5
+orch_harp_101_f_638b40,Plucked,101,68.05,-24,0,11,124.5,11,124.5
+orch_harp_098_f_87ca6f,Plucked,98,52.16,0,0,0,,0,
+orch_harp_098_f_87ca6f,Plucked,98,68.05,0,0,24,148.333,24,148.333
+orch_harp_098_f_87ca6f,Plucked,98,52.16,-24,0,11,148.333,11,148.333
+orch_harp_098_f_87ca6f,Plucked,98,68.05,-24,0,12,124.5,12,124.5
+orch_sviolinpizz_096_f_fccd76,Plucked,96,52.16,0,0,1,,1,
+orch_sviolinpizz_096_f_fccd76,Plucked,96,68.05,0,0,0,,0,
+orch_sviolinpizz_096_f_fccd76,Plucked,96,52.16,-24,0,0,,0,
+orch_sviolinpizz_096_f_fccd76,Plucked,96,68.05,-24,0,0,,0,
+orch_piccolostac_106_single_56e8f0,Woodwind,106,52.16,0,0,11,100.666,11,100.666
+orch_piccolostac_106_single_56e8f0,Woodwind,106,68.05,0,0,13,100.666,13,100.666
+orch_piccolostac_106_single_56e8f0,Woodwind,106,52.16,-24,0,9,100.666,9,100.666
+orch_piccolostac_106_single_56e8f0,Woodwind,106,68.05,-24,0,9,100.666,9,100.666
+orch_piccolosus_103_single_a17900,Woodwind,103,52.16,0,0,41,76.833,41,76.833
+orch_piccolosus_103_single_a17900,Woodwind,103,68.05,0,0,41,76.833,41,76.833
+orch_piccolosus_103_single_a17900,Woodwind,103,52.16,-24,0,41,76.833,41,76.833
+orch_piccolosus_103_single_a17900,Woodwind,103,68.05,-24,0,40,100.666,40,100.666
+iowa_flute_nonvib_ff_db7,Woodwind,97,52.16,0,0,40,100.666,40,100.666
+iowa_flute_nonvib_ff_db7,Woodwind,97,68.05,0,0,40,100.666,40,100.666
+iowa_flute_nonvib_ff_db7,Woodwind,97,52.16,-24,0,39,124.5,39,124.5
+iowa_flute_nonvib_ff_db7,Woodwind,97,68.05,-24,0,39,124.5,39,124.5

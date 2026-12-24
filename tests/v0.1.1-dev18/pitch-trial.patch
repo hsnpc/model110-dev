@@ -1,0 +1,44 @@
+--- strobe.cpp
++++ pitch-trial.cpp
+@@ -1442,6 +1442,41 @@
+             if (step != 0.0) corroboratedHz_ = carrier * std::exp2(step / 1200.0);
+         }
+     }
++    // A weak fundamental can coexist with a strong, stretched upper
++    // series. When the spectral median pulls away from a multi-carrier
++    // lock, soften only the published excursion. Never feed the offset
++    // back into the phase bank or the tracking filter.
++    if (available && noteTrackHops_ < 30 && !phaseAgrees && activePllCnt >= 4 && lockWeight >= 0.75 &&
++        corroboratedHz_ == 0.0 && supportedLock == 0.0 &&
++        std::abs(medCents - lockCents) > 2.6 &&
++        (medCents - lockCents) * (outCents - lockCents) > 0.0) {
++        const double hz = prelimTarget * std::exp2(outCents / 1200.0);
++        const auto fit = fitAt(hz, activePeaks, 12);
++        const auto* root = fit.peaks[0];
++        if (root && root->snr >= 5.0 && root->amplitude >= activePeaks.strongest * 0.10 &&
++            root->amplitude < activePeaks.strongest * 0.65) {
++            int resolved = 0;
++            bool dominant = false, upper = false;
++            for (std::size_t i = 2; i < 12; ++i) {
++                const auto* p = fit.peaks[i];
++                if (!p || p->snr < 5.0 || p->sharpness < 0.5 ||
++                    p->amplitude < activePeaks.strongest * 0.12) continue;
++                ++resolved;
++                dominant |= p->amplitude > activePeaks.strongest * 0.85;
++                upper |= i >= 5;
++            }
++            if (dominant && upper && resolved >= 3) {
++                const double gap = std::abs(medCents - lockCents);
++                // Fade out as the initial fast-convergence interval ends.
++                const double ramp = std::clamp((30.0 - noteTrackHops_) / 6.0, 0.0, 1.0);
++                const double strength = ramp * std::clamp((gap - 2.6) / 3.0, 0.0, 1.0) *
++                    std::clamp((16.0 - gap) / 6.0, 0.0, 1.0);
++                const double adjust = std::clamp((lockCents - outCents) * 0.25, -1.2, 1.2);
++                if (strength > 0.0)
++                    corroboratedHz_ = hz * std::exp2(strength * adjust / 1200.0);
++            }
++        }
++    }
+     if (supportedLock > 0.0 && std::abs(lockCents - outCents) < 12.0)
+         upperLockHz_ = supportedLock;
+     return prelimTarget * std::exp2(outCents / 1200.0);

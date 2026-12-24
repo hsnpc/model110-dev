@@ -1,0 +1,215 @@
+{
+  "history": {
+    "stream": 2,
+    "aux": 2,
+    "arrived": 0,
+    "eligible_after": 0,
+    "departed": 0,
+    "unresolved": 0,
+    "hold": 0,
+    "terminal3": 0,
+    "valid": 0,
+    "arrival_ms": 1
+  },
+  "arrival": {
+    "n": 2880,
+    "before": 1715,
+    "after": 1715,
+    "lost": 0,
+    "added": 0,
+    "different": 1,
+    "before_ms": [
+      263.14058957,
+      438.5475056660002
+    ],
+    "after_ms": [
+      263.14058957,
+      438.5475056660002
+    ]
+  },
+  "settle": [
+    {
+      "arrived": 1715,
+      "eligible_after": 1632,
+      "departed": 232,
+      "unresolved": 67,
+      "over5_run": 19,
+      "hold": 460,
+      "terminal3": 1454,
+      "valid": 50995
+    },
+    {
+      "arrived": 1715,
+      "eligible_after": 1632,
+      "departed": 232,
+      "unresolved": 67,
+      "over5_run": 19,
+      "hold": 460,
+      "terminal3": 1454,
+      "valid": 50995
+    }
+  ],
+  "hold_streams": {
+    "output": 0,
+    "detection_changed": 0,
+    "rings_changed": 0
+  },
+  "reverse": {
+    "n": 288,
+    "before": 217,
+    "after": 217,
+    "lost": 0,
+    "added": 0,
+    "different": 0,
+    "before_ms": [
+      110.08333333333326,
+      177.97052154195003
+    ],
+    "after_ms": [
+      110.08333333333326,
+      177.97052154195003
+    ]
+  },
+  "series_streams": {
+    "stream": 0,
+    "detection": 0,
+    "rings": 0
+  },
+  "series": {
+    "n": 1152,
+    "before": 513,
+    "after": 513,
+    "lost": 0,
+    "added": 0,
+    "different": 0,
+    "before_ms": [
+      168.54166666666674,
+      218.92108843537397
+    ],
+    "after_ms": [
+      168.54166666666674,
+      218.92108843537397
+    ]
+  },
+  "beats": {
+    "stream": 0,
+    "labels": 0,
+    "harmonics": 0
+  },
+  "fixed": [
+    {
+      "late_step1": 524,
+      "dip_step1": 533,
+      "full_step1": 2024,
+      "full_outside5": 814,
+      "full_lost": 55
+    },
+    {
+      "late_step1": 524,
+      "dip_step1": 533,
+      "full_step1": 2024,
+      "full_outside5": 814,
+      "full_lost": 55
+    }
+  ],
+  "calibration": {
+    "changes": 0,
+    "checks": {
+      "support90016": 468,
+      "support90017": 468,
+      "support120016": 472,
+      "support120017": 472,
+      "in90016": 66,
+      "in90017": 66,
+      "in120016": 74,
+      "in120017": 74
+    }
+  },
+  "bank": {
+    "sources": {
+      "risk": 399,
+      "dev17": 366,
+      "offset": 136
+    },
+    "n_instruments": 71,
+    "n_original": 494,
+    "changes": {
+      "mono": 0,
+      "ring": 0
+    },
+    "t3": {
+      "n": 901,
+      "before": 618,
+      "after": 618,
+      "lost": 0,
+      "added": 0,
+      "different": 0,
+      "before_ms": [
+        167.3333,
+        286.5
+      ],
+      "after_ms": [
+        167.3333,
+        286.5
+      ]
+    },
+    "b_": {
+      "b_lock": 618,
+      "b_bad": 155,
+      "b_octave": 46,
+      "b_empty": 188,
+      "b_after": 30,
+      "b_correct": 25724,
+      "b_miss": 16538,
+      "b_windows": 26399,
+      "b_r1": 216,
+      "b_r3": 47,
+      "b_r5": 18
+    },
+    "r_": {
+      "r_lock": 618,
+      "r_bad": 155,
+      "r_octave": 46,
+      "r_empty": 188,
+      "r_after": 30,
+      "r_correct": 25724,
+      "r_miss": 16538,
+      "r_windows": 26399,
+      "r_r1": 216,
+      "r_r3": 47,
+      "r_r5": 18
+    }
+  },
+  "B3": {
+    "n": 24,
+    "before": 8,
+    "after": 8,
+    "lost": 0,
+    "added": 0,
+    "different": 0,
+    "before_ms": [
+      175.1455,
+      198.38309999999998
+    ],
+    "after_ms": [
+      175.1455,
+      198.38309999999998
+    ]
+  },
+  "other": {
+    "n": 96,
+    "before": 63,
+    "after": 65,
+    "lost": 0,
+    "added": 2,
+    "different": 1,
+    "before_ms": [
+      124.5,
+      172.166
+    ],
+    "after_ms": [
+      124.5,
+      172.166
+    ]
+  }
+}
